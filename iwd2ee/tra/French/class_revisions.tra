@@ -145,13 +145,13 @@ Le druide se transforme en loup des glaces. Sous forme de loup des glaces, le dr
 Le druide se transforme en ours polaire. Sous forme d’ours polaire, le druide gagne une attaque supplémentaire par round par rapport à sa forme naturelle. Tous les 3 niveaux par la suite, la forme d’ours polaire gagne +1 en Force, en Dextérité et en Constitution, et les dégâts de ses attaques augmentent.~
 @229	= ~Forme animale : Vipère géante
 
-Le druide se transforme en vipère géante. Sous forme de vipère géante, les attaques du Druide empoisonnent la cible, infligeant 2 dégâts par seconde pendant 6 secondes (jet de Vigueur avec un Degré de Difficulté de 15). Tous les 3 niveaux par la suite, la forme de vipère géante gagne +1 en Force, Dextérité et Constitution, +1 à la classe d’armre, et le Degré de Difficulté du jet de sauvegarde contre son poison augmente de 3.~
+Le druide se transforme en vipère géante. Sous forme de vipère géante, les attaques du Druide empoisonnent la cible, infligeant 2 dégâts par seconde pendant 6 secondes (jet de Vigueur avec un Degré de Difficulté de 15). Tous les 3 niveaux par la suite, la forme de vipère géante gagne +1 en Force, Dextérité et Constitution, +1 à la classe d’armure, et le Degré de Difficulté du jet de sauvegarde contre son poison augmente de 3.~
 @230	= ~Forme élémentaire : Salamandre
 
 Le druide se transforme en salamandre. Sous forme de salamandre, le Druide est immunisé au feu, vulnérable au froid, et émet une aura de chaleur extrême qui inflige 2d6 dégâts de feu aux créatures proches par round. Tous les 5 niveaux par la suite, les dégâts de l’aura de feu de la forme de salamandre augmentent de 1d6.~
 @231	= ~Forme élémentaire : Salamandre de givre
 
-Le druide se transforme en salamandre de givre. Sous forme de salamandre de givre, le Druide est immunisé au froid, vulnénable au feu, et émet une aura de froid extrême qui inflige 2d6 dégâts de froid aux créatures proches par round. Tous les 5 niveaux par la suite, les dégâts de l’aura de froid de la forme de salamandre de givre augmentent de 1d6.~
+Le druide se transforme en salamandre de givre. Sous forme de salamandre de givre, le Druide est immunisé au froid, vulnérable au feu, et émet une aura de froid extrême qui inflige 2d6 dégâts de froid aux créatures proches par round. Tous les 5 niveaux par la suite, les dégâts de l’aura de froid de la forme de salamandre de givre augmentent de 1d6.~
 @232	= ~Forme animale : Tertre errant
 
 Le druide se transforme en tertre errant. Sous forme de tertre errant, le Druide est immunisé à l’électricité, résistant aux dégâts contondants, et a 50% de chance avec chaque attaque d’engloutir la cible (jet de Vigueur avec un Degré de Difficulté de 17), l’immobilisant, l’aveuglant et infligeant 3d4 dégâts supplémentaires pendant le round suivant. Tous les 3 niveaux par la suite, la forme de tertre errant gagne +1 en Force, +2 en Constitution, la chance d’engloutir augmente de 10%, et le Degré de Difficulté du jet de sauvegarde contre elle augmente de 3.~
@@ -724,7 +724,7 @@ Avantages :
 * Niveau 3 : La Chanson des Kaudies. Lorsqu’elle est jouée, les alliés du barde sont immunisés contre les sorts et capacités nuisibles basés sur le son, y compris Injonction, Silence, Injonction suprême, Mot de pouvoir : Sommeil, Explosion sonore, Cri, Mot de pouvoir : Silence, Mot de pouvoir étourdissant, Mot de pouvoir : Cécité, Grand Cri, Plainte d’outre-tombe, Mot de pouvoir : Mort, cri de harpie, et les effets réservés aux ennemis de Cantique, Prière et Récitation.
 * Niveau 5 : La Mélodie de Tymora. Lorsqu’elle est jouée, la Mélodie de Tymora donne aux alliés du barde +1 à la chance, +1 aux jets de sauvegarde et +2 à leurs compétences en Connaissances (Mystères), en Alchimie et en Roublardise. Aux niveaux 15 et 35, cette chanson accorde un +1 supplémentaire à la chance et aux jets de sauvegarde et +2 aux tests de compétence.
 * Niveau 9 : L’Appel de la Sirène. Lorsqu’il est joué, chaque créature qui entend la chanson subit une pénalité cumulative de -1 à ses jets de sauvegarde de Volonté pendant 10 rounds et doit réussir un jet de sauvegarde de Volonté sous peine d’être enchantée, incapable d’agir pendant un round ou jusqu’à ce qu’elle subisse des dégâts. Le Degré de Difficulté du jet de sauvegarde de Volonté est égal au niveau du barde. Ainsi, la chanson d’un barde de niveau 15 a un Degré de Difficulté de 15.
-* Niveau 13 : Hymne guerrier de Sith. Lorsque le barde interprète ce chant, ses alliés gagnent un bonus générique de +2 à l’armure, 3/- de résistance aux dégâts et 3 points de vie sont régénérés par round de combat. Aux niveaux 28 et 45, cette chanson accorde des bonus supplémentaires de +2 à la classe d’armur, de résistance aux dégâts physiques de 3/- et de 3 points de vie soignés par round.
+* Niveau 13 : Hymne guerrier de Sith. Lorsque le barde interprète ce chant, ses alliés gagnent un bonus générique de +2 à l’armure, 3/- de résistance aux dégâts et 3 points de vie sont régénérés par round de combat. Aux niveaux 28 et 45, cette chanson accorde des bonus supplémentaires de +2 à la classe d’armure, de résistance aux dégâts physiques de 3/- et de 3 points de vie soignés par round.
 * Niveau 20 : La Ballade des Trois Héros. Lorsqu’elle est jouée, les alliés du barde gagnent une résistance aux sorts de +5, une résistance de 5/- à toutes les formes de dégâts magiques, et les effets du Récit de Curran Cœurvaillant, de la Mélodie de Tymora et de l’Hymne guerrier de Sith. Aux niveaux 30 et 50, cette chanson accorde en supplément une résistance aux sorts de +5 et une résistance de 5/- aux dégâts magiques.
 
 Un barde ne peut pas faire bénéficier le groupe de plus d’une chanson à la fois. Mais si le groupe a plusieurs bardes, les effets de la chanson de chaque barde se cumulent. Les créatures invoquées ne bénéficient pas des chansons des bardes.
@@ -783,7 +783,7 @@ Avantages :
 * Niveau 5 : Le druide est d’un niveau suffisant pour choisir deux dons spéciaux : Forme animale : Chien esquiveur, et Forme animale : fatalité rampante.
 * Niveau 7 : Forme animale : ours polaire. En forme d’ours polaire, le druide gagne une attaque supplémentaire par round par rapport à sa forme naturelle. Tous les 3 niveaux suivants, la forme d’ours polaire gagne +1 en Force, Dextérité et Constitution, et ses dégâts d’attaque augmentent.
 * Niveau 8 : Le druide est d’un niveau suffisant pour choisir un autre don spécial : Forme animale : Scarabée rhinocéros.
-* Niveau 9 : Forme animale : vipère géante. Sous forme de vipère géante, les attaques du Druide empoisonnent la cible, infligeant 2 dégâts par seconde pendant 6 secondes (jet de Vigueur avec un Degré de Difficulté de 15). Tous les 3 niveaux par la suite, la forme de vipère géante gagne +1 en Force, Dextérité et Constitution, +1 à la classe d’armre, et le Degré de Difficulté du jet de sauvegarde contre son poison augmente de 3.
+* Niveau 9 : Forme animale : vipère géante. Sous forme de vipère géante, les attaques du Druide empoisonnent la cible, infligeant 2 dégâts par seconde pendant 6 secondes (jet de Vigueur avec un Degré de Difficulté de 15). Tous les 3 niveaux par la suite, la forme de vipère géante gagne +1 en Force, Dextérité et Constitution, +1 à la classe d’armure, et le Degré de Difficulté du jet de sauvegarde contre son poison augmente de 3.
 * Niveau 9 : Immunité au poison. Le druide devient immunisé à toutes les formes de poison.
 * Niveau 11 : Forme élémentaire : salamandre. En forme de salamandre, le druide est immunisé au feu, vulnérable au froid, et rayonne d’une aura de chaleur extrême qui inflige 2d6 points de dégâts de feu aux créatures proches par round. Tous les 5 niveaux suivants, les dégâts de l’aura de feu de la forme de salamandre augmentent de 1d6.
 * Niveau 11 : Forme élémentaire : Salamandre de givre. En forme de salamandre de givre, le druide est immunisé au froid, vulnérable au feu, et rayonne d’une aura de froid extrême qui inflige 2d6 points de dégâts de froid aux créatures proches par round. Tous les 5 niveaux suivants, les dégâts de l’aura de froid de la forme de salamandre de givre augmentent de 1d6.
@@ -1490,7 +1490,7 @@ Avantage : vous lancez normalement vos jets d’attaque avec l’arme. Deux rangs de
 
 Normal : Un personnage qui utilise une arme hors de sa compétence (donc sans un seul rang de ce don) subit une pénalité de -4 aux jets d’attaque.
 
-Spécial : Les Guerriers sont compétents avec toutes les armes exotiques. Vous pouvez prendrer ce don plusieurs fois.~
+Spécial : Les Guerriers sont compétents avec toutes les armes exotiques. Vous pouvez prendre ce don plusieurs fois.~
 @717	= ~MANIEMENT DES ARMES DE GUERRE, HACHE :
 
 Ce don vous permet d’être compétent avec les haches.
@@ -2383,8 +2383,14 @@ Avec cette capacité, le moine peut récupérer des points de vie égaux à son nivea
 @982	= ~Si vous avez des difficultés avec un combat, essayez d’utiliser des sorts comme Bénédiction, Grâce Féline, Hâte et Émotion : Espoir avant d’engager l’ennemi.~
 @983	= ~Faites un clic droit sur le bouton d’inventaire pour activer le ramassage rapide, ce qui vous permet de ramasser les objets beaucoup plus rapidement.~
 @984	= ~~
-@985	= ~~
-@986	= ~~
+@985	= ~Flèche enchantée~
+@986	= ~Flèche enchantée
+
+Activez cette capacité, puis lancez un sort offensif de magicien ou d’ensorceleur de niveau 5 ou moins dont le projectile part du lanceur. Le sort est consommé et emmagasiné dans une flèche qui apparaît dans un emplacement de munitions libre. Le bonus d’enchantement de la flèche est égal au niveau du sort.
+
+Une fois tirée, la flèche reproduit le projectile et la zone d’effet du sort. Chaque créature touchée subit les dégâts physiques de la flèche et les effets du sort. Celui-ci conserve son degré de difficulté et prend en compte votre niveau de magicien ou d’ensorceleur.
+
+Sorts compatibles : Projectile magique, Orbe chromatique, Absorption mineure de Larloch, Couteau de glace, Flèche acide de Melf, Incinérateur d’Agannazar, Déluge de boules de neige de Snilloc, Rayon affaiblissant, Flèche enflammée, Boule de feu, Éclair, Crâne piégé, Lance de glace, Lance de destruction, Projectiles de force de Mordenkainen, Cri, Sphère acide, Cône de froid et Symbole de douleur.~
 @987	= ~~
 @988	= ~~
 @989	= ~~
@@ -2589,7 +2595,7 @@ Poids : 1 lb (0,45 kg)
 @4740 	= ~Ichor Purifié~
 @4741 	= ~L’ichor peut provenir de nombreuses sources, mais la source la plus pratique est le sang d’un Enfant de Bhaal. À l’état brut, ce sang n’est pas différent de tout autre--en extraire la véritable puissance est un processus complexe.
 
-D’abord, l’alchimiste doit mener des recherches sur la divinité parentale et concevoir un rituel pour activer le potentiel caché de l’ichor. Ensuite, l’essence doit être extraite en léchant le sang avec des bandages de momie, distillée et précipitée dans une centrifugeuse, produisant un liquide doré à l’odeur douce… ou, dans le cas d’ichor provenant de divinités maléfiques, un mélange nauséabond de graisse et de poussière grossière.
+L’alchimiste doit d’abord étudier la divinité dont descend l’Enfant de Bhaal et concevoir un rituel qui révélera le potentiel caché de l’ichor. Pour en extraire l’essence, il filtre le sang à travers des bandelettes de momie, le distille, puis en recueille le précipité dans une centrifugeuse. Il obtient ainsi un liquide doré au parfum suave… ou, si l’ichor provient d’une divinité maléfique, un mélange nauséabond de graisse et de poussière grossière.
 
 La consommation de cette substance est généralement fatale ; l’ichor purifié doit être dilué et adapté au système de l’utilisateur pour avoir un effet positif. La méthode exacte dépend de l’utilisateur et nécessite des recherches et des tests intensifs pour être découverte. Si l’utilisateur est chanceux, la méthode pourrait être aussi inoffensive que de broyer des perles et de mélanger l’ichor avec du jus de citrouille et du beurre pour produire une potion étrange mais parfaitement buvable.
 

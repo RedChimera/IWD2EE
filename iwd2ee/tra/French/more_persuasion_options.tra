@@ -170,7 +170,7 @@
 @6169 = ~-- Il est inutile de gaspiller nos forces pour éliminer un parasite qui va bientôt disparaître de lui-même. Les portes que vous recherchez sont au nord-est. Allez-y *maintenant*… ne vous attardez pas dans notre citadelle… et surtout, n’y revenez jamais.  --~
 @6170 = ~Vous l’avez fait. Le Passage n’est plus scellé mais… vous avez seulement eu recours à la force pour les vaincre ?~
 @6171 = ~En fait, nous avons signé un traité avec le grand prêtre du temple de Sseth. Cet accord n’est que temporaire, mais ça devrait tenir les yuan-ti de Chult à distance pour l’instant. Pouvez-vous nous indiquer le chemin qui mène à la Main Tranchée ?~
-@6172 = ~Comme Madae l’a clairement indiqué, la Légion regroupe ses forces dans l’Oeil du Dragon. Les anciennes éruptions ont certainement ouvert des passages dans la montagne. Les Champs du Carnage se trouvent au pied du volcan. Mais ces derniers jours, j’ai ressenti une étrange perturbation temporelle. Quelqu’un dans l’Œil du Dragon prépare un genre de rituel… Vous devriez aller voir ce qui s’y trame. Cela pourrait nous causer d’énormes problèmes.~
+@6172 = ~Comme Madae l’a clairement indiqué, la Légion regroupe ses forces dans l’Œil du Dragon. Les anciennes éruptions ont certainement ouvert des passages dans la montagne. Les Champs du Carnage se trouvent au pied du volcan. Mais ces derniers jours, j’ai ressenti une étrange perturbation temporelle. Quelqu’un dans l’Œil du Dragon prépare un genre de rituel… Vous devriez aller voir ce qui s’y trame. Cela pourrait nous causer d’énormes problèmes.~ [ISEL049]
 @6173 = ~Alors mettez vous en route. Le traité a beau être signé, rien ne vous autorise à rester ici pour toujours.~
 @6174 = ~Nous préférerions ne pas en arriver là. Peut-être pourrions-nous signer une trêve ?~
 @6175 = ~Nous ne vous demandons pas de les abandonner. Nous proposons une trêve.~
@@ -333,7 +333,7 @@
 @6332 = ~C’est tout ce qu’il a fallu. Un simple regard et ils pensaient tout savoir sur notre compte. Ma sœur et moi avons pu constater l’ampleur de l’intolérance chez les humains et on ne peut rien y faire, même si vous avez envie de leur trouver des excuses. Je peux les tuer maintenant, ma sœur ?~
 @6333 = ~Assez d’idioties. Les Dix-Cités sont en ruine, la Légion contrôle la Main Tranchée et ce n’est qu’une question de temps avant qu’elles ne tombent. Je peux les tuer maintenant, ma sœur ?~
 @6334 = ~C’est impossible. C’est impossible ! Je… Aïe ! Qu’est-ce que… aïe ! Qu’est-ce que c’était ?~
-@6335 = ~J’ai viens de terminer l’incantation de mon sort. J’ai gagné.~
+@6335 = ~Je viens d’achever mon incantation. J’ai gagné.~
 @6336 = ~Madae… qu’est-ce que c’était ? Qu’est-ce qu’il m’arrive ?~
 @6337 = ~Je venais de… Aïe ! Qu’est-ce que… aïe ! Qu’est-ce que c’était ?~
 @6338 = ~Isair ? Vous allez bien ?~
@@ -371,7 +371,7 @@
 @6370 = ~Il est vrai que j’ai connu l’intolérance à cause de ma race, mais ce n’est pas pour autant la nature véritable de l’humanité.~
 @6371 = ~Madae, je suis <LE_HEROS> de Targos. Lorsqu’ils m’ont <VU> débarquer sur les quais, ils ne m’ont pas <REFOULE> et ils ne m’ont pas <ATTAQUE>. Ils m’ont <ACCUEILLI>, en dépit de la couleur de ma peau.~
 @6372 = ~Madae, je suis <LE_HEROS> de Targos. Lorsqu’ils m’ont <VU> débarquer sur les quais, ils ne m’ont pas <ATTAQUE>, même s’ils avaient déjà combattu de nombreux orques avant moi. Ils m’ont <INVITE> à lutter contre les gobelins.~
-@6373 = ~Madae, je suis <LE_HEROS> de Targos. Ils n’ont pas rejeté mon héritage ; ils m’ont <ACCEPTE> pour mes compétences.~
+@6373 = ~Madae, je suis <LE_HEROS> de Targos. Les habitants ont su voir au-delà de mes origines et reconnaître mes talents.~
 @6374 = ~Je sais ce qu’il s’est passé lorsque vous êtes <ARRIVE> à Targos. Vous êtes <ARRIVE> en plein milieu d’une invasion de gobelins et ils vous ont laissé combattre par pur désespoir.~
 @6375 = ~Nous étions en train d’enterrer notre mère adoptive, mercenaire. J’accomplissais le rite lorsque ces villageois nous ont attaqués.~
 @6376 = ~Je sais. Mère Egénie, prêtresse d’Ilmater. C’était votre dieu avant la mort de votre mère, Madae.~

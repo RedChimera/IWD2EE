@@ -832,7 +832,7 @@ Poids : 0,45 kg (1 lb)~
 //@10236	= ~Bracelets de Perle d’Islande~
 @10237	= ~Ces magnifiques bracelets auraient été forgés il y a peu dans l’Épine Dorsale du Monde. Sur les rives de la Mer des Glaces Mouvantes vivait Prashnak, un abjurateur des plus têtus. Prashnak rencontrait de sérieuses difficultés de voisinage avec une bande de trolls qui avait des vues sur sa demeure ; Prashnak fit déferler de véritables ouragans d’acide pour décourager les envahisseurs, avec un succès très relatif. Les trolls devenaient toujours plus audacieux et le jeune magicien toujours plus découragé.
 
-Prashnak passa donc plusieurs mois à étudier la magie d’affaiblissement, l’invocation d’élémentaires et les différentes méthodes magiques de refroidissement avant de passer à la pratique. Il invoqua donc un élémentaire de l’Eau, en fit évaporer différents composants corporels puis gela la créature inerte sur place ; il sculpta ainsi de nombreuses et terrifiantes statues de glace. Les trolls, très impressionnés par ces créations qu’ils prirent pour des totems, ne demandèrent pas leur reste et s’enfuirent aussi loin qu’ils le purent. Fort de ce succès, Prashnak pousuivit ses études afin de devenir un maître en la matière. Personne ne sait véritablement qui parvint à lui dérober ces bracelets il y a quelques années de cela.
+Prashnak passa donc plusieurs mois à étudier la magie d’affaiblissement, l’invocation d’élémentaires et les différentes méthodes magiques de refroidissement avant de passer à la pratique. Il invoqua donc un élémentaire de l’Eau, en fit évaporer différents composants corporels puis gela la créature inerte sur place ; il sculpta ainsi de nombreuses et terrifiantes statues de glace. Les trolls, très impressionnés par ces créations qu’ils prirent pour des totems, ne demandèrent pas leur reste et s’enfuirent aussi loin qu’ils le purent. Fort de ce succès, Prashnak poursuivit ses études afin de devenir un maître en la matière. Personne ne sait véritablement qui parvint à lui dérober ces bracelets il y a quelques années de cela.
 
 PARAMÈTRES :
 
@@ -1306,7 +1306,7 @@ Protection magique : Immunité aux sorts Injonction, Injonction suprême, Immobili
 Poids : 1,8 kg (4 lb)~
 
 //@10328	= ~Cape de fermier~
-@10329	= ~Dans les propriétés agricoles des Vaux, à l’ouest de la Mer de Lune, la plupart des hommes et femmes qui travaillent dans les champs mènent une vie simple et humble. Béhem, fermier de Valbrume qui devint une légende dans la région, était issu de ce milieu, mais les circonstances qui entourèrent son accession au statut de célébrité furent pour le moins inhabituelles. Alors qu’il travaillait sa terre à proximité du Ruisseai des Épées, des brigands lui ordonnèrent de partir en leur laissant toutes ses possessions. Sous le coup de la douleur, il fut incapable de leur répondre et le chef des mécréants lui donna jusqu’au lendemain soir pour quitter sa terre, après quoi les bandits s’en allèrent répéter leur message aux autres fermes des environs. Le lendemain matin, alors que les fermiers déménageaient, ils purent voir Béhem pensif dans son champ, appuyé sur sa bêche, tête basse.
+@10329	= ~Dans les propriétés agricoles des Vaux, à l’ouest de la Mer de Lune, la plupart des hommes et femmes qui travaillent dans les champs mènent une vie simple et humble. Béhem, fermier de Valbrume qui devint une légende dans la région, était issu de ce milieu, mais les circonstances qui entourèrent son accession au statut de célébrité furent pour le moins inhabituelles. Alors qu’il travaillait sa terre à proximité du Ruisseau des Épées, des brigands lui ordonnèrent de partir en leur laissant toutes ses possessions. Sous le coup de la douleur, il fut incapable de leur répondre et le chef des mécréants lui donna jusqu’au lendemain soir pour quitter sa terre, après quoi les bandits s’en allèrent répéter leur message aux autres fermes des environs. Le lendemain matin, alors que les fermiers déménageaient, ils purent voir Béhem pensif dans son champ, appuyé sur sa bêche, tête basse.
 
 Le soir, trois fermiers s’approchèrent du champ de Béhem et constatèrent que celui-ci dormait profondément. A leur grande stupéfaction, ils virent apparaître une femme fantomatique qu’ils prirent pour une apparition de Chauntéa et qui enroula la cape de Béhem autour des épaules de ce dernier. Les trois hommes revinrent auprès des leurs et racontèrent la scène à laquelle ils avaient assisté. Persuadés que la déesse avait béni Béhem, qui avait décidé de rester dans sa ferme, ils décidèrent eux aussi de rentrer chez eux. Malheureusement, leur bravoure se manifesta un peu trop tard, car Béhem venait de se faire tuer par les brigands. Devant les yeux des fermiers, d’épaisses lianes jaillirent du sol pour immobiliser les bandits et leur faire perdre connaissance. Les fermiers se ruèrent sur ceux qui restaient et les mirent en fuite. Et même si la dépouille de Béhem fut avalée par les lianes, sa cape, elle, resta derrière lui.
 
@@ -1316,7 +1316,7 @@ Constitution : bonus de +4 (cumulable)
 Spécial : Quand le porteur est touché, il y a 30% de chances pour que l’attaquant soit enchevêtré pendant 1 round.
 Poids : 1,36 kg (3 lb)~
 @10330	= ~Cape de Chauntéa~
-@10331	= ~Dans les propriétés agricoles des Vaux, à l’ouest de la Mer de Lune, la plupart des hommes et femmes qui travaillent dans les champs mènent une vie simple et humble. Béhem, fermier de Valbrume, qui devint une légende dans la région, était issu de ce milieu, mais les circonstances qui entourèrent son accession au statut de célébrité furent pour le moins inhabituelles. Alors qu’il travaillait sa terre à proximité du Ruisseai des Épées, des brigands lui ordonnèrent de partir en leur laissant toutes ses possessions. Sous le coup de la douleur, il fut incapable de leur répondre et le chef des mécréants lui donna jusqu’au lendemain soir pour quitter sa terre, après quoi les bandits s’en allèrent répéter leur message aux autres fermes des environs. Le lendemain matin, alors que les fermiers déménageaient, ils purent voir Béhem pensif dans son champ, appuyé sur sa bêche, tête basse.
+@10331	= ~Dans les propriétés agricoles des Vaux, à l’ouest de la Mer de Lune, la plupart des hommes et femmes qui travaillent dans les champs mènent une vie simple et humble. Béhem, fermier de Valbrume, qui devint une légende dans la région, était issu de ce milieu, mais les circonstances qui entourèrent son accession au statut de célébrité furent pour le moins inhabituelles. Alors qu’il travaillait sa terre à proximité du Ruisseau des Épées, des brigands lui ordonnèrent de partir en leur laissant toutes ses possessions. Sous le coup de la douleur, il fut incapable de leur répondre et le chef des mécréants lui donna jusqu’au lendemain soir pour quitter sa terre, après quoi les bandits s’en allèrent répéter leur message aux autres fermes des environs. Le lendemain matin, alors que les fermiers déménageaient, ils purent voir Béhem pensif dans son champ, appuyé sur sa bêche, tête basse.
 
 Le soir, trois fermiers s’approchèrent du champ de Béhem et constatèrent que celui-ci dormait profondément. A leur grande stupéfaction, ils virent apparaître une femme fantomatique qu’ils prirent pour une apparition de Chauntéa et qui enroula la cape de Béhem autour des épaules de ce dernier. Les trois hommes revinrent auprès des leurs et racontèrent la scène à laquelle ils avaient assisté. Persuadés que la déesse avait béni Béhem, qui avait décidé de rester dans sa ferme, ils décidèrent eux aussi de rentrer chez eux. Malheureusement, leur bravoure se manifesta un peu trop tard, car Béhem venait de se faire tuer par les brigands. Devant les yeux des fermiers, d’épaisses lianes jaillirent du sol pour immobiliser les bandits et leur faire perdre connaissance. Les fermiers se ruèrent sur ceux qui restaient et les mirent en fuite. Et même si la dépouille de Béhem fut avalée par les lianes, sa cape, elle, resta derrière lui.
 
@@ -2387,8 +2387,8 @@ Bonus max de Dextérité : +0
 Malus de jet d’armure : -7
 Echec des sorts profanes : 40%
 Spécial :
- +15% à la résistance au feu
- +15% à la résistance à l’acide
+ Résistance au feu : 5/-
+ Résistance à l’acide : 5/-
 Poids : 22,68 kg (50 lb)~
 //@10485	= ~Harnois d’ombre des roches~
 @10486	= ~Il est raisonnablement aisé de transformer les plaques protégeant les ombres des roches en armures humanoïdes. Cette armure sombre a été façonnée à la manière d’un harnois plain par des forgerons duergars. Les nains noirs, experts au travail des exosquelettes d’ombres des roches, l’ont traitée et renforcée.
@@ -3172,15 +3172,16 @@ Spécial :
 Malus de jet d’armure : -10
 Echec des sorts profanes : 50%
 Poids : 11,34 kg (25 lb)~
-@10609	= ~Pavois de Résistance à la Force Magique +3~
+@10609	= ~Pavois de Résistance à la Force Magique +4~
 @10610	= ~Cet énorme bouclier est presque aussi grand que son porteur. Il s’agit plus ou moins d’un mur portatif servant à se protéger. Suivant la distance à laquelle vous le tenez, il peut vous protéger de toutes les attaques. Le pavois ne protège toutefois pas des sorts. Un lanceur de sorts peut vous toucher en visant votre bouclier. Celui-ci porte des runes qui luisent faiblement dans l’obscurité.
 
 PARAMÈTRES :
 
-Bonus de bouclier : +5
+Bonus de bouclier : +8
 Bonus à la CA : +1 contre les projectiles
 Spécial :
- Résistance : 25/- à la résistance aux dégâts magiques
+ Résistance aux dégâts magiques : 25/-
+ Malus aux jets d’attaque : -2
 Malus de jet d’armure : -10
 Echec des sorts profanes : 50%
 Poids : 11,34 kg (25 lb)~
@@ -5261,7 +5262,7 @@ Spécial :
 Poids : 1,81 kg (4 lb)
 Compétence : Arme de guerre, grande épée
 Type d’arme : À une main~
-@10973    = ~Faucile d’Argent de Caernach +3~
+@10973    = ~Faucille d’Argent de Caernach +3~
 @10974    = ~L’archidruide Caernach était connu pour transporter un bon nombre d’objets enchantés, dont la plupart étaient fabriqués de ses propres mains. Les plus célèbres étaient ses bottes, "Souffle de vie", qui faisaient pousser des fleurs et de minuscules jeunes arbres sur la terre où Caernach marchait. Pourtant, les "possessions mineures" de l’archidruide n’étaient pas à dédaigner - prenez, par exemple, sa faucille en argent, conçue pour cueillir le gui sacré et les têtes des ennemis. Cette arme inhabituelle est en réalité un croisement entre une faucille et une épée, ressemblant davantage à un cimeterre qu’à toute autre chose. La poignée en chêne et la lame en argent sont gravées de tourbillons et de motifs décoratifs.
 
 PARAMÈTRES :
@@ -7674,7 +7675,7 @@ Chaque sceptre d’azur absorbe lentement la puissance intrinsèque du Bien, utilis
 
 PARAMÈTRES :
 
-Dégâts : 1d4 +4
+Dégâts : 1d8 +3
 Bonus d’attaque : +3
 Enchantement : +3
 Type de dégâts : Contondants
@@ -8633,7 +8634,7 @@ Enchantement : +3
 Type de dégâts : Contondants
 Spécial :
  Impact : augmente les chances de réussir un coup critique
- Corrosion : 33% de chances d’infliger +2d6 points de dégâts d’acide et 10% de chances d’infliger +2d10 points supplémentaires de dégâts d’acide
+ Corrosion : +1d6 points de dégâts d’acide à chaque coup, avec 10 % de chances d’infliger 2d10 points de dégâts d’acide supplémentaires
  Force : bonus de +3
 Poids : 3,18 kg (7 lb)
 Compétence : Arme de guerre, marteau
@@ -8653,7 +8654,7 @@ Enchantement : +5
 Type de dégâts : Contondants
 Spécial :
   Impact : augmente les chances de réussir un coup critique
-  Corrosion : 33% de chances d’infliger +2d6 points de dégâts d’acide et 10% de chances d’infliger +4d10 points supplémentaires de dégâts d’acide
+  Corrosion : +2d6 points de dégâts d’acide à chaque coup, avec 10 % de chances d’infliger 4d10 points de dégâts d’acide supplémentaires
  Force : bonus de +5
 Poids : 3,18 kg (7 lb)
 Compétence : Arme de guerre, marteau
@@ -8925,8 +8926,8 @@ Bonus d’attaque : +5
 Enchantement : +5
 Type de dégâts : Projectile (perforants)
 Spécial :
-  Dissipation de la magie : 90% de chances de lancer Dissipation de la magie sur la cible (jet de volonté pour y résister)
-  Sort : 5 % de chances de lancer Cécité sur le porteur (jet de vigueur pour y résister)
+  Dissipation de la magie : dissipe la magie sur la cible (Volonté, DD 27, annule).
+  Cécité : 20 % de chances d’aveugler la cible (Vigueur, DD 20, annule) et 10 % de chances d’aveugler le porteur (Vigueur, DD 10, annule).
   Retour : revient à son utilisateur
 Poids : 0,45 kg (1 lb)
 Compétence : Arme courante, projectile
@@ -9097,28 +9098,28 @@ Spécial :
 Poids : 0,45 kg (1 lb)
 Compétence : Arme de guerre, arc
 Type d’arme : À deux mains~
-@11721	= ~Tueur de lapins +3~
-@11722	= ~Herrian Petitertre, célèbre chasseur halfelin, était connu pour sa faculté à abattre un très grand nombre de lapins en une même journée. On lui demanda souvent de faire la preuve de ses capacités en s’attaquant à un gibier plus dangereux, mais il persistait à ne chasser que les lapins. Finalement, un noble chasseur elfe, Shidan Imraith, le défia en 1197 CV. Quand Herrian l’emporta, le fier elfe entra dans rage telle qu’il ordonna à ses hommes de tuer le halfelin. Shidan fut jugé pour cet acte barbare et sa famille sombra dans la disgrâce, mais jamais l’arc d’Herrian ne fut retrouvé.
+@11721	= ~Tueur de lapins +2~
+@11722	= ~Herrian Petitertre, célèbre chasseur halfelin, était connu pour sa faculté à abattre un très grand nombre de lapins en une même journée. On lui demanda souvent de faire la preuve de ses capacités en s’attaquant à un gibier plus dangereux, mais il persistait à ne chasser que les lapins. Finalement, un noble chasseur elfe, Shidan Imraith, le défia en 1197 CV. Quand Herrian l’emporta, le fier elfe entra dans une telle rage qu’il ordonna à ses hommes de tuer le halfelin. Shidan fut jugé pour cet acte barbare et sa famille sombra dans la disgrâce, mais jamais l’arc d’Herrian ne fut retrouvé.
 
 PARAMÈTRES :
 
-Dégâts : +3 (projectile)
-Bonus d’attaque : +3
+Dégâts : +2 (projectile)
+Bonus d’attaque : +2
 Spécial :
   Vitesse : 2 attaques supplémentaires par round
   Spécial : portée réduite par rapport aux autres arcs
 Poids : 0,45 kg (1 lb)
 Compétence : Arme de guerre, arc
 Type d’arme : À deux mains~
-@11723	= ~Tueur de lapins furieux +5~
-@11724	= ~Herrian Petitertre, célèbre chasseur halfelin, était connu pour sa faculté à abattre un très grand nombre de lapins en une même journée. On lui demanda souvent de faire la preuve de ses capacités en s’attaquant à un gibier plus dangereux, mais il persistait à ne chasser que les lapins. Finalement, un noble chasseur elfe, Shidan Imraith, le défia en 1197 CV. Quand Herrian l’emporta, le fier elfe entra dans rage telle qu’il ordonna à ses hommes de tuer le halfelin. Shidan fut jugé pour cet acte barbare et sa famille sombra dans la disgrâce, mais jamais l’arc d’Herrian ne fut retrouvé.
+@11723	= ~Tueur de lapins furieux +3~
+@11724	= ~Herrian Petitertre, célèbre chasseur halfelin, était connu pour sa faculté à abattre un très grand nombre de lapins en une même journée. On lui demanda souvent de faire la preuve de ses capacités en s’attaquant à un gibier plus dangereux, mais il persistait à ne chasser que les lapins. Finalement, un noble chasseur elfe, Shidan Imraith, le défia en 1197 CV. Quand Herrian l’emporta, le fier elfe entra dans une telle rage qu’il ordonna à ses hommes de tuer le halfelin. Shidan fut jugé pour cet acte barbare et sa famille sombra dans la disgrâce, mais jamais l’arc d’Herrian ne fut retrouvé.
 
 PARAMÈTRES :
 
-Dégâts : +5 (projectile)
-Bonus d’attaque : +5
+Dégâts : +3 (projectile)
+Bonus d’attaque : +3
 Spécial :
-  Vitesse : Nombre d’attaques par round doublé ; cela permet au personnage de dépasser la limite de 5 attaques par round.
+  Vitesse : 3 attaques supplémentaires par round
   Spécial : portée réduite par rapport aux autres arcs
 Poids : 0,45 kg (1 lb)
 Compétence : Arme de guerre, arc
@@ -11184,7 +11185,7 @@ Portée : 6 m (20 pieds)
 Zone d’effet : 1 créature
 Durée : 24 heures~
 //@12171	= ~Protection contre l’électricité~
-@12172	= ~Un parchemin de protection contre l’électricité protège la cible contre tous les types de dégâts provoqués par l’électricité, qu’elle soit naturelle ou magique. L’effet du parchemin ne dure cependant que 12 heures.
+@12172	= ~Un parchemin de protection contre l’électricité protège la cible contre tous les types de dégâts provoqués par l’électricité, qu’elle soit naturelle ou magique. La protection dure 24 heures.
 
 PARAMÈTRES :
 
@@ -11193,7 +11194,7 @@ Portée : 6 m (20 pieds)
 Zone d’effet : 1 créature
 Durée : 24 heures~
 //@12173	= ~Protection contre le feu~
-@12174	= ~Un parchemin de protection contre le feu protège la cible contre le feu, qu’il soit d’origine naturelle ou magique. L’effet du parchemin ne dure cependant que 12 heures.
+@12174	= ~Un parchemin de protection contre le feu protège la cible contre le feu, qu’il soit d’origine naturelle ou magique. La protection dure 24 heures.
 
 PARAMÈTRES :
 
@@ -13354,7 +13355,7 @@ Portée : 6 m (20 pieds)
 Zone d’effet : 1 créature
 Durée : 24 heures~
 //@12669	= ~Protection contre l’électricité~
-@12670	= ~Un parchemin de protection contre l’électricité protège la cible contre tous les types de dégâts provoqués par l’électricité, qu’elle soit naturelle ou magique. L’effet du parchemin ne dure cependant que 12 heures.
+@12670	= ~Un parchemin de protection contre l’électricité protège la cible contre tous les types de dégâts provoqués par l’électricité, qu’elle soit naturelle ou magique. La protection dure 24 heures.
 
 PARAMÈTRES :
 
@@ -13363,7 +13364,7 @@ Portée : 6 m (20 pieds)
 Zone d’effet : 1 créature
 Durée : 24 heures~
 //@12671	= ~Protection contre le feu~
-@12672	= ~Un parchemin de protection contre le feu protège la cible contre le feu, qu’il soit d’origine naturelle ou magique. L’effet du parchemin ne dure cependant que 12 heures.
+@12672	= ~Un parchemin de protection contre le feu protège la cible contre le feu, qu’il soit d’origine naturelle ou magique. La protection dure 24 heures.
 
 PARAMÈTRES :
 
@@ -13472,7 +13473,7 @@ Sagesse minimale de 16 requise~
 //@12693	= ~Bracelets de perles islandaises~ //version CdF
 @12694	= ~Ces magnifiques bracelets auraient été forgés il y a peu dans l’Épine Dorsale du Monde. Sur les rives de la Mer des Glaces Mouvantes vivait Prashnak, un abjurateur des plus têtus. Prashnak rencontrait de sérieuses difficultés de voisinage avec une bande de trolls qui avait des vues sur sa demeure ; Prashnak fit déferler de véritables ouragans d’acide pour décourager les envahisseurs, avec un succès très relatif. Les trolls devenaient toujours plus audacieux et le jeune magicien toujours plus découragé.
 
-Prashnak passa donc plusieurs mois à étudier la magie d’affaiblissement, l’invocation d’élémentaires et les différentes méthodes magiques de refroidissement avant de passer à la pratique. Il invoqua donc un élémentaire de l’Eau, en fit évaporer différents composants corporels puis gela la créature inerte sur place ; il sculpta ainsi de nombreuses et terrifiantes statues de glace. Les trolls, très impressionnés par ces créations qu’ils prirent pour des totems, ne demandèrent pas leur reste et s’enfuirent aussi loin qu’ils le purent. Fort de ce succès, Prashnak pousuivit ses études afin de devenir un maître en la matière. Personne ne sait véritablement qui parvint à lui dérober ces bracelets il y a quelques années de cela.
+Prashnak passa donc plusieurs mois à étudier la magie d’affaiblissement, l’invocation d’élémentaires et les différentes méthodes magiques de refroidissement avant de passer à la pratique. Il invoqua donc un élémentaire de l’Eau, en fit évaporer différents composants corporels puis gela la créature inerte sur place ; il sculpta ainsi de nombreuses et terrifiantes statues de glace. Les trolls, très impressionnés par ces créations qu’ils prirent pour des totems, ne demandèrent pas leur reste et s’enfuirent aussi loin qu’ils le purent. Fort de ce succès, Prashnak poursuivit ses études afin de devenir un maître en la matière. Personne ne sait véritablement qui parvint à lui dérober ces bracelets il y a quelques années de cela.
 
 PARAMÈTRES :
 

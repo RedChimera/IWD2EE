@@ -225,14 +225,14 @@ Lorsqu’un lanceur fait appel à ce sort, il plonge sa cible dans un sommeil simil
 @1038 = ~Armure de la Mort~
 @1039 = ~Armure de la mort
 (Nécromancie)
-Niveau : Ens/Mag 2, Clerc 2, Talos 2
+Niveau : Ens/Mag 2, Prê 2, Talos 2
 Portée : lanceur
 Durée : 1 round/niveau
 Temps d’incantation : 2
 Zone d’effet : lanceur
 Jet de sauvegarde : aucun
 
-Au terme de l’incantation, le jeteur de sorts se retrouve entouré d’une aura d’énergie noire et crépitante issue du Plan négatif. L’armure endommage tout adversaire qui frappe le lanceur, lui infligeant 1d6 + 2 points de dégâts tous les 2 niveaux du lanceur (maximum de 1d6 + 5). Les autres créatures non vivantes telles que les constructions et les golems ne sont pas affectées.~
+Une aura d’énergie noire et crépitante issue du Plan négatif entoure le lanceur. Tout adversaire qui le frappe au corps à corps subit 1d6 points de dégâts magiques, plus 1 point par tranche de deux niveaux du lanceur (maximum : 1d6 + 5). Les créatures non vivantes, telles que les créatures artificielles et les golems, ne sont pas affectées.~
 @1040 = ~Cercle d’yeux~
 @1041 = ~Cercle d’yeux
 (Abjuration)
@@ -461,7 +461,7 @@ Temps d’incantation : 1
 Zone d’effet : 1 créature
 Jet de sauvegarde : Réflexes annule
 
-Ce sort fait apparaître une sphère de 10 cm de diamètre que le lanceur peut jeter (en étant sûr de toucher) sur la cible de son choix. Les effets de l’orbe dépendent du niveau du lanceur et peuvent être annulés par un un jet de Réflexes réussi :
+Ce sort fait apparaître une sphère de 10 cm de diamètre que le lanceur peut jeter (en étant sûr de toucher) sur la cible de son choix. Les effets de l’orbe dépendent du niveau du lanceur et peuvent être annulés par un jet de Réflexes réussi :
 
 Niveau 1 : 1d3 dégâts de feu, cécité pendant un round
 
@@ -686,16 +686,18 @@ Avec ce sort, un lanceur peut réduire la résistance à la magie d’une créature ci
 @1116	= ~Lame spectrale~
 @1117	= ~Lame spectrale
 (Évocation)
-Niveau : Bar 5, Pal 3, Ens/Mag 5, Mask 6
+Niveau : Bar 5, Ens/Mag 5
 Portée : lanceur
 Durée : 20 rounds
 Temps d’incantation : 5
-Zone d’effet : Spéciale
+Zone d’effet : spéciale
 Jet de sauvegarde : aucun
 
-Ce sort crée une zone de force magique translucide, semblable à une ombre et sans poids, qui s’étend des doigts de l’une des mains du lanceur. Ce champ de force peut être manié comme une épée longue et peut frapper des cibles à courte distance.
+Une lame de force magique, translucide et sans poids, se forme au bout des doigts du lanceur. Silencieuse comme une ombre, elle se manie comme une épée longue et relève de la compétence Arme de guerre, grande épée.
 
-La lame fantomatique inflige 1d8+3 dégâts avec un bonus de +3 à l’attaque et frappe comme une arme +6 pour contourner les immunités des armes, et inflige 1d10 dégâts magiques supplémentaires (ou 1d10+10 dégâts si la cible est un mort-vivant). En raison de sa nature éthérée, elle ignore les bonus d’armure et de bouclier, mais elle frappe toujours plus fort selon la Force du porteur. Bien que la lame spectrale apparaisse comme une épée longue, elle profite du don Maniement des Armes courantes, Petite lame. Cette épée ne peut être utilisée que par le lanceur et reste dans sa main pour la durée ou jusqu’à ce qu’elle soit dissipée.~
+La lame spectrale inflige 3d8 points de dégâts magiques par coup. Elle est considérée comme une arme +6 pour surmonter les immunités aux armes. Elle ne confère aucun bonus à l’attaque, mais sa nature éthérée lui permet d’ignorer les bonus d’armure et de bouclier. La Force du porteur augmente ses dégâts.
+
+Elle peut toucher les fantômes et les autres créatures incorporelles sans risque de les traverser. Elle peut même frapper sa cible lorsque celle-ci ou le porteur se trouve dans le plan Éthéré sous l’effet du sort Clignotement. Seul le lanceur peut manier cette lame. Elle reste dans sa main jusqu’à l’expiration ou la dissipation du sort.~
 @1118	= ~Boule de foudre~
 @1119	= ~Boule de foudre
 (Évocation)
@@ -1718,7 +1720,7 @@ Lorsque ce sort est lancé, le lanceur crée une image de la cible qui se déplacer
 (Invocation)
 Niveau : Bar 3, Ens/Mag 3, Séluné 4
 Portée : toucher
-Durée : 5 rounds + 2 rounds/niveau
+Durée : 10 rounds + 2 rounds/niveau
 Temps d’incantation : 3
 Zone d’effet : 1 créature
 Jet de sauvegarde : aucun
@@ -2718,7 +2720,7 @@ Cette capacité peut être utilisée comme une action libre.~
 @30142=~Bonus de classe d’armure - Moment de prescience~
 @30143=~Bonus de classe d’armure - Moment de prescience
 
-L’utilisation de cette capacité permet au personnage de bénéficier d’un bonus de +25 à la classe d’armre pendant 1 round. Une seule des trois capacités Moment de prescience peut être utilisée.
+L’utilisation de cette capacité permet au personnage de bénéficier d’un bonus de +25 à la classe d’armure pendant 1 round. Une seule des trois capacités Moment de prescience peut être utilisée.
 
 Cette capacité peut être utilisée comme une action libre.~
 @30144=~Bonus de jet de sauvegarde - Moment de prescience~
@@ -4262,7 +4264,7 @@ Temps d’incantation : 6
 Zone d’effet : Mur de 6 mètres de long (20 pieds), 1,5 mètre de large (5 pieds)
 Jet de sauvegarde : aucun
 
-Ce sort crée un mur de feu sacré, qui ne brûle pas les innocents. Toute créature non-bonne qui passe à travers le mur subit 12d6 dégâts de feu sacré (ignorant la résistance au feu) sans jet de sauvegarde. Les créatures d’aligment bon peuvent traverser le mur sans être blessées. Un seul mur de ce type peut être actif à la fois.~
+Ce sort crée un mur de feu sacré, qui ne brûle pas les innocents. Toute créature non-bonne qui passe à travers le mur subit 12d6 dégâts de feu sacré (ignorant la résistance au feu) sans jet de sauvegarde. Les créatures d’alignement bon peuvent traverser le mur sans être blessées. Un seul mur de ce type peut être actif à la fois.~
 @35659 	= ~Guérison suprême des animaux~
 @36659 	= ~Guérison suprême des animaux
 (Invocation)
@@ -4298,15 +4300,15 @@ Jet de sauvegarde : aucun
 Mot de pouvoir : Guérison est l’un des mots de pouvoir bénéfiques. Lorsqu’il est prononcé, il guérit une créature à ses points de vie maximum et guérit le poison, la maladie, la cécité, la surdité, débilité, l’intoxication et les saignements. Mot de pouvoir : Guérison n’a aucun effet sur les morts-vivants.~
 @35754 	= ~Régénération~
 @36754 	= ~Régénération
-(Transmutation)
-Niveau : Prê 7
+(Nécromancie)
+Niveau : Prê 7, Dru 8
 Portée : toucher
-Durée : 3 rounds + 1 round/niveau
-Temps d’incantation : 1
+Durée : 1 round tous les 2 niveaux
+Temps d’incantation : 7
 Zone d’effet : 1 créature
 Jet de sauvegarde : aucun
 
-Ce sort restaure les points de vie de la cible avec le temps, soignant 3 points de vie par round. Régénération élimine également les maladies et le poison et régénère les membres perdus (en 2d10 rounds).~
+Ce sort accélère la guérison des blessures. La cible récupère 3 points de vie par seconde pendant toute la durée du sort.~
 
 @35853 	= ~Aura impie~
 @36853 	= ~Aura impie
@@ -4662,7 +4664,7 @@ Ce sort augmente considérablement la capacité du personnage à duper les autres. 
 (Transmutation)
 Niveau : Bar 5, Ens/Mag 4
 Portée : portée de vue
-Durée : 4 rounds
+Durée : 10 rounds
 Temps d’incantation : 1
 Zone d’effet : rayon de 4,5 mètres (15 pieds)
 Jet de sauvegarde : aucun
@@ -4770,7 +4772,7 @@ Temps d’incantation : 5
 Zone d’effet : 1 créature
 Jet de sauvegarde : aucun
 
-Ce sort rend le bénéficiaire éthéré pendant une période limitée. Lorsqu’il est sous cette forme, le personnage obtient une réduction des dégâts de 5/+1, et il a 50% de chances d’ignorer tout dégât physique. Il est encore suffisament tangible pour pouvoir attaquer et lancer des sorts. Le bénéficiaire peut également traverser les murs en étant sous cette forme. Cliquez simplement à un endroit pour vous y déplacer, et le personnage flottera jusqu’à cet endroit, traversant les obstacles normalement infranchissables en chemin.~
+Ce sort rend le bénéficiaire éthéré pendant une période limitée. Lorsqu’il est sous cette forme, le personnage obtient une réduction des dégâts de 5/+1, et il a 50% de chances d’ignorer tout dégât physique. Il est encore suffisamment tangible pour pouvoir attaquer et lancer des sorts. Le bénéficiaire peut également traverser les murs en étant sous cette forme. Cliquez simplement à un endroit pour vous y déplacer, et le personnage flottera jusqu’à cet endroit, traversant les obstacles normalement infranchissables en chemin.~
 
 @37553 	= ~Retour dans le temps~
 @38553 	= ~Retour dans le temps
@@ -5284,7 +5286,7 @@ Temps d’incantation : 3
 Zone d’effet : Toute la zone
 Jet de sauvegarde : aucun
 
-Ce sort augmente la portée visuelle de toutes les créatures au maximum, de sorte qu’elles peuvent voir tout ce qui n’est pas bloqué par un mur dans la zone. Les créatures peuvent également lancer des sorts et tirer avec leurs armes à distance sur des créatures beaucoup plus loins que la normale.~
+Ce sort augmente la portée visuelle de toutes les créatures au maximum, de sorte qu’elles peuvent voir tout ce qui n’est pas bloqué par un mur dans la zone. Les créatures peuvent également lancer des sorts et tirer avec leurs armes à distance sur des créatures beaucoup plus loin que la normale.~
 
 @37958 	= ~Hâte améliorée~
 @38958 	= ~Hâte améliorée
@@ -5353,7 +5355,7 @@ En lançant Souhait, le lanceur a deux choix initiaux. Le premier choix est de du
 * Augmenter de façon permanente l’une des caractéristiques du lanceur de 1 (il y a un souhait unique séparé pour chaque caractéristique).
 * Créer un objet magique puissant.
 * Créer 100000 pièces d’or.
-* Faire comme si le lanceur s’était reposé 8 heures et avait réchargé tous ses sorts.
+* Faire comme si le lanceur s’était reposé 8 heures et avait rechargé tous ses sorts.
 * Dupliquer un sort épique, qui ciblera le lanceur (il y a un souhait unique séparé pour chaque sort).
 
 Chaque souhait unique ne peut être choisi qu’une fois par personnage, et un personnage ne peut faire plus de trois souhaits uniques, peu importe le nombre de fois qu’il lance Souhait.~

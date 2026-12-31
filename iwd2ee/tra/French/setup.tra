@@ -37,7 +37,7 @@
 @35 = ~Intimider le Geancephale~
 @36 = ~Duper Thorasskus~
 @37 = ~Duper Thvara~
-@38 = ~Composant principale des compagnons~
+@38 = ~Composant principal des compagnons~
 @39 = ~Ameliorations cosmetiques de l'interface graphique et nouveaux ecrans de chargement~
 @40 = ~Champ de Bataille du Temple de Glace remanie~
 @41 = ~Resistance mineure aux degats pour les armures et les boucliers~
@@ -85,7 +85,7 @@
 @83 = ~Seuls les personnages ayant un certain don peuvent effectuer des attaques d'opportunite~
 @84 = ~Tout le monde peut effectuer des attaques d'opportunite~
 @85 = ~Changer la facon dont les valeurs de caracteristiques sont attribuees a la creation du personnage~
-@86 = ~Lancer les des pour les caracteristiques - Les boutons Plus/Moins sont desactivees, mais vous pouvez choisir a quelle valeur de caracteristique chaque nombre tire correspond (comme dans Le Temple du Mal Elementaire)~
+@86 = ~Lancer les des pour les caracteristiques - Boutons Plus/Moins desactives. Vous choisissez a quelle caracteristique attribuer chaque resultat (comme dans Le Temple du Mal Elementaire)~
 @87 = ~Lancer les des pour les caracteristiques - Boutons Plus/Moins actives (comme dans Baldur's Gate)~
 @88 = ~Ajout de nombreux objets a chaque zone du jeu ; cela pourrait prendre un certain temps...~
 @89 = ~Ajouter des pieges~
@@ -99,7 +99,7 @@
 Installer IWD2EE une nouvelle fois sans supprimer ces fichiers pourrait corrompre divers fichiers.
 Pour installer IWD2EE, procedez comme suit :
 1. Desinstallez tous vos autres mods.
-2. Ensuite, allez dans le dossier ? override ? et supprimez tout ce qu'il contient.
+2. Ensuite, allez dans le dossier "override" et supprimez tout ce qu'il contient.
 3. Reinstallez vos mods, y compris IWD2EE.~
 
 // WeiDU prompts
@@ -156,7 +156,7 @@ Les [R]einstaller, les s[U]pprimer, les [S]auter, dem[A]nder pour chacun ? "
 choisir un parmi :"
 @-1031= "] ?
 [R]einstaller, co[N]server, [Q]uitter ou choisir un parmi :"
-@-1032= "INSTALLATION ECHOUEE ? CAUSE D'ERREURS"
+@-1032= "ECHEC DE L'INSTALLATION"
 @-1033= "INSTALLATION AVEC DES ALERTES"
 @-1034= "Souhaitez-vous afficher les instructions (ReadMe) ? [Y]Oui [N]on"
 @-1035= "Dans la langue"

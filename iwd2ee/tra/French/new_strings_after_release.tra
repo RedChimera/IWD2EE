@@ -90,7 +90,7 @@ PARAMÈTRES :
 Dégâts : 1d6 +5
 Bonus d’attaque : +5
 Enchantement : +5
-Type de dégâts : contondantss
+Type de dégâts : contondants
 Spécial :
  Contondant : 66% de chances d’infliger +3d6 points de dégâts contondants à la tête.
  Sort : 50% de chances pour que la cible soit en proie à la Confusion pendant 1 round (jet de Volonté de Degré de Difficulté 33)
@@ -687,7 +687,7 @@ Incorporel : 50% de chances d’éviter tout dégât physique.
 Déplacement silencieux : +50
 Résistance : 25/- résistance au froid
 Résistance : 5/- résistance à l’acide, à l’électricité et au feu.
-Résistance au renvoi : 4 niveaux supplémentaires contre les renvois de morts-vivants
+Résistance au renvoi : pour résister au renvoi des morts-vivants, Veira est considérée comme ayant quatre niveaux de plus.
 Immunité à la fatigue, au poison, aux maladies, aux saignements, à l’étourdissement, aux toiles, aux enchevêtrements, à l’intoxication, à la nausée, aux baisers de vampire, à l’absorption d’énergie, aux sorts Peau de pierre, Peau de fer et Peau d’écorce, aux sorts d’affaiblissement, aux sorts Sphère d’isolement d’Otiluke, Carapace de tortue et Flétrissure, à la magie de la mort, à la pétrification, aux coups critiques et à la plupart des potions.
 Poids : 0~
 
@@ -703,7 +703,7 @@ Incorporel : 50% de chances d’éviter tout dégât physique.
 Déplacement silencieux : +50
 Résistance : 50/- résistance au froid
 Résistance : 10/- résistance à l’acide, à l’électricité et au feu.
-Résistance au renvoi : 4 niveaux supplémentaires contre Renvoi de Morts-Vivants
+Résistance au renvoi : pour résister au renvoi des morts-vivants, Veira est considérée comme ayant quatre niveaux de plus.
 Immunité à la fatigue, au poison, aux maladies, aux saignements, à l’étourdissement, aux toiles d’araignée, à l’enchevêtrement, à l’intoxication, à la nausée, aux baisers de vampire, à l’absorption d’énergie, aux sorts Peau de pierre, Peau de fer et Peau d’écorce, aux sorts d’affaiblissement, aux sorts Sphère d’isolement d’Otiluke, Carapace de Tortue et Flétrissure, à la magie de la mort, à la pétrification, aux coups critiques et à la plupart des potions.
 Poids : 0~
 
@@ -722,7 +722,7 @@ PARAMÈTRES :
 Dégâts : 1d8 +2
 Bonus d’attaque : +2
 Enchantement : +2
-Type de dégâts : contondantss
+Type de dégâts : contondants
 Spécial :
  Sonique : +1d6 de dégâts soniques
  Dissipation de la magie : 15% de chances de lancer Dissipation de la magie sur la cible (Degré de Difficulté de 15 contre la Volonté + bonus de Force du porteur)
@@ -741,7 +741,7 @@ PARAMÈTRES :
 Dégâts : 1d8 +4
 Bonus d’attaque : +4
 Enchantement : +4
-Type de dégâts : contondantss
+Type de dégâts : contondants
 Spécial :
  Sonique : +2d6 de dégâts soniques
  Dissipation de la magie : 30% de chances de lancer Dissipation de la magie sur la cible (Degré de Difficulté de 25 contre la Volonté + bonus de Force du porteur)
@@ -761,7 +761,7 @@ PARAMÈTRES :
 Dégâts : 1d8
 Bonus d’attaque : +1
 Enchantement : +1
-Type de dégâts : contondantss
+Type de dégâts : contondants
 Spécial :
  Sonique : +1d6 de dégâts soniques
  Lorsqu’il frappe une créature, le carillon réveille tous les membres du groupe (s’ils dorment) et leur confère un bonus d’attaque de +1 pendant 1 round (non cumulable).
@@ -781,7 +781,7 @@ PARAMÈTRES :
 Dégâts : 1d8 +3
 Bonus d’attaque : +3
 Enchantement : +3
-Type de dégâts : contondantss
+Type de dégâts : contondants
 Spécial :
  Sonique : +1d6 de dégâts soniques
  Lorsqu’il frappe une créature, le carillon réveille tous les membres du groupe (s’ils dorment) et leur confère un bonus d’attaque de +3 pendant 1 round (non cumulable).
@@ -1415,7 +1415,7 @@ Avantages :
 * Niveau 3 : La Chanson des Kaudies. Lorsqu’elle est jouée, les alliés du barde sont immunisés contre les sorts et capacités nuisibles basés sur le son, y compris Injonction, Silence, Injonction suprême, Mot de pouvoir : Sommeil, Explosion sonore, Cri, Mot de pouvoir : Silence, Mot de pouvoir étourdissant, Mot de pouvoir : Cécité, Grand Cri, Plainte d’outre-tombe, Mot de pouvoir : Mort, cri de harpie, et les effets réservés aux ennemis de Cantique, Prière et Récitation.
 * Niveau 5 : La Mélodie de Tymora. Lorsqu’elle est jouée, la Mélodie de Tymora donne aux alliés du barde +1 à la chance, +1 aux jets de sauvegarde et +2 à leurs compétences en Connaissances (Mystères), en Alchimie et en Roublardise. Aux niveaux 15 et 35, cette chanson accorde un +1 supplémentaire à la chance et aux jets de sauvegarde et +2 aux tests de compétence.
 * Niveau 9 : L’Appel de la Sirène. Lorsqu’il est joué, chaque créature qui entend la chanson subit une pénalité cumulative de -1 à ses jets de sauvegarde de Volonté pendant 10 rounds et doit réussir un jet de sauvegarde de Volonté sous peine d’être enchantée, incapable d’agir pendant un round ou jusqu’à ce qu’elle subisse des dégâts. Le Degré de Difficulté du jet de sauvegarde de Volonté est égal au niveau du barde. Ainsi, la chanson d’un barde de niveau 15 a un Degré de Difficulté de 15.
-* Niveau 13 : Hymne guerrier de Sith. Lorsque le barde interprète ce chant, ses alliés gagnent un bonus générique de +2 à l’armure, 3/- de résistance aux dégâts et 3 points de vie sont régénérés par round de combat. Aux niveaux 28 et 45, cette chanson accorde des bonus supplémentaires de +2 à la classe d’armur, de résistance aux dégâts physiques de 3/- et de 3 points de vie soignés par round.
+* Niveau 13 : Hymne guerrier de Sith. Lorsque le barde interprète ce chant, ses alliés gagnent un bonus générique de +2 à l’armure, 3/- de résistance aux dégâts et 3 points de vie sont régénérés par round de combat. Aux niveaux 28 et 45, cette chanson accorde des bonus supplémentaires de +2 à la classe d’armure, de résistance aux dégâts physiques de 3/- et de 3 points de vie soignés par round.
 * Niveau 20 : La Ballade des Trois Héros. Lorsqu’elle est jouée, les alliés du barde gagnent une résistance à la magie de +5, une résistance de 5/- à toutes les formes de dégâts magiques, et les effets du Récit de Curran Cœurvaillant, de la Mélodie de Tymora et de l’Hymne guerrier de Sith. Aux niveaux 30 et 50, cette chanson accorde en supplément une résistance à la magie de +5 et une résistance de 5/- aux dégâts magiques.
 
 Un barde ne peut pas faire bénéficier le groupe de plus d’une chanson à la fois. Mais si le groupe a plusieurs bardes, les effets de la chanson de chaque barde se cumulent. Les créatures invoquées ne bénéficient pas des chansons des bardes.
@@ -1534,7 +1534,7 @@ PARAMÈTRES:
 Dégâts : 1d6 + 1
 Bonus d’attaque : +1
 Enchantement : +1
-Type de dégâts : tranchantss
+Type de dégâts : tranchants
 Spécial :
  Vrek est traité comme possédant les dons Ambidextrie et Combat à deux armes lorsqu’il manie ses griffes.
  Lacération : Si Vrek touche un ennemi avec ses deux griffes au cours d’un même round, il lacère cet ennemi, infligeant 2d6 + 1,5 fois le bonus de Force de dégâts supplémentaires.
@@ -1548,7 +1548,7 @@ PARAMÈTRES:
 Dégâts : 1d6 + 5
 Bonus d’attaque : +5
 Enchantement : +5
-Type de dégâts : tranchantss
+Type de dégâts : tranchants
 Spécial :
  Vrek est traité comme possédant les dons Ambidextrie et Combat à deux armes lorsqu’il manie ses griffes.
  Lacération : Si Vrek touche un ennemi avec ses deux griffes au cours d’un même round, il lacère cet ennemi, infligeant 2d6 + 1,5 fois le bonus de Force de dégâts supplémentaires.
@@ -1562,7 +1562,7 @@ PARAMÈTRES:
 Dégâts: 1d6 +2
 Bonus d’attaque: +2
 Enchantement: +2
-Type de dégâts: tranchantss
+Type de dégâts: tranchants
 Spécial:
  Compte comme aligné sur le mal et aligné sur la loi afin de surmonter la réduction de dégâts
  Givre: +1d6 dégâts de froid
@@ -1576,7 +1576,7 @@ PARAMÈTRES:
 Dégâts: 1d6 +5
 Bonus d’attaque: +5
 Enchantement: +5
-Type de dégâts: tranchantss
+Type de dégâts: tranchants
 Spécial:
  Compte comme aligné sur le mal et aligné sur la loi afin de surmonter la réduction de dégâts
  Givre: +1d6 dégâts de froid
@@ -1590,7 +1590,7 @@ PARAMÈTRES:
 Dégâts : 5d6 + 5
 Bonus d’attaque : +5
 Enchantement : +5
-Type de dégâts : tranchantss
+Type de dégâts : tranchants
 Spécial :
  Compte comme aligné sur le mal et aligné sur la loi afin de surmonter la réduction de dégâts
  Blessure Infernale : Inflige 4 points de dégâts supplémentaires par round pendant 10 rounds (sans jet de sauvegarde).
@@ -1604,7 +1604,7 @@ PARAMÈTRES:
 Dégâts : 1d6 + 3
 Bonus d’attaque : +3
 Enchantement : +3
-Type de dégâts : tranchantss
+Type de dégâts : tranchants
 Spécial :
  Compte comme aligné sur le mal et aligné sur la loi afin de surmonter la réduction de dégâts
  Givre : +1d6 dégâts de froid
@@ -1618,7 +1618,7 @@ PARAMÈTRES:
 Dégâts : 1d6 + 4
 Bonus d’attaque : +4
 Enchantement : +4
-Type de dégâts : tranchantss
+Type de dégâts : tranchants
 Spécial :
  Compte comme aligné sur le mal et aligné sur la loi afin de surmonter la réduction de dégâts
  Givre : +1d6 dégâts de froid
@@ -1632,7 +1632,7 @@ PARAMÈTRES:
 Dégâts : 1d6 + 5
 Bonus d’attaque : +5
 Enchantement : +5
-Type de dégâts : tranchantss
+Type de dégâts : tranchants
 Spécial :
  Compte comme aligné sur le mal et aligné sur la loi afin de surmonter la réduction de dégâts
  Givre : +2d6 dégâts de froid
@@ -1646,7 +1646,7 @@ PARAMÈTRES:
 Dégâts : 1d6 + 5
 Bonus d’attaque : +5
 Enchantement : +5
-Type de dégâts : tranchantss
+Type de dégâts : tranchants
 Spécial :
  Compte comme étant d’alignement mauvais et loyal afin de surmonter la réduction de dégâts
  Givre : +3d6 dégâts de froid
@@ -1660,7 +1660,7 @@ PARAMÈTRES:
 Dégâts : 1d6 + 5
 Bonus d’attaque : +5
 Enchantement : +5
-Type de dégâts : tranchantss
+Type de dégâts : tranchants
 Spécial :
  Compte comme étant d’alignement mauvais et loyal afin de surmonter la réduction de dégâts
  Givre : +4d6 dégâts de froid
@@ -1674,7 +1674,7 @@ PARAMÈTRES:
 Dégâts : 1d6 + 5
 Bonus d’attaque : +5
 Enchantement : +5
-Type de dégâts : tranchantss
+Type de dégâts : tranchants
 Spécial :
  Compte comme étant d’alignement mauvais et loyal afin de surmonter la réduction de dégâts
  Givre : +5d6 dégâts de froid
@@ -1688,7 +1688,7 @@ PARAMÈTRES:
 Dégâts : 1d6 + 5
 Bonus d’attaque : +5
 Enchantement : +5
-Type de dégâts : tranchantss
+Type de dégâts : tranchants
 Spécial :
  Compte comme étant d’alignement mauvais et loyal afin de surmonter la réduction de dégâts
  Givre : +6d6 dégâts de froid
@@ -1702,7 +1702,7 @@ PARAMÈTRES:
 Dégâts : 3d6 + 5
 Bonus d’attaque : +5
 Enchantement : +5
-Type de dégâts : tranchantss
+Type de dégâts : tranchants
 Spécial :
  Compte comme étant d’alignement mauvais et loyal afin de surmonter la réduction de dégâts
  Blessure Infernale : Inflige 2 points de dégâts supplémentaires par round pendant 10 rounds (sans jet de sauvegarde)
@@ -1716,7 +1716,7 @@ PARAMÈTRES:
 Dégâts : 4d6 + 5
 Bonus d’attaque : +5
 Enchantement : +5
-Type de dégâts : tranchantss
+Type de dégâts : tranchants
 Spécial :
  Compte comme étant d’alignement mauvais et loyal afin de surmonter la réduction de dégâts
  Blessure Infernale : Inflige 2 points de dégâts supplémentaires par round pendant 10 rounds (sans jet de sauvegarde)
@@ -1730,7 +1730,7 @@ PARAMÈTRES:
 Dégâts : 6d6 + 5
 Bonus d’attaque : +5
 Enchantement : +5
-Type de dégâts : tranchantss
+Type de dégâts : tranchants
 Spécial :
  Compte comme étant d’alignement mauvais et loyal afin de surmonter la réduction de dégâts
  Blessure Infernale : Inflige 4 points de dégâts supplémentaires par round pendant 10 rounds (sans jet de sauvegarde)
@@ -1744,7 +1744,7 @@ PARAMÈTRES:
 Dégâts : 7d6 + 5
 Bonus d’attaque : +5
 Enchantement : +5
-Type de dégâts : tranchantss
+Type de dégâts : tranchants
 Spécial :
  Compte comme étant d’alignement mauvais et loyal afin de surmonter la réduction de dégâts
  Blessure Infernale : Inflige 4 points de dégâts supplémentaires par round pendant 10 rounds (sans jet de sauvegarde)
@@ -1842,7 +1842,7 @@ PARAMÈTRES :
 Dégâts : 1d8 + 3
 Bonus d’attaque : +3
 Enchantement : +3
-Type de dégâts : contondantss
+Type de dégâts : contondants
 Spécial :
  Bien : +1d6 dégâts contre les créatures mauvaises. Compte comme une arme d’alignement bon.
  Mal : +1d6 dégâts contre les créatures bonnes. Compte comme une arme d’alignement mauvais.
@@ -1858,7 +1858,7 @@ PARAMÈTRES :
 Dégâts : 1d8 + 5
 Bonus d’attaque : +5
 Enchantement : +5
-Type de dégâts : contondantss
+Type de dégâts : contondants
 Spécial :
  Bien : +2d6 dégâts contre les créatures mauvaises. Compte comme une arme d’alignement bon.
  Mal : +2d6 dégâts contre les créatures bonnes. Compte comme une arme d’alignement mauvais.
@@ -1874,7 +1874,7 @@ PARAMÈTRES :
 Dégâts : 1d8 + 2
 Bonus d’attaque : +2
 Enchantement : +2
-Type de dégâts : contondantss
+Type de dégâts : contondants
 Spécial :
  Châtiment des Fous : Si le porteur a un bonus d’Intelligence supérieur à celui de la cible, le marteau inflige des dégâts supplémentaires à la cible égaux à la différence de bonus d’Intelligence entre le porteur et la cible. Si le porteur a un bonus d’Intelligence inférieur à celui de la cible, il subit les dégâts à la place.
 Poids : 6,8 kg (15 lb)
@@ -1888,7 +1888,7 @@ PARAMÈTRES :
 Dégâts : 1d8 + 5
 Bonus d’attaque : +5
 Enchantement : +5
-Type de dégâts : contondantss
+Type de dégâts : contondants
 Spécial :
  Châtiment des Fous : Si le porteur a un bonus d’Intelligence supérieur à celui de la cible, le marteau inflige des dégâts supplémentaires à la cible égaux à la différence de bonus d’Intelligence entre le porteur et la cible. Si le porteur a un bonus d’Intelligence inférieur à celui de la cible, il subit les dégâts à la place.
 Poids : 6,8 kg (15 lb)
@@ -1921,7 +1921,7 @@ PARAMÈTRES :
 Dégâts : 1d6 + 2
 Bonus d’attaque : +2
 Enchantement : +2
-Type de dégâts : tranchantss
+Type de dégâts : tranchants
 Spécial :
  Vrek est traité comme possédant les dons Ambidextrie et Combat à deux armes lorsqu’il manie ses griffes.
  Lacération : Si Vrek touche un ennemi avec ses deux griffes au cours d’un même round, il lacère cet ennemi, infligeant 2d6 + 1,5 fois le bonus de Force de dégâts supplémentaires.
@@ -1935,7 +1935,7 @@ PARAMÈTRES :
 Dégâts : 1d6 + 3
 Bonus d’attaque : +3
 Enchantement : +3
-Type de dégâts : tranchantss
+Type de dégâts : tranchants
 Spécial :
  Vrek est traité comme possédant les dons Ambidextrie et Combat à deux armes lorsqu’il manie ses griffes.
  Lacération : Si Vrek touche un ennemi avec ses deux griffes au cours d’un même round, il lacère cet ennemi, infligeant 2d6 + 1,5 fois le bonus de Force de dégâts supplémentaires.
@@ -1949,7 +1949,7 @@ PARAMÈTRES :
 Dégâts : 1d6 + 4
 Bonus d’attaque : +4
 Enchantement : +4
-Type de dégâts : tranchantss
+Type de dégâts : tranchants
 Spécial :
  Vrek est traité comme possédant les dons Ambidextrie et Combat à deux armes lorsqu’il manie ses griffes.
  Lacération : Si Vrek touche un ennemi avec ses deux griffes au cours d’un même round, il lacère cet ennemi, infligeant 2d6 + 1,5 fois le bonus de Force de dégâts supplémentaires.
@@ -1963,7 +1963,7 @@ PARAMÈTRES :
 Dégâts : 2d6 + 5
 Bonus d’attaque : +5
 Enchantement : +5
-Type de dégâts : tranchantss
+Type de dégâts : tranchants
 Spécial :
  Vrek est traité comme possédant les dons Ambidextrie et Combat à deux armes lorsqu’il manie ses griffes.
  Lacération : Si Vrek touche un ennemi avec ses deux griffes au cours d’un même round, il lacère cet ennemi, infligeant 4d6 + 1,5 fois le bonus de Force de dégâts supplémentaires.
@@ -1977,7 +1977,7 @@ PARAMÈTRES :
 Dégâts : 3d6 + 5
 Bonus d’attaque : +5
 Enchantement : +5
-Type de dégâts : tranchantss
+Type de dégâts : tranchants
 Spécial :
  Vrek est traité comme possédant les dons Ambidextrie et Combat à deux armes lorsqu’il manie ses griffes.
  Lacération : Si Vrek touche un ennemi avec ses deux griffes au cours d’un même round, il lacère cet ennemi, infligeant 6d6 + 1,5 fois le bonus de Force de dégâts supplémentaires.
@@ -1991,7 +1991,7 @@ PARAMÈTRES :
 Dégâts : 4d6 + 5
 Bonus d’attaque : +5
 Enchantement : +5
-Type de dégâts : tranchantss
+Type de dégâts : tranchants
 Spécial :
  Vrek est traité comme possédant les dons Ambidextrie et Combat à deux armes lorsqu’il manie ses griffes.
  Lacération : Si Vrek touche un ennemi avec ses deux griffes au cours d’un même round, il lacère cet ennemi, infligeant 8d6 + 1,5 fois le bonus de Force de dégâts supplémentaires.
@@ -2005,7 +2005,7 @@ PARAMÈTRES :
 Dégâts : 6d6 + 5
 Bonus d’attaque : +5
 Enchantement : +5
-Type de dégâts : tranchantss
+Type de dégâts : tranchants
 Spécial :
  Vrek est traité comme possédant les dons Ambidextrie et Combat à deux armes lorsqu’il manie ses griffes.
  Lacération : Si Vrek touche un ennemi avec ses deux griffes au cours d’un même round, il lacère cet ennemi, infligeant 12d6 + 1,5 fois le bonus de Force de dégâts supplémentaires.
@@ -2019,7 +2019,7 @@ PARAMÈTRES :
 Dégâts : 7d6 + 5
 Bonus d’attaque : +5
 Enchantement : +5
-Type de dégâts : tranchantss
+Type de dégâts : tranchants
 Spécial :
  Vrek est traité comme possédant les dons Ambidextrie et Combat à deux armes lorsqu’il manie ses griffes.
  Lacération : Si Vrek touche un ennemi avec ses deux griffes au cours d’un même round, il lacère cet ennemi, infligeant 14d6 + 1,5 fois le bonus de Force de dégâts supplémentaires.
@@ -2033,7 +2033,7 @@ PARAMÈTRES:
 Dégâts: 1d6 +3
 Bonus d’attaque: +3
 Enchantement: +3
-Type de dégâts: tranchantss
+Type de dégâts: tranchants
 Spécial:
  Compte comme aligné sur le mal et aligné sur la loi afin de surmonter la réduction de dégâts
  Givre: +1d6 dégâts de froid
@@ -2047,7 +2047,7 @@ PARAMÈTRES :
 Dégâts : 5d6 + 5
 Bonus d’attaque : +5
 Enchantement : +5
-Type de dégâts : tranchantss
+Type de dégâts : tranchants
 Spécial :
  Vrek est traité comme possédant les dons Ambidextrie et Combat à deux armes lorsqu’il manie ses griffes.
  Lacération : Si Vrek touche un ennemi avec ses deux griffes au cours d’un même round, il lacère cet ennemi, infligeant 10d6 + 1,5 fois le bonus de Force de dégâts supplémentaires.
@@ -2716,7 +2716,7 @@ Compétence : arme courante, bâton
 Type d’arme : à deux mains~
 @10237    = ~Ces magnifiques bracelets auraient été forgés il y a peu dans l’Epine Dorsale du Monde. Sur les rives de la Mer des Glaces Mouvantes vivait Prashnak, un abjurateur des plus têtus. Prashnak rencontrait de sérieuses difficultés de voisinage avec une bande de trolls qui avait des vues sur sa demeure ; Prashnak fit déferler de véritables ouragans d’acide pour décourager les envahisseurs, avec un succès très relatif. Les trolls devenaient toujours plus audacieux et le jeune magicien toujours plus découragé.
 
-Prashnak passa donc plusieurs mois à étudier la magie d’affaiblissement, l’invocation d’élémentaires et les différentes méthodes magiques de refroidissement avant de passer à la pratique. Il invoqua donc un élémentaire de l’Eau, en fit évaporer différents composants corporels puis gela la créature inerte sur place ; il sculpta ainsi de nombreuses et terrifiante statues de glace. Les trolls, très impressionnés par ces créations qu’ils prirent pour des totems, ne demandèrent pas leur reste et s’enfuirent aussi loin qu’ils le purent. Fort de ce succès, Prashnak pousuivit ses études afin de devenir un maître en la matière. Personne ne sait véritablement qui parvint à lui dérober ces bracelets il y a quelques années de cela.
+Prashnak passa donc plusieurs mois à étudier la magie d’affaiblissement, l’invocation d’élémentaires et les différentes méthodes magiques de refroidissement avant de passer à la pratique. Il invoqua donc un élémentaire de l’Eau, en fit évaporer différents composants corporels puis gela la créature inerte sur place ; il sculpta ainsi de nombreuses et terrifiante statues de glace. Les trolls, très impressionnés par ces créations qu’ils prirent pour des totems, ne demandèrent pas leur reste et s’enfuirent aussi loin qu’ils le purent. Fort de ce succès, Prashnak poursuivit ses études afin de devenir un maître en la matière. Personne ne sait véritablement qui parvint à lui dérober ces bracelets il y a quelques années de cela.
 
 PARAMÈTRES :
 
@@ -3242,14 +3242,14 @@ Points de vie par niveau : 1-12
 
 Avantages :
 * Compétent avec toute arme courante et martiale, ainsi qu’avec les armures légères ou moyennes et les boucliers.
-* Rage de berserker : peut entrer dans cet état une fois par jour tous les 4 niveaux (commence au niveau 1 avec une utilisation). La rage leur donne +4 en Force et Constitution (qui se cumulent avec d’autres bonus à la Force et Constitution), ainsi qu’un malus de -2 à la classe d’armre, +2 aux jet de sauvegarde de Volonté et immunité à la peur, à l’étourdissement, au sommeil, au charme, à la domination, à la confusion, à l’évanouissement, à la paralysie, à la débilité et au désespoir pendant 3 rounds. Après la rage, le barbare sera fatigué pendant 3 rounds, subissant une pénalité de -2 en Force et Dextérité.
+* Rage de berserker : peut entrer dans cet état une fois par jour tous les 4 niveaux (commence au niveau 1 avec une utilisation). La rage leur donne +4 en Force et Constitution (qui se cumulent avec d’autres bonus à la Force et Constitution), ainsi qu’un malus de -2 à la classe d’armure, +2 aux jets de sauvegarde de Volonté et immunité à la peur, à l’étourdissement, au sommeil, au charme, à la domination, à la confusion, à l’évanouissement, à la paralysie, à la débilité et au désespoir pendant 3 rounds. Après la rage, le barbare sera fatigué pendant 3 rounds, subissant une pénalité de -2 en Force et Dextérité.
 * Déplacement accéléré : Les barbares peuvent se déplacer de 3 mètres (10 pieds) plus vite qu’un personnage standard, à condition qu’ils ne soient pas encombrés ou portent une armure lourde.
 * Niveau 2 : Réduction de dégâts. Le barbare gagne 1/- point de résistance aux dégâts tranchants, perforants, et contondants. Il ou elle gagne 1/- point de résistance supplémentaire aux niveaux 5, 8, 11, et tous les 3 niveaux par la suite. Si le barbare porte une armure intermédiaire, la réduction de dégâts accordée par cette caractéristique est doublée.
 * Niveau 2 : Esquive instinctive. Les barbares conservent leur bonus de Dextérité à la Classe d’armure s’ils sont attaqués par des ennemis invisibles.
 * Niveau 5 : Esquive instinctive améliorée. Les barbares ne peuvent pas être attaqués sournoisement par les roublards sauf si l’attaquant est de niveau supérieur au barbare. La rage barbare dure maintenant un nombre de rounds supplémentaires égal au bonus de Constitution nouvellement amélioré du barbare.
-* Niveau 11 : Rage de grand berserker. Toutes les rages du barbare deviennent des rages supérieures, qui augmentent les bonus de Force et Constitution à +6 et le bonus aux jet de sauvegarde de Volonté à +3. Il ou elle reçoit toujours le malus de -2 à la classe d’armure.
+* Niveau 11 : Rage de grand berserker. Toutes les rages du barbare deviennent des rages supérieures, qui augmentent les bonus de Force et Constitution à +6 et le bonus aux jets de sauvegarde de Volonté à +3. Il ou elle reçoit toujours le malus de -2 à la classe d’armure.
 * Niveau 17 : Rage sans fatigue. Le barbare n’est plus fatigué après une rage.
-* Niveau 20 : Rage puissante. La capacité de rage du barbare accorde maintenant +8 en Force et Constitution et +4 aux jet de sauvegarde de Volonté. Tous les 4 niveaux après le niveau 20, la rage de berserker accordera un +2 supplémentaire en Force et Constitution et +1 aux jet de sauvegarde de Volonté.
+* Niveau 20 : Rage puissante. La capacité de rage du barbare accorde maintenant +8 en Force et Constitution et +4 aux jets de sauvegarde de Volonté. Tous les 4 niveaux après le niveau 20, la rage de berserker accordera un +2 supplémentaire en Force et Constitution et +1 aux jets de sauvegarde de Volonté.
 * Niveau 21 : Force illimitée. Le barbare peut maintenant augmenter sa Force au-delà de 40.
 
 Désavantages :
@@ -3417,41 +3417,41 @@ Le personnage se métamorphose en vipère géante. Sous forme de vipère géante, les
 
 Cette capacité crée des ténèbres magiques dans la zone d’effet. Les créatures sans vision dans le noir doivent faire un jet de sauvegarde de Vigueur ou être effectivement aveuglées. Le Degré de Difficulté est de 12 + la moitié du niveau + bonus de Charisme. Les créatures avec vision dans le noir ne sont pas aveuglées, mais même elles n’ont qu’une capacité limitée à voir à travers les ténèbres magiques, obtenant un malus d’attaque de -4 en cas d’échec du jet de sauvegarde. Les créatures avec une vision dans le noir supérieure à 36 mètres (120 pieds) (par exemple, les drows, les nains gris ou les gnomes des profondeurs) n’obtiennent qu’un malus d’attaque de -2. Les diables et créatures immunisées à l’aveuglement ne sont pas affectés.~
 @393    = ~Archer-mage~
-@394    = ~ARCHER-MAGE :
+@394    = ~ARCHER-MAGE :
 
-Vous êtes formé en tant qu’archer-mage et savez comment tirer des sorts comme des flèches.
+Votre formation d’archer-mage vous permet de lancer des sorts à l’aide de vos flèches.
 
-Prérequis : Elfe ou demi-elfe, 1 niveau de magicien ou d’ensorceleur et compétent avec les arcs (si drow ou demi-elfe)
+Prérequis : elfe ou demi-elfe, un niveau de magicien ou d’ensorceleur, maîtrise des arcs pour les drows et les demi-elfes.
 
-Avantage : Vous gagnez la capacité Flèche enchantée, utilisable comme action libre. Si vous l’utilisez puis tentez de lancer un sort offensif à distance de magicien ou ensorceleur de niveau 5 ou inférieur qui implique un projectile voyageant depuis le lanceur, au lieu d’être lancé, il sera stocké dans une flèche qui est créée dans un emplacement de munitions vide (consommant une utilisation du sort). Cette flèche a un enchantement égal au niveau du sort. Lorsqu’elle est tirée, la flèche utilise le même projectile et zone d’effet que le sort et inflige les dégâts physiques de la flèche en plus des effets du sort (comme s’il était lancé au niveau de magicien ou ensorceleur du personnage) à toutes les créatures qu’elle touche. Cette capacité peut être utilisée une fois par jour, plus une fois de plus tous les deux points de bonus d’attaque de base.
+Avantage : vous obtenez la capacité Flèche enchantée, utilisable au prix d’une action libre. Activez cette capacité, puis lancez un sort offensif de magicien ou d’ensorceleur de niveau 5 ou moins dont le projectile part du lanceur. Le sort est consommé et emmagasiné dans une flèche qui apparaît dans un emplacement de munitions libre. Le bonus d’enchantement de la flèche est égal au niveau du sort. Une fois tirée, la flèche reproduit le projectile et la zone d’effet du sort. Chaque créature touchée subit les dégâts physiques de la flèche et les effets du sort. Celui-ci conserve son degré de difficulté et prend en compte votre niveau de magicien ou d’ensorceleur. Vous pouvez utiliser cette capacité une fois par jour, plus une fois supplémentaire par tranche de deux points de bonus de base à l’attaque.
 
-Cependant, vos sorts subissent -4 au Degré de Difficulté lorsqu’ils sont lancés sans les enchanter au moyen de flèches.
+Le degré de difficulté des sorts que vous lancez sans passer par une flèche diminue de 4.
 
-Spécial : Vous ne pouvez prendre ce don qu’en tant que personnage de niveau 1.~
+Spécial : vous ne pouvez choisir ce don qu’au niveau 1.~
 @55117=~Chaman des esprits~
-@55576=~Création d’objet échouée : Il n’y a pas d’emplacements vides pour placer l’objet~
+@55576=~Impossible de créer l’objet. Aucun emplacement n’est libre.~
 @55577=~<EXIAVAL1> n’est pas un sort valide pour Flèche enchantée~
-@55578=~Une flèche a été enchanté avec le sort <EXIAVAL1>~
-@55579=~Flèche enchantée échoué : Il n’y a pas d’emplacements de munitions vides~
-@56038=~Flèche de Projectile magique~
-@56039=~Flèche d’Orbe chromatique~
-@56040=~Flèche d’Absorption mineure de Larloch~
-@56041=~Flèche de Couteau de glace~
-@56042=~Flèche de Flèche acide de Melf~
-@56043=~Flèche d’Incinérateur d’Agannazar~
-@56044=~Flèche de Déluge de boules de neige de Snilloc~
-@56045=~Rayon affaiblissant~
-@56046=~Flèche de Flèche enflammée~
-@56047=~Flèche de Boule de feu~
-@56048=~Flèche d’Éclair~
-@56049=~Flèche de Crâne piégé~
-@56050=~Flèche de Lance de glace~
-@56051=~Flèche de Lance de destruction~
-@56052=~Flèche de Projectiles de force de Mordenkainen~
-@56053=~Flèche de Cri~
-@56054=~Flèche de Sphère acide~
-@56055=~Flèche de Cône de froid~
-@56056=~Flèche de Symbole de douleur~
+@55578=~Une flèche a été enchantée avec le sort <EXIAVAL1>.~
+@55579=~Échec de Flèche enchantée. Aucun emplacement de munitions n’est libre.~
+@56038=~Flèche (Projectile magique)~
+@56039=~Flèche (Orbe chromatique)~
+@56040=~Flèche (Absorption mineure de Larloch)~
+@56041=~Flèche (Couteau de glace)~
+@56042=~Flèche (Flèche acide de Melf)~
+@56043=~Flèche (Incinérateur d’Agannazar)~
+@56044=~Flèche (Déluge de boules de neige de Snilloc)~
+@56045=~Flèche (Rayon affaiblissant)~
+@56046=~Flèche (Flèche enflammée)~
+@56047=~Flèche (Boule de feu)~
+@56048=~Flèche (Éclair)~
+@56049=~Flèche (Crâne piégé)~
+@56050=~Flèche (Lance de glace)~
+@56051=~Flèche (Lance de destruction)~
+@56052=~Flèche (Projectiles de force de Mordenkainen)~
+@56053=~Flèche (Cri)~
+@56054=~Flèche (Sphère acide)~
+@56055=~Flèche (Cône de froid)~
+@56056=~Flèche (Symbole de douleur)~
 @12902    = ~Maudits par une prêtresse maléfique de Beshaba, la déesse de la malchance, ces gants de cuir noir se collent à la peau de quiconque les essaie. Les aventuriers très riches achètent parfois ces gants tout en connaissant leur véritable nature et les placent dans leur trésor afin de piéger les éventuels voleurs.
 
 PARAMÈTRES :
