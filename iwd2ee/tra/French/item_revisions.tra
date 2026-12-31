@@ -5853,11 +5853,11 @@ Dégâts : 1d6 + 4
 Bonus d’attaque : +3
 Enchantement : +3
 Type de dégâts : Contondants
-Spécial : 
+Spécial :
   Arme sournoise : cette arme devient invisible pendant un bref instant lorsqu’elle est utilisée pour attaquer.
   +10 en Déplacement silencieux.
-  Tout coup réussi lance le sort Silence sur la cible (Degré de Difficulté de Vigueur de 20)
- Sort : lance le sort Sphère d’invisibilité (au niveau 20) 1/jour
+  À chaque coup réussi, la cible est réduite au silence, sauf si elle réussit un jet de Volonté de DD 20.
+  Sort : lance le sort Sphère d’invisibilité (au niveau 20) 1/jour
 Poids : 1,36 kg (3 lb)
 Compétence : Arme courante, bâton
 Type d’arme : À une main~
@@ -11295,11 +11295,11 @@ Sort : lance le sort Force d’un seul (au niveau 10) une fois par jour.
 
 Poids : 0,45 kg (1 lb)~
 //@12199	= ~Grimoire du Seigneur des Batailles~
-@12200	= ~Ce livre volumineux décrit en détail les dogmes de Tempus, le Dieu de la Guerre. Vous y trouvez les principes de l’ordre :
+@12200	= ~Ce volumineux ouvrage expose en détail le dogme de Tempus, le Seigneur des Batailles. Vous y lisez les préceptes de son ordre.
 
-"Tempus ne gagne pas les batailles. Tempus aide ceux qui le méritent à gagner la bataille. La guerre est juste. Au cours de n’importe quelle bataille, les deux camps sont opprimés de la même manière et un mortel peut y perdre la vie ou devenir un grand chef parmi ses compagnons. La guerre ne doit pas inspirer la peur. Il s’agit d’une force naturelle, une force humaine que toute civilisation crée par le simple fait d’exister.
+"Tempus ne remporte pas les batailles. Il aide ceux qui le méritent à les remporter. La guerre est juste, car elle accable les deux camps sans distinction. À chaque bataille, un mortel peut trouver la mort ou se révéler un grand chef aux yeux de ses compagnons. Ne craignez pas la guerre. Voyez en elle une force de la nature, une force humaine, la tempête que déchaîne toute civilisation par le seul fait de son existence."
 
-Le pouvoir de ce livre s’accroît lorsqu’un prêtre de Tempus en lit des passages à voix haute. Il permet au prêtre de faire appel au pouvoir qu’il contient et de l’utiliser au nom de la guerre.
+Lorsqu’un prêtre de Tempus en lit des passages à voix haute, le livre gagne en puissance. Il permet alors au prêtre de puiser en lui-même la force de faire la guerre.
 
 PARAMÈTRES :
 

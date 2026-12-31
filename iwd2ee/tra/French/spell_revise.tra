@@ -583,7 +583,7 @@ Temps d’incantation : 4
 Zone d’effet : 1 créature
 Jet de sauvegarde : aucun
 
-Ce sort crée une barrière intangible qui entoure le personnage et se nourrit de sa force vitale. Elle ne pèse rien et ne gêne aucunement les déplacements ou les incantations. Le sort confère un bonus de +8 à la classe d’armure. De plus, le personnage bénéficie d’un bonus de +3 à tous ses jets de Réflexes. Néanmoins, lorsque le sort expire, le lanceur perd 3d6 points de vie, qui ont servi à alimenter l’armure.~
+Ce sort puise dans la force vitale de la cible pour former autour d’elle une barrière tangible. Cette armure ne pèse rien et ne gêne ni les mouvements ni les incantations. La cible bénéficie d’un bonus d’armure de +8 à la CA et d’un bonus de +3 aux jets de Vigueur. À l’expiration du sort, elle perd temporairement la part de son esprit qui formait l’armure et subit 3d6 points de dégâts.~
 @1098 = ~Émotion : Rage~
 @1099 = ~Émotion : Rage
 (Enchantement)
@@ -1501,7 +1501,7 @@ Temps d’incantation : 5
 Zone d’effet : 1 créature
 Jet de sauvegarde : aucun
 
-Ce sort crée une lance d’argent partiellement éthérée en forme d’alicorne (une corne de licorne). Le lanceur de sorts choisit une cible et la lance d’alicorne la frappe instantanément, infligeant 4d6 points de dégâts perforants, plus 1d6 dégâts supplémentaires par tranche de 5 niveaux. Bien que la lance d’alicorne se dissipe après avoir frappé, elle laisse une aura argentée autour de la cible qui la rend plus facile à voir et à toucher, lui infligeant une pénalité de -2 à la classe d’armure pendant 3 rounds.~
+Ce sort crée une lance argentée, en partie éthérée, qui a la forme d’une alicorne (corne de licorne). Elle frappe aussitôt la cible choisie par le lanceur et lui inflige 4d6 points de dégâts perforants, plus 1d6 par tranche de 5 niveaux. La lance se dissipe à l’impact, mais laisse autour de la cible une lueur argentée qui la rend plus facile à repérer et à toucher. La cible subit ainsi un malus de -2 à la classe d’armure pendant 3 rounds. La résistance aux sorts peut empêcher l’apparition de la lueur argentée, mais la lance inflige tout de même ses dégâts physiques.~
 @1684	= ~Griffe de bête~
 @1685	= ~Griffe de bête
 (Transmutation)
@@ -3811,7 +3811,7 @@ Temps d’incantation : 1 round
 Zone d’effet : Spéciale
 Jet de sauvegarde : aucun
 
-Ce sort fait apparaître un fiélon attaquant tout ce qui bouge. Il prend pour cibles toutes les créatures qui ne sont pas protégées contre le mal. Cependant, si le lanceur perd cette protection, le cacofiélon se retournera contre le groupe. Ce sort est donc extrêmement dangereux et il est conseillé de ne l’utiliser qu’en tout dernier recours.~
+Ce sort invoque un cornugon, un diable des Neuf Enfers. Le cornugon sert le lanceur tant que ce dernier bénéficie du sort Protection contre le mal. Si le lanceur perd cette protection, le diable se retourne contre le groupe. Mieux vaut réserver une invocation aussi dangereuse aux situations désespérées.~
 
 @33714 	= ~Boule de feu à retardement~
 @34714 	= ~Boule de feu à retardement
@@ -3859,7 +3859,7 @@ Temps d’incantation : 9
 Zone d’effet : Spéciale
 Jet de sauvegarde : aucun
 
-Grâce à ce sort, le lanceur invoque un diable particulièrement puissant appelé gélugon. Le gelugon combattra pour le groupe tant que le lanceur est protégé du mal. Cependant, si le lanceur perd cette protection, le diable déchiquettera le lanceur et ses compagnons en morceaux, avant de les dévorer.~
+Ce sort invoque un gélugon, un diable particulièrement puissant. Le gélugon combat aux côtés du groupe tant que le lanceur bénéficie du sort Protection contre le mal. Si le lanceur perd cette protection, le diable le mettra en pièces, lui et ses compagnons, avant de se repaître de leurs restes.~
 
 @35151 	= ~Bouclier divin~
 @36151 	= ~Bouclier divin
@@ -4580,7 +4580,7 @@ Temps d’incantation : 1
 Zone d’effet : 1 créature
 Jet de sauvegarde : Réflexes, 1/2 dégâts
 
-Ce sort projette la cible dans les airs avec une force incroyable. La cible est repoussée en l’air. Lorsqu’elle atterrit ou touche le plafond, elle subit des dégâts de contusion basés sur la vitesse à laquelle elle se déplaçait juste avant la collision, jusqu’à 5d6 plus 1d6 par niveau de lanceur (max 20d6 au total pour un lanceur de niveau 15). Si la cible réussit un jet de Réflexes, elle est projetée avec moins de force et ne subit que la moitié des dégâts.~
+Ce sort projette violemment la cible en arrière et dans les airs. Lorsqu’elle retombe au sol ou heurte le plafond, elle subit des dégâts contondants qui dépendent de sa vitesse au moment du choc. Ces dégâts peuvent atteindre 5d6 points, plus 1d6 par niveau du lanceur (maximum 20d6 au niveau 15). Si la cible réussit un jet de Réflexes, elle est projetée avec moins de force et ne subit qu’environ la moitié des dégâts.~
 @37354 	= ~Moment de prescience~
 @38354 	= ~Moment de prescience
 (Divination)
@@ -4856,9 +4856,9 @@ Portée : lanceur
 Durée : Instantanée
 Temps d’incantation : 5
 Zone d’effet : cône de 9 mètres de long et 3 mètres de diamètre (30 pieds de long, 10 pieds de diamètre)
-Jet de sauvegarde : Réflexes, 1/2 dégâts
+Jet de sauvegarde : Vigueur, 1/2 dégâts
 
-En lançant ce sort, le lanceur émet un Son du vide, un son horrifique qui peut être entendu par les sourds et par personne d’autre, et qui transporte une énergie négative. Toutes les créatures sourdes dans la zone d’effet subissent 1d8 dégâts magiques par niveau (max 30d8). Ce sort n’a aucun effet sur les morts-vivants ou les constructions.~
+Le lanceur émet un son effroyable, chargé d’énergie négative, que seules les créatures sourdes peuvent entendre. Toutes les créatures sourdes prises dans la zone d’effet subissent 1d8 points de dégâts magiques par niveau du lanceur (maximum 30d8). Ce sort est sans effet sur les morts-vivants et les créatures artificielles.~
 
 @37656 	= ~Bâton à sort~
 @38656 	= ~Bâton à sort
@@ -4894,9 +4894,9 @@ Portée : portée de vue
 Durée : Instantanée
 Temps d’incantation : 4
 Zone d’effet : rayon de 6 mètres (20 pieds)
-Jet de sauvegarde : Volonté partiel
+Jet de sauvegarde : Volonté annule la débilité
 
-La Tempête de glace stygienne est le sort signature des gélugons. Lorsqu’il est lancé, il invoque une tempête de glace infernale provenant de Stygia, le cinquième niveau des Neuf Enfers. Toutes les créatures dans la zone d’effet subissent 12d6 dégâts de froid sans jet de sauvegarde, et doivent réussir un jet de sauvegarde de Volonté ou subir Débilité (incapable de lancer des sorts) pendant 3 rounds en raison de la perte de mémoire sévère causée par la glace stygienne. Le lanceur n’est pas affecté, pas plus que les morts-vivants.~
+La Tempête de glace stygienne est la spécialité des gélugons. Le lanceur déchaîne une tempête de glace infernale venue de Stygia, la cinquième strate des Neuf Enfers. Toutes les créatures dans la zone d’effet subissent 12d6 points de dégâts de froid, sans jet de sauvegarde. La glace stygienne provoque en outre une perte de mémoire si profonde que les victimes qui ratent leur jet de Volonté sont frappées de débilité pendant 3 rounds. Le lanceur et les morts-vivants sont immunisés contre ce sort.~
 
 @37752 	= ~Manteau~
 @38752 	= ~Manteau
