@@ -262,13 +262,13 @@ Si elle devait périr au combat, Zack a une formule spéciale dans sa poche qui pe
 @4862 = ~Tempête de glace stygienne~
 @4863 = ~Tempête de glace stygienne
 (Invocation)
-Portée : Vue du lanceur de sorts
-Durée: Instantanée
-Temps d’incantation: 4
-Zone d’effet: Rayon de 6 mètres (20 pieds)
-Jet de sauvegarde : Volonté annule
+Portée : portée de vue
+Durée : Instantanée
+Temps d’incantation : 4
+Zone d’effet : rayon de 6 mètres (20 pieds)
+Jet de sauvegarde : Volonté annule la débilité
 
-La Tempête de glace stygienne est le sort signature des gelugons, bien qu’un démon inférieur puisse également le lancer s’il devient assez puissant. Lorsqu’il est lancé, il invoque une tempête de glace infernale de Stygia, le cinquième niveau des Neuf Enfers. Toutes les créatures dans la zone d’effet subissent 12d6 dégâts de froid sans jet de sauvegarde et doivent réussir un jet de sauvegarde de Volonté pour ne pas être véritablement stupides pendant 7 rounds en raison de la grave perte de mémoire causée par la glace stygienne. Le lanceur n’est pas affecté, pas plus que les créatures mortes-vivantes.~
+La Tempête de glace stygienne est la spécialité des gélugons, bien qu’un diable inférieur puisse lui aussi lancer ce sort s’il devient assez puissant. Le lanceur déchaîne une tempête de glace infernale venue de Stygia, la cinquième strate des Neuf Enfers. Toutes les créatures dans la zone d’effet subissent 12d6 points de dégâts de froid, sans jet de sauvegarde. La glace stygienne provoque en outre une perte de mémoire si profonde que les victimes qui ratent leur jet de Volonté sont frappées de débilité pendant 7 rounds. Le lanceur et les morts-vivants sont immunisés contre ce sort.~
 @4864 = ~Téléportation sans erreur~
 @4865 = ~Téléportation sans erreur
 
@@ -426,7 +426,7 @@ En utilisant cette capacité, Xhaan se téléporte à n’importe quel endroit en vue.
 @40135 = ~Aocha vient avec nous ?~
 @40136 = ~Bien sûr ! Elle est assez amicale, bien qu’elle puisse être une sacrée brute quand on a des ennuis. Je la garde généralement dans ma poche : elle y est plus en sécurité.~
 @40137 = ~Vous gardez une araignée géante dans votre poche ?~
-@40138 = ~"C’est une de mes petites inventions. J’ai conçu une poche magique pour qu’elle puisse s’y cacher ! C’est très pratique lorsque je dois aller en ville : vous ne croiriez pas combien de gens ont peur d’elle ! J’ai aussi une formule spéciale là-dedans, juste au cas où elle se blesserait. Laissez-moi la rétrécir et la mettre dans ma poche, et je serai prêt à partir…~
+@40138 = ~C’est une de mes petites inventions. J’ai conçu une poche magique où elle peut se cacher ! Très pratique pour aller en ville. Vous n’imaginez pas le nombre de gens qui ont peur d’elle ! J’y garde aussi une préparation de mon cru, au cas où elle se blesserait. Laissez-moi juste le temps de la rétrécir et de la glisser dans ma poche, et je suis à vous…~
 @40139 = ~C’est bon ! Aocha est à l’aise, et je suis prêt. On y va?~
 @40140 = ~Ça semble être un échange équitable pour sauver ma vie et Aocha, et avec le mur de glace brisé, il ne me reste plus grand-chose à faire ici de toute façon. Très bien, je peux vous accompagner pendant un certain temps. Laissez-moi juste aller chercher Aocha d’abord.~
 @40141 = ~En fait, je me demandais si vous seriez disposée à rejoindre notre groupe. Nous avons de la place pour une ensorceleuse en devenir.~
@@ -526,12 +526,12 @@ En utilisant cette capacité, Xhaan se téléporte à n’importe quel endroit en vue.
 @40233 = ~Attends juste un peu et je reviendrai.~
 @40234 = ~Oui, tu devrais probablement y retourner.~
 @40235 = ~Targos a besoin de toute l’aide possible, mais je ne pense pas que ce soit une bonne idée d’amener un troll avec nous. Que se passe-t-il quand le cours de la bataille se retourne contre nous? Cette bête va nous abandonner dès qu’elle pensera que nous sommes en danger - ou pire, rejoindre la horde et se retourner contre nous. Nous avons besoin d’alliés, oui, mais nous avons besoin d’alliés en qui nous pouvons *avoir confiance.*~
-@40236 = ~Le leadership signifie prendre des risques. Je ne fais pas confiance à Vrek non plus, mais nous avons besoin de muscles supplémentaires. Un troll est un ennemi puissant et un ami puissant. Nous avons déjà assez d’ennemis comme ça.~
+@40236 = ~Commander, c’est prendre des risques. Moi non plus, je ne me fie pas à Vrek, mais on a besoin de renfort. Un troll peut être un ennemi redoutable, mais aussi un allié de poids. Et des ennemis, on en a déjà assez comme ça.~
 @40237 = ~Je n’aime pas les flèches. Je préférerais qu’elles s’enfoncent dans la peau de Vrek que dans la mienne.~
 @40238 = ~Pour être honnête, j’improvisais… Nous étions encerclés et je me demandais si nous allions en sortir vivants. Je ne pensais pas finir par voyager avec lui. C’est arrivé comme ça.~
 @40239 = ~Remarqué. Maintenant, continue de marcher, soldat.~
 @40240 = ~Un ennemi mort vaut mieux qu’un faux ami.~
-@40241 = ~Je veux dire, on pourrait le poignarder dans son sommeil si on pensait qu’il allait se retourner contre nous de toute façon, mais je ne suis pas sûr que ça le tuerait vraiment.~
+@40241 = ~Enfin, si on croyait qu’il allait se retourner contre nous, on pourrait toujours le poignarder dans son sommeil. Reste à savoir si ça suffirait à le tuer.~
 @40242 = ~Pense à lui comme un mercenaire. Il est juste payé en viande au lieu d’or. Tu as déjà combattu aux côtés de mercenaires, n’est-ce pas?~
 @40243 = ~On ne sait pas encore lequel il est. Mais je vais garder un œil sur lui, Reig.~
 @40244 = ~Mieux vaut prendre cette décision trop tôt que trop tard. Je ne veux pas être pris au dépourvu à nouveau.~
@@ -551,54 +551,54 @@ En utilisant cette capacité, Xhaan se téléporte à n’importe quel endroit en vue.
 @40258 = ~Ce ne sont pas tous ceux qui se dressent contre la horde qui sont des humains, Reig. Les elfes sont aussi à tes côtés.~
 @40259 = ~Ce ne sont pas tous ceux qui se dressent contre la horde qui sont des humains, Reig. Les nains sont aussi à tes côtés.~
 @40260 = ~Ce ne sont pas tous ceux qui se dressent contre la horde qui sont des humains, Reig. Les halfelins sont aussi à tes côtés.~
-@40261 = ~Ce ne sont pas tous ceux qui se dressent contre la horde qui sont des humains, Reig. Je suis demi-elfe, et je suis aussi à tes côtés.~
+@40261 = ~Il n’y a pas que des humains qui se dressent contre la horde, Reig. Je suis demi-elfe et je me bats aussi à tes côtés.~
 @40262 = ~Ce ne sont pas tous ceux qui se dressent contre la horde qui sont des humains, Reig. Un drow est aussi à tes côtés.~
 @40263 = ~Ce ne sont pas tous ceux qui se dressent contre la horde qui sont des humains, Reig. Un demi-orc est aussi à tes côtés.~
 @40264 = ~Ce ne sont pas tous ceux qui se dressent contre la horde qui sont des humains, Reig. Les gnomes sont aussi à tes côtés.~
 @40265 = ~Je ne vois pas ce dont tu te plains. J’aime avoir un gobelin qui n’essaie pas de nous tuer pour une fois.~
 @40266 = ~Au moins, le gobelin est moins moche.~
-@40267 = ~Je commence à en avoir assez de tes préjugés, Reig. Je commence aussi à en avoir assez de tes contestations de mes décisions. Je suis la seule raison pour laquelle tu es en vie et Targos est toujours debout.~
-@40268 = ~Je n’ai pas oublié. Mais tu as toujours été à nos côtés. Le gobelin essaierait de nous ouvrir en deux si nous nous rencontrions sur le champ de bataille.~
+@40267 = ~Tes préjugés commencent à me fatiguer, Reig. Et j’en ai assez que tu discutes chacune de mes décisions. Sans moi, tu serais mort et Targos serait en ruines.~
+@40268 = ~Je n’ai pas oublié. Mais toi, tu as toujours été de notre côté. Si on avait croisé ce gobelin sur le champ de bataille, il aurait essayé de nous ouvrir en deux.~
 @40269 = ~Estime-toi heureux que ce ne soit pas arrivé. Remettons-nous en marche. Je sais déjà ce que tu penses de Vrek ; je n’ai pas besoin d’entendre le même discours à propos de Vunarg.~
 @40270 = ~Eh bien, il ne cherche plus à nous éventrer, et c’est à moi que tu le dois. De rien. Maintenant, tais-toi.~
 @40271 = ~Tu pourrais en dire autant de moi. Les dieux savent que nos deux peuples ne se sont pas toujours entendus. Réjouissons-nous qu’il y ait des exceptions.~
-@40272 = ~Peut-être. Mais ces exceptions ne sont pas bon marché. Je vais donner une chance au gobelin, mais je n’oublierai pas ce qu’il est.~
+@40272 = ~Peut-être. Mais on les paie cher, ces exceptions. Je vais lui donner sa chance, à ce gobelin, mais je n’oublierai pas ce qu’il est.~
 @40273 = ~Pour l’instant. Je vais donner une chance au gobelin, mais je n’oublierai pas ce qu’il est.~
-@40274 = ~Tu es trop confiant. Ça va te coûter un couteau dans le dos un jour. Je vais surveiller tes arrières, mais je veux savoir que tu surveilles les miennes aussi.~
-@40275 = ~Je le fais, Reig, et je n’apprécie pas que tu suggères que je ne le fais pas.~
-@40276 = ~Ne t’inquiète pas, Reig. Je le fais.~
-@40277 = ~Je le ferai. Mais tant que Vunarg combattra à nos côtés, nous surveillerons aussi ses arrières.~
+@40274 = ~Un jour, à force de faire confiance à tout le monde, tu vas te prendre un couteau dans le dos. Je couvre tes arrières. J’ai besoin de savoir que tu couvres les miens.~
+@40275 = ~Je les couvre, Reig. Et je n’aime pas que tu insinues le contraire.~
+@40276 = ~Ne t’inquiète pas, Reig. Je les couvre.~
+@40277 = ~Tu peux compter sur moi. Mais tant que Vunarg se battra à nos côtés, on couvrira aussi les siens.~
 @40278 = ~Je n’ai pas oublié. Mais les gobelins ont tué mes frères aux quais, et ils m’auraient tué aussi. J’ai de bonnes raisons d’être méfiant. Ce gobelin a passé sa vie à massacrer mon peuple.~
 @40279 = ~Je n’ai pas oublié non plus, Reig. Mais j’ai besoin que tu te battes à ses côtés quand même.~
 @40280 = ~Et toi le sien. Mais il y a des exceptions. Nous ne sommes pas toujours en guerre.~
-@40281 = ~Désolé, mais je veux être clair. Tu prends un autre risque, et je le remarque. Continue comme ça et on se retrouvera en infériorité numérique.~
+@40281 = ~Désolé, mais je tenais à te le dire. Tu prends encore un risque et ça ne m’a pas échappé. Continue comme ça et on va finir en infériorité numérique.~
 @40282 = ~Je n’aurais jamais pensé me retrouver à combattre aux côtés d’un gobelin. Je ne suis pas sûr que j’aime ça.~
-@40283 = ~Je ne vois pas ce dont tu te plains. J’aime avoir un gobelin qui n’essaie pas de nous tuer pour une fois. ~
+@40283 = ~De quoi tu te plains ? Pour une fois qu’on tombe sur un gobelin qui n’essaie pas de nous tuer, moi, ça me va.~
 @40284 = ~Habitue-toi. S’il se bat bien, il sera avec nous longtemps. Nous avons besoin de guerriers forts.~
-@40285 = ~Tes préjugés s’affichent, Reig.~
-@40286 = ~Et combien de temps cela va-t-il durer? Ce gobelin a passé sa vie à massacrer mon peuple. Cela ne va pas changer après une seule conversation.~
-@40287 = ~Peut-être pas. Mais nous devrons traverser ce pont quand nous y arriverons.~
+@40285 = ~Tes préjugés refont surface, Reig.~
+@40286 = ~Et ça va durer combien de temps ? Ce gobelin a passé sa vie à massacrer les miens. Une petite discussion ne suffira pas à changer ça.~
+@40287 = ~Peut-être bien. On avisera le moment venu.~
 @40288 = ~Je sais. Mais j’ai besoin que tu te battes à ses côtés quand même.~
-@40289 = ~Je ne suis pas naïf, Reig. Je sais ce qu’il est. Mais c’est moi la raison pour laquelle il n’essaie pas de nous tuer. De rien. Maintenant, ferme-la.~
-@40290 = ~Nous avons besoin de guerriers forts en qui nous pouvons *avoir confiance.* Ce gobelin a passé sa vie à tuer mon peuple. Il essaierait de nous ouvrir en deux si nous nous rencontrions sur le champ de bataille.~
+@40289 = ~Je ne me fais pas d’illusions, Reig. Je sais ce qu’il est. Mais si ce gobelin n’essaie pas de nous tuer, c’est à moi que tu le dois. De rien. Maintenant, ferme-la.~
+@40290 = ~On a besoin de guerriers solides en qui on puisse *avoir confiance*. Ce gobelin a passé sa vie à tuer les miens. Si on l’avait croisé sur le champ de bataille, il aurait essayé de nous ouvrir en deux.~
 @40291 = ~Estime-toi heureux que ce ne soit pas arrivé. Allons-nous-en.~
 @40292 = ~Heureusement, ce n’est plus le cas, et tu peux me remercier. De rien. Maintenant, ferme-la.~
-@40293 = ~Tu pourrais dire la même chose de moi. Dieu sait que mon espèce ne s’est pas toujours entendue avec la tienne. Peut-être devrions-nous être reconnaissants qu’il y ait des exceptions.~
+@40293 = ~Tu pourrais en dire autant de moi. Les dieux savent que nos deux peuples ne se sont pas toujours entendus. Réjouissons-nous qu’il y ait des exceptions.~
 @40294 = ~Pour l’instant. Je vais donner une chance au gobelin, mais je n’oublierai pas ce qu’il est.~
 @40295 = ~Les gobelins ont tué mes frères aux quais, et ils m’auraient tué aussi. J’ai de bonnes raisons d’être méfiant. Ce gobelin a passé sa vie à massacrer mon peuple.~
 @40296 = ~Et toi le sien. Mais il y a des exceptions. Nous ne sommes pas toujours en guerre.~
 @40297 = ~Je sais. Mais j’ai besoin que tu te battes à ses côtés quand même.~
-@40298 = ~Peut-être. Mais ces exceptions ne sont pas bon marché. Je vais donner une chance au gobelin, mais je n’oublierai pas ce qu’il est.~
+@40298 = ~Peut-être. Mais on les paie cher, ces exceptions. Je vais lui donner sa chance, à ce gobelin, mais je n’oublierai pas ce qu’il est.~
 @40299 = ~On va vraiment se fier à la parole d’un démon ? Nous…~
-@40300 = ~Écoute *attentivement*, humain. Je ne suis pas un démon, mais un démon, une créature de loi et de but. Nous, les démons, *tuons* les démons; ce sont nos ennemis de longue date. Être appelé démon est une grande insulte pour notre espèce.~
-@40301 = ~Sois assuré que je suis prêt à travailler avec ce groupe pour me venger de la Légion de la Chimère. Mais appelle-moi encore un démon et tu mourras douloureusement.~
-@40302 = ~Très bien, démon. Mais qu’est-ce que tu disais avant? À propos des démons qui sont tes ennemis?~
-@40303 = ~Nous, les démons, nous combattons les démons depuis d’innombrables millénaires dans ce que les mortels appellent la Guerre du Sang. Un conflit au-delà de ta compréhension, mortel, et bien plus ancien que tes dieux insignifiants.~
-@40304 = ~Une guerre pour quoi?~
-@40305 = ~Beaucoup de choses. La lutte entre la loi et le chaos. La gloire du bain de sang et la poursuite du pouvoir. La promesse d’une ascension vers une forme supérieure… J’espère devenir un abishai rouge ou même un cornugon si je peux me distinguer aux yeux de Tiamat. Et je ne peux pas décrire le frisson de chasser les manes et les dretches et de leur montrer leur faiblesse et leur impuissance face à un être supérieur.~
-@40306 = ~Ouais. Les démons peuvent être des créatures féroces.~
-@40307 = ~Ce sont des démons, Reig. Tout ce qu’ils connaissent est le sadisme et la cruauté. Je ne souhaiterais jamais voir l’intérieur de leur esprit.~
-@40308 = ~Je connais bien ce sentiment, démon. Il n’y a pas de plus grand but que de servir son maître.~
+@40300 = ~Écoute-moi *bien*, humain. Je suis un *diable*. La Loi nous gouverne et chacun de nous a sa raison d’être. Les démons sont nos ennemis depuis la nuit des temps. Nous les *tuons*. Pour les miens, se faire traiter de démon est une grave insulte.~
+@40301 = ~Je veux bien combattre aux côtés de ce groupe pour me venger de la Légion de la Chimère. Mais traite-moi encore une fois de démon et je te promets une mort atroce.~
+@40302 = ~Très bien, diable. Mais qu’est-ce que tu disais, déjà ? Les démons sont tes ennemis ?~
+@40303 = ~Voilà des millénaires que nous autres, diables, livrons bataille aux démons. Les mortels appellent cela la Guerre Sanglante. Un conflit qui dépasse ton entendement, mortel, et qui faisait déjà rage bien avant la naissance de tes petits dieux.~
+@40304 = ~Et vous vous battez pour quoi ?~
+@40305 = ~Pour bien des choses. Le triomphe de la Loi sur le Chaos. La gloire du sang versé. La conquête du pouvoir. La promesse d’accéder à une forme supérieure… Si je parviens à me distinguer aux yeux de Tiamat, j’espère devenir un abishaï rouge, voire un cornugon. Et tu ne peux imaginer le frisson que l’on éprouve à traquer les manes et les dretchs, à leur faire sentir toute leur faiblesse, toute leur impuissance face à un être supérieur.~
+@40306 = ~Ah ça, les diables, c’est des petites bêtes qui ont du mordant !~
+@40307 = ~Ce sont des diables, Reig. Ils ne connaissent que le sadisme et la cruauté. Je n’ai aucune envie de savoir ce qui se passe dans leur tête.~
+@40308 = ~Je connais bien ce sentiment, diable. Il n’est pas de plus noble cause que de servir son seigneur.~
 @40309 = ~Je connais votre maître. Maglubiyet est un dieu digne. Je pense que vous et moi allons bien nous entendre, gobelin.~
 @40310 = ~J’aurais dû le savoir plutôt que de le demander. J’ai changé d’avis; garde tes pensées pour toi.~
 @40311 = ~Un choix judicieux.~
@@ -619,7 +619,7 @@ En utilisant cette capacité, Xhaan se téléporte à n’importe quel endroit en vue.
 @40326 = ~Je ne m’en plains pas tant que ça ces derniers temps. Tu es un bon soldat, Vunarg.~
 @40327 = ~Comme toi, citadin.~
 @40328 = ~Il est trop tard maintenant. Inutile de souhaiter quelque chose que nous ne pouvons pas avoir.~
-@40329 = ~C’est vrai, mais je n’en suis pas content. Nous sommes tellement en retard maintenant.~
+@40329 = ~C’est vrai, mais ça ne me réjouit pas. On a pris tellement de retard…~
 @40330 = ~Allons-y. Nous devons encore passer devant ces prêtres qui nous ont fait tomber.~
 @40331 = ~Bien. Nous sommes en retard pour rencontrer les troupes de Padhiver, mais ne soyons pas trop pressés. Nous avons un nouvel ennemi à affronter, je pense, et nous ne connaissons ni sa force, ni même qui il est.~
 @40332 = ~Nous avons assez parlé. Je suis prêt à y aller.~
@@ -644,23 +644,23 @@ En utilisant cette capacité, Xhaan se téléporte à n’importe quel endroit en vue.
 @40351 = ~Le plus que nous puissions faire maintenant est de vaincre tous ces yuan-ti qui l’attaquent. Ce sera aux druides de Kuldahar de guérir l’arbre lorsque la guerre sera finie.~
 @40352 = ~Nous avons beaucoup de travail à faire, alors.~
 @40353 = ~Je ne suis pas druide. Ce mal afflige sans doute Iselore plus que moi, mais quand même… nous devrions faire quelque chose.~
-@40354 = ~Par les enfers, je n’ai jamais eu aussi chaud auparavant. Comment est-ce que quelque chose peut vivre ici?~
-@40355 = ~Les Mezro vivent ici depuis aussi longtemps que vos ancêtres ont vécu dans le Val d’Icewind. Si quoi que ce soit, ce serait incroyable que quelque chose puisse vivre à Targos. Combien de personnes sont mortes de froid chez vous?~
+@40354 = ~Par les Enfers, je n’ai jamais eu aussi chaud ! Comment peut-on vivre ici ?~
+@40355 = ~Les gens de Mezro vivent ici depuis aussi longtemps que tes ancêtres dans le Val de Bise. Ce qui m’étonne, moi, c’est qu’on arrive à vivre à Targos. Combien de gens sont morts de froid, chez nous ?~
 @40356 = ~Essayons de rester à l’ombre. Peut-être que la chaleur sera plus supportable.~
 @40357 = ~Tu serais surpris de voir où la vie parvient à s’épanouir. Si elle y arrive à Morneglace et dans les déserts d’Anauroch, pourquoi pas à Chult ?~
-@40358 = ~Pas beaucoup normalement, tant que nous maintenons un feu de joie à la maison. Les Dix-Cités, contrairement à Luskan, ne vénèrent pas Auril, nous ne faisons donc pas d’efforts pour rester au froid. C’est définitivement une menace pour nous, soldats et aventuriers, cependant.~
-@40359 = ~Je regrette le pays. J’ai été absent trop longtemps. Oublie ça. Nous avons des serpents à tuer.~
+@40358 = ~Pas tant que ça, en général, du moment qu’on entretient le feu à la maison. Aux Dix-Cités, on ne vénère pas Aurile comme à Luskan. On ne va pas rester dans le froid pour le plaisir ! Cela dit, pour nous autres, soldats et aventuriers, le froid est un vrai danger.~
+@40359 = ~Le pays me manque. Ça fait trop longtemps que je suis parti. Enfin, laisse tomber. On a des serpents à tuer.~
 @40360 = ~Alors, c’est ici que tout s’achève. Des esclaves, des démons dans les couloirs et les dieux seuls savent ce qui pousse sur les murs. Et dire que c’était autrefois une forteresse elfe… Je n’imaginais pas que la horde s’étendait aussi loin.~
-@40361 = ~Presque tous les coins du Val d’Icewind, il semble.~
-@40362 = ~J’ai froid, je suis fatigué et en colère. J’ai hâte de planter la tête des jumeaux sur une pique.~
-@40363 = ~Quels sont tes projets pour quand tout sera fini?~
-@40364 = ~Je suis très curieux au sujet de cette croissance sur les murs. Je ne l’ai jamais vue auparavant.~
-@40365 = ~Je commence à me demander si tout cela était évitable. La Légion n’était pas juste des gobelins et des orcs qui lançaient un raid plus important; les cambions ont recruté des êtres dans tout le Val d’Icewind, et même très loin au sud. Comment ont-ils pu unir autant de personnes?~
-@40366 = ~Levée d’une armée coûte de l’argent, et des alliés. Isair et Madae ont dit qu’ils étaient là pour unir les monstres et les métis du monde. Ils n’ont pas pu soudoyer toute l’armée pour qu’elle se batte pour eux.~
-@40367 = ~Où veux-tu en venir?~
-@40368 = ~C’est vrai. Le pillage à lui seul n’aurait pas pu financer cela; la Légion est apparue trop soudainement et trop inopinément pour n’être qu’une extension d’une plus grande tribu de gobelins.~
-@40369 = ~Tu ne peux pas lever une horde contre l’humanité si l’humanité n’avait pas déjà une horde d’ennemis. Je ne regrette pas d’avoir mis Torak à l’épée, ni d’avoir abattu ces fanatiques au mur de glace, ni d’avoir combattu ces serpents dans la jungle. C’étaient des êtres maléfiques qui se battaient pour des causes maléfiques.~
-@40370 = ~Mais je pense aux autres. Tous ces métis yuan-ti dans l’Œil du Dragon… Ils étaient à moitié humains. Pourquoi fallait-il qu’ils se rangent du côté des yuan-ti plutôt que de celui des humains ?~
+@40361 = ~On dirait qu’elle a gagné jusqu’au dernier recoin du Val de Bise.~
+@40362 = ~J’ai froid, je n’en peux plus et je suis en rogne. Vivement qu’on plante les têtes des jumeaux au bout de deux piques.~
+@40363 = ~Qu’est-ce que tu comptes faire quand tout ça sera fini ?~
+@40364 = ~Ça m’intrigue, cette chose qui pousse sur les murs. Je n’ai jamais rien vu de pareil.~
+@40365 = ~Je commence à me demander si on aurait pu éviter tout ça. La Légion, ça ne se résume pas à quelques gobelins et orques partis piller un peu plus loin que d’habitude. Les cambions ont recruté dans tout le Val de Bise et même loin au sud. Comment ont-ils réussi à rallier tant de monde ?~
+@40366 = ~Pour lever une armée, il faut de l’argent et des alliés. Isair et Madae disaient vouloir unir tous les monstres et les sang-mêlés du monde. Ils n’ont quand même pas pu acheter tous ces soldats.~
+@40367 = ~Où veux-tu en venir ?~
+@40368 = ~C’est vrai. Le butin des pillages n’aurait jamais suffi à payer tout ça. Et la Légion a surgi bien trop vite, sans prévenir. Ça ne peut pas être une simple tribu de gobelins qui aurait grossi.~
+@40369 = ~Pour dresser une horde entière contre les humains, encore faut-il que les humains aient déjà autant d’ennemis. Je ne regrette pas d’avoir passé Torak au fil de l’épée, ni d’avoir abattu ces fanatiques au mur de glace, ni d’avoir combattu ces serpents dans la jungle. C’étaient des êtres malfaisants au service d’une cause tout aussi mauvaise.~
+@40370 = ~Mais les autres, je me demande… Tous ces sang-mêlés yuan-ti dans l’Œil du Dragon, ils étaient à moitié humains. Pourquoi a-t-il fallu qu’ils se rangent du côté des yuan-ti plutôt que des humains ?~
 @40371 = ~Les humains ne les voulaient pas.~
 @40372 = ~Ils ont été élevés parmi les yuan-ti. Bien sûr qu’ils se rangeraient du côté de ceux qui les ont élevés.~
 @40373 = ~Alors, que font les humains après cela? Est-ce qu’on les veut maintenant, après que la guerre est finie? Ou est-ce qu’ils s’enfuient et reviennent se battre à nouveau?~
@@ -673,14 +673,14 @@ En utilisant cette capacité, Xhaan se téléporte à n’importe quel endroit en vue.
 @40380 = ~Et toi ? Tu crois qu’on verra la fin de cette guerre ? Par les dieux, on dirait un de ces savants pompeux qui croient comprendre le monde sans jamais quitter leur fauteuil…~
 @40381 = ~Les guerres prennent fin lorsque l’ennemi est mort. Nous ne pouvons pas les tuer tous maintenant, mais nous nous en rapprochons. Et ils sauront certainement mieux que de nous attaquer à nouveau.~
 @40382 = ~Je ne pense pas que ces guerres prennent fin. Tout ce que tu peux faire est de les arrêter temporairement. Nous devrons nous contenter de cela.~
-@40383 = ~Je n’y ai pas pensé. Trop occupé à tuer des monstres. J’y suis habitué, honnêtement.~
+@40383 = ~Je n’y ai pas réfléchi. Je passe mon temps à tuer des monstres. À vrai dire, j’en ai pris l’habitude.~
 @40384 = ~Les philosophes en fauteuil passent leur vie à méditer sur l’histoire que nous faisons.~
 @40385 = ~Je ne m’en fais pas vraiment si la guerre recommence. J’ai apprécié notre longue série de victoires. Bien sûr, la route est infernale, mais nous sommes devenus plus forts, plus riches et plus intelligents que nous ne l’aurions jamais été chez nous, et nous avons vu des choses dont les gens moins importants ne rêvent que. Peut-être que je passerai la prochaine guerre en tant que général au lieu de simple soldat.~
 @40386 = ~Je pense que je vais me retirer de la prochaine guerre. Il est temps que je prenne ma retraite.~
 @40387 = ~Nous aurons probablement beaucoup de travail de pacification à faire. Ce sera un changement agréable par rapport au bain de sang.~
 @40388 = ~Je ne reste pas pour le savoir. Dès que ce sera fini, je me dirige vers le sud.~
 @40389 = ~J’espère que oui. Je n’aime pas cette guerre, mais si nous devons la faire, je veux que mon camp gagne.~
-@40390 = ~Allons-y, alors. Nous avons des démons à tuer.~
+@40390 = ~Allons-y, alors. On a des diables à tuer.~
 @40391 = ~J’essaierai. Allez, allons trouver les jumeaux. Il est temps qu’ils répondent de la guerre qu’ils ont déclenchée.~
 @40392 = ~Hé. Je me sentais tellement en colère et impuissant quand nous nous sommes rencontrés pour la première fois aux quais. Maintenant, j’ai une centaine de batailles à mon actif, et plus de morts que je ne peux en compter. Je ne remarque même plus l’odeur du sang.~
 @40393 = ~D’accord, assez de rêveries. Nous avons du travail à faire. Allons voir où se cachent les cambions.~
@@ -695,18 +695,18 @@ En utilisant cette capacité, Xhaan se téléporte à n’importe quel endroit en vue.
 @40402 = ~En attendant, nous avons du travail à faire. Allons chasser les jumeaux. Il est temps que nous mettions fin à tout ça.~
 @40403 = ~Je ne te blâme pas. Je n’aurais rien contre un séjour dans un endroit plus chaud. De plus, je suppose que je suis maintenant un aventurier. Il n’y a pas d’avenir pour moi à Targos. Je retourne chez moi après ça, mais je ne pense pas que j’y resterai longtemps.~
 @40404 = ~Eh bien, on pourra régler ça plus tard. Ce ne sera pas très longtemps. Nous y sommes presque.~
-@40405 = ~Pareillement. Et j’espère qu’ils souffriront quand on les mettra à terre. Je veux que ces démons arrogants ressentent la douleur que nous avons ressentie.~
+@40405 = ~Moi aussi. Et j’espère qu’ils souffriront quand on les abattra. Je veux qu’ils endurent ce qu’on a enduré, ces diables qui se croient si justes.~
 @40406 = ~Allons-y, alors. Mieux vaut les trouver avant qu’ils ne nous trouvent.~
 @40407 = ~Je ne sais même pas. Je suis toujours un soldat, comme ce jour-là aux quais. Mais je ne suis pas le même type de soldat que mes compagnons chez moi.~
 @40408 = ~J’ai l’impression que rien d’autre dans la vie ne sera comparable aux dernières semaines. Nous avons vécu dix vies sur le chemin de cette tour. Je ne sais pas ce qui se passe après ça.~
 @40409 = ~La moitié des choses que j’ai vues depuis que j’ai rejoint ce groupe sont des choses que je n’avais jamais vues auparavant. Je ne fais même plus attention. Chaque jour, nous rencontrons quelque chose que je ne savais même pas exister.~
-@40410 = ~Lorsqu’on lui demande de parler de son passé, Xhaan révèle qu’il était l’un des baatezu libérés sur ce plan lorsque l’archimage Arakon a ouvert un portail vers les Neuf Enfers. Xhaan et son peloton d’abishai blancs gagnaient en prestige parmi leurs supérieurs. Ils espéraient qu’en capturant des âmes du Plan Matériel et en les ramenant à Baator, ils gagneraient leur promotion à une forme supérieure d’abishai. Cependant, ils ont rapidement été submergés par des barbares. Dans le chaos de la bataille, ils ont dû s’échapper dans les montagnes plutôt que de retourner dans le portail. Après que Jerrod ait fermé le portail, Xhaan et ses abishai ont été bloqués dans le Plan Matériel.
+@40410 = ~Interrogé sur son passé, Xhaan vous révèle qu’il est l’un des baatezus qui ont déferlé sur ce plan lorsque l’archimage Arakon a ouvert un portail vers les Neuf Enfers. Xhaan et son peloton d’abishaïs blancs commençaient à se faire remarquer de leurs supérieurs. Ils espéraient accéder à une forme supérieure d’abishaï en rapportant à Baator des âmes capturées sur le Plan matériel. Mais les barbares les ont vite submergés. Dans la confusion de la bataille, ils n’ont pu regagner le portail et ont dû fuir dans les montagnes. Lorsque Jerrod a refermé le portail, Xhaan et ses abishaïs se sont retrouvés prisonniers du Plan matériel.
 
-Après quelques jours de voyage, la bande de Xhaan est tombée sur la demi-dragon Sherincal, qui leur a promis une place dans la Légion de la Chimère. Cette légion était dirigée par des demi-démons, a-t-elle dit, et la bande de Xhaan s’est jointe, espérant obtenir un jour les promotions qu’ils méritaient. Mais au lieu de cela, ils ont été emprisonnés dans le Temple de glace et utilisés comme outils dans le rituel de Lysara.
+Après quelques jours de marche, ils ont rencontré Sherincal, la demi-dragon, qui leur a offert une place dans la Légion de la Chimère. Des demi-diables la commandaient, à l’en croire. Xhaan et ses troupes se sont enrôlés dans l’espoir d’obtenir enfin la promotion qu’ils estimaient mériter. Au lieu de cela, on les a enfermés dans le temple de glace pour les faire servir au rituel de Lysara.
 
-Xhaan cherche à se venger de la Légion de la Chimère pour cette insulte. Cependant, vous sentez que la promotion est toujours plus importante pour lui que la vengeance. Il vous trahirait probablement si un démon supérieur le lui ordonnait pour sa promotion.
+Xhaan entend faire payer cet affront à la Légion de la Chimère. Vous sentez pourtant qu’il tient plus encore à sa promotion qu’à sa vengeance. Si un diable supérieur lui ordonnait de vous trahir pour monter en grade, il le ferait sans doute.
 
-Puisque Xhaan n’a pas été invoqué par la magie conventionnelle, il n’y a pas de limite de temps à son séjour sur ce plan. Les sorts de Renvoi et de Bannissement ne fonctionneront pas sur lui.~
+Comme Xhaan n’a pas été invoqué par les moyens magiques habituels, il peut séjourner indéfiniment sur ce plan. Les sorts de Renvoi et de Bannissement sont sans effet sur lui.~
 @40411 = ~HA ! Je parie que ça va leur faire peur, à ces sales petites peaux-vertes ! Voyons si elles sont assez bêtes pour tenter à nouveau d’escalader les murs. Hé… je suis *presque* content que tu m’aies traîné ici. Je me demande combien d’or on va leur trouver dans les poches…~
 @40412 = ~Toujours le pilleur de tombes, Geoffrey. Hé, n’oublie pas notre part - tu n’es pas le seul à avoir gagné une nouvelle marque sur sa ceinture aujourd’hui.~
 @40413 = ~Content que tu puisses porter ton poids, "aventurier". Allons en informer Shawford et Ulbrec.~
@@ -737,8 +737,8 @@ Puisque Xhaan n’a pas été invoqué par la magie conventionnelle, il n’y a pas de 
 @40438 = ~Tu ne le sais pas. Je pourrais le faire. Mais vu comment les choses se présentent, c’est de moins en moins probable. Mieux vaut espérer que le salaire reste aussi bon.~
 @40439 = ~Je n’aime pas ça. Toute cette maudite forêt grouille d’orques. Il suffit de détourner les yeux une demi-seconde pour se prendre une flèche dans le cou…~
 @40440 = ~Alors, tu perds ton sang-froid, Geoffrey ? Je te prenais pour un vieux baroudeur. J’ai dû me tromper…~
-@40441 = ~Ah, la bonne vieille flèche dans le cou! Rapide et propre. Définitivement la meilleure façon de mourir.~
-@40442 = ~C’est pareil pour les orcs. Ils s’en vont pisser et puis *thwip*-étouffés dans leur propre sang!~
+@40441 = ~Ah, la bonne vieille flèche dans le cou ! Vite fait, bien fait. On ne rêve pas d’une plus belle mort.~
+@40442 = ~Pareil pour les orques. Ils s’éloignent pour pisser et là, *fiiiit* ! Les voilà qui s’étouffent dans leur sang !~
 @40443 = ~Nous devrions faire attention à l’endroit où nous installons notre campement. Espérons que si les orcs voient notre feu, ils penseront que c’est l’un des leurs.~
 @40444 = ~Ferme-la avant que je ne te casse les dents, <PRO_BOYGIRL>. Un vieux baroudeur sait repérer le danger sur le terrain… Ouvre l’œil. Si tu te fais tuer, j’espère bien que ce n’est pas *moi* qui devrai t’enterrer.~
 @40445 = ~Je n’aurais jamais pensé que tu aurais la politesse de m’enterrer, Geoffrey.~
@@ -787,35 +787,35 @@ Puisque Xhaan n’a pas été invoqué par la magie conventionnelle, il n’y a pas de 
 @40488 = ~Vraiment ? Elle ne me semble pas chaude d’ici. Je vais la saisir juste pour être sûr…~
 @40489 = ~Aïe ! Tu as raison ; elle est *chaude* ! Comment cette fille-prêtre l’a-t-elle utilisée sans se tuer ?~
 @40490 = ~Elle ne brûle pas les disciples de Séluné ni les autres gens bien.~
-@40491 = ~Alors on peut aussi bien la vendre. Au moins un marchand déboursera de l’or pour ça.~
+@40491 = ~Alors autant la vendre. On trouvera bien un marchand prêt à lâcher quelques pièces d’or pour ça.~
 @40492 = ~On ne la vend pas ; on la ramène à Emma.~
-@40493 = ~On va voir combien elle vaut quand on arrivera à ce point.~
+@40493 = ~On verra bien ce qu’elle vaut le moment venu.~
 @40494 = ~Emma devrait la payer.~
-@40495 = ~Attends, elle ne te brûle pas ? Elle pourrait valoir plus que ce que je pensais il y a quelques secondes.~
+@40495 = ~Attends, elle ne te brûle pas ? Elle vaut peut-être plus que je ne le pensais, tout compte fait.~
 @40496 = ~On ne la vend pas ; je vais la manier moi-même.~
-@40497 = ~Tu vois ? Elle n’a pas l’air chaude, mais ça fait mal comme l’enfer ! On peut aussi bien la vendre. Au moins un marchand déboursera de l’or pour ça.~
+@40497 = ~Tu vois ? On ne dirait pas qu’elle est chaude, mais qu’est-ce que ça brûle ! Autant la vendre. On trouvera bien un marchand prêt à lâcher quelques pièces d’or pour ça.~
 @40498 = ~Tu regardes quoi, salope ? Tu vois quelque chose qui te plaît ? Ou est-ce que tu essaies juste de m’embêter ?~
 @40499 = ~Même si ce n’était pas pour cette grimace horrible sur ton visage, je sens l’obscurité derrière tes yeux. Comment se fait-il qu’un homme maléfique comme toi finisse par se battre pour Targos ?~
-@40500 = ~Du sang, de l’argent et de la bière. Est-ce que ça te *choque*, miss-prêtre ? Tu espérais quelque chose de plus ? Heh… On est là pour tuer. Si ça ne te plaît pas, file et laisse les hommes faire leur sale boulot.~
+@40500 = ~Du sang, de l’or et de la bière. Ça te *choque*, ma petite prêtresse ? Tu espérais mieux ? Hé… On est là pour tuer. Si ça ne te plaît pas, file et laisse les hommes faire le sale boulot.~
 @40501 = ~Je ne suis pas surprise. Mais non, Geoffrey, je ne vais pas filer. Il y a trop de travail à faire.~
-@40502 = ~J’espère que ce n’est pas le genre d’homme avec lequel tu te lies d’amitié en temps normal. Je tolérerai sa présence si nous nous battons du même côté, mais un voyou n’est pas quelqu’un en qui tu peux avoir confiance quand les temps sont durs et que notre chance tourne mal.~
-@40503 = ~Il est un bras armé. En ce qui me concerne, c’est tout ce qu’il a besoin d’être.~
+@40502 = ~J’espère que tu ne te lies pas souvent d’amitié avec des hommes de son espèce. Je tolérerai sa présence tant qu’on se battra dans le même camp. Mais quand les temps sont durs et que la chance tourne, peut-on vraiment se fier à un coupe-jarret ?~
+@40503 = ~Il sait manier l’épée. C’est tout ce que je lui demande.~
 @40504 = ~Il te faudra un estomac solide si tu veux te battre pour Targos, Emma. L’ennemi est bien plus sombre que Geoffrey.~
 @40505 = ~Les temps sont déjà durs, Emma. Il y avait beaucoup de bons hommes à Targos avec qui nous aurions pu voyager, des hommes en qui tu aurais peut-être eu plus confiance. Mais ces hommes sont morts lorsque les gobelins ont attaqué. Nous n’avons pas choisi les amis que nous voulions. Nous avons choisi les amis qui ont survécu.~
 @40506 = ~C’est très vrai. Et peut-être qu’on se séparera de lui à un moment donné. Mais c’est une décision pour un autre jour.~
-@40507 = ~J’espère que c’est vrai. Mais un compagnon de voyage est plus qu’un simple bras armé-il doit aussi être ton *bouclier*. Je sais que je suis nouvelle dans le groupe, et je ne m’attends pas à ce que les choses changent uniquement sur mon conseil, mais je me sentirais mal si je ne disais rien. Je ne dirai que cela, et je laisserai la décision à votre jugement : demandez-vous non pas qui vous pensez pouvoir vaincre vos ennemis, mais en qui vous avez confiance pour vous garder en sécurité.~
+@40507 = ~Je l’espère. Mais un compagnon de route, c’est plus qu’une épée à tes côtés. C’est aussi ton *bouclier*. Je viens à peine de rejoindre le groupe. Je ne m’attends pas à ce qu’un simple conseil de ma part change quoi que ce soit, mais je m’en voudrais de me taire. Avant de te laisser décider, je te dirai juste ceci. Au lieu de te demander qui peut vaincre tes ennemis, demande-toi à qui tu confierais ta vie.~
 @40508 = ~Je le ferai, Emma. Et je te remercie pour ton conseil.~
-@40509 = ~Honnêtement, Emma, je ne m’attends pas à ce que quelqu’un me garde en sécurité. Je ne m’attends pas à vivre beaucoup plus longtemps. J’ai seulement l’intention de me battre aussi longtemps que je le pourrai.~
+@40509 = ~À vrai dire, Emma, je ne compte sur personne pour me protéger. Je ne m’attends même pas à vivre encore bien longtemps. Je veux seulement me battre aussi longtemps que je le pourrai.~
 @40510 = ~Peut-être que j’ai les deux maintenant. Si Geoffrey est mon épée, seras-tu mon bouclier, Emma ?~
-@40511 = ~De nobles intentions. Je les admire-je suppose que je ressens la même chose pour mes propres devoirs ; le mien est aussi la vie du service. Mais si Targos a besoin de toi, rappelle-toi qu’il a besoin de toi en vie. Peut-être pour très longtemps.~
-@40512 = ~Bon point. J’essaierai de ne pas me faire tuer avant que mon travail ne soit terminé.~
+@40511 = ~J’admire la noblesse de tes intentions. Je crois que je conçois mon devoir un peu comme toi. Moi aussi, j’ai voué ma vie au service d’autrui. Mais souviens-toi que pour servir Targos, il faut rester en vie. Et peut-être pour très longtemps.~
+@40512 = ~Tu as raison. J’essaierai de ne pas me faire tuer avant d’avoir fini ce que j’ai à faire.~
 @40513 = ~Et peut-être que tu peux m’aider à survivre aussi longtemps.~
-@40514 = ~Je te remercie. Et si tu as besoin de moi, n’hésite pas à me demander de l’aide. Je serais ravie d’aider une nouvelle amie.~
-@40515 = ~Et si on a de la chance, peut-être qu’un jour je serai une vieille amie.~
-@40516 = ~Je l’apprécie, Emma. Je le ferai.~
+@40514 = ~Merci. Et si tu as besoin de moi, n’hésite pas à m’appeler. Notre amitié est toute récente, mais je serai heureuse de te venir en aide.~
+@40515 = ~Avec un peu de chance, ce sera un jour une vieille amitié.~
+@40516 = ~Merci, Emma. Je n’y manquerai pas.~
 @40517 = ~Je le ferai. Tu as ma parole.~
-@40518 = ~Je n’en doute pas. Mais un compagnon de voyage est plus qu’un simple bras armé-il doit aussi être ton *bouclier*. Je sais que je suis nouvelle dans le groupe, et je ne m’attends pas à ce que les choses changent uniquement sur mon conseil, mais je me sentirais mal si je ne disais rien. Je ne dirai que cela, et je laisserai la décision à votre jugement : demandez-vous non pas qui vous pensez pouvoir vaincre vos ennemis, mais en qui vous avez confiance pour vous garder en sécurité.~
-@40519 = ~Je suis désolée de l’entendre, et je comprends la nécessité de trouver des alliés là où tu peux. Je respecterai les choix que tu as faits. Cependant, je crois qu’un compagnon de voyage est plus qu’un simple bras armé-il doit aussi être ton *bouclier*.~
+@40518 = ~Je n’en doute pas. Mais un compagnon de route, c’est plus qu’une épée à tes côtés. C’est aussi ton *bouclier*. Je viens à peine de rejoindre le groupe. Je ne m’attends pas à ce qu’un simple conseil de ma part change quoi que ce soit, mais je m’en voudrais de me taire. Avant de te laisser décider, je te dirai juste ceci. Au lieu de te demander qui peut vaincre tes ennemis, demande-toi à qui tu confierais ta vie.~
+@40519 = ~Je suis désolée de l’apprendre. Je comprends que tu cherches des alliés où tu peux en trouver. Je respecterai tes choix. Mais pour moi, un compagnon de route, c’est plus qu’une épée à tes côtés. C’est aussi ton *bouclier*.~
 @40520 = ~C’est très vrai. Et je te remercie pour ton conseil.~
 @40521 = ~Nous devrions prendre cette décision bientôt. Mais je la laisserai à votre appréciation.~
 @40522 = ~Euh… Je n’aime pas ça. Pas du tout.~
@@ -824,9 +824,9 @@ Puisque Xhaan n’a pas été invoqué par la magie conventionnelle, il n’y a pas de 
 @40525 = ~On est en vie, non ?~
 @40526 = ~Les gobelins et les orques, j’en fais mon affaire. Une bête sauvage de temps en temps, ça ne me dérange pas non plus. Même ces foutus *gobelours* ne me font pas peur. Ce sont juste de plus grosses bêtes.~
 @40527 = ~*crache* Pas une plainte, <PRO_BOYGIRL>. Un présage. On s’est engagés à repousser les gobelins et les orcs. Mais ça ? C’est différent.~
-@40528 = ~Oui, et qu’est-ce que ça nous a apporté ? On a gagné de l’argent, c’est sûr-plus que jamais auparavant, je crois-mais regarde où on est, <PRO_BOYGIRL>. Au milieu du désert, personne pour nous protéger le dos… Toute une armée devant nous, et pas seulement des gobelins.~
+@40528 = ~Ouais, et à quoi ça nous a avancés ? On a gagné de l’or, c’est sûr. Plus que je n’en ai jamais eu, je crois. Mais regarde où on en est, <PRO_BOYGIRL>. Au milieu de nulle part, sans personne pour couvrir nos arrières… Et devant nous, toute une armée. Cette fois, il n’y a pas que des gobelins.~
 @40529 = ~Shawford nous a donné le soutien qu’il pouvait. Targos a toujours besoin d’hommes à la maison, et il n’y en a pas autant qu’avant.~
-@40530 = ~Et alors ? On a fait face à une armée sur le pont aussi, et nous voilà.~
+@40530 = ~Et alors ? Sur le pont aussi, on a affronté une armée. Et on est toujours là.~
 @40531 = ~Tu penses à abandonner ? Retourner à Cormyr ?~
 @40532 = ~Ne perds pas ton sang-froid maintenant, mon ami. On a encore beaucoup de chemin à parcourir.~
 @40533 = ~Ne me le rappelle pas… toute la ville est condamnée, j’imagine, et nous voilà, à nous battre pour un seigneur qui finira probablement avec sa tête sur une pique de gobelin avant la fin de l’année.~
@@ -861,111 +861,111 @@ Puisque Xhaan n’a pas été invoqué par la magie conventionnelle, il n’y a pas de 
 @40562 = ~Je pensais que tu pourrais. Allez, on va inspirer de belles histoires.~
 @40563 = ~Tu as bon goût, mon ami. En avant !~
 @40564 = ~On se retrouve en enfer, salope à la peau bleue.~
-@40565 = ~Je n’aurais *jamais* dû venir ici. Je n’aurais jamais dû m’engager, je n’aurais jamais dû venir à Targos, je n’aurais jamais dû te laisser me traîner à la palissade ! Je devrais fendre ce gnome en deux ! Et Ulbrec aussi. Ce crétin a mis ses meilleurs combattants dans un navire branlant et nous a envoyé mourir ! Par les enfers… comment allons-nous rentrer à la maison ? Ou aller quelque part ?~
-@40566 = ~- Je n’ai jamais été si loin de Donovan -
-- perdu dans une autre mer -
-- un océan de neige -~
-@40567 = ~Ma tête tourne encore après le crash… Je suis étonnée qu’on soit encore en vie. Mais que sommes-nous censés faire maintenant ?~
-@40568 = ~Vrek ne comprend pas. Navire devait atterrir doucement. Maintenant, on est coincé. Gnome nous a-t-il trompé ? Ou gnome est stupide ?~
-@40569 = ~Je ne connaissais pas Oswald, mais je suis déçue quand même. Le dirigeable était un choix insensé, et maintenant nous devons tous payer le prix. Je ne suis pas sûre de la marche à suivre… Ce n’est pas un territoire sûr, ni un territoire pour lequel nous nous sommes préparés.~
-@40570 = ~Je pensais que j’étais dans l’équipe gagnante. Je ne savais pas à quel point vous, les citadins, étiez vraiment stupides-ou à quel point j’étais stupide de me joindre à vous. Mais non, j’ai marché tout droit sur une machine non testée, juste sur votre parole, et maintenant nous voilà. Condamnés à mourir de faim, parce que ce gnome idiot nous a raconté une histoire et nous l’avons cru.~
-@40571 = ~Je ne suis pas sûre de blâmer Oswald. Ces prêtres au sommet du mur ont causé le crash, et ce n’est rien que nous aurions pu prévoir.~
-@40572 = ~Oswald a failli nous faire tous tuer. Je n’arrive pas à croire que j’attendais que cette chose reste en l’air… Mais nous voilà. Il est trop tard pour revenir en arrière maintenant.~
-@40573 = ~Oswald a failli nous faire tous tuer. Je n’arrive pas à croire que j’attendais que cette chose reste en l’air… Mais nous voilà. Il est trop tard pour revenir en arrière maintenant. Je suppose qu’il ne nous reste plus qu’à… improviser.~
-@40574 = ~Concentrons-nous. Le navire pourrait toujours servir d’abri convenable, et si on fait du repérage, ou si on remet ce navire en l’air, on pourrait peut-être poursuivre la mission.~
+@40565 = ~Je n’aurais *jamais* dû venir ici. Jamais dû m’engager, jamais dû venir à Targos, jamais dû te laisser me traîner jusqu’à la palissade ! Je devrais fendre ce gnome en deux ! Et Ulbrec avec lui. Ce crétin a embarqué ses meilleurs combattants sur une épave et il nous a envoyés à la mort ! Par les Enfers… comment on va rentrer chez nous ? Comment on va aller où que ce soit ?~
+@40566 = ~- Jamais je n’ai été si loin de Donovan -
+- Perdue sur une autre mer -
+- Un océan de neige -~
+@40567 = ~J’ai encore la tête qui tourne depuis qu’on s’est écrasés… Ça tient du miracle qu’on soit encore en vie. Qu’est-ce qu’on fait, maintenant ?~
+@40568 = ~Vrek pas comprendre. Vaisseau devait se poser tout doucement. Maintenant nous coincés. Gnome nous a trompés ? Ou gnome stupide ?~
+@40569 = ~Je ne connaissais pas Oswald, mais je suis déçue tout de même. Prendre le dirigeable était une folie et nous en payons tous le prix. Je ne sais trop que faire… Ces terres sont dangereuses et rien ne nous a préparés à les traverser.~
+@40570 = ~Je croyais avoir choisi le bon camp. Je ne vous savais pas si bêtes, vous autres, les gens des villes. Et moi, quel idiot de vous avoir suivis ! Il a suffi d’un mot de vous pour que je monte dans un engin que personne n’avait jamais essayé. Et nous voilà condamnés à mourir de faim parce qu’on a gobé les sornettes de ce gnome !~
+@40571 = ~Je ne sais pas si on peut vraiment en vouloir à Oswald. Ce sont les prêtres au sommet du mur qui nous ont fait tomber. Personne n’aurait pu prévoir ça.~
+@40572 = ~Oswald a bien failli nous faire tous tuer. Comment ai-je pu croire que cet engin resterait en l’air ? Enfin, on y est. Trop tard pour faire demi-tour.~
+@40573 = ~Oswald a bien failli nous faire tous tuer. Comment ai-je pu croire que cet engin resterait en l’air ? Enfin, on y est. Trop tard pour faire demi-tour. Il ne nous reste plus qu’à… improviser.~
+@40574 = ~Gardons la tête froide. Le dirigeable peut encore nous servir d’abri. En explorant les environs ou en réussissant à le faire redécoller, on pourra peut-être poursuivre la mission.~
 @40575 = ~Je pense qu’on est peut-être condamnés.~
-@40576 = ~Qui étaient ces prêtres au sommet du mur ? Pourquoi le mur est-il même là ?~
-@40577 = ~Le but de monter dans les airs, c’était pour *ne pas* tomber sur l’ennemi ! Excusez-moi, Ulbrec nous a jetés dans le froid ! Si je retourne un jour à Targos…~
-@40578 = ~J’espère que tu ne suggères pas que tu essaierais d’attaquer le seigneur de Targos, Geoffrey.~
-@40579 = ~Conservez votre énergie. On en aura besoin si on veut survivre. On devrait commencer le repérage.~
-@40580 = ~Je pense que je préférerais qu’Ulbrec soit vivant, pour qu’il puisse encore nous payer.~
-@40581 = ~Bon point. Mais je suppose que c’est devenu caduc maintenant.~
-@40582 = ~N’ose pas me faire la morale, <PRO_BOYGIRL> ! Pas maintenant ! Pas quand on est perdus et seuls ! J’ai de très bonnes raisons d’être en colère, gamine, et Ulbrec n’est pas là pour se plaindre-donc tu peux fermer ta bouche… jusqu’à ce que tu puisses retourner à Targos et lui lécher les bottes.~
+@40576 = ~Qui étaient ces prêtres au sommet du mur ? Et d’abord, qu’est-ce que ce mur fait là ?~
+@40577 = ~Si on a pris la voie des airs, c’était justement pour *éviter* l’ennemi ! Au diable les excuses ! Ulbrec nous a laissés en plan au beau milieu des glaces. Si jamais je rentre à Targos…~
+@40578 = ~Tu ne songes tout de même pas à t’en prendre au seigneur de Targos, Geoffrey ?~
+@40579 = ~Garde tes forces. On en aura besoin si on veut survivre. On devrait partir en reconnaissance.~
+@40580 = ~Je préfère encore qu’Ulbrec reste en vie. Au moins, il pourra nous payer.~
+@40581 = ~Tu marques un point. Enfin, ça ne change plus grand-chose, maintenant.~
+@40582 = ~Ne t’avise pas de me faire la morale, <PRO_BOYGIRL> ! Pas maintenant ! Pas alors qu’on est perdus, seuls au milieu de nulle part ! J’ai toutes les raisons d’être en rogne, et Ulbrec n’est pas là pour se plaindre. Alors ferme-la… au moins jusqu’à ce que tu sois de retour à Targos pour lui lécher les bottes.~
 @40583 = ~Ne mets pas *ma* patience à l’épreuve non plus, Geoffrey. Écoute, on a du travail à faire.~
-@40584 = ~Bien. Tu ne vaux pas la peine qu’on te parle de toute façon.~
-@40585 = ~Je ne tolérerai pas une menace contre Ulbrec, mercenaire. Surveille tes mots.~
+@40584 = ~Très bien. De toute façon, c’est peine perdue de discuter avec toi.~
+@40585 = ~Je ne tolérerai pas que tu menaces Ulbrec, mercenaire. Pèse tes mots.~
 @40586 = ~Bien. D’ailleurs, je n’ai pas envie de rester debout toute la journée.~
 @40587 = ~Oui. Oui, on nous doit un trésor de dragon pour un travail comme celui-ci. Si on en sort un jour.~
 @40588 = ~Ah, le chien de garde essaie d’aboyer. Continue, <PRO_BOYGIRL>. Je parie que ton maître sera très content de toi… si on arrive à revenir un jour.~
-@40589 = ~*crache* Oui. On peut aussi bien faire du repérage. Si on veut installer le camp dans ce tas d’éclats de bois, il vaut mieux s’assurer qu’on n’est pas à dix pieds d’un terrier de loup.~
-@40590 = ~Oui, la mission ! Comment ai-je pu oublier ? La raison pour laquelle on est jusqu’aux genoux dans la neige en premier lieu. Par tous les *moyens*, <PRO_BOYGIRL>, montre-nous le chemin.~
+@40589 = ~*crache* Ouais. Autant partir en reconnaissance. Si on doit camper dans ce tas de petit bois, mieux vaut s’assurer qu’on n’est pas à trois pas d’une tanière de loups.~
+@40590 = ~Ah oui, la mission ! Comment ai-je pu oublier ? C’est à elle qu’on doit d’avoir de la neige jusqu’aux genoux. Mais *je t’en prie*, <PRO_BOYGIRL>, ouvre la marche.~
 @40591 = ~Je n’apprécie pas le sarcasme. En queue de peloton, et tais-toi.~
-@40592 = ~Pas de mission signifie pas d’argent, mon ami. On a été bien payés jusqu’à présent, et il y en a encore à venir quand on aura fini.~
+@40592 = ~Pas de mission, pas d’argent, mon ami. On a été bien payés jusqu’ici, et on touchera le reste quand on aura fini.~
 @40593 = ~Peu importe, Geoffrey.~
-@40594 = ~Le gnome a perdu la moitié de son esprit, mais ce n’est pas le seul que je blâme pour ça. Ulbrec était tout aussi stupide de mettre notre sécurité dans le dirigeable. *Ne* jamais faire d’excuses pour un mauvais leader, <PRO_RACE>. Mon clan me planterait un poignard dans le cou si je les envoyais un jour en mission comme celle-ci.~
-@40595 = ~N’importe quoi. Il faut se concentrer sur la tâche à accomplir. Allons faire du repérage et prendre nos repères. On voudra s’assurer qu’on est dans un endroit sûr avant d’installer le camp. On est en territoire inconnu, et les scarabées ne sont peut-être pas la seule menace… ou la seule source de nourriture.~
-@40596 = ~Tu me planterais un poignard dans le cou si tu étais mécontent de mon leadership, gobelin ?~
-@40597 = ~Ce n’est pas ton clan et on ne suit pas les coutumes gobelines. Tu devrais t’y adapter.~
-@40598 = ~Je ne fais pas d’excuses. Si Ulbrec avait une raison de s’attendre à ce qu’un mur de glace géant surgisse soudainement dans le col, je le blâmerais, mais c’était imprévisible.~
-@40599 = ~Je me demande à quoi ressemblerait la société humaine si on se débarrassait de nos leaders comme ça ?~
+@40594 = ~Le gnome a un grain, mais il n’est pas le seul fautif. Ulbrec a été tout aussi bête de confier nos vies à ce dirigeable. Ne cherche *jamais* d’excuses à un mauvais chef, <PRO_RACE>. Si j’envoyais mon clan en mission dans de telles conditions, les miens me planteraient un poignard dans le cou.~
+@40595 = ~Laisse tomber. On a du pain sur la planche. Partons en reconnaissance pour nous orienter et trouver un endroit sûr où camper.~
+@40596 = ~Et si ma façon de commander te déplaisait, gobelin, c’est dans *mon* cou que tu planterais ton poignard ?~
+@40597 = ~Tu n’es pas dans ton clan, ici. On ne suit pas les coutumes gobelines. Il faudra t’y faire.~
+@40598 = ~Je ne lui cherche aucune excuse. Si Ulbrec avait pu prévoir qu’un mur de glace surgirait dans le col, je lui en voudrais. Mais qui aurait pu prévoir ça ?~
+@40599 = ~Je me demande à quoi ressemblerait la société humaine si on se débarrassait de nos chefs comme ça.~
 @40600 = ~D’accord. Inutile de se disputer sur le passé. On a du travail à faire.~
-@40601 = ~Je le ferais, oui. Et si je dirigeais le groupe, je m’attendrais à ce que tu fasses la même chose pour moi. Un clan n’est fort que grâce au cerveau qui le dirige.~
-@40602 = ~Des paroles audacieuses, gobelin. Trop audacieuses, pour être honnête.~
-@40603 = ~Peut-être. Mais un poignard dans le cou est une mauvaise façon de résoudre un problème.~
+@40601 = ~Oui. Et si c’était moi le chef du groupe, je m’attendrais à ce que tu m’en fasses autant. La force d’un clan, c’est la tête de son chef.~
+@40602 = ~Tu as du cran, gobelin. Un peu trop, à mon goût.~
+@40603 = ~Peut-être. Mais un coup de poignard dans le cou, c’est une bien piètre façon de régler un problème.~
 @40604 = ~Tu peux essayer de me trancher la gorge, gobelin. Mais je ne te le recommanderais pas.~
 @40605 = ~Ha ! Bien. Allons travailler alors. On a du repérage à faire.~
 @40606 = ~Bien, je vais me taire.~
-@40607 = ~Très rapide, cependant.~
+@40607 = ~Rapide, en tout cas.~
 @40608 = ~Ce n’est pas une menace ; juste une déclaration de principe.~
 @40609 = ~Bien. Je ne suis pas là pour argumenter.~
-@40610 = ~Bon point. Ce n’est certainement pas un événement naturel. Pas une bonne nouvelle. Il faudrait une magie puissante pour ériger un mur comme celui-là, plus puissante que je n’en ai jamais vu… ou entendu parler, en réalité.~
-@40611 = ~En parlant de ça, on devrait aller l’enquêter. S’assurer qu’on comprend vraiment ce qu’il y a devant nous.~
-@40612 = ~Sans aucun doute, ça a un rapport avec la horde. Je ne vois pas qui d’autre profiterait du mur, ou qui aurait les ressources pour l’ériger.~
-@40613 = ~On devrait faire attention. Si les gens qui ont causé le crash apprennent qu’on est encore en vie, ils voudront peut-être terminer le travail.~
-@40614 = ~J’aimerais pouvoir te dire plus. Mais mes supérieurs dans la horde ne partageaient pas beaucoup de secrets. On va être dans le noir encore un moment.~
+@40610 = ~C’est vrai, ce mur n’a rien de naturel. Ça ne présage rien de bon. Il faut une magie puissante pour dresser un mur pareil. Plus puissante que tout ce que j’ai pu voir… ou même que tout ce dont j’ai entendu parler.~
+@40611 = ~Justement, on ferait bien d’aller voir de plus près. Histoire de savoir à quoi on a affaire.~
+@40612 = ~La horde doit y être pour quelque chose. À qui d’autre ce mur profiterait-il ? Et qui d’autre aurait les moyens de le dresser ?~
+@40613 = ~Restons sur nos gardes. Si ceux qui ont abattu le dirigeable apprennent qu’on est encore en vie, ils risquent de vouloir finir le travail.~
+@40614 = ~J’aimerais pouvoir t’en dire plus. Mais mes supérieurs dans la horde n’étaient pas du genre à me confier leurs secrets. On risque de rester un moment dans le brouillard.~
 @40615 = ~Probablement comme la société gobeline. Ça dépend si tu penses que c’est bien ou mal.~
-@40616 = ~C’est vrai. Le dirigeable s’est peut-être écrasé, mais il a fallu une magie puissante pour le faire-la même magie qui a construit un mur de glace assez haut pour bloquer le col.~
-@40617 = ~Une idée du type de magie ? Je suppose que ça a un rapport avec la horde. Je ne vois pas qui d’autre profiterait du mur, ou qui aurait les ressources pour l’ériger.~
+@40616 = ~C’est vrai. Le dirigeable s’est écrasé, mais il a fallu une magie puissante pour le faire tomber. La même qui a dressé un mur de glace assez haut pour barrer le col.~
+@40617 = ~Une idée du genre de magie dont il s’agit ? La horde doit y être pour quelque chose. À qui d’autre ce mur profiterait-il ? Et qui d’autre aurait les moyens de le dresser ?~
 @40618 = ~Ce n’est pas un signe rassurant.~
-@40619 = ~On devrait faire attention. Si les gens qui ont causé le crash apprennent qu’on est encore en vie, ils voudront peut-être terminer le travail.~
-@40620 = ~Cela ne me surprendrait pas. De la magie divine, j’en suis sûr, et je soupçonne qu’Auril est responsable. Mais je ne connais pas la nature de sa relation avec la horde. Auril a des adorateurs parmi les barbares locaux-je connais bien cette partie de la région-mais sa seule connexion aux clans gobelinoïdes à laquelle je puisse penser, c’est que les deux sont de nature maléfique.~
-@40621 = ~C’est peut-être la seule connexion qui était nécessaire. On sait déjà que la horde est une coalition. Une alliance avec Auril serait juste une autre corde dans une toile très large. Ce n’est pas surprenant, vraiment…~
+@40619 = ~Restons sur nos gardes. Si ceux qui ont abattu le dirigeable apprennent qu’on est encore en vie, ils risquent de vouloir finir le travail.~
+@40620 = ~Cela ne m’étonnerait pas. C’est de la magie divine, j’en suis sûre, et je soupçonne Aurile d’être derrière tout ça. Mais j’ignore quels liens l’unissent à la horde. Je connais assez la région pour savoir que certains barbares d’ici vénèrent Aurile. Quant aux clans gobelinoïdes, le seul point commun que je leur vois avec la déesse, c’est qu’ils sont aussi mal intentionnés qu’elle.~
+@40621 = ~Ça leur a peut-être suffi. On sait déjà que la horde est une coalition. Une alliance avec Aurile ne serait qu’un fil de plus dans une toile déjà bien vaste. Rien de bien étonnant, au fond…~
 @40622 = ~Alors peut-être qu’ils ne sont pas liés ?~
 @40623 = ~Eh bien, il n’y a qu’une seule façon de le savoir. On peut peut-être se faufiler autour du mur de glace et trouver quelques indices.~
 @40624 = ~Peut-être. Je suppose qu’on va découvrir la vérité assez vite.~
-@40625 = ~C’est possible. Malheureusement, je doute que cela rende le mur plus facile à franchir, si ce n’était qu’une invention aurilite. On est les ennemis d’Auril autant qu’on est les ennemis de la horde. Je ne peux que prier pour que le mur ne soit pas aussi impénétrable qu’il n’y paraît.~
-@40626 = ~J’exhorte à la prudence. Je ne pense pas qu’ils apprécieraient nos investigations plus qu’ils n’ont apprécié le dirigeable d’Oswald.~
-@40627 = ~Non, mais je ne désespérerais pas. On est en vie, en bonne santé, et pour l’instant, je ne vois pas de prêtres d’Auril chasser les survivants. S’ils nous ont crus morts, cela nous donne le temps d’agir et d’explorer avant que notre présence ne soit détectée. Viens ; on devrait profiter au maximum du temps qu’on a.~
-@40628 = ~Un mur géant devant nous, pas de chemin clair pour retourner à Targos, et pas de navire pour nous transporter n’importe où… Je ne pense pas qu’on va atteindre les forces de Padhiver. On devrait essayer de passer ce mur ? Ou simplement rester à l’abri et essayer de survivre pour l’instant ?~
-@40629 = ~On peut prendre cette décision après avoir fait du repérage. Je veux savoir à quoi on a vraiment affaire ici.~
-@40630 = ~Survivre ici ne devrait pas être trop difficile. Je l’ai déjà fait dans de pires conditions. On a des réserves dans le navire, des scarabées locaux si on ne trouve pas d’autres sources de nourriture, et les restes du navire peuvent faire un abri assez décent.~
-@40631 = ~Tôt ou tard, il faudra s’occuper du mur. Je ne pense pas que grimper dans les montagnes autour de nous va nous mener quelque part, et on ne peut pas vivre ici éternellement.~
-@40632 = ~Peut-être que le navire peut encore être réparé… et peut-être qu’on peut le sortir d’ici sans qu’il ne soit abattu à nouveau. Mais cela pourrait prendre du temps.~
-@40633 = ~C’est rassurant. Je n’avais pas envie de mourir de faim. Je n’ai jamais mangé de scarabée géant, cependant.~
+@40625 = ~C’est possible. Malheureusement, même si ce mur est l’œuvre des seuls Aurilites, je doute qu’il soit plus facile à franchir. Nous sommes tout autant les ennemis d’Aurile que ceux de la horde. Je ne peux que prier pour que ce mur ne soit pas aussi impénétrable qu’il en a l’air.~
+@40626 = ~Soyons prudents. Je doute qu’ils apprécient nos recherches plus qu’ils n’ont apprécié le dirigeable d’Oswald.~
+@40627 = ~Non, mais gardons espoir. Nous sommes sains et saufs et, pour l’instant, je ne vois aucun prêtre d’Aurile à la recherche de survivants. S’ils nous croient morts, nous avons le temps d’agir et d’explorer les environs avant qu’ils ne nous repèrent. Viens, profitons-en.~
+@40628 = ~Un mur gigantesque devant nous, aucun chemin en vue pour rentrer à Targos et plus de dirigeable… Je doute qu’on arrive à rejoindre les troupes de Padhiver. On essaie de franchir ce mur ? Ou on reste à l’abri en tâchant de survivre pour l’instant ?~
+@40629 = ~On décidera après avoir exploré les environs. Je veux savoir à quoi on a affaire.~
+@40630 = ~On devrait pouvoir survivre ici sans trop de mal. J’ai connu pire. On a des provisions à bord et, si on ne trouve rien d’autre à manger, il reste les scarabées du coin. Quant à l’épave, elle fera un abri convenable.~
+@40631 = ~Tôt ou tard, il faudra franchir ce mur. Je doute qu’on aille bien loin en escaladant les montagnes alentour et on ne peut pas rester ici éternellement.~
+@40632 = ~On peut peut-être encore réparer le dirigeable… et même repartir sans se faire abattre une deuxième fois. Mais ça risque de prendre du temps.~
+@40633 = ~Ça me rassure. Je n’avais pas très envie de mourir de faim. Par contre, je n’ai jamais goûté au scarabée géant.~
 @40634 = ~Honnêtement, ce n’est pas terrible. Espérons qu’on trouvera quelque chose de plus appétissant.~
-@40635 = ~Trouver de la nourriture n’est pas le vrai danger, je pense. Ce sont ces prêtres au mur… Mais Reig, tu devrais vraiment te reposer. Une commotion cérébrale augmente le risque d’une autre commotion cérébrale, et cela peut entraîner des dommages à long terme si tu te cognes la tête à nouveau.~
-@40636 = ~Je ferai attention, mais je ne vais pas me coucher dans le dirigeable avec Oswald pendant que vous êtes dehors. Je ne pourrais pas me le pardonner si j’étais endormie lorsque mes camarades étaient en danger.~
+@40635 = ~Ce qui m’inquiète, c’est moins la nourriture que ces prêtres sur le mur… Mais toi, Reig, tu devrais te reposer. Après une commotion, on risque davantage d’en avoir une autre. Si tu reprends un coup sur la tête, tu pourrais en garder des séquelles.~
+@40636 = ~Je ferai attention, mais je ne vais pas rester couché dans le dirigeable avec Oswald pendant que vous êtes tous dehors. Je ne me le pardonnerais pas si je dormais pendant que mes camarades risquaient leur vie.~
 @40637 = ~Alors on devrait commencer. Montre-nous le chemin.~
-@40638 = ~Je suis contente que tu partages ma confiance. Eh bien, si on est *condamnés*, on aura tout le temps de mourir plus tard. Pour l’instant, il faut faire le tour du territoire et s’assurer que c’est un endroit sûr pour installer le camp. On est en territoire inconnu, et les scarabées ne sont peut-être pas la seule menace… ou la seule source de nourriture.~
+@40638 = ~Heureux de voir que tu partages mon optimisme. Si on est vraiment *condamnés*, on aura tout le temps de mourir plus tard. Pour l’instant, explorons les alentours pour voir si on peut camper ici sans danger. On est en terrain inconnu. Les scarabées ne sont peut-être pas la seule menace… ni la seule chose qui se mange.~
 @40639 = ~De la nourriture ?~
 @40640 = ~Cela ne fait pas de mal d’explorer nos options. Allons-y.~
-@40641 = ~Bon point. Espérons que ces prêtres pensent qu’on est morts dans le crash. Je préférerais qu’il n’y ait pas de patrouille de recherche à nos trousses.~
-@40642 = ~Les scarabées sont une nourriture parfaitement bonne, citadine. Il suffit de savoir comment les cuisiner.~
+@40641 = ~Tu as raison. Pourvu que ces prêtres nous croient morts dans la chute du dirigeable. Je n’ai aucune envie de les voir lancer une patrouille à nos trousses.~
+@40642 = ~Vous autres, les gens des villes… C’est très bon, les scarabées ! Il suffit de savoir les cuisiner.~
 @40643 = ~Et comment on fait ça ?~
 @40644 = ~Tu peux manger des scarabées autant que tu veux. Je vais chercher de la vraie nourriture.~
 @40645 = ~L’astuce, c’est de se boucher le nez.~
-@40646 = ~Pas besoin de désespérer pour autant. Malgré le crash, nous sommes en vie et en bonne santé. Et pour l’instant, je ne vois pas de prêtres d’Auril chasser les survivants. S’ils nous ont crus morts, cela nous donne le temps d’agir et d’explorer avant que notre présence ne soit détectée. Viens ; on devrait profiter au maximum du temps qu’on a.~
-@40647 = ~Je ne sais pas, mais c’est probablement l’œuvre de la horde. Qui d’autre pourrait ce être ?~
-@40648 = ~C’est comme si la horde connaissait tous les groupes maléfiques de la Vallée du Vent Glacial, jusqu’au plus petit clan de gobelins.~
+@40646 = ~Inutile de désespérer si vite. Malgré la chute du dirigeable, nous sommes sains et saufs et, pour l’instant, je ne vois aucun prêtre d’Aurile à la recherche de survivants. S’ils nous croient morts, nous avons le temps d’agir et d’explorer les environs avant qu’ils ne nous repèrent. Viens, profitons-en.~
+@40647 = ~Je ne sais pas, mais c’est sans doute un coup de la horde. Qui d’autre aurait pu faire ça ?~
+@40648 = ~On dirait que la horde connaît tout ce que le Val de Bise compte de malfaiteurs, jusqu’au moindre clan de gobelins.~
 @40649 = ~C’est logique. Un col scellé est une mauvaise nouvelle pour les Dix-Cités.~
-@40650 = ~Ouais, mais ces prêtres étaient humains. Que feraient des humains à travailler pour la horde ?~
-@40651 = ~Je suppose qu’on a encore du travail à faire avant de pouvoir rencontrer les forces de Padhiver. Ce mur est là pour nous bloquer. Il faut trouver un moyen de le franchir. Je suis prête quand tu le seras.~
-@40652 = ~De l’or, je parie. Peu importe. Humain ou gobelin ou fée ou démon, ils se sont faits ennemis. Allons les trouver.~
-@40653 = ~Je soupçonne qu’ils étaient des prêtres d’Auril. Mais si c’est le cas, je ne connais pas la vraie nature de la relation d’Auril avec la horde. Auril a des adorateurs parmi les barbares locaux-je connais bien cette partie de la région-mais sa seule connexion aux clans gobelinoïdes à laquelle je puisse penser, c’est que les deux sont de nature maléfique.~
-@40654 = ~Cela doit être lié à la horde. Sceller le col est un coup dur contre les Dix-Cités. C’est ce que je ferais, si j’étais la horde.~
+@40650 = ~Ouais, mais ces prêtres étaient humains. Qu’est-ce que des humains iraient faire au service de la horde ?~
+@40651 = ~On dirait qu’on a encore du pain sur la planche avant de rejoindre les troupes de Padhiver. Ce mur nous barre la route. Il faut trouver un moyen de le franchir, *n’importe lequel*. Je suis prêt. On y va quand tu veux.~
+@40652 = ~De l’or, je parie. Peu importe, au fond. Humains, gobelins, fées ou diables, ils ont choisi d’être nos ennemis. Allons les débusquer.~
+@40653 = ~Je soupçonne ces prêtres de servir Aurile. Si c’est le cas, j’ignore quels liens unissent la déesse à la horde. Je connais assez la région pour savoir que certains barbares d’ici vénèrent Aurile. Quant aux clans gobelinoïdes, le seul point commun que je leur vois avec la déesse, c’est qu’ils sont aussi mal intentionnés qu’elle.~
+@40654 = ~La horde doit y être pour quelque chose. Barrer le col, c’est porter un rude coup aux Dix-Cités. À leur place, c’est ce que je ferais.~
 @40655 = ~Tu as entendu parler du col quand tu étais avec la horde ? Ou d’un groupe de prêtres ?~
-@40656 = ~Je suppose que oui. Comment on s’y prend pour gérer cette chose ?~
+@40656 = ~Sans doute. Mais comment on va faire pour franchir ce mur ?~
 @40657 = ~Parfait. On est coincés ici et Ulbrec n’a aucun moyen de savoir qu’on a besoin d’aide.~
-@40658 = ~J’aimerais pouvoir te dire plus. Mais mes supérieurs dans la horde ne partageaient pas beaucoup de secrets. Je ne pense pas qu’on le saura avant d’avoir enquêté sur le mur. Ce sera délicat. Si ces prêtres ont pu faire tomber le dirigeable, ils peuvent probablement nous faire la même chose. Fais attention. Les yeux peuvent être partout.~
-@40659 = ~Difficile à dire. On a besoin de plus d’informations. Mais enquêter sur le mur sera dangereux. Si ces prêtres ont pu faire tomber le dirigeable, ils peuvent probablement nous faire la même chose. On devrait être discrets. Les yeux peuvent être partout.~
-@40660 = ~Je suppose qu’on est pour l’instant seuls. On devrait explorer le territoire et s’assurer que le dirigeable est un campement sûr. Mais si on veut aller plus loin, il va falloir s’approcher du mur. Ce sera délicat. Si ces prêtres ont pu faire tomber le dirigeable, ils peuvent probablement nous faire la même chose. Fais attention. Les yeux peuvent être partout.~
+@40658 = ~J’aimerais pouvoir t’en dire plus. Mais mes supérieurs dans la horde n’étaient pas du genre à me confier leurs secrets. Pour en avoir le cœur net, il va falloir aller voir ce mur de près. Ce sera délicat. Si ces prêtres ont pu abattre le dirigeable, ils peuvent sûrement nous abattre aussi. Reste sur tes gardes. On nous épie peut-être déjà.~
+@40659 = ~Difficile à dire. Il faudrait en savoir plus. Mais ce sera dangereux d’aller voir ce mur de près. Si ces prêtres ont pu abattre le dirigeable, ils peuvent sûrement nous abattre aussi. Faisons-nous discrets. On nous épie peut-être déjà.~
+@40660 = ~On ne peut compter que sur nous-mêmes pour l’instant. Explorons les environs pour nous assurer qu’on peut camper sans danger dans l’épave. Mais pour aller plus loin, il faudra s’approcher du mur. Ce sera délicat. Si ces prêtres ont pu abattre le dirigeable, ils peuvent sûrement nous abattre aussi. Reste sur tes gardes. On nous épie peut-être déjà.~
 @40661 = ~- Nous avons choisi la force plutôt que l’humanité -
  - Est-ce qu’on protège toujours les faibles -
  - Ou est-ce qu’on nourrit la bête maintenant -~
 @40662 = ~Parfois, protéger les faibles signifie nourrir la bête. Ce ne sont pas les paroles gentilles qui tuent les gobelins. C’est l’acier.~
 @40663 = ~Sans offense, Veira, mais nous avons tous encore des vies à perdre. Je ne prends pas de risques avec la mienne. Je préférerais vivre avec un troll que de mourir à cause d’un orc.~
 @40664 = ~Nos objectifs n’ont pas changé. Ne t’inquiète pas ; on est toujours déterminés à protéger Targos.~
-@40665 = ~Honnêtement, ça ne s’est pas vraiment passé comme prévu. Mais je ne suis pas sûre qu’on puisse revenir en arrière.~
+@40665 = ~Honnêtement, ça ne s’est pas passé comme prévu. Mais je doute qu’on puisse faire marche arrière.~
 @40666 = ~- Combien de temps restera-t-elle avec nous -
  - Combien de temps allons-nous la nourrir -
  - Et se retournera-t-elle contre nous à la fin -~
@@ -1006,10 +1006,10 @@ Puisque Xhaan n’a pas été invoqué par la magie conventionnelle, il n’y a pas de 
 @40682 = ~- Une tâche difficile -
  - Persistante comme la marée et profonde comme n’importe quel océan -
  - Ne sommes-nous pas tous hantés par nos pensées -~
-@40683 = ~- Une vague ombre de vie -
- - Chaque sensation est faible et lointaine -
- - Lorsqu’une fleur n’a pas d’odeur et que le vent est presque silencieux -
- - Seul le chagrin conserve son tranchant -~
+@40683 = ~- Une ombre de vie -
+ - Tout ce que je ressens est faible et lointain -
+ - Quand la fleur n’a plus de parfum et que le vent se tait presque -
+ - Seul le chagrin garde son tranchant -~
 @40684 = ~- Lequel est le mieux -
  - Être tué à chaque génération -
  - Ou être tué une seule fois -
@@ -1017,27 +1017,27 @@ Puisque Xhaan n’a pas été invoqué par la magie conventionnelle, il n’y a pas de 
 @40685 = ~- Tu n’es pas seule -
  - Il n’y a pas de chagrin comme l’absence d’un partenaire -
  - Nous ferons de notre mieux pour le trouver -~
-@40686 = ~Je suis curieuse de savoir pourquoi un fantôme est avec nous.~
+@40686 = ~Je me demande ce qu’un fantôme fait parmi nous.~
 @40687 = ~- Je suis ici pour guider les vivants -
- - Pour être leur bouclier -
- - Ma seule tâche restante -
- - Et ensuite s’estomper -~
+ - Pour leur servir de bouclier -
+ - C’est tout ce qui me reste à faire -
+ - Après quoi je m’effacerai -~
 @40688 = ~Je suppose que tu es morte lorsque les gobelins ont attaqué ?~
-@40689 = ~- J’ai quitté ce monde avant cela -
- - Mon mari perdu en mer -
- - Sa femme laissée à attendre -
- - Jusqu’à ce qu’elle ne puisse plus attendre -~
-@40690 = ~Mes condoléances. Est-ce que je suis aussi sous ton égide, puisque je me bats pour Targos maintenant ?~
+@40689 = ~- J’ai quitté ce monde bien avant -
+ - Mon mari disparu en mer -
+ - Sa femme restée à l’attendre -
+ - Jusqu’à ne plus pouvoir attendre -~
+@40690 = ~Mes condoléances. Maintenant que je me bats pour Targos, je suis sous ta protection, moi aussi ?~
 @40691 = ~- Tant que tu es avec nous -
  - Je te protégerai -~
 @40692 = ~Et ça ne te dérange pas que j’aie travaillé avec la horde ?~
 @40693 = ~- J’ai des réserves -
- - Je sais ce que tu es au fond -
- - Froid et noir et tordu -~
-@40694 = ~- Mais je ne prévois pas de trahison -
+ - Je sais ce que tu es au fond de toi -
+ - Froid, sombre et tortueux -~
+@40694 = ~- Mais je ne vois aucune trahison à venir -
  - Je ne vois qu’un mercenaire -
- - L’un parmi tant d’autres -~
-@40695 = ~Froid, noir, tordu, et pourtant toujours digne de confiance. Oui, ça me ressemble.~
+ - Un parmi tant d’autres -~
+@40695 = ~Froid, sombre, tortueux… et pourtant digne de confiance. Oui, c’est bien moi, ça.~
 @40696 = ~Tu peux arrêter de me fixer quand tu penses que je ne regarde pas. Si j’avais voulu te planter une hache dans le crâne, je l’aurais déjà fait.~
 @40697 = ~Oui, et à la seconde où tu changeras d’avis, tu essaieras quand même, hein ? Qui peut dire que tu ne vas pas avoir les pieds froids quand un combat tournera mal, et commencer à réfléchir du côté de qui tu es vraiment ?~
 @40698 = ~On pourrait te poser la même question. Tu es un mercenaire autant que moi.~
@@ -1048,14 +1048,14 @@ Puisque Xhaan n’a pas été invoqué par la magie conventionnelle, il n’y a pas de 
 @40703 = ~J’espère qu’il n’est pas toujours comme ça.~
 @40704 = ~Il l’est.~
 @40705 = ~Tu devrais le voir quand il a bu.~
-@40706 = ~Ne t’inquiète pas pour lui. Je tiens un navire serré. Il aboie plus qu’il ne mord, de toute façon.~
-@40707 = ~Génial. Je suppose que je vais m’y habituer. Au moins, il n’est pas le pire que j’aie jamais eu dans mon équipe.~
+@40706 = ~Ne t’inquiète pas pour lui. Ici, c’est moi qui fais régner la discipline. Et puis, il aboie plus qu’il ne mord.~
+@40707 = ~Formidable. Je suppose que je m’y ferai. Au moins, ce n’est pas le pire compagnon que j’aie eu.~
 @40708 = ~Qui était-ce ?~
 @40709 = ~Moi non plus. Mais on ne peut pas toujours choisir ceux qu’on veut.~
-@40710 = ~Un demi-ogre nommé Durkarg est tombé sur notre campement à la maison et a essayé de se joindre au clan. Il était ivre et stupide et puait, mais il était fort. J’ai pensé qu’on pourrait utiliser ses muscles.~
+@40710 = ~Un jour, chez nous, un demi-ogre du nom de Durkarg est tombé sur notre campement et a voulu se joindre au clan. Il était ivre, bête et puant, mais il était fort. Je me suis dit que ses muscles nous seraient utiles.~
 @40711 = ~Trois jours plus tard, il s’est battu avec notre chamane. Il n’aimait pas la façon dont elle soignait ses blessures. Il a fallu vingt gobelins pour l’abattre. On n’a jamais récupéré notre chamane.~
-@40712 = ~Je préférerais ne pas.~
-@40713 = ~J’espère que oui. C’est ta vie que tu risques.~
+@40712 = ~Je préfère éviter.~
+@40713 = ~J’espère bien. C’est ma vie que tu mets en jeu.~
 @40714 = ~- Ensemble là où ils appartiennent -
  - Un rappel de ce qui aurait pu être -
  - Ce que j’aurais pu garder -~
@@ -1088,13 +1088,13 @@ Puisque Xhaan n’a pas été invoqué par la magie conventionnelle, il n’y a pas de 
 @40741 = ~Tu es libre de partir quand tu veux, Emma.~
 @40742 = ~Compréhensible, mais quand même problématique. Je ne suis pas étrangère au combat, mais c’est la première fois que je ressens vraiment la peur.~
 @40743 = ~J’avoue que j’hésite à poursuivre sur cette voie. Mais je ne peux pas vraiment m’en aller. Si la horde est aussi puissante, il serait irresponsable de ma part de ne pas venir en aide à Targos.~
-@40744 = ~Je suis contente de l’entendre.~
+@40744 = ~Ça me fait plaisir de l’entendre.~
 @40745 = ~Faire ce qui est juste n’est jamais facile.~
-@40746 = ~Il n’y a pas de honte à s’enfuir. Tu as une autre vie à mener, et d’autres choses à défendre, j’en suis sûre.~
+@40746 = ~Il n’y a aucune honte à partir. Tu as une autre vie à mener et sûrement d’autres causes à défendre.~
 @40747 = ~*soupire* Tu as raison. Je ne peux pas tourner le dos à Targos dans son heure de besoin. J’avoue que j’hésite à poursuivre sur cette voie. Mais je ne m’enfuirai pas.~
 @40748 = ~Peut-être, mais est-ce quelque chose que je pourrais faire en toute bonne conscience ? Je ne pense pas que je pourrais me le pardonner si je tournais le dos à Targos dans son heure de besoin. Mais la situation est grave, et nous sommes en infériorité numérique. Il faut être *prudent* lors des prochaines missions. Si on tombe sur un autre combat comme celui du pont, on n’aura peut-être pas autant de chance.~
 @40749 = ~On devrait peut-être adopter une approche plus subtile lors de la prochaine mission.~
-@40750 = ~Je ne suis pas sûre qu’on puisse parler de chance pour le moment.~
+@40750 = ~Je ne sais pas si on peut vraiment parler de chance en ce moment.~
 @40751 = ~Je pense que le combat a été encourageant. On a aiguisé nos compétences depuis notre arrivée à Targos, et ça se voit. Il fut un temps où ces gobelours nous auraient piétinés, mais nous sommes bien plus forts maintenant.~
 @40752 = ~D’accord. Espérons que notre prochaine mission sera un peu plus sûre.~
 @40753 = ~Je ne tournerai pas le dos à Targos dans son heure de besoin. Mais la situation est grave, et nous sommes en infériorité numérique. Il faut être *prudent* lors des prochaines missions. Si on tombe sur un autre combat comme celui du pont, on n’aura peut-être pas autant de chance.~
@@ -1160,15 +1160,15 @@ Puisque Xhaan n’a pas été invoqué par la magie conventionnelle, il n’y a pas de 
 @40813 = ~Par Séluné, l’odeur ici est insupportable. Ces tunnels n’ont pas été nettoyés depuis longtemps.~
 @40814 = ~Vrek sent beaucoup de choses ici. Gobelin, orc, poulet, vache, araignée, et troll. Quelque chose d’autre aussi. *ronfle* Quelque chose… différent.~
 @40815 = ~Ce tunnel doit mener quelque part. Si c’est juste la poubelle de la forteresse, je vais être très déçue.~
-@40816 = ~Je suis sûre que oui. Ils n’auraient pas construit cette grande porte devant l’entrée si rien d’important n’était ici.~
+@40816 = ~Sans aucun doute. Ils n’auraient pas construit un portail aussi imposant à l’entrée s’il n’y avait rien d’important ici.~
 @40817 = ~Odeur ou pas, il doit y avoir quelque chose d’important ici. Ils n’auraient pas construit cette grande porte devant l’entrée sinon.~
 @40818 = ~Je parie que Veira ne sent rien du tout. Je l’envie.~
 @40819 = ~On n’a pas traversé tous ces orcs juste pour patauger dans un tas de fumier.~
-@40820 = ~Je sens une touche de fumée aussi, et de la viande cuite. Je soupçonne que quelques gobelins ou orcs ont installé le camp ici. Ils ne seront probablement pas en état d’alerte élevé si c’est un lieu de repos, mais je suis sûre qu’il y en a encore beaucoup.~
+@40820 = ~Moi aussi, je sens une légère odeur de fumée et de viande cuite. Des gobelins ou des orques ont dû établir leur camp ici. S’ils sont au repos, ils seront sans doute moins sur leurs gardes, mais il doit quand même y en avoir un bon nombre.~
 @40821 = ~Vrek, tu sens d’autres trolls ?~
 @40822 = ~Si quelque chose d’aussi important est ici, pourquoi est-ce qu’ils traitent l’endroit comme une poubelle ?~
 @40823 = ~Ce sont des gobelins, Reig.~
-@40824 = ~Ce n’est pas forcément un trésor, ou quelque chose de fragile. Peut-être que c’est une partie de leur chaîne d’approvisionnement-comment ils acheminent la nourriture à leurs troupes. Si c’est le bas de la chaîne, cela expliquerait le désordre. Mais plus profondément dans les tunnels, on pourrait trouver d’où ils ont transporté la nourriture… ce qui serait plus près du cœur de la forteresse. Plus près du *leadership* de la horde, Reig.~
+@40824 = ~Ce n’est pas forcément un trésor, ni même quelque chose de fragile. C’est peut-être par là qu’ils ravitaillent leurs troupes. Si c’est le bout du trajet, ça expliquerait tout ce désordre. En s’enfonçant dans les tunnels, on pourrait remonter la piste des chariots de vivres jusqu’à leur point de départ… On se rapprocherait du cœur de la forteresse. Et des *chefs* de la horde, Reig.~
 @40825 = ~L’odeur est peut-être juste une concentration de gobelin. Les cavernes emprisonnent les odeurs qui seraient autrement ventilées si on était au-dessus du sol.~
 @40826 = ~J’essaie juste d’être optimiste.~
 @40827 = ~Hmm. Tu as peut-être raison. C’est une bonne nouvelle. Je pense qu’on est sur la bonne voie.~
@@ -1193,19 +1193,19 @@ Puisque Xhaan n’a pas été invoqué par la magie conventionnelle, il n’y a pas de 
 @40843 = ~Les dieux, je déteste les araignées. J’espère qu’on n’en rencontrera pas.~
 @40844 = ~Araignées bonne nourriture. Caoutchouteuse, mais bonne.~
 @40845 = ~*frisson* Si on en rencontre, s’il te plaît, mange tout ce que tu peux. Je ne supporte pas ces monstres.~
-@40846 = ~Je vais passer. Qu’as-tu remarqué d’autre ?~
-@40847 = ~Vrek sent autre chose. *ronfle* Sombre. Différent. *ronfle* …Brûlant. Brûlure sombre.~
+@40846 = ~Sans moi. Qu’est-ce que tu as remarqué d’autre ?~
+@40847 = ~Vrek sent autre chose. *renifle* Sombre. Différent. *renifle* … Ça brûle. Brûlure sombre.~
 @40848 = ~Brûlant comme… du feu ? Ou autre chose ?~
-@40849 = ~Ça a l’air un peu menaçant.~
+@40849 = ~Ça ne présage rien de bon.~
 @40850 = ~Feu sombre. Feu magique ? Vrek ne sait pas.~
 @40851 = ~Comme du soufre ?~
-@40852 = ~*ronfle* Odeur sombre. Aigre. *Différent.*~
-@40853 = ~Quelque chose d’inhabituel, tu penses ?~
+@40852 = ~*renifle* Odeur sombre. Aigre. *Différente.*~
+@40853 = ~Quelque chose de surnaturel, tu crois ?~
 @40854 = ~Oui.~
-@40855 = ~Hmm. Cela pourrait être magique, cela pourrait être extraplanaire. Un démon, un magicien, un sorcier ? Si ce n’est pas juste de la magie normale, si elle vient d’un autre plan… c’est certainement une nouvelle. Merci, Vrek. Cela a été très éclairant.~
-@40856 = ~C’était de justesse. Merci aux dieux qu’il ne nous ait pas attirés davantage l’attention.~
+@40855 = ~Hum. De la magie ? Ou quelque chose qui vient d’un autre plan ? Un démon, un magicien, un sorcier ? Si ça dépasse la magie ordinaire, si ça vient vraiment d’un autre plan… voilà qui change tout. Merci, Vrek. Tu m’as beaucoup appris.~
+@40856 = ~C’est passé tout près. Les dieux soient loués, il n’a pas attiré davantage l’attention sur nous.~
 @40857 = ~Argh, et voici la *plus grosse* raison pour laquelle je voulais quitter cet endroit.~
-@40858 = ~Ce sont une sorte de gobelins-diables. Ils peuvent se faire passer pour des gobelins, mais ce n’est pas leur vraie forme. Ce sont en fait des démons répugnants qui sortent des pires histoires de ma chamane. Celui qui est là-bas était devenu *très* bon pour faire semblant d’être un gobelin dans ma tribu, pour ensuite dévorer plusieurs d’entre nous lorsque nous avons baissé notre garde !~
+@40858 = ~Ce sont des espèces de diables gobelins. Ils prennent l’apparence de gobelins, mais en réalité, ce sont des fiélons tout droit sortis des histoires les plus terribles de ma chamane. Celui-là, là-bas, se faisait *si bien* passer pour un gobelin de ma tribu qu’on a fini par baisser la garde. Il a dévoré plusieurs des nôtres !~
 @40859 = ~Le pire, c’est que la plupart des armes ne leur font rien. Si un orc vient voler notre nourriture, on peut simplement le tirer. Mais je suis le seul dans ma tribu à avoir une arme qui peut blesser ces choses.~
 @40860 = ~J’ai de sérieuses réserves quant à nos tactiques. Je n’aime pas le bain de sang, mais il y a des moments qui l’exigent. Je ne crois pas qu’on puisse faire confiance à Guthma.~
 @40861 = ~Tu m’as dit après le combat à Shaengarne que tu étais inquiète des risques que nous prenions. Tu voulais une approche plus sûre, quelque chose qui pouvait nous garder en vie. C’est ça. On a esquivé un combat qu’on aurait peut-être perdu, et on est quand même repartis avec une victoire. Targos est en sécurité, et c’est ce qui compte.~
@@ -1215,7 +1215,7 @@ Puisque Xhaan n’a pas été invoqué par la magie conventionnelle, il n’y a pas de 
 @40865 = ~Une sécurité temporaire. Bientôt, Guthma ramènera le combat à Targos. Mais je suppose que tu as raison. C’était l’option la plus sûre et… elle a permis d’atteindre la plupart de nos objectifs. Notre objectif principal, au moins.~
 @40866 = ~Je suis désolée ; je ne veux pas remettre en question ton jugement. Je respecte ce que tu as réussi à accomplir. Je souhaiterais simplement qu’on ait une solution plus complète.~
 @40867 = ~Un jour, on l’aura. Le temps de Guthma arrive assez vite.~
-@40868 = ~Je l’apprécie, Emma. Je suis contente d’avoir ton soutien.~
+@40868 = ~Merci, Emma. Ça me fait plaisir de pouvoir compter sur toi.~
 @40869 = ~C’est compréhensible. J’ai aussi mes réserves. Mais je pense qu’on a obtenu ce qu’il nous fallait.~
 @40870 = ~Je suis contente. J’espère que je serai là lorsque ce jour arrivera.~
 @40871 = ~Et je suis ravie de le donner, mon ami.~
@@ -1223,7 +1223,7 @@ Puisque Xhaan n’a pas été invoqué par la magie conventionnelle, il n’y a pas de 
 @40873 = ~Ce n’est pas obligé d’être comme ça. Si tu veux, on peut retourner tuer Guthma et libérer Braston. Ennelia apprécierait beaucoup plus ça. Mais je vais te laisser décider.~
 @40874 = ~Mais si Guthma change d’avis et attaque Targos plutôt que de tendre une embuscade à la Légion, on aura sacrifié une précieuse occasion de couper la tête de la bête. S’il ordonne une nouvelle attaque, ce ne sera pas aussi facile de pénétrer à nouveau dans la forteresse.~
 @40875 = ~Point compris. On devrait réfléchir aux mesures qu’il pourrait prendre pour renforcer les défenses de la forteresse-s’il rompt notre accord, il sera peut-être quand même préférable de le frapper dans son quartier général plutôt que de combattre ses forces sur le champ de bataille.~
-@40876 = ~Je suis consciente du risque, Emma. Mais combattre Guthma était aussi un risque. La guerre consiste à échanger des avantages et à calculer des risques. Pas seulement des muscles et de l’acier.~
+@40876 = ~Je sais ce que je risque, Emma. Mais affronter Guthma, c’était aussi prendre un risque. Pour gagner une guerre, il faut savoir peser les avantages et les risques. Les muscles et l’acier ne suffisent pas.~
 @40877 = ~Il est mal placé pour attaquer Targos, je pense. On a décimé ses forces et exposé ses faiblesses aux yeux de ses propres hommes. Même si Guthma survit, la horde a été durement touchée.~
 @40878 = ~Je prie pour que ce ne soit pas nécessaire. Mais je crains le pire.~
 @40879 = ~C’est peut-être le cas, mais j’espère que tu comprends que ce n’est pas juste un jeu d’échecs auquel on joue. Les enjeux sont réels, et des gens vont souffrir et mourir si on perd.~
@@ -1231,46 +1231,46 @@ Puisque Xhaan n’a pas été invoqué par la magie conventionnelle, il n’y a pas de 
 @40881 = ~J’espère que oui. Si le gambit fonctionne, la horde et la Légion vont s’affronter, et peut-être que l’une d’elles tombera. Peut-être que le vainqueur sera assez faible pour que les Dix-Cités puissent le vaincre seules.~
 @40882 = ~Hmm.~
 @40883 = ~Hmmm… *peut-être*. Il prévoit probablement de nous tuer même si on pleurniche et qu’on le supplie à genoux. C’est ce que je ferais, à sa place. On devrait probablement le tuer maintenant.~
-@40884 = ~Donc. Cette « Légion de la Chimère » est responsable de la horde et du mur de glace. Mais on en sait encore si peu sur leurs motivations ou leur lien avec Auril.~
-@40885 = ~Cela éclaire vraiment les choses. La Légion est plus large qu’on ne le pensait. Guthma n’était qu’un bras du monstre, et les Aurilites un autre. On ne sait pas combien d’alliés ils ont, ni quel est leur objectif à long terme. Mais il semble que tout ce projet est en cours depuis de nombreuses années. Et pourtant, on n’en a jamais entendu parler.~
-@40886 = ~Si le mur est l’œuvre d’Auril, on peut s’attendre à trouver de nombreux prêtres puissants à l’intérieur… et peut-être plus de barbares, si les gardes de Sherincal sont une indication.~
-@40887 = ~- Une vaste Légion -
- - Étendant ses doigts à travers la Vallée du Vent Glacial -
- - Vers tout mal qu’elle peut trouver -~
+@40884 = ~Ainsi, la « Légion de la Chimère » est à l’origine de la horde et du mur de glace. Et pourtant, nous savons encore si peu de chose sur ses motivations et sur ses liens avec Aurile.~
+@40885 = ~Voilà qui éclaire bien des choses. La Légion est plus vaste qu’on ne le pensait. Guthma n’était qu’un des bras du monstre, les Aurilites en sont un autre. On ignore combien d’alliés elle compte et ce qu’elle cherche à accomplir à terme. On dirait que tout ça se prépare depuis des années. Et on n’en avait jamais entendu parler.~
+@40886 = ~Si ce mur est l’œuvre d’Aurile, on risque d’y trouver bon nombre de prêtres puissants… et peut-être d’autres barbares, à en juger par les gardes de Sherincal.~
+@40887 = ~- Une immense Légion -
+ - Qui étend ses doigts sur le Val de Bise -
+ - Vers le mal partout où elle le trouve -~
 @40888 = ~Humain propre. Humain sale. Vrek sent ours blanc aussi.~
-@40889 = ~J’e-espère que les gens à l’intérieur sont un peu plus amicaux. P-probablement pas, cependant.~
+@40889 = ~J’e-espère que les gens à l’intérieur sont un peu plus aimables. M-mais j’en doute.~
 @40890 = ~Cette sale chienne de lézard l’avait bien cherché. *crache* Je parie que tout l’endroit grouille de ces fanatiques aux cheveux blancs. Allez… peignons ce mur en rouge.~
-@40891 = ~J’ai déjà entendu parler du Joyau de la Pierre-Cœur. Il appartenait autrefois à un puissant démon nommé Yxunomei il y a quelques décennies, avant que des aventuriers ne le lui prennent. Il a un pouvoir de divination puissant, il n’est donc pas surprenant que les Aurilites le veuillent. Et Auril *a* toujours voulu que l’arbre de Kuldahar soit détruit. C’est un peu son truc.~
+@40891 = ~J’ai déjà entendu parler de la Gemme du Cœur de Pierre. Il y a quelques dizaines d’années, elle appartenait à Yxunomei, une puissante démone. Des aventuriers la lui ont prise. Vu ses grands pouvoirs de divination, rien d’étonnant à ce que les Aurilites la convoitent. Et Aurile a *toujours* voulu détruire l’arbre de Kuldahar. C’est un peu son obsession.~
 @40892 = ~Ce n’est pas une bonne nouvelle. Targos a à peine réussi à résister aux forces de la Légion. Kuldahar n’est pas un grand endroit, et probablement pas bien défendu.~
-@40893 = ~Je me demande si la Légion donnerait réellement le joyau aux Aurilites, ou si elle le garderait pour elle.~
+@40893 = ~Je me demande si la Légion remettrait vraiment la gemme aux Aurilites ou si elle la garderait pour elle.~
 @40894 = ~Pourquoi ?~
 @40895 = ~Ils ont un archidruide à Kuldahar. Cela pourrait suffire à repousser la Légion ; qui sait ? Eh bien… peut-être pas… si la Légion a toute une armée.~
 @40896 = ~Eh bien, espérons le meilleur ! Le pire qui puisse arriver, c’est… ah, ne pensons pas à ça, en fait.~
-@40897 = ~Aucune idée. C’est probablement une mauvaise idée de s’attirer les foudres de la Déesse du Givre. Mais bon, peut-être qu’ils n’auront pas la chance, non ?~
-@40898 = ~Oh, Kuldahar est une oasis ! Le grand arbre y possède une magie puissante. Il garde toute la ville au chaud et verte. Mais Auril n’aime pas la chaleur ni les choses vertes, alors elle veut l’éteindre depuis un moment.~
+@40897 = ~Aucune idée. Ce serait sans doute une erreur de s’attirer les foudres de la Déesse du Givre. Mais avec un peu de chance, ils n’en auront même pas l’occasion, hein ?~
+@40898 = ~Oh, Kuldahar est une oasis ! Grâce à la puissante magie du grand arbre, il y fait chaud et tout y est vert. Mais Aurile déteste la chaleur et la verdure. Ça fait donc un bon moment qu’elle rêve de tout faire périr.~
 @40899 = ~Ce n’est pas ma déesse préférée, pour être honnête. Elle est un peu méchante.~
-@40900 = ~Je comprends votre envie de trouver des alliés partout où nous le pouvons, mais j’aimerais que notre alliance avec ce démon prenne fin rapidement. Les pactes avec les diables ont toujours un prix et ces derniers ne sont jamais honnêtes. Vous avez amené une créature maléfique avec nous.~
+@40900 = ~Je comprends que vous cherchiez des alliés partout où vous le pouvez, mais j’espère que notre alliance avec ce diable sera de courte durée. Tout pacte avec un diable a son prix, et ces créatures ne jouent jamais franc jeu. C’est un être maléfique que vous avez fait entrer dans nos rangs.~
 @40901 = ~Entendu.~
 @40902 = ~Nous nous sommes déjà alliés à des monstres, et la dernière fois ça s’est plutôt bien passé.~
-@40903 = ~C’est un accord temporaire. Nous nous en séparerons dès que possible.~
+@40903 = ~C’est un accord temporaire. Nous nous séparerons de lui dès que nous pourrons le remplacer.~
 @40904 = ~Ne vous inquiétez pas, il ne me dupera pas.~
 @40905 = ~Zack, les diables respectent toujours leurs engagements, n’est-ce pas ?~
-@40906 = ~Mais il est très puissant, et nous aurons besoin de lui prochainement.~
+@40906 = ~Mais un être très puissant, dont nous aurons besoin dans les jours à venir.~
 @40907 = ~Xhaan nous doit quelque chose. Nous l’avons libéré, lui et ses compagnons.~
 @40908 = ~Vous me flattez.~
 @40909 = ~Je reconnais que Vunarg s’est bien comporté… mieux que je ne l’aurais cru, d’ailleurs. Mais il y a un gouffre entre une créature des Enfers et un mortel. Ses pensées et ses motivations nous échappent.~
-@40910 = ~J’espère que ce jour viendra vite. Même le plus noir des mercenaires serait plus digne de confiance qu’une bête des Enfers.~
-@40911 = ~Des esprits bien plus brillants ont pensé la même chose, et ont eu tort. Nombre de mages qui ont conclu un pacte avec un démon y ont laissé la vie et l’âme. Ne commettez pas leurs erreurs, je vous en prie.~
+@40910 = ~J’espère que ce jour viendra vite. Même le plus vil des mercenaires serait plus digne de confiance qu’une bête des Enfers.~
+@40911 = ~De brillants esprits ont pensé de même, à tort. Bien des mages ont pactisé avec des diables et payé leur orgueil de leur vie et de leur âme. Ne commettez pas la même erreur, je vous en prie.~
 @40912 = ~Certainement ! Ils respectent la lettre du contrat, sinon son esprit. En fait… ils vont généralement à l’ENCONTRE de son esprit. Et il arrive que l’autre partie y laisse la vie. Voire son âme. Mais vous pouvez compter sur Xhaan pour tenir parole… à la lettre, du moins.~
 @40913 = ~Je crois.~
-@40914 = ~Il nous faut rompre ce pacte avec le démon au plus vite. Nos vies sont en jeu et les Dix-Cités ont besoin de nous.~
-@40915 = ~Pour votre bien comme pour le mien, je prie que ses pouvoirs soient utilisés à bon escient. Mais nous jouons avec des forces que nous ne maîtrisons pas.~
-@40916 = ~La gratitude d’un démon ne nous sauvera pas. Pour un démon, un mortel n’est rien de plus qu’un outil.~
-@40917 = ~Je n’avais jamais voyagé avec un démon avant ça ! Il est très grand, n’est-ce pas ? J’espère qu’on s’entendra bien…~
-@40918 = ~Je ne suis ici que parce que nous avons un ennemi commun, mortel. Pour l’instant, ce groupe est plus utile en vie que mort. Pour l’instant. Cela vous suffit-il ?~
-@40919 = ~Oh, heu, oui !~
+@40914 = ~Nous devrions rompre tout contact avec ce diable au plus vite. Nos vies sont en jeu et les Dix-Cités ont encore besoin de nous.~
+@40915 = ~Pour votre bien comme pour le mien, je prie pour que cette puissance nous serve au lieu de nous nuire. Nous jouons là avec des forces redoutables qui dépassent notre entendement.~
+@40916 = ~La gratitude d’un diable ne nous mettra pas à l’abri. À ses yeux, un mortel n’est qu’un outil dont on se sert et qu’on jette.~
+@40917 = ~Vous savez, je n’avais encore jamais voyagé avec un diable ! Vous êtes sacrément grand, dites donc… J’espère qu’on va, euh… bien s’entendre.~
+@40918 = ~Je ne suis ici que parce que nous avons un ennemi commun, mortel. Pour l’instant, vous m’êtes plus utiles vivants que morts. Pour l’instant. Est-ce là ce que vous appelez « bien s’entendre » ?~
+@40919 = ~Oh, euh, oui !~
 @40920 = ~Xhaan ? J’avais une question, par simple curiosité…~
-@40921 = ~Je vous écoute…~
+@40921 = ~Parlez.~
 @40922 = ~J’ai une idée d’expérience… à des fins purement scientifiques, vous savez… et, euh… Vous pourriez peut-être me fournir l’un des él-éléments nécessaires. Un des composants.~
 @40923 = ~Vous voulez mon sang, mortel ?~
 @40924 = ~Euh… oui. Et, si j’avais le droit de tr-tremper le bout de votre queue dans une solution ? Juste un peu. Un tout petit peu. Juste…~
@@ -1279,25 +1279,25 @@ Puisque Xhaan n’a pas été invoqué par la magie conventionnelle, il n’y a pas de 
 @40927 = ~NON ! Vous n’aurez pas une seule goutte de mon sang. La prochaine fois que vous aurez besoin de moi, vous feriez mieux d’avoir davantage d’arguments.~
 @40928 = ~Aïe ! Ça fait mal ! Et vous avez cassé la fiole dans laquelle je voulais le mettre ! Il va falloir que j’en retrouve une autre…~
 @40929 = ~Que voulez-vous, humain ?~
-@40930 = ~Je n’ai rien à vous dire, démon !~
+@40930 = ~À *vous*, je n’ai rien à dire, diable.~
 @40931 = ~Pourtant, vous me regardez avec insistance. Il y a quelque chose qui vous intrigue.~
 @40932 = ~Oui. Mais je n’ai rien à vous dire.~
 @40933 = ~Sage décision.~
 @40934 = ~Hou-*hou !* Wow ! Quelle horreur ! Ne recommençons jamais ça.~
-@40935 = ~J’ai vécu une expérience vraiment fascinante ! Cet endroit est rempli de trucs bizarres sous la glace ! C’est incroyable…~
-@40936 = ~Je me gèle les fesses.~
+@40935 = ~Quelle expérience fascinante ! Il y a *tellement* de drôles de machins magiques sous la glace, ici ! C’est une merveille…~
+@40936 = ~Je me gèle les bijoux de famille.~
 @40937 = ~Quel talent ! Dommage qu’on doive tout détruire.~
 @40938 = ~C’est beau, n’est-ce pas ?~
-@40939 = ~Je ne comprends pas comment vous pouvez vous intéresser à ces "trucs" alors que des ours polaires et des barbares nous traquent.~
-@40940 = ~Profitez-en tant que vous le pouvez. On ne compte pas préserver le mur, "expérience fascinante" ou pas.~
-@40941 = ~Baisse un peu le ton, Zack. Les murs renvoient le moindre bruit, et les Aurilites peuvent être n’importe où.~
-@40942 = ~Oh, j’ai une crème qui pourrait t’aider ! Aocha a toujours eu les pieds sensibles, et quand elle s’est plainte de devoir marcher dans la neige il y a quelques semaines, j’ai dû trouver un remède. Attends un peu, je vais voir où je l’ai rangée…~
+@40939 = ~Comment arrivez-vous à vous concentrer sur ces « machins » avec tous ces ours polaires et ces barbares qui nous guettent à chaque tournant ?~
+@40940 = ~Profitez-en tant que vous le pouvez. « Expérience fascinante » ou pas, on n’a pas l’intention de laisser ce mur debout.~
+@40941 = ~Parlez moins fort, Zack. Les murs renvoient le moindre bruit et les Aurilites peuvent être n’importe où.~
+@40942 = ~Oh, j’ai une crème qui pourrait vous aider ! Aocha a toujours eu les pattes sensibles, vous savez. Il y a quelques semaines, elle se plaignait de devoir marcher dans la neige. Il a *bien* fallu que je trouve un remède ! Voyons, où est-ce que je l’ai rangée…~
 @40943 = ~En fait non, ça va, merci. ~
-@40944 = ~Je ne vais pas mettre de la crème pour les pieds d’araignée sur MES pieds, gnome !~
-@40945 = ~C’était une image, Zack. Mais, si elle me réchauffe les doigts, je veux bien essayer.~
-@40946 = ~Ah bon ? Eh bien, ça n’a pas traîné ! Tant mieux, d’ailleurs. Je ne suis pas sûr que la crème soit encore bonne… ça fait des semaines. Mais si vous en avez besoin, vous savez où la trouver !~
+@40944 = ~Pas question que je me tartine les parties avec une crème pour pattes d’araignée, gnome !~
+@40945 = ~C’était une façon de parler, Zack. Mais si ça peut me réchauffer les doigts, je veux bien essayer.~
+@40946 = ~Déjà ? Eh bien, ça n’a pas traîné ! Tant mieux, d’ailleurs. Je ne sais pas si la crème est encore bonne… Ça fait quelques semaines. Mais si jamais vous en avez besoin, dites-le-moi !~
 @40947 = ~Rabat-joie ! Bon, d’accord. Mais ne venez pas pleurer quand vous aurez des stalactites entre les jambes.~
-@40948 = ~Ah, la voilà ! Tenez ! Elle date un peu, mais elle doit être encore bonne.~
+@40948 = ~Ah, la voilà. Tenez ! Je l’ai préparée il y a quelques semaines, mais elle doit encore être bonne.~
 @40949 = ~Ne m’en parlez pas. Je sais bien pourquoi il faut l’abattre. Je comprends. Mais quand même… On ne voit pas des trucs comme ça tous les jours. Je crois que je vais simplement profiter du spectacle, tant que je le peux.~
 @40950 = ~En effet. La magie a toujours quelque chose de beau. Et la géométrie de ce grand temple est si délicate… Je regrette déjà de devoir le quitter.~
 @40951 = ~Je sais ce que je vais faire : je vais en garder un souvenir. Je vais peut-être pouvoir détacher un morceau de glace du mur pour le rapporter chez moi.~
@@ -1312,7 +1312,7 @@ Puisque Xhaan n’a pas été invoqué par la magie conventionnelle, il n’y a pas de 
 @40960 = ~Et des barbares, et des prêtres, et des golems qui essaient de nous tuer.~
 @40961 = ~Je ne vois pas l’intérêt de s’inquiéter. Ca ne fait que gâcher l’existence.~
 @40962 = ~Oui, oui. Il va falloir que je fasse un peu plus attention. J’aimerais éviter de me faire dévorer, quand même !~
-@40963 = ~Si Isair et Madae sont à la tête de la Légion, peut-être que leur parent démon n’en fait pas partie… Sinon, ce serait ce dernier qui serait le chef, non ? Ce serait une bonne nouvelle… A moins que le véritable chef de la Légion ne soit un secret…~
+@40963 = ~Dites, si c’est Isair et Madae qui commandent la Légion, le fiélon qui leur a donné le jour n’en fait peut-être pas partie. Sinon, c’est lui qui commanderait, non ? Ce serait une bonne nouvelle. À moins, bien sûr, qu’on nous cache l’identité du *véritable* chef de la Légion.~
 @40964 = ~Aocha s’occupe de ça ! Elle surveille toujours les alentours. Elle est très douée pour ça… Sans doute parce qu’elle a quatre fois plus d’yeux que moi.~
 @40965 = ~Oh, c’est vrai, les Aurilites… Il y en a eu beaucoup, non ?~
 @40966 = ~C’est normal, c’est leur temple.~
@@ -1332,14 +1332,14 @@ Puisque Xhaan n’a pas été invoqué par la magie conventionnelle, il n’y a pas de 
  - Ou recommencera-t-elle en notre absence -~
 @40977 = ~Nous aurions dû la tuer. Cette garce mérite de pourrir en enfer.~
 @40978 = ~J’aurais préféré l’obliger à répondre de ses crimes. Mais ce qui est important, c’est que les enfants sont sains et saufs.~
-@40979 = ~Un personnage vraiment vil. Mais je suis content que les enfants aillent bien. Rentrons vite au village.~
+@40979 = ~Quel être abject ! Mais je suis bien contente que les enfants aillent bien ! Rentrons vite au village.~
 @40980 = ~Nous avons passé un accord avec la sorcière, elle ne nous concerne plus. Passons à des choses plus urgentes.~
 @40981 = ~Eviter le combat était la meilleure solution. J’aurais pas aimé voir cette sorcière nous transformer en visons.~
-@40982 = ~Zut ! Ces démons ont déjà disparu. On aurait dû les découper en petits morceaux quand on en avait l’occasion !~
+@40982 = ~Bon sang ! Ils sont déjà retournés dans leur trou, ces diables qui se croient si vertueux. On aurait dû les étriper quand on en avait l’occasion !~
 @40983 = ~Mon cœur bat toujours la chamade… C’est contre ÇA que vous vous battez ?! J’ai peur… Mon village n’est pas le seul à être en danger.~
 @40984 = ~Les chefs de la Légion ne se déplacent pas avec des gardes du corps. Ils n’en ont probablement pas besoin ; ce sont de puissants lanceurs de sorts. J’aurais bien aimé régler le problème sur-le-champ, mais ils sont partis et c’est sans doute une bonne chose. Je ne pense pas que nous soyons prêts à les affronter.~
 @40985 = ~Isair et Madae s’allient aux hordes de gobelinoïdes et aux dieux maléfiques, et pourtant ils prétendent servir la justice. On a affaire à des fanatiques de la pire espèce… Je me demande d’où ils viennent ?~
-@40986 = ~Je me suis un peu intéressé aux cambions, mais je n’en sais pas beaucoup. Ce sont les descendants de démons et de mortels mais… Les pouvoirs magiques qu’ils ont utilisés n’étaient pas normaux. Etre capable de tuer les vivants et de ramener les morts d’un seul coup ? Ce n’est pas à la portée de n’importe quel cambion. Le démon qui les a enfantés devait être puissant.~
+@40986 = ~J’ai un peu étudié les cambions, mais je n’en sais pas grand-chose. Ils naissent de l’union d’un fiélon et d’un mortel. Seulement… ce tour de magie auquel on vient d’assister, ça n’a rien d’ordinaire. Tuer les vivants et relever les morts d’un seul coup ? Ce n’est pas à la portée de *n’importe quel* cambion. Quel que soit le fiélon qui les a engendrés, il devait être sacrément puissant.~
 @40987 = ~Je commence à comprendre pourquoi la Légion s’associe aux clans gobelinoïdes. Isair et Madae nous voyaient comme des alliés naturels parce que nous sommes souvent en guerre avec les humains. Mais si l’on en croit ce que disait Sherincal à Guthma, on dirait que ce n’est pas réciproque ; Guthma et la horde ne combattaient que pour profiter du soutien de la Légion dans leur guerre contre les humains.~
 @40988 = ~Xhaan, ces deux-là sont de votre famille, n’est-ce pas ? Pouvez-vous nous en dire plus à leur sujet ?~
 @40989 = ~Il existe plusieurs types de demi-fiélons. Certains sont des demi-démons, que nous abattons au cours de la Guerre Sanglante. Mais je peux vous dire qu’eux, c’était des demi-diables.~
@@ -1357,7 +1357,7 @@ Puisque Xhaan n’a pas été invoqué par la magie conventionnelle, il n’y a pas de 
 @41001 = ~Je le pense aussi.~
 @41002 = ~J’apprécie votre enthousiasme. Nous manquons cruellement d’optimisme dans notre groupe.~
 @41003 = ~Alors, je me fais un plaisir de le partager. Montrez-moi le chemin!~
-@41004 = ~Très bien. Mais, pour l’instant, je ne suis pas mécontent de la façon dont les choses se déroulent.~
+@41004 = ~Très bien. Mais pour l’instant, la tournure que prennent les choses me plaît bien.~
 @41005 = ~Oh… Je vois.~
 @41006 = ~Ce n’est pas pour vous faire peur. Je veux simplement que vous compreniez le danger que nous courons.~
 @41007 = ~Le monde est froid, ma petite. Il faut être forte pour survivre.~
@@ -1370,7 +1370,7 @@ Puisque Xhaan n’a pas été invoqué par la magie conventionnelle, il n’y a pas de 
 @41014 = ~Oh, c’est affreux ! C’est ce qui est arrivé aux enfants ? Vous les avez kidnappés et vidés de leur énergie vitale ?~
 @41015 = ~Et qui êtes-vous pour me critiquer, demi-elfe ? Vous allez vivre près de deux cents ans sans avoir à le mériter ! J’ai dû travailler pendant des années pour découvrir les sombres secrets me permettant de vivre la moitié de ce temps-là !~
 @41016 = ~Impressionnant. Ces cambions sont vraiment puissants. J’oublie parfois que les demi-fiélons peuvent être aussi forts.~
-@41017 = ~Les Aurilites semblaient du même avis. Cathin, la prêtresse armée d’une hache que nous avons rencontrée au temple, a dit qu’ils ne voulaient que s’emparer de la gemme Cœur de pierre. Ils ont conclu une alliance avec la Légion pour parvenir à leurs fins, comme la horde. Ce qui pourrait jouer en notre faveur. Leur alliance semble plutôt fragile.~
+@41017 = ~Les Aurilites semblaient du même avis. Cathin, la prêtresse à la hache qu’on a rencontrée au temple, disait qu’ils voulaient seulement s’emparer de la Gemme du Cœur de Pierre. Comme la horde, ils ne se sont alliés à la Légion que pour parvenir à leurs fins. Leur alliance a l’air bien fragile. Pour nous, en tout cas, c’est peut-être une bonne nouvelle.~
 @41018 = ~Les demi-diables sont une caste inférieure sur mon plan et ne peuvent pas être promus. Toutefois, les plus puissants d’entre eux peuvent égaler, voire surpasser, les diables en magie et en combat. Et ceux-ci sont peut-être les cambions les plus forts qu’il m’ait été donné de voir.~
 @41019 = ~Très bien. Je serai forte et je braverai le froid.~
 @41020 = ~Oh… Oh, wow…~
@@ -1395,12 +1395,12 @@ Puisque Xhaan n’a pas été invoqué par la magie conventionnelle, il n’y a pas de 
 @41039 = ~Ces tâches sont fastidieuses, j’aimerais bien en finir.~
 @41040 = ~Des machines vraiment fascinantes… Je me demande ce qu’ils nous réservent…~
 @41041 = ~Quel gâchis ! J’aurais aimé avoir plus de temps pour étudier ses recherches. On peut toujours examiner ses notes, mais ce n’est pas pareil…~
-@41042 = ~Je dois remettre en question vos priorités, Zack. La magie n’est rien sans la personne qui l’utilise, et je ne vois aucun bien dans tout cela.~
+@41042 = ~J’ai du mal à comprendre vos priorités, Zack. La magie vaut ce que valent ceux qui s’en servent. Et je ne vois rien de bon dans tout ça.~
 @41043 = ~Après avoir vu les horreurs auxquelles Imphraili a donné naissance, je pense qu’il vaut mieux éviter de s’intéresser à ses recherches.~
 @41044 = ~J’aimerais avoir plus de temps. Je déteste abandonner des connaissances aussi précieuses.~
 @41045 = ~Je ne veux qu’une chose : sortir de ce trou puant la magie noire.~
 @41046 = ~Je crois qu’on a fini. Allons faire notre rapport à Malavon.~
-@41047 = ~Désolé, Zack, mais nous n’avons pas fini. Il faut détruire tout son travail. La Viciscamera est toujours là.~
+@41047 = ~Pardon, Zack, mais on n’a pas fini. Il faut encore détruire ce qui reste de son œuvre. La Viciscamera est toujours là.~
 @41048 = ~Vous pourrez peut-être revenir un jour pour étudier ses recherches. Il restera certainement des indices à découvrir.~
 @41049 = ~Non ! Mais ses travaux pourraient avoir tout un tas d’applications. Je pourrais en apprendre plus sur l’anatomie d’Aocha ! Et j’ai toujours rêvé de me transformer en araignée.~
 @41050 = ~Quoi ?~
@@ -1409,7 +1409,7 @@ Puisque Xhaan n’a pas été invoqué par la magie conventionnelle, il n’y a pas de 
 @41053 = ~Je l’ai déjà fait. On se sent… nerveux, je dirais. Nerveux et affamé.~
 @41054 = ~Moi aussi.~
 @41055 = ~Il suffit de passer un peu de temps avec Aocha pour devenir curieux. C’est une créature magnifique, à sa manière, et elle est bien plus intelligente que ce que l’on peut penser ! N’est-ce pas, Aocha ?~
-@41056 = ~Je suis content pour vous, Zack.~
+@41056 = ~Ça me fait plaisir pour vous, Zack.~
 @41057 = ~Je m’inquiète pour vous, Zack.~
 @41058 = ~Oh, je ne sais pas. Une araignée est un animal unique. Sans vouloir manquer de respect aux autres créatures, bien sûr, mais, une bête à huit pattes et huit yeux qui peut tisser sa propre soie ? Ça, c’est un animal rare !~
 @41059 = ~De quoi parlait-on, déjà ? Ah oui, de ce mage mort. Quel gâchis…~
@@ -1439,45 +1439,45 @@ Puisque Xhaan n’a pas été invoqué par la magie conventionnelle, il n’y a pas de 
 @41083 = ~Nous trouverons de la vraie nourriture pour vous, Vrek. Ne vous inquiétez pas.~
 @41084 = ~Nous trouverons de la vraie nourriture pour vous, Vrek. Mais d’abord, nous devons apaiser ces âmes errantes.~
 @41085 = ~La Légion a profané une terre sacrée. Il faut soigner les blessures de la nature.~
-@41086 = ~Ne vous laissez pas abattre. Il est plus que jamais nécessaire d’être forts.~
+@41086 = ~Ne vous laissez pas abattre. Il faut tenir bon, maintenant plus que jamais.~
 @41087 = ~Moi aussi. Un lieu sacré dans cet état… ça fait mal au cœur.~
 @41088 = ~Oui… Bientôt. Vrek pas patient.~
 @41089 = ~Ce Jermsy est vraiment grincheux, mais je ne sais pas si je peux lui en vouloir. Ce doit être dur de voir son foyer dans un tel état.~
-@41090 = ~Jermsy me fait penser à moi, sur les quais. Je sais ce que c’est que de se sentir impuissant et d’avoir peur.~
-@41091 = ~Il faut se reprendre en main, Reig. Y-~
-@41092 = ~Si tu prononces encore un mot, je te casse les dents, assassin… Et tu sais que je suis sérieux.~
+@41090 = ~Quand je vois Jermsy, je me revois sur les quais. Je sais ce que c’est que d’avoir peur et de se sentir désemparé.~
+@41091 = ~Un peu de cran, Reig, bon sang ! Tu…~
+@41092 = ~Un mot de plus et je te casse les dents, coupe-jarret. Depuis le temps, tu devrais savoir que je ne plaisante pas.~
 @41093 = ~J’aimerais pouvoir le rassurer. Mais je ne sais pas comment faire.~
 @41094 = ~Moi non plus. Ce n’est pas ta faute, Reig.~
 @41095 = ~Il se sentira mieux quand tous ces morts seront de nouveau enterrés.~
-@41096 = ~Tu n’as jamais semblé impuissant ou apeuré, Reig. En colère, d’accord, mais pas impuissant.~
+@41096 = ~Je ne t’ai jamais vu désemparé, Reig. Ni effrayé. En colère, ça oui, mais jamais désemparé.~
 @41097 = ~Jermsy devra se débrouiller. On a autre chose à faire.~
-@41098 = ~Vous avez raison. Finissons-en.~
-@41099 = ~Peut-être. Mais j’en doute. Je pensais me sentir mieux après avoir tué les gobelins, mais j’ai toujours eu peur… Même au milieu de tous ces cadavres.~
-@41100 = ~La colère me donnait la force de me battre, mais j’ai toujours eu peur. C’est comme si cette peur avait brûlé mon cerveau. Avant l’attaque des gobelins, c’était un jour normal… Mais si un jour normal peut se transformer en cauchemar…~
-@41101 = ~Je ne sais pas. Je ne crois pas que je me sentirai un jour en sécurité.~
-@41102 = ~Vous ne vous sentez pas en sécurité parce que le travail n’est pas terminé. Une fois que la Légion aura disparu, vraiment disparu, on pourra tous souffler.~
-@41103 = ~Ce qui est important, ce n’est pas que NOUS soyons en sécurité, mais plutôt de protéger les Dix-Cités.~
-@41104 = ~Vous avez besoin d’un verre, mon ami.~
-@41105 = ~J’ai une idée : faisons en sorte que ce soit nos ennemis qui aient peur, maintenant.~
+@41098 = ~Tu as raison. Finissons-en.~
+@41099 = ~Peut-être. Mais j’en doute. Je me disais que ça irait mieux une fois les gobelins partis. Seulement, depuis l’invasion, je me sens toujours un peu désemparé… Même quand il ne restait plus autour de nous que les cadavres de nos ennemis.~
+@41100 = ~La colère me donnait la force de me battre, mais je n’ai jamais cessé d’avoir peur. Cette peur, elle s’est gravée dans ma tête. Avant l’attaque des gobelins, c’était une journée comme les autres. Et si une journée comme les autres peut tourner à l’enfer en un clin d’œil…~
+@41101 = ~Je ne sais pas. Je me demande si je me sentirai encore un jour en sécurité.~
+@41102 = ~Si tu ne te sens pas en sécurité, c’est qu’on n’en a pas encore fini. Quand la Légion aura disparu, vraiment disparu, on pourra dormir tranquille.~
+@41103 = ~Au fond, est-ce si important que *nous* nous sentions en sécurité ? Ce sont les Dix-Cités qu’il faut protéger.~
+@41104 = ~Il te faut un verre, mon ami.~
+@41105 = ~J’ai une idée. Et si on faisait un peu goûter à nos ennemis la peur qu’on a au ventre ?~
 @41106 = ~Moi non plus.~
 @41107 = ~J’espère. On ne le saura qu’une fois le travail fini.~
-@41108 = ~Vous avez raison. Je dois me ressaisir. Il y a trop d’enjeux.~
+@41108 = ~Tu as raison. Je dois mettre mes états d’âme de côté. On a trop à perdre.~
 @41109 = ~Non, pas question. Si je commence à boire pour oublier ma peur, je vais finir par me noyer.~
-@41110 = ~*soupir* Bon, très bien. J’aimerais bien avoir votre enthousiasme, moi.~
-@41111 = ~Je suis désolé de l’apprendre, mon <AMI>… Si jamais je trouve une solution, je vous le ferai savoir.~
+@41110 = ~*soupir* Bon, très bien. J’aimerais bien avoir ton enthousiasme, moi.~
+@41111 = ~Je suis désolé de l’apprendre, mon <AMI>… Si jamais je trouve une solution, je te le dirai.~
 @41112 = ~On… on va vraiment traverser un portail pour aller dans le Chult ? Je n’ai pas encore récupéré de mon voyage en aéronef !~
 @41113 = ~Je n’ai jamais vu de jungle. Ce doit être magnifique… enfin, à part les yuan-ti.~
 @41114 = ~La jungle ne va pas être un endroit facile pour Aocha. Les araignées des glaces ne sont pas faites pour les climats tropicaux. Je vais lui préparer un baume à la menthe pour son thorax.~
-@41115 = ~Je m’étonne que ces cambions se soient opposés à la Guerre sanglante. Leur héritage aurait dû les guider, comme pour la plupart des autres cambions. Le fait d’être les enfants de Belhifet en personne aurait dû leur conférer un statut particulier, en plus de les doter de grands pouvoirs. Ou ils ont désobéi, ou alors leur volonté est trop faible.~
-@41116 = ~Vous désapprouvez ? Je pensais que ces deux-là étaient suffisamment malfaisants pour répondre aux attentes d’un démon.~
-@41117 = ~Ils ont désobéi, c’est le mot. Ils ont toujours vécu en rébellion contre tout ce qui les entoure, semble-t-il.~
-@41118 = ~Honnêtement, je suis content qu’ils ne servent pas dans la Guerre Sanglante. Ils ont fait assez de dégâts sans les baatezus à leurs côtés.~
+@41115 = ~Je m’étonne que ces cambions aient si mal supporté de servir dans la Guerre Sanglante. Leur sang aurait dû les *guider* sur la bonne voie, comme tant d’autres cambions. Descendre de Belhifet en personne aurait dû leur assurer une place de choix et de grands pouvoirs. Ils ont désobéi, à moins que ce ne soit leur volonté qui ait fléchi.~
+@41116 = ~Vous désapprouvez ? Je croyais les jumeaux assez malfaisants pour combler les plus sombres espoirs d’un diable.~
+@41117 = ~Désobéir, c’est bien le mot. On dirait qu’ils ont passé leur vie à défier le monde entier.~
+@41118 = ~Franchement, tant mieux s’ils ne prennent pas part à la Guerre Sanglante. Ils ont fait assez de dégâts sans avoir les baatezus à leurs côtés.~
 @41119 = ~Au moins, nous savons que Belhifet ne soutient pas la Légion. C’est une bonne nouvelle.~
-@41120 = ~J’espère que cela vous donnera une motivation supplémentaire pour les abattre lorsque nous rencontrerons enfin les jumeaux.~
+@41120 = ~J’espère que vous y verrez une raison de plus d’abattre les jumeaux quand nous les rencontrerons enfin.~
 @41121 = ~C’est regrettable. Je préférerais qu’ils combattent les tanar’ri plutôt que les Dix-Cités.~
-@41122 = ~Le "Mal" seul n’a aucun sens sans direction. Ces enfants sont sans direction, perdus et confus quant à leur véritable but. Il faut les éduquer.~
+@41122 = ~Le « Mal » en soi n’a aucun sens s’il ne sert aucun dessein. Ces enfants se sont égarés. Ils ne savent plus quelle est leur véritable vocation. Il faut les éduquer.~
 @41123 = ~Si vous espérez avoir l’occasion de les "éduquer", vous serez déçu. Ils ne vivront pas assez longtemps pour apprendre quoi que ce soit.~
-@41124 = ~Je n’ose imaginer le genre d’éducation que vous envisagez, démon.~
+@41124 = ~Je n’ose imaginer ce que vous entendez par « éducation », diable.~
 @41125 = ~La douleur est le meilleur des professeurs.~
 @41126 = ~Je ne pense pas que les jumeaux soient de bons élèves.~
 @41127 = ~Non, ils ne le feront pas. Nous y veillerons.~
@@ -1487,7 +1487,7 @@ Puisque Xhaan n’a pas été invoqué par la magie conventionnelle, il n’y a pas de 
 @41131 = ~En effet. Ils luttent en vain contre l’ordre naturel, essayant d’imposer leur volonté à un monde indifférent. J’ai honte de les considérer comme mes cousins… et j’attends leur disparition avec impatience. Le châtiment pour leur désobéissance est attendu depuis longtemps.~
 @41132 = ~Il se pourrait bien que des baatezus se battent à leurs côtés. Les jumeaux ont beau avoir abandonné leur véritable mission, je les imagine bien enrôler leurs semblables pour mener à bien leur projet insensé. Ils se sont peut-être fait des alliés pendant la Guerre Sanglante… Et il est fort probable que leurs amis parmi les magiciens de Thay aient contraint mes frères baatezus à les servir.~
 @41133 = ~Nous ne le savons pas. Il est vrai qu’Isair et Madae ont trahi les baatezus en refusant de participer à la Guerre Sanglante, mais Belhifet peut toujours avoir des projets pour eux… même s’ils l’ignorent eux-mêmes.~
-@41134 = ~Je suis un abishai, mortel. Je n’ai pas besoin d’être motivé pour accomplir ma part du marché.~
+@41134 = ~Je suis un abishaï, mortel. La parole que j’ai donnée me suffit.~
 @41135 = ~Les villes mortelles ne m’intéressent pas, mais en effet, je préférerais qu’ils combattent les tanar’ri.~
 @41136 = ~- Il nous faut parler à l’esprit d’Egenia -
  - Ses mots seront notre salut -
@@ -1517,27 +1517,27 @@ Puisque Xhaan n’a pas été invoqué par la magie conventionnelle, il n’y a pas de 
 @41144 = ~Enfin un endroit chaud ! Je… en fait… il fait trop chaud. Zut ! Je transpire déjà.~
 @41145 = ~Ça fait du bien de quitter le Val de Bise. Je me demande ce que ça fait de vivre ici… Imaginez tout un monde aussi chaud que le coin du feu.~
 @41146 = ~J’aurai tellement d’histoires à raconter à mon clan… J’me demande s’ils vont me croire.~
-@41147 = ~J’… j’entends tellement de cris… J’ai lu que les yuan-ti sont des tortionnaires, mais… J’en ai des frissons. Je n’ai jamais eu autant envie de tuer. Nous DEVONS absolument purifier ce temple. Il faut les anéantir tous, sans exception !~
+@41147 = ~Je… J’entends tant de cris ici. J’avais lu que les yuan-ti pratiquaient la torture, mais… J’en tremble jusqu’au fond de l’âme. Jamais je n’ai été aussi prête à recourir à la violence. Nous *devons* purifier ce temple maudit. Pas un seul de ces serpents ne doit échapper au châtiment !~
 @41148 = ~J’aime bien votre attitude !~
-@41149 = ~Je suis surpris de vous voir si impatient de tuer, Sersa. Vous n’êtes pas du genre à rechercher la bagarre.~
+@41149 = ~Tant d’empressement à tuer, Sersa ? Ça m’étonne de vous. D’habitude, vous ne cherchez jamais la bagarre.~
 @41150 = ~En effet.~
-@41151 = ~Soyez prudent, mon ami. Ils sont plus nombreux que nous. Vous n’étiez pas avec nous à la forteresse de la horde ni au temple de glace, mais nous avons appris il y a bien longtemps qu’il est préférable d’agir avec subtilité.~
-@41152 = ~Baisse un peu le ton. Nous ne sommes pas venus pour attirer l’attention.~
-@41153 = ~Merci. Mais… Il faut quand même être prudent. Ces serpents peuvent être n’importe où. J’aimerais éviter une mauvaise surprise.~
-@41154 = ~D’habitude, je suis plutôt calme. Mais ces voix… Ça change tout. Il n’y a pas de place pour l’hésitation, ici.~
-@41155 = ~Bien. Mais… Il faut quand même être prudent. Ces serpents peuvent être n’importe où. J’aimerais éviter une mauvaise surprise.~
-@41156 = ~Vous avez raison. Pardonnez-moi. Vous êtes plus expérimenté que moi. Je vous fais confiance. Mais, s’il vous plaît, agissons. Je ne pourrais pas vivre avec moi-même si nous laissions ce temple en l’état.~
-@41157 = ~Je suis désolé. Je serai prudent. Mais, s’il vous plaît, nous ne pouvons pas laisser ce temple en l’état. Je ne pourrais pas vivre avec moi-même si nous ne faisions rien.~
-@41158 = ~J’ai du mal à définir ce qu’est un humain.~
-@41159 = ~Que voulez-vous dire ?~
-@41160 = ~Je suppose que ce sont les sang-mêlés qui vous font dire ça.~
-@41161 = ~Je ne pense pas que ce soit possible. Je suis en PARTIE humain, mais ce n’est pas comme ça qu’on me voit.~
+@41151 = ~Restons sur nos gardes, Sersa. Ils ont l’avantage du nombre. Vous n’étiez peut-être pas avec nous quand nous nous sommes infiltrés dans la forteresse de la horde et le temple de glace, mais nous avons appris depuis longtemps que la discrétion était de mise en pareil cas.~
+@41152 = ~Parlez moins fort. Inutile d’attirer du monde.~
+@41153 = ~Merci. Mais… restons tout de même sur nos gardes. Ces serpents peuvent être n’importe où. Je ne voudrais pas me laisser surprendre.~
+@41154 = ~D’habitude, non. Mais ces voix… Elles changent tout. Ici, on ne peut pas se permettre d’hésiter.~
+@41155 = ~Bien. Mais… restons tout de même sur nos gardes. Ces serpents peuvent être n’importe où. Je ne voudrais pas me laisser surprendre.~
+@41156 = ~Vous avez raison. Pardonnez-moi. Vous avez plus d’expérience que moi et je me fie à votre jugement. Mais je vous en prie, il faut agir. Je ne me le pardonnerais jamais si nous laissions ce temple debout.~
+@41157 = ~Pardonnez-moi. Je serai prudente. Mais je vous en prie, il faut détruire ce temple. Je ne me le pardonnerais jamais si nous le laissions debout.~
+@41158 = ~Je me demande ce qui fait qu’un humain est un humain.~
+@41159 = ~Qu’est-ce que tu veux dire ?~
+@41160 = ~Ce sont les sang-mêlés d’ici qui te font te poser la question ?~
+@41161 = ~Je doute qu’il y ait une réponse. Une *part* de moi est humaine, mais personne ne me range parmi les humains.~
 @41162 = ~Ah bon ? Ça m’a toujours semblé facile. Une ou deux jambes, un peu de peau, moins de sept yeux. Parfois ils ont une moustache.~
 @41163 = ~Ce sont les sang-mêlés. Ils sont tous mi-humains. Ce sont aussi des yuan-ti, mais cela ne change rien à leur sang humain. Leurs mères étaient de Kuldahar, elles sont toutes nées sous le même arbre. Et pourtant, ils sont à l’Œil du Dragon, élevés par d’autres yuan-ti qui leur ont appris à vénérer un dieu serpent maléfique.~
 @41164 = ~Oui. Ils sont tous mi-humains. Ce sont aussi des yuan-ti, mais cela ne change rien à leur sang humain. Leurs mères étaient de Kuldahar, elles sont toutes nées sous le même arbre. Et pourtant, ils sont à l’Œil du Dragon, élevés par d’autres yuan-ti qui leur ont appris à vénérer un dieu serpent maléfique.~
 @41165 = ~C’est vraiment étrange. Tous ces sang-mêlés sont en partie humains. Leurs mères étaient de Kuldahar, elles sont toutes nées sous le même arbre. Et pourtant, ils sont à l’Œil du Dragon, élevés par d’autres yuan-ti qui leur ont appris à vénérer un dieu serpent maléfique.~
-@41166 = ~Je suis sérieux. Je n’arrive pas à trouver la réponse.~
-@41167 = ~Imaginez qu’on en ait amené un à Targos quand il était bébé. Il aurait été différent, avec sa peau verte, et les autres se seraient sans doute moqués de lui, mais il aurait pu grandir avec mes amis. J’aurais pu avoir un ami yuan-ti… ou en tomber amoureux. J’aurais peut-être même eu un enfant yuan-ti à la peau verte.~
+@41166 = ~Je suis sérieux. Ça commence à me tracasser, cette histoire. Je n’arrive pas à trouver de réponse.~
+@41167 = ~Imagine qu’on ait amené un de ces sang-mêlés à Targos quand il était bébé. Avec sa peau verte, il se serait fait remarquer et les autres se seraient sûrement moqués de lui, mais il aurait pu grandir avec mes amis et moi. J’aurais pu avoir un sang-mêlé yuan-ti pour meilleur ami… ou même tomber amoureux, qui sait. J’aurais même pu avoir un enfant yuan-ti, avec la peau verte et tout le reste.~
 @41168 = ~Qu’est-ce qui les rend si différents de moi ? Ça ne peut pas être qu’une question de couleur de peau. Est-ce leur éducation ? Suffit-il d’avoir été *élevé* par des yuan-ti pour devenir maléfique ? Peut-être que *moi* aussi, je me battrais à leurs côtés si j’avais grandi ici, comme ces initiés humains que nous avons rencontrés dans la jungle de Chult. Et si c’est vrai… est-ce aussi vrai pour les gobelins ? Les orques ? Sherincal ? Les duergars ? Même un flagelleur mental ?~
 @41169 = ~Est-ce que c’est vrai pour Isair et Madae ?~
 @41170 = ~Qu’est-ce que ça change ? Peu importe comment ils ont rejoint la Légion, ils ne peuvent plus faire marche arrière.~
@@ -1550,12 +1550,12 @@ Puisque Xhaan n’a pas été invoqué par la magie conventionnelle, il n’y a pas de 
 @41177 = ~Peut-être. Difficile de faire la part de l’inné et de l’acquis.~
 @41178 = ~Il y a aussi des humains qui combattent pour la Légion, Reig. Il y a des humains qui grandissent parmi les humains et choisissent le mal, tout comme il y a des drows, des duergars ou des gobelinoïdes qui deviennent bons. Notre enfance peut nous influencer, mais nous ne sommes pas les esclaves du monde dans lequel nous avons grandi.~
 @41179 = ~Vous avez raison. Je réfléchis peut-être un peu trop. La situation est ce qu’elle est, et nous devons faire avec… De toute façon, même si l’un de ces sang-mêlés avait pu être à nos côtés, nous ne le saurons jamais. Il est trop tard pour philosopher lorsque l’heure est au combat.~
-@41180 = ~C’est vrai. Je ne devrais pas leur chercher des excuses. Vous avez grandi comme eux, mais vous avez fait des choix différents. Ils auraient pu faire de même, mais ils ne l’ont pas fait.~
-@41181 = ~Et je suis heureux que vous ayez fait ce choix.~
-@41182 = ~Je ne sais pas pourquoi j’ai abordé le sujet… Avant, je voyais clairement ce qui nous distinguait de nos ennemis. Aujourd’hui, tout est flou. Enfin, je suis heureux que vous ayez choisi notre camp. Je me demande où nous en serions sans vous.~
+@41180 = ~C’est vrai. Je ne devrais pas chercher d’excuses à la Légion. Tu as grandi comme eux et tu as fait d’autres choix. Ils auraient pu en faire autant. Ils ne l’ont pas fait.~
+@41181 = ~Et je suis heureux que tu aies fait ce choix.~
+@41182 = ~Je ne sais pas pourquoi j’ai abordé le sujet… Avant, je voyais clairement ce qui nous distinguait de nos ennemis. Aujourd’hui, tout est flou. Enfin, je suis heureux que tu aies choisi notre camp. Je me demande où on en serait sans toi.~
 @41183 = ~Avant, les choses étaient claires. Sur les quais, tout était simple. Mais, aujourd’hui, je ne sais plus quoi penser… Je réfléchis peut-être trop.~
-@41184 = ~Au fond, peu importe. Que vous ayez du sang humain, yuan-ti ou autre, je suis heureux de vous compter parmi nous. Je me demande où nous en serions sans vous.~
-@41185 = ~Vous avez raison. Ils ont toujours eu le choix. Ils l’ont encore, d’ailleurs… Comme nous. Rien ne nous empêche de faire demi-tour, et pourtant nous sommes toujours là. Nous avons TOUS choisi de nous battre.~
+@41184 = ~Au fond, peu importe. Que tu aies du sang humain, yuan-ti ou autre, je suis heureux que tu sois des nôtres. Je me demande où on en serait sans toi.~
+@41185 = ~Tu as raison. Ils ont toujours eu le choix. Ils l’ont encore, d’ailleurs… Comme nous. Rien ne nous empêche de faire demi-tour, et pourtant nous sommes toujours là. Nous avons *tous* choisi de nous battre.~
 @41186 = ~Je ne pense pas. Je ne suis pas sûr que ces sang-mêlés puissent retourner à Kuldahar et être traités comme n’importe quel humain. Ils sont enracinés ici, tout comme je le suis à Targos… *soupir* Mais ça ne change rien. Même si l’un d’eux était un être bon, nous ne le saurons jamais.~
 @41187 = ~C’est vrai. Il est trop tard pour changer le cours des choses. Mais la prochaine génération de sang-mêlés… on pourrait les garder près de nous, hors de portée de l’ennemi. Veiller à ce qu’ils prennent le bon chemin.~
 @41188 = ~Avant, tout était tellement plus clair. Aujourd’hui, j’ai du mal à voir ce qui nous distingue de nos ennemis. Et je doute qu’on ait le temps de tirer ça au clair.~
@@ -1648,15 +1648,15 @@ Puisque Xhaan n’a pas été invoqué par la magie conventionnelle, il n’y a pas de 
 @41272 = ~Vrek voler dans nid dragon il y a longtemps, connaître odeur dragon. Nid dragon ici aussi.~
 @41273 = ~Vrek penser plus d’un dragon. Plus d’une odeur ici ; plus d’un dragon.~
 @41274 = ~Une école pour apprendre à se battre sans arme ! C’est l’idée la plus stupide que j’aie jamais entendue.~
-@41275 = ~C’est bien plus pratique que vous ne pensez. Ça demande du temps et des efforts, mais un poing peut être plus efficace qu’une épée.~
+@41275 = ~C’est bien plus pratique que tu ne le crois. Ça demande du temps et des efforts, mais un poing peut devenir bien plus redoutable qu’une épée.~
 @41276 = ~Les arts martiaux ne sont qu’une partie de l’enseignement dispensé dans les monastères, Geoffrey. Les leçons les plus importantes portent sur la maîtrise de soi et le développement spirituel, et non sur la seule force physique.~
-@41277 = ~Tu ferais mieux de te taire, sinon je te flanque mon poing dans la figure… Et tu sais que je suis sérieux.~
-@41278 = ~Je pense que les coups de poings ne sont qu’une partie de l’apprentissage. Les monastères ont généralement une philosophie qui va au-delà du combat.~
+@41277 = ~Garde donc ça pour toi, Geoffrey. Je n’ai aucune envie de me faire casser les dents.~
+@41278 = ~Je crois qu’on y apprend autre chose qu’à donner des coups de poing. La plupart des monastères enseignent aussi une philosophie.~
 @41279 = ~C’est vrai. On n’a jamais vu d’armée combattre à mains nues.~
 @41280 = ~On m’a dit que les moines pouvaient devenir très forts avec ce genre d’entraînement.~
-@41281 = ~Ha ! Arrêtez une épée à mains nues, et j’y croirai peut-être.~
-@41282 = ~Tout ce que je vois, c’est une bande de gamins qui s’amusent à faire les guerriers. Mettez-les en situation de combat et vous verrez ce qu’il adviendra d’eux.~
-@41283 = ~Oh, il ne faudrait surtout pas les offenser. Bon, d’accord. Ils peuvent perdre leur temps, ça m’est égal.~
+@41281 = ~Ha ! Arrête une épée à mains nues et là, *peut-être* que je te croirai.~
+@41282 = ~Moi, je vois juste une bande de gamins qui jouent aux guerriers. Mets-les dans un vrai combat et tu verras ce qu’il en reste.~
+@41283 = ~Ah, bien sûr, il ne faudrait surtout pas les *vexer*… Bon, très bien. Qu’ils perdent leur temps si ça leur chante.~
 @41284 = ~Je n’ai jamais vu de "philosophie" qui ait eu des effets concrets. Pour moi, ces gens perdent leur temps.~
 @41285 = ~En effet. J’aimerais bien voir ce que ça donnerait si ces moines se battaient pour de bon.~
 @41286 = ~He… s’il y en a un qui arrête une épée à mains nues, alors j’y croirai peut-être.~
@@ -1677,7 +1677,7 @@ Puisque Xhaan n’a pas été invoqué par la magie conventionnelle, il n’y a pas de 
 @41301 = ~Oui… Valas serait fier de nous.~
 @41302 = ~Vrek penser à l’avenir. Après, quand la Légion sera morte… Où Vrek aller ?~
 @41303 = ~Où vous voudrez, Vrek. Vous l’avez mérité.~
-@41304 = ~J’espère que vous ne retournerez pas kidnapper les gens.~
+@41304 = ~J’espère que vous n’allez pas recommencer à enlever des gens.~
 @41305 = ~Qui vous dit que nous devons nous séparer une fois la Légion anéantie ? Je ne compte pas prendre ma retraite, et tant que je serai sur les routes, j’aurai besoin d’un bon guerrier à mes côtés.~
 @41306 = ~Prenez un peu d’or et trouvez-vous un abri pour y vivre. Avec tout l’or qu’on a gagné, vous pouvez passer le restant de vos jours au bord de la rivière, acheter de la viande à Targos et devenir aussi gros qu’un ours.~
 @41307 = ~Trop de choix. Peut-être Vrek retourner à maison d’abord, mais après, peut-être continuer à marcher. Trouver nouvelle rivière. Trouver nouvelle maison.~
@@ -1783,7 +1783,7 @@ Puisque Xhaan n’a pas été invoqué par la magie conventionnelle, il n’y a pas de 
 @41395 = ~Pas vraiment. Mais je crois qu’elle s’est déjà effondrée il y a longtemps, quand c’était une forteresse elfique. Un problème magique, à mon avis.~
 @41396 = ~Je me demande s’il y a un moyen de provoquer son effondrement. On pourrait peut-être trouver d’où vient cette magie. En apprendre plus sur l’histoire ? Je ne me souviens pas de grand-chose à propos de la Main Tranchée.~
 @41397 = ~On trouvera sans doute des informations sur l’histoire quelque part.~
-@41398 = ~Il est dangereux d’étudier une magie aussi instable. Nous devrions chercher un mage, ou celui qui l’a créée ou l’entretient.~
+@41398 = ~Étudier des enchantements aussi instables, c’est dangereux. Cherchons un mage, ou mieux, la personne qui les a créés ou qui les entretient.~
 @41399 = ~Ce doit être un secret bien gardé. Isair et Madae ont peut-être créé cet enchantement eux-mêmes.~
 @41400 = ~Un peu de lecture, ça me ferait du bien ! Ça change du massacre.~
 @41401 = ~Bonne idée. On devrait chercher dans une des tours. Les magiciens adorent les tours.~
@@ -1806,7 +1806,7 @@ Puisque Xhaan n’a pas été invoqué par la magie conventionnelle, il n’y a pas de 
 @41415 = ~Les jumeaux ont choisi leur destin. Ce n’est pas à nous de les sauver.~
 @41416 = ~Parfait ! Ils l’ont bien mérité.~
 @41417 = ~Je ne suis pas optimiste, mais comment éviter un bain de sang ?~
-@41418 = ~Vous ne semblez pas ravi de devoir les tuer.~
+@41418 = ~L’idée de tuer les jumeaux ne vous enchante guère, on dirait.~
 @41419 = ~- Il fut un temps où on aurait pu les sauver -
  - En faire une force du Bien -
  - La persécution les a changés -
@@ -1823,7 +1823,7 @@ Puisque Xhaan n’a pas été invoqué par la magie conventionnelle, il n’y a pas de 
  - Jadis, il nous était possible de choisir la paix -
  - Mais il ne reste désormais qu’une seule voie -
  - Celle du sang et de l’acier -~
-@41426 = ~C’est décevant. Mais je ne suis pas surpris. Rien ne prouve qu’on puisse leur faire entendre raison.~
+@41426 = ~C’est décevant, mais il fallait s’y attendre. Je n’ai pas vu grand-chose qui me donne à penser qu’on pourrait rallier les jumeaux à notre cause.~
 @41427 = ~La violence est donc notre seule option ?~
 @41428 = ~- On ne pourra pas les sauver -
  - Mais les armes ne sont pas notre seul recours -
@@ -1875,9 +1875,9 @@ Puisque Xhaan n’a pas été invoqué par la magie conventionnelle, il n’y a pas de 
  - S’il leur en reste -~
 @41446 = ~Les déstabiliser ? Je ne crois pas que ce soit possible. Ils ne connaissent pas le doute.~
 @41447 = ~Il serait difficile de leur faire entendre raison.~
-@41448 = ~Je pourrais leur parler de mes origines, les défier de me dire qu’ils défendent des êtres comme moi, mais ils me prendraient peut-être pour un traître.~
+@41448 = ~Je pourrais leur rappeler que j’ai aussi du sang non humain et leur demander de quel droit ils prétendent défendre les gens comme moi. Mais ils risquent d’y voir une trahison de ma part.~
 @41449 = ~Je pourrais leur faire croire que la magie instable qu’on a vue à la Main Tranchée est sur le point de se dissiper. Mais pourquoi me croiraient-ils ?~
-@41450 = ~Ils prétendent défendre les sang-mêlés, mais, en fait, je ne les ai jamais vu aider qui que ce soit. Si je leur demandais ce qu’ils ont fait pour ceux qu’ils sont censés protéger, vous pensez que ça les déstabiliserait ?~
+@41450 = ~Ils ont beau prétendre défendre tous les sang-mêlés du monde, je ne les ai guère vus protéger qui que ce soit. Et si je les mettais au défi de citer une seule bonne action en faveur de ceux qu’ils prétendent représenter ? Vous croyez que ça pourrait les ébranler ?~
 @41451 = ~- Cela risquerait de les provoquer -
  - Ou de les distraire -
  - Ils doivent se concentrer pour nous vaincre -
@@ -1888,9 +1888,9 @@ Puisque Xhaan n’a pas été invoqué par la magie conventionnelle, il n’y a pas de 
  - Ils ont rejeté les chemins de la paix -
  - Notre destin, lui, reste à écrire -
  - Le choix nous appartient -~
-@41453 = ~Mais quel est ce choix ?~
-@41454 = ~Je n’ai pas l’intention de changer d’avis. Ces jumeaux méritent de mourir. Ils DOIVENT mourir.~
-@41455 = ~Imaginons qu’il y ait un moyen de les épargner. Quelque chose qui mettrait fin à la menace de la Légion sans recourir à la violence. Pensez-vous qu’on ait plus de chances de réussir en essayant de les convaincre qu’en les tuant ? Si ce n’est pas le cas, est-il acceptable de risquer l’avenir de Val de Bise pour sauver deux vies ?~
+@41453 = ~Quel autre choix nous reste-t-il, à ce stade ?~
+@41454 = ~Je n’ai aucune intention de changer de cap. Les jumeaux méritent de mourir. Ils *doivent* mourir.~
+@41455 = ~Supposons qu’il y ait un moyen d’épargner les jumeaux et de mettre fin à la menace de la Légion sans verser le sang. Aurions-nous plus de chances de réussir ainsi qu’en les tuant ? Sinon, faut-il mettre en péril tout le Val de Bise pour sauver deux vies ?~
 @41456 = ~Une seule voie s’ouvre devant nous, Veira, celle de la victoire finale.~
 @41457 = ~- Sans aucun doute -
  - Mais je ne parle pas de les sauver -
@@ -1931,7 +1931,7 @@ Puisque Xhaan n’a pas été invoqué par la magie conventionnelle, il n’y a pas de 
 @41468 = ~Vous comptez toujours retourner dans votre clan ? Leur rapporter tous les trésors que vous avez amassés ?~
 @41469 = ~C’est difficile à croire. On dirait que notre rencontre à la forteresse de la horde remonte à des lustres.~
 @41470 = ~En effet. On a vécu tellement de choses ensemble… bien plus qu’on ne pourrait en rêver. Et me voilà, dans cette étrange forteresse, à combattre des ennemis venus de tout Féerûne et même d’autres plans. Les membres de mon clan ne sont plus que des enfants, à côté de moi. Ils n’ont rien vu du monde.~
-@41471 = ~Vous allez pouvoir les éduquer. Leur raconter des histoires et leur donner des leçons.~
+@41471 = ~Vous serez là pour leur raconter vos aventures et leur transmettre ce que vous aurez appris en chemin.~
 @41472 = ~Vous pouvez rester avec nous, même quand la Légion aura disparu. Envoyez un peu d’or à votre clan et continuez l’aventure.~
 @41473 = ~C’est vrai.~
 @41474 = ~Vous serez une légende dans les deux mondes, celui des gobelins et celui des humains.~
@@ -1965,7 +1965,7 @@ Puisque Xhaan n’a pas été invoqué par la magie conventionnelle, il n’y a pas de 
 @41502 = ~Etre une légende… C’est une vie bien différente. Je ne m’attendais pas à ça. Mais je crois que c’est une bonne chose. Je suis fier.~
 @41503 = ~Et je vous en suis reconnaissant. Je n’aurais jamais pu en arriver là sans vous.~
 @41504 = ~Si c’est là le résultat de mon entraînement, je ne pouvais rêver de mieux. Je n’ai jamais libéré autant d’esclaves.~
-@41505 = ~Je suis content de voir ces esclaves retrouver la liberté. Ça me remonte le moral. Combattre la Légion m’a toujours semblé impossible. Tant de cruauté… et de puissance. Parfois, je me demande comment on a pu les vaincre. A chaque fois qu’on vient à bout d’un ennemi, il y en a un autre, plus fort, qui attend derrière.~
+@41505 = ~Voir ces esclaves retrouver la liberté me réjouit. Ça me remonte le moral et j’en avais besoin. Combattre la Légion m’a toujours semblé une tâche impossible. Tant de cruauté, soutenue par tant de puissance… Je me demande parfois comment nous avons pu leur tenir tête. Chaque fois que nous abattons un ennemi de taille, il y en a un autre, plus fort encore, qui nous attend juste derrière.~
 @41506 = ~Comme si on escaladait une montagne sans jamais atteindre le sommet.~
 @41507 = ~C’est plutôt encourageant. Chaque victoire est une preuve de notre force. L’ennemi est puissant et on dirait parfois qu’il est sans fin, mais nous avons toujours réussi à le vaincre.~
 @41508 = ~Mais Isair et Madae sont notre ultime objectif, et on va bientôt pouvoir les affronter. La Légion n’a bientôt plus personne pour nous barrer le chemin.~
@@ -1982,24 +1982,24 @@ Puisque Xhaan n’a pas été invoqué par la magie conventionnelle, il n’y a pas de 
 @41519 = ~Vous vous sous-estimez. C’est à VOUS que vous devez tout ce que vous avez appris.~
 @41520 = ~Heu… De rien. Pourquoi me dites-vous ça, Pairi ?~
 @41521 = ~De rien. Mais il faut qu’on se concentre, maintenant. Isair et Madae sont toujours en vie, et nous sommes en territoire ennemi.~
-@41522 = ~C’est à vous qu’il faut remercier, pour nous avoir aidés à tuer nos ennemis.~
-@41523 = ~Aucune raison. Je trouve simplement que le monde est bien plus grand que je ne le pensais. J’ai envie de tout découvrir !~
+@41522 = ~C’est *vous* qu’il faut remercier de nous avoir aidés à tuer nos ennemis.~
+@41523 = ~Oh, comme ça… C’est que le monde est tellement plus grand que je ne l’imaginais au village ! Je n’ai jamais eu autant envie de partir à la découverte du monde !~
 @41524 = ~Nous le ferons. Isair et Madae ne sont qu’un chapitre de nos vies. La route est longue, et nous la parcourrons ensemble.~
 @41525 = ~Je crois que je prendrai ma retraite après ça. J’ai vécu assez d’aventures pour dix vies.~
-@41526 = ~Dans deux cents ans, vous serez le plus grand sorcier de tous les temps. Mais vous aurez toujours un cœur d’enfant.~
-@41527 = ~Bonne chance, Pairi. Le monde est bizarre, vous savez.~
-@41528 = ~Bien sûr ! Je fais de mon mieux… Je trouve simplement que le monde est bien plus grand que je ne le pensais. On a vu des choses terribles, mais aussi de belles choses. J’ai envie de tout découvrir !~
-@41529 = ~Aww, merci ! Je trouve simplement que le monde est bien plus grand que je ne le pensais. On a vu des choses terribles, mais aussi de belles choses. J’ai envie de tout découvrir !~
-@41530 = ~Je fais de mon mieux. Je trouve simplement que le monde est bien plus grand que je ne le pensais ! On a vu des choses horribles, mais aussi de très belles choses. J’ai envie de tout découvrir !~
+@41526 = ~Dans deux cents ans, vous compterez parmi les plus grandes ensorceleuses que le monde ait connues. Et vous aurez *toujours* un cœur d’enfant.~
+@41527 = ~Bonne chance, Pairi. Vous allez voir, le monde est vraiment, vraiment bizarre.~
+@41528 = ~Bien sûr ! Je fais de mon mieux… C’est que le monde est tellement plus grand que je ne l’imaginais au village ! On a vu des choses terribles, mais aussi tant de merveilles. Je n’ai jamais eu autant envie de partir à la découverte du monde !~
+@41529 = ~Oh, merci ! C’est que le monde est tellement plus grand que je ne l’imaginais au village… On a vu des choses terribles, mais aussi tant de merveilles. Je n’ai jamais eu autant envie de partir à la découverte du monde !~
+@41530 = ~Je fais de mon mieux. C’est que le monde est tellement plus grand que je ne l’imaginais au village ! On a vu des choses terribles, mais aussi tant de merveilles. Je n’ai jamais eu autant envie de partir à la découverte du monde !~
 @41531 = ~Parfait ! J’aime ma vie, maintenant. Et apprendre la magie, c’est toujours amusant.~
-@41532 = ~Je suis content de l’entendre. Vous pensez qu’on ira où, après ?~
+@41532 = ~Ça me fait plaisir de l’entendre ! Dites, où pensez-vous qu’on ira après tout ça ?~
 @41533 = ~Je n’en sais rien.~
-@41534 = ~On pourrait retourner au Chult, comme ça on ne risquerait plus de se geler.~
-@41535 = ~Je ne suis jamais allé à Calimshan.~
+@41534 = ~On pourrait retourner à Chult. Là-bas au moins, on ne risquerait pas d’avoir des engelures.~
+@41535 = ~Je n’ai encore jamais mis les pieds au Calimshan.~
 @41536 = ~Kara-Tur, c’est sûr. On m’a raconté tellement de choses à propos de ce pays…~
 @41537 = ~Un endroit que personne n’a jamais visité. Loin dans le Nord, au-delà de Morneglace.~
-@41538 = ~Je voudrais voyager sur un bateau. Je ne sais pas où… On découvrira peut-être une île inconnue, au loin.~
-@41539 = ~La Côte des Epées, ça nous changerait de Val de Bise.~
+@41538 = ~Je pensais prendre la mer. Pour aller où, je n’en sais rien. On découvrira peut-être une île inconnue quelque part.~
+@41539 = ~La Côte des Épées, ça nous changerait du Val de Bise.~
 @41540 = ~L’Ombre-terre.~
 @41541 = ~Un autre plan, peut-être ?~
 @41542 = ~Ooh, wow ! Ca, ce serait vraiment intéressant ! Oui, bien sûr ! Une fois qu’on aura terminé ici, on pourra choisir.~
@@ -2031,18 +2031,18 @@ Puisque Xhaan n’a pas été invoqué par la magie conventionnelle, il n’y a pas de 
 @41567 = ~Oh, d’accord ! Je m’excuse. Je ferai attention. Peut-être qu’après on pourra discuter de ce qu’on va faire…~
 @41568 = ~Oh… Vous allez me manquer ! Je viendrai souvent vous voir. Je vous rapporterai des souvenirs. Je me demande où j’irai…~
 @41569 = ~… De plus, si Sersa termine les huit chambres toute seule, sans l’aide d’aucun membre du groupe, elle deviendra un véritable moine du Corbeau Noir.~
-@41570 = ~…L’heure est venue pour moi de m’essayer aux Huit Chambres. J’ai un peu peur. J’espère être prête.~
-@41571 = ~Vous êtes un moine du Corbeau Noir, n’est-ce pas ? Vous n’avez pas déjà terminé les Chambres ?~
+@41570 = ~… Le moment est enfin venu pour moi d’affronter les épreuves des Huit Chambres. J’ai un peu peur. J’espère être prête.~
+@41571 = ~Vous faites partie de l’ordre du Corbeau Noir, non ? Vous n’avez pas déjà passé les épreuves des Huit Chambres ?~
 @41572 = ~Pourquoi avoir peur ? Ce n’est qu’une forme d’entraînement pour devenir moine, non ?~
 @41573 = ~Que savez-vous des épreuves qui nous attendent dans les Huit Chambres ?~
 @41574 = ~Alors, allons-y.~
-@41575 = ~Non, je n’ai pas encore terminé les Huit Chambres. Je ne suis qu’une novice, pas un vrai moine.~
-@41576 = ~Pour devenir un moine du Corbeau Noir, je dois réussir les huit épreuves moi-même. Si l’un d’entre vous m’aide, je resterai une novice.~
-@41577 = ~Les Huit Chambres ne sont pas un simple entraînement, c’est une véritable épreuve. Si on échoue, on meurt.~
-@41578 = ~Je sais qu’il faut actionner les leviers de la première Chambre dans un ordre précis, mais personne ne connaît cet ordre. Dans la deuxième, il faut également accomplir les épreuves dans un ordre bien défini.~
-@41579 = ~Dans les six autres chambres, il suffit d’abattre tous les ennemis. Ceux de la troisième chambre lancent des éclairs. On dit toutefois qu’il y a une dalle au sol qui permet de s’en protéger.~
-@41580 = ~Les ennemis de la quatrième chambre explosent. Il semblerait toutefois qu’il y ait un interrupteur pour empêcher cela. Ceux de la cinquième chambre résistent aux coups de poings et aux coups de pieds, mais les pièges de feu, eux, les affectent.~
-@41581 = ~On dit que la sixième chambre grouille d’araignées. Je n’ai pas hâte d’y être. Dans la septième, il faut simplement assommer les ennemis, ça n’a pas l’air trop difficile.~
+@41575 = ~Non, je n’ai pas encore passé les épreuves des Huit Chambres. Je ne suis encore qu’une novice.~
+@41576 = ~Pour devenir membre à part entière de l’ordre du Corbeau Noir, je dois réussir moi-même les huit épreuves. Si l’un de vous en réussit ne serait-ce qu’une à ma place, je resterai novice.~
+@41577 = ~Les Huit Chambres sont bien plus qu’un entraînement. C’est une épreuve où l’on joue sa vie. Si on échoue, on meurt.~
+@41578 = ~Je sais que dans la première chambre, il faut actionner les leviers dans un ordre précis, mais cet ordre est tenu secret. Dans la deuxième aussi, il faut procéder dans un certain ordre.~
+@41579 = ~Dans les six autres chambres, il suffit de vaincre tous les adversaires. Ceux de la troisième lancent des éclairs. On dit qu’une des dalles du sol permet de s’en protéger.~
+@41580 = ~Les adversaires de la quatrième chambre explosent, mais il paraît qu’un interrupteur permet de les en empêcher. Ceux de la cinquième résistent aux coups de poing et aux coups de pied. Les pièges de feu de la chambre peuvent tout de même les blesser.~
+@41581 = ~On dit que la sixième chambre grouille d’araignées. Je n’ai pas hâte d’y être. Dans la septième, il suffit d’assommer nos adversaires pour les mettre hors de combat. Ça n’a pas l’air trop difficile.~
 @41582 = ~La dernière chambre est apparemment la plus difficile, car il faut combattre dans une pièce remplie de flammes.~
 @41583 = ~Tuer des innocents ? JAMAIS ! Je ne pense pas que nous soyons de taille à vous vaincre, mais je tenterai ma chance avant de commettre un tel crime !~
 @41584 = ~Tuer des esclaves est contraire aux enseignements de notre ordre. Nous sommes là pour les LIBÉRER, pas pour les tuer !~
@@ -2101,19 +2101,19 @@ La dernière chambre est apparemment la plus difficile, car il faut combattre dan
 @41619 = ~Sersa a suggéré que nous retrouvions Ormis Dohor, l’ancien archimandrite du monastère du Corbeau Noir, à la Main Tranchée. Il pourrait nous apporter une aide précieuse.~
 @41620 = ~Pas de pitié pour les adorateurs de Lolth la tanar’ri ! Un jour, les légions des Neuf Enfers conquerront les fosses de l’Araignée Démoniaque, et les serviteurs de Lolth ne seront plus !~
 @41621 = ~J’aimerais bien les voir essayer. Ces baatezus seraient assez fous pour se jeter dans la toile de notre maîtresse. Tuez-les tous !~
-@41622 = ~Ce gelugon est le diable que je cherchais. Il peut me donner une promotion.~
+@41622 = ~Ce gélugon semble être le genre de diable que je cherchais. Il a le pouvoir de me faire monter en grade.~
 @41623 = ~Grand Yxbudur’zmutkimdu, je suis en quête d’un marché. Que dois-je faire pour mériter une promotion au rang de cornugon ?~
-@41624 = ~Par Méphistophélès ! Qu’est-ce qu’un abishai peut bien faire avec de simples mortels ?! Bon, très bien. Apportez-moi la chair d’un puissant tanar’ri, et je verrai ce que je peux faire pour vous.~
+@41624 = ~Par Méphistophélès ! Que fait un abishaï en compagnie de simples mortels ?! Soit. Apportez-moi la chair d’un puissant tanar’ri et j’envisagerai peut-être de vous accorder une promotion.~
 @41625 = ~Ce sera fait, grand Yxbudur’zmutkimdu, mais je dois vous demander de me JURER que vous tiendrez parole une fois ma mission accomplie.~
 @41626 = ~Vous avez été contaminé par ces mortels ?! On n’impose pas de conditions à ses supérieurs ! Prenez ce qu’on vous donne, ou vous mourrez !~
-@41627 = ~En fait, selon la loi infernale, les diables ne doivent obéir qu’aux diables de rang supérieur du même niveau, et aux archidiables. Je viens d’Averne, ce qui n’est pas votre cas, et aucun de nous deux n’est archidiable. La hiérarchie doit donc se décider par la force.~
-@41628 = ~Quelle insolence ! Un simple abishai blanc qui prétend me dicter ses conditions ! J’ai dû tuer et travailler pendant des centaines d’années pour passer du blanc au rouge, et vous pensez pouvoir devenir cornugon après une seule mission ?!~
+@41627 = ~Selon la loi infernale, un diable ne doit obéissance qu’aux diables de rang supérieur issus de la même strate que lui et aux archidiables. Je viens d’Averne, vous non, et aucun de nous deux n’est archidiable. C’est donc la force qui décidera lequel de nous commande.~
+@41628 = ~Quelle insolence ! Un simple abishaï blanc qui prétend me dicter ses conditions ! Il m’a fallu des siècles de labeur et de carnage pour passer du blanc au rouge, et vous comptez devenir cornugon au terme d’une seule mission ?!~
 @41629 = ~Argh, c’est vous l’insolent ! Bon, très bien, on verra qui est le plus fort !~
-@41630 = ~…Vous ne m’avez pas encore vaincu, abishai. Mais, je vous fais une autre proposition : tuez tous ces mortels et je vous jure de vous promouvoir au rang de cornugon.~
+@41630 = ~… Vous ne m’avez pas encore vaincu, abishaï. Mais j’ai une autre proposition à vous faire. Tuez tous ces mortels et je vous jure de vous élever au rang de cornugon.~
 @41631 = ~Vous jurez de tenir parole ? Parfait. Vous m’avez bien servi, mortels, mais je n’ai plus besoin de vous. Adieu.~
 @41632 = ~Que le diable vous emporte, Xhaan ! Vous paierez pour votre trahison !~
 @41633 = ~Si vous nous attaquez, vous mourrez. Vous ne pouvez pas nous vaincre tous à la fois.~
-@41634 = ~Même si vous nous tuez et qu’il vous donne votre promotion, il pourrait vous transformer en lémure juste après. Sans nous, il n’aura aucune raison de tenir parole !~
+@41634 = ~Avez-vous songé que même si vous nous tuez et que ce diable vous élève au rang de cornugon, il pourra aussitôt vous ravaler au rang de lémure ? Sans nous, qu’aurez-vous à lui opposer ?~
 @41635 = ~Ne vous retournez pas contre nous, Xhaan ! Vous avez encore besoin de nous pour vaincre Isair et Madae.~
 @41636 = ~Si je meurs ici, je retournerai en Enfer et je pourrai continuer à y faire carrière. Ce n’est pas un gros problème, et je suis sûr d’être promu si je vous tue, même si j’ai peu de chances de réussir.~
 @41637 = ~Me venger d’Isair et de Madae est le cadet de mes soucis. Si je vous tue et que j’obtiens une promotion ici, ce passage dans le Plan matériel aura été le plus grand bienfait de ma vie.~
@@ -2121,11 +2121,11 @@ La dernière chambre est apparemment la plus difficile, car il faut combattre dan
 @41639 = ~Dans ce cas, je vous propose un dernier marché. Vous semblez beaucoup trop compter sur ces mortels. Si vous parvenez à me vaincre seul, sans l’aide de ces mortels, je vous jure de vous donner la promotion que vous recherchez. Mais, si vous échouez, je vous dévorerai.~
 @41640 = ~J’accepte.~
 @41641 = ~J’espère que vous allez réussir, Xhaan.~
-@41642 = ~On ne peut pas vous laisser faire ça seul, Xhaan ! Vous avez besoin de nous pour vaincre ce démon !~
+@41642 = ~On ne peut pas vous laisser faire ça seul, Xhaan ! Vous avez besoin de nous pour vaincre ce diable !~
 @41643 = ~C’est la meilleure offre que je puisse espérer, et vous voulez la refuser ?! Alors, vous allez mourir !~
 @41644 = ~HAHAHAHAH ! Le marché ne m’interdit pas de me faire aider par mes PROPRES alliés !~
-@41645 = ~Voilà qui règle le cas de cet abishai insolent. Maintenant, il faut que je m’occupe de ses amis…~
-@41646 = ~ÇA SUFFIT ! D’où un simple abishai blanc peut-il tirer autant de puissance ? Très bien, vous aurez votre promotion. Ne bougez pas…~
+@41645 = ~Voilà qui règle le cas de cet abishaï insolent. À présent, au tour de ses amis…~
+@41646 = ~ÇA SUFFIT ! D’où un simple abishaï blanc peut-il tirer autant de puissance ? Très bien, vous l’aurez, cette promotion que vous désirez tant. Ne bougez pas…~
 @41647 = ~Et voilà ! Très bien. Maintenant, mes amis et moi-même allons vous tuer pendant que vous êtes faible. Je ne veux pas que vous nous attaquiez plus tard.~
 @41648 = ~ARGH, j’avais oublié de mentionner que vous n’aviez pas le droit de m’attaquer ensuite ! Quelle erreur…~
 @41649 = ~Notre marché spécifiait que les mortels n’interviendraient pas ! Vous avez rompu le pacte ! Je vais tous vous dévorer !~
