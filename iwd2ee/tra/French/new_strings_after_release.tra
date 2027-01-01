@@ -763,9 +763,9 @@ Bonus d’attaque : +1
 Enchantement : +1
 Type de dégâts : contondants
 Spécial :
- Sonique : +1d6 de dégâts soniques
- Lorsqu’il frappe une créature, le carillon réveille tous les membres du groupe (s’ils dorment) et leur confère un bonus d’attaque de +1 pendant 1 round (non cumulable).
- Pénalité : -1 à la compétence Discrétion
+  Carillon : +1 point de dégâts soniques.
+  À chaque coup réussi, le carillon réveille les membres du groupe endormis et confère à tout le groupe un bonus de +1 aux jets d’attaque pendant 1 round (non cumulable).
+  Malus de -1 en Déplacement silencieux.
 Poids : 2,3 kg (5 lb)
 Compétence : armes de guerre, fléau
 Type d’arme : à une main~
@@ -1025,9 +1025,9 @@ Zone d’effet : 1 créature
 Jet de sauvegarde : aucun
 
 Ce sort provoque un sentiment de malheur qui submerge la cible. Pendant toute la durée du sort, la cible reçoit un malus de -2 au bonus d’attaque et aux jets de sauvegarde.~
-@6403	= ~J’ai appris vos exploits à la forteresse. J’ai du mal à croire à l’accord que vous avez conclu, mais au moins vous nous avez gagné un peu de temps.~
-@6404	= ~Je pense qu’Ulbrec essaie simplement de ne pas nous payer. Nous sommes venus pour l’or, Shawford, pas pour les compliments.~
-@6405	= ~Nous attendons le paiement pour nos efforts dans la forteresse, Shawford… ainsi que les autres missions que vous ne nous avez pas payées.~
+@6403	= ~J’ai appris ce que vous avez fait à la forteresse. J’ai des doutes sur le marché que vous avez conclu, mais au moins vous nous avez fait gagner du temps.~
+@6404	= ~À mon avis, Ulbrec cherche à se dispenser de nous payer. On est là pour toucher tout l’or qu’on nous doit, Shawford. Les beaux discours, on s’en passe.~
+@6405	= ~Nous venons toucher notre solde pour la mission à la forteresse, Shawford… et pour toutes les autres que vous ne nous avez pas encore payées.~
 @30070	= ~10 points de dégâts résistés des armes ni maléfiques et ni chaotiques~
 @30071	= ~15 points de dégâts résistés des armes ni maléfiques et ni chaotiques~
 @1031	= ~Brume d’Eldath
@@ -1555,90 +1555,90 @@ Spécial :
 Poids : 0 lb.
 Prérequis : arme courante, attaque de contact
 Type d’arme : à une main~
-@4819 = ~Xhaan préfère se battre avec ses griffes, car il n’a pas eu besoin d’armes dans les innombrables vies qu’il a vécues dans les Neuf Enfers. Il peut toujours utiliser un bouclier ou une arme dans sa main non dominante, mais il utilise ses griffes comme attaque principale. En tant qu’être extraplanaire, les griffes de Xhaan frappent comme une arme +2 afin de surmonter la réduction de dégâts.
+@4819 = ~Xhaan préfère se battre avec ses griffes. Au cours des innombrables vies qu’il a passées dans les Neuf Enfers, il n’a jamais eu besoin d’armes. Il peut tenir un bouclier ou une arme dans sa main secondaire, mais ses griffes restent son arme principale. Xhaan étant originaire d’un autre plan, ses griffes sont considérées comme une arme +2 pour surmonter la réduction des dégâts.
 
-PARAMÈTRES:
+PARAMÈTRES :
 
-Dégâts: 1d6 +2
-Bonus d’attaque: +2
-Enchantement: +2
-Type de dégâts: tranchants
-Spécial:
- Compte comme aligné sur le mal et aligné sur la loi afin de surmonter la réduction de dégâts
- Givre: +1d6 dégâts de froid
-Poids: 0 lb.
-Prérequis : arme courante, attaque de contact
-Type d’arme : à une main~
-@4821 = ~Xhaan préfère se battre avec ses griffes, car il n’a pas eu besoin d’armes dans les innombrables vies qu’il a vécues dans les Neuf Enfers. Il peut toujours utiliser un bouclier ou une arme dans sa main non dominante, mais il utilise ses griffes comme attaque principale. En tant qu’être extraplanaire, les griffes de Xhaan frappent comme une arme +5 afin de surmonter la réduction de dégâts.
+Dégâts : 1d6 + 2
+Bonus d’attaque : +2
+Enchantement : +2
+Type de dégâts : tranchants
+Spécial :
+ La griffe est considérée comme une arme d’alignement loyal et mauvais pour surmonter la réduction des dégâts.
+ Givre : +1d6 points de dégâts de froid.
+Poids : 0 lb.
+Prérequis : arme courante, attaque de contact
+Type d’arme : à une main~
+@4821 = ~Xhaan préfère se battre avec ses griffes. Au cours des innombrables vies qu’il a passées dans les Neuf Enfers, il n’a jamais eu besoin d’armes. Il peut tenir un bouclier ou une arme dans sa main secondaire, mais ses griffes restent son arme principale. Xhaan étant originaire d’un autre plan, ses griffes sont considérées comme une arme +5 pour surmonter la réduction des dégâts.
 
-PARAMÈTRES:
+PARAMÈTRES :
 
-Dégâts: 1d6 +5
-Bonus d’attaque: +5
-Enchantement: +5
-Type de dégâts: tranchants
-Spécial:
- Compte comme aligné sur le mal et aligné sur la loi afin de surmonter la réduction de dégâts
- Givre: +1d6 dégâts de froid
-Poids: 0 lb.
-Prérequis : arme courante, attaque de contact
-Type d’arme : à une main~
-@4833 = ~Xhaan préfère se battre avec ses griffes, car il n’a eu besoin d’aucune arme au cours des innombrables vies qu’il a vécues dans les Neuf Enfers. Il peut toujours utiliser un bouclier ou une arme dans sa main non dominante, mais il utilise ses griffes comme attaque principale. Maintenant que Xhaan a été promu au rang de cornugon, ses attaques de griffes sont plus puissantes.
+Dégâts : 1d6 + 5
+Bonus d’attaque : +5
+Enchantement : +5
+Type de dégâts : tranchants
+Spécial :
+ La griffe est considérée comme une arme d’alignement loyal et mauvais pour surmonter la réduction des dégâts.
+ Givre : +1d6 points de dégâts de froid.
+Poids : 0 lb.
+Prérequis : arme courante, attaque de contact
+Type d’arme : à une main~
+@4833 = ~Xhaan préfère se battre avec ses griffes. Au cours des innombrables vies qu’il a passées dans les Neuf Enfers, il n’a jamais eu besoin d’armes. Il peut tenir un bouclier ou une arme dans sa main secondaire, mais ses griffes restent son arme principale. Depuis sa promotion au rang de cornugon, ses coups de griffe sont encore plus puissants.
 
-PARAMÈTRES:
+PARAMÈTRES :
 
-Dégâts : 5d6 + 5
-Bonus d’attaque : +5
-Enchantement : +5
-Type de dégâts : tranchants
-Spécial :
- Compte comme aligné sur le mal et aligné sur la loi afin de surmonter la réduction de dégâts
- Blessure Infernale : Inflige 4 points de dégâts supplémentaires par round pendant 10 rounds (sans jet de sauvegarde).
-Poids : 0 lb.
-Prérequis : arme courante, attaque de contact
-Type d’arme : à une main~
-@4849 = ~Xhaan préfère se battre avec ses griffes, car il n’a eu besoin d’aucune arme au cours des innombrables vies qu’il a vécues dans les Neuf Enfers. Il peut toujours utiliser un bouclier ou une arme dans sa main non dominante, mais il utilise ses griffes comme attaque principale. En tant qu’être extraplanaire, les griffes de Xhaan frappent comme une arme +3 afin de surmonter la réduction de dégâts.
+Dégâts : 5d6 + 5
+Bonus d’attaque : +5
+Enchantement : +5
+Type de dégâts : tranchants
+Spécial :
+ La griffe est considérée comme une arme d’alignement loyal et mauvais pour surmonter la réduction des dégâts.
+ Blessure infernale : inflige 4 points de dégâts supplémentaires par round pendant 10 rounds, sans jet de sauvegarde.
+Poids : 0 lb.
+Prérequis : arme courante, attaque de contact
+Type d’arme : à une main~
+@4849 = ~Xhaan préfère se battre avec ses griffes. Au cours des innombrables vies qu’il a passées dans les Neuf Enfers, il n’a jamais eu besoin d’armes. Il peut tenir un bouclier ou une arme dans sa main secondaire, mais ses griffes restent son arme principale. Xhaan étant originaire d’un autre plan, ses griffes sont considérées comme une arme +3 pour surmonter la réduction des dégâts.
 
-PARAMÈTRES:
+PARAMÈTRES :
 
-Dégâts : 1d6 + 3
-Bonus d’attaque : +3
-Enchantement : +3
-Type de dégâts : tranchants
-Spécial :
- Compte comme aligné sur le mal et aligné sur la loi afin de surmonter la réduction de dégâts
- Givre : +1d6 dégâts de froid
-Poids : 0 lb.
-Prérequis : arme courante, attaque de contact
-Type d’arme : à une main~
-@4850 = ~Xhaan préfère se battre avec ses griffes, car il n’a eu besoin d’aucune arme au cours des innombrables vies qu’il a vécues dans les Neuf Enfers. Il peut toujours utiliser un bouclier ou une arme dans sa main non dominante, mais il utilise ses griffes comme attaque principale. En tant qu’être extraplanaire, les griffes de Xhaan frappent comme une arme +4 afin de surmonter la réduction de dégâts.
+Dégâts : 1d6 + 3
+Bonus d’attaque : +3
+Enchantement : +3
+Type de dégâts : tranchants
+Spécial :
+ La griffe est considérée comme une arme d’alignement loyal et mauvais pour surmonter la réduction des dégâts.
+ Givre : +1d6 points de dégâts de froid.
+Poids : 0 lb.
+Prérequis : arme courante, attaque de contact
+Type d’arme : à une main~
+@4850 = ~Xhaan préfère se battre avec ses griffes. Au cours des innombrables vies qu’il a passées dans les Neuf Enfers, il n’a jamais eu besoin d’armes. Il peut tenir un bouclier ou une arme dans sa main secondaire, mais ses griffes restent son arme principale. Xhaan étant originaire d’un autre plan, ses griffes sont considérées comme une arme +4 pour surmonter la réduction des dégâts.
 
-PARAMÈTRES:
+PARAMÈTRES :
 
-Dégâts : 1d6 + 4
-Bonus d’attaque : +4
-Enchantement : +4
-Type de dégâts : tranchants
-Spécial :
- Compte comme aligné sur le mal et aligné sur la loi afin de surmonter la réduction de dégâts
- Givre : +1d6 dégâts de froid
-Poids : 0 lb.
-Prérequis : arme courante, attaque de contact
-Type d’arme : à une main~
-@4852 = ~Xhaan préfère se battre avec ses griffes, car il n’a eu besoin d’aucune arme au cours des innombrables vies qu’il a vécues dans les Neuf Enfers. Il peut toujours utiliser un bouclier ou une arme dans sa main non dominante, mais il utilise ses griffes comme attaque principale. En tant qu’être extraplanaire, les griffes de Xhaan frappent comme une arme +5 afin de surmonter la réduction de dégâts.
+Dégâts : 1d6 + 4
+Bonus d’attaque : +4
+Enchantement : +4
+Type de dégâts : tranchants
+Spécial :
+ La griffe est considérée comme une arme d’alignement loyal et mauvais pour surmonter la réduction des dégâts.
+ Givre : +1d6 points de dégâts de froid.
+Poids : 0 lb.
+Prérequis : arme courante, attaque de contact
+Type d’arme : à une main~
+@4852 = ~Xhaan préfère se battre avec ses griffes. Au cours des innombrables vies qu’il a passées dans les Neuf Enfers, il n’a jamais eu besoin d’armes. Il peut tenir un bouclier ou une arme dans sa main secondaire, mais ses griffes restent son arme principale. Xhaan étant originaire d’un autre plan, ses griffes sont considérées comme une arme +5 pour surmonter la réduction des dégâts.
 
-PARAMÈTRES:
+PARAMÈTRES :
 
-Dégâts : 1d6 + 5
-Bonus d’attaque : +5
-Enchantement : +5
-Type de dégâts : tranchants
-Spécial :
- Compte comme aligné sur le mal et aligné sur la loi afin de surmonter la réduction de dégâts
- Givre : +2d6 dégâts de froid
-Poids : 0 lb.
-Prérequis : arme courante, attaque de contact
-Type d’arme : à une main~
+Dégâts : 1d6 + 5
+Bonus d’attaque : +5
+Enchantement : +5
+Type de dégâts : tranchants
+Spécial :
+ La griffe est considérée comme une arme d’alignement loyal et mauvais pour surmonter la réduction des dégâts.
+ Givre : +2d6 points de dégâts de froid.
+Poids : 0 lb.
+Prérequis : arme courante, attaque de contact
+Type d’arme : à une main~
 @4853 = ~Xhaan préfère se battre avec ses griffes, car il n’a eu besoin d’aucune arme au cours des innombrables vies qu’il a vécues dans les Neuf Enfers. Il peut toujours utiliser un bouclier ou une arme dans sa main non dominante, mais il utilise ses griffes comme attaque principale. En tant qu’être extraplanaire, les griffes de Xhaan frappent comme une arme +5 afin de surmonter la réduction de dégâts.
 
 PARAMÈTRES:
@@ -2026,20 +2026,20 @@ Spécial :
 Poids : 0 lb.
 Prérequis : arme courante, attaque de contact
 Type d’arme : à une main~
-@4849 = ~Xhaan préfère se battre avec ses griffes, car il n’a pas eu besoin d’armes dans les innombrables vies qu’il a vécues dans les Neuf Enfers. Il peut toujours utiliser un bouclier ou une arme dans sa main non dominante, mais il utilise ses griffes comme attaque principale. En tant qu’être extraplanaire, les griffes de Xhaan frappent comme une arme +3 afin de surmonter la réduction de dégâts.
+@4849 = ~Xhaan préfère se battre avec ses griffes. Au cours des innombrables vies qu’il a passées dans les Neuf Enfers, il n’a jamais eu besoin d’armes. Il peut tenir un bouclier ou une arme dans sa main secondaire, mais ses griffes restent son arme principale. Xhaan étant originaire d’un autre plan, ses griffes sont considérées comme une arme +3 pour surmonter la réduction des dégâts.
 
-PARAMÈTRES:
+PARAMÈTRES :
 
-Dégâts: 1d6 +3
-Bonus d’attaque: +3
-Enchantement: +3
-Type de dégâts: tranchants
-Spécial:
- Compte comme aligné sur le mal et aligné sur la loi afin de surmonter la réduction de dégâts
- Givre: +1d6 dégâts de froid
-Poids: 0 lb.
-Prérequis : arme courante, attaque de contact
-Type d’arme : à une main~
+Dégâts : 1d6 + 3
+Bonus d’attaque : +3
+Enchantement : +3
+Type de dégâts : tranchants
+Spécial :
+ La griffe est considérée comme une arme d’alignement loyal et mauvais pour surmonter la réduction des dégâts.
+ Givre : +1d6 points de dégâts de froid.
+Poids : 0 lb.
+Prérequis : arme courante, attaque de contact
+Type d’arme : à une main~
 @4870 = ~Vrek préfère utiliser ses griffes dentelées au combat, trouvant les armes conventionnelles conçues pour les mains humanoïdes trop inconfortables à manier. Les griffes de Vrek frappent comme des armes +5 afin de surmonter la réduction de dégâts.
 
 PARAMÈTRES :
@@ -3525,11 +3525,11 @@ Type d’arme : à deux mains~
 @61   = ~Les ennemis de haut niveau ont une attaque augmentée~
 @76   = ~Les ennemis de bas et moyen niveau ont des PV réduits, les ennemis de niveau extrêmement élevé ont des PV augmentés (recommandé si vous prévoyez de commencer CdF avec un groupe frais)~
 @77   = ~Les ennemis de niveau extrêmement élevé ont des PV augmentés~
-@6409=~Dans la chambre de lave, nous avons rencontré le seigneur Pyros, un géant de feu, une salamandre, un homme demi-sang yuan-ti nommé Venomin, et Izbelah se disputant au sujet d’un sort de "Stase temporelle" qu’Izbelah a conçu pour empêcher une éruption volcanique de détruire l’Œil du Dragon.  Il semble que le seigneur Pyros et ses amis dans la chambre de lave craignaient que le sort arrête le temps ou cause une autre catastrophe, mais Izbelah pensait que cela valait le risque car sa maison était en jeu.  À la fin, Izbelah décida que le seigneur Pyros planifiait secrètement de détruire l’Œil du Dragon, et l’accusa même de nous avoir engagés comme assassins !~
+@6409=~Dans la chambre de lave, nous avons surpris une dispute entre le seigneur Pyros, un géant du feu, une salamandre, un sang-mêlé yuan-ti du nom de Venomin et Izbelah. Cette dernière avait conçu un sort d’Animation suspendue pour empêcher une éruption de détruire l’Œil du Dragon. Le seigneur Pyros et ses compagnons craignaient que le sort n’arrête le cours du temps ou ne provoque une autre catastrophe. Izbelah, elle, était prête à courir ce risque pour sauver son foyer. Elle a fini par se convaincre que le seigneur Pyros complotait en secret la destruction de l’Œil du Dragon. Elle l’a même accusé de nous avoir engagés pour l’assassiner !~
 @6410=~Iselore nous a appris que la Légion de la Chimère passe par l’Œil du Dragon pour rejoindre Kuldahar. Selon lui, au pied du volcan, nous trouverons un passage vers les Champs du Carnage. De là, nous pourrons gagner la Main Tranchée. Iselore nous a aussi prévenus que quelqu’un se sert de la magie pour manipuler le temps à l’intérieur de l’Œil du Dragon. Ça ne présage rien de bon.~
-@6411=~Selon les recherches de Nheero, il y a environ trente ans, ce volcan - l’Œil du Dragon - a éclaté, désintégrant presque toutes les choses vivantes à l’intérieur.  Peu de temps après, les enfants demi-sang yuan-ti ont fui ici depuis Kuldahar, se sont liés d’amitié avec les jeunes lézards survivants, ont excavé le troisième niveau depuis la roche volcanique refroidie, et ont de nouveau revendiqué cet endroit comme leur foyer.  Il a en outre expliqué que le grand prêtre yuan-ti Thorasskus a récemment reçu une vision de son dieu Sseth concernant une éruption imminente, et a demandé à la grande sorcière Izbelah de concevoir un sort qui inverserait le processus.~
-@6412=~Selon les recherches de Nheero, il y a environ trente ans, ce volcan - l’Œil du Dragon - a éclaté, désintégrant instantanément presque toutes les choses vivantes à l’intérieur.  Peu de temps après, les enfants demi-sang yuan-ti ont fui ici depuis Kuldahar, se sont liés d’amitié avec les jeunes lézards survivants, ont excavé le troisième niveau depuis la roche volcanique refroidie, et ont de nouveau revendiqué cet endroit comme leur foyer.  Il a en outre expliqué que le grand prêtre yuan-ti Thorasskus a récemment reçu une vision de son dieu Sseth concernant une éruption imminente, et a demandé à la grande sorcière Izbelah de concevoir un sort qui inverserait le processus.~
-@6413=~Selon les recherches de Nheero, il y a environ trente ans, ce volcan - l’Œil du Dragon - a éclaté, désintégrant presque toutes les choses vivantes à l’intérieur.  Peu de temps après, les enfants demi-sang yuan-ti ont fui ici depuis Kuldahar, se sont liés d’amitié avec les jeunes lézards survivants, ont excavé le troisième niveau depuis la roche volcanique refroidie, et ont de nouveau revendiqué cet endroit comme leur foyer.  Il a en outre expliqué que le grand prêtre yuan-ti Thorasskus a récemment reçu une vision de son dieu Sseth concernant une éruption imminente.  Thorasskus a ensuite informé la grande sorcière Izbelah qui a hâtivement recherché un sort pour l’empêcher, mais elle n’a pas été vue depuis.~
+@6411=~D’après les recherches de Nheero, l’Œil du Dragon est entré en éruption il y a une trentaine d’années. La lave a anéanti presque toute vie dans les entrailles du volcan. Peu après, de jeunes sang-mêlés yuan-ti ont fui Kuldahar pour se réfugier ici. Ils se sont liés d’amitié avec les petits des hommes-lézards qui avaient survécu, ont creusé le troisième niveau dans la roche volcanique encore chaude et ont repris possession des lieux. Nheero nous a aussi appris que Sseth, le dieu du grand prêtre yuan-ti Thorasskus, lui était récemment apparu en vision pour lui annoncer une nouvelle éruption imminente. Il a demandé à la grande ensorceleuse Izbelah de concevoir un sort pour inverser le cours des événements.~
+@6412=~D’après les recherches de Nheero, l’Œil du Dragon est entré en éruption il y a une trentaine d’années. La lave a anéanti en un instant presque toute vie dans les entrailles du volcan. Peu après, de jeunes sang-mêlés yuan-ti ont fui Kuldahar pour se réfugier ici. Ils se sont liés d’amitié avec les petits des hommes-lézards qui avaient survécu, ont creusé le troisième niveau dans la roche volcanique encore chaude et ont repris possession des lieux. Nheero nous a aussi appris que Sseth, le dieu du grand prêtre yuan-ti Thorasskus, lui était récemment apparu en vision pour lui annoncer une nouvelle éruption imminente. Il a demandé à la grande ensorceleuse Izbelah de concevoir un sort pour inverser le cours des événements.~
+@6413=~D’après les recherches de Nheero, l’Œil du Dragon est entré en éruption il y a une trentaine d’années. La lave a anéanti presque toute vie dans les entrailles du volcan. Peu après, de jeunes sang-mêlés yuan-ti ont fui Kuldahar pour se réfugier ici. Ils se sont liés d’amitié avec les petits des hommes-lézards qui avaient survécu, ont creusé le troisième niveau dans la roche volcanique encore chaude et ont repris possession des lieux. Nheero nous a aussi appris que Sseth, le dieu du grand prêtre yuan-ti Thorasskus, lui était récemment apparu en vision pour lui annoncer une nouvelle éruption imminente. Thorasskus a prévenu la grande ensorceleuse Izbelah, qui s’est aussitôt mise en quête d’un sort pour empêcher l’éruption. Personne ne l’a revue depuis.~
 
 // Strings to translate:
 

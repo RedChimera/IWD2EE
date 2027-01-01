@@ -660,7 +660,7 @@ Temps d’incantation : 5
 Zone d’effet : Rayon de 6 mètres (20 pieds)
 Jet de sauvegarde : Volonté annule
 
-Ce sort est absolument identique à Confusion. Les victimes errent au hasard et se mettent parfois à s’en aller ou à attaquer quiconque se trouve à proximité. Si la victime est de niveau 4 ou moins, elle n’a aucune défense. Au-delà, elle a droit à un jet de Volonté à +2 de Degré de Difficulté. L’enchantement dure comme indiqué, à moins qu’on ne le dissipe prématurément.~
+Comme le sort de Confusion du 4e niveau, Chaos plonge ses victimes dans un état de profonde désorientation. Elles errent au hasard, s’éloignent ou s’en prennent indifféremment à leurs amis et à leurs ennemis. Seules les créatures de niveau supérieur à 4 ont droit à un jet de Volonté (DD augmenté de 2) pour résister au sort. Les effets durent 10 rounds, à moins que le sort ne soit dissipé entre-temps.~
 @1112	= ~Linceul de flammes~
 @1113	= ~Linceul de flammes
 (Évocation)
@@ -921,7 +921,7 @@ Temps d’incantation : 3
 Zone d’effet : 1 créature
 Jet de sauvegarde : aucun
 
-Ce sort crée une barrière corporelle autour du corps de la cible en puisant dans sa force vitale. L’armure elle-même est sans poids et ne gêne pas les mouvements ou l’incantation de sorts, accordant un bonus générique de +3 à la classe d’armure. De plus, en raison de la nature magique du sort, le bénéficiaire recevra un bonus de +3 aux jets de sauvegarde de Robustesse. Néanmoins, lorsque le sort expire, le lanceur perd 2d4 points de vie, qui ont servi à alimenter l’armure.~
+Ce sort puise dans la force vitale de la cible pour former autour d’elle une barrière tangible. Cette armure ne pèse rien et ne gêne ni les mouvements ni les incantations. La cible bénéficie d’un bonus générique de +3 à la classe d’armure et d’un bonus de +3 aux jets de Vigueur. À l’expiration du sort, elle perd temporairement la part de son esprit qui formait l’armure et subit 2d4 points de dégâts.~
 @1508	= ~Appel de wiverne~
 @1509	= ~Appel de wiverne
 (Invocation)
@@ -2057,13 +2057,13 @@ Temps d’incantation : 1
 Zone d’effet : secteur de 1,5 x 6 x 6 mètres (5 x 20 x 20 pieds)
 Jet de sauvegarde : Réflexes annule
 
-Ce sort crée un éventail vif de couleurs contrastées jaillissant de la main du lanceur. Le sort affecte chaque créature prise dans la zone d’effet en fonction de ses Dés de Vie :
+Un éventail de couleurs vives et contrastées jaillit de la main du lanceur. Chaque créature prise dans la zone d’effet subit un effet qui dépend de son nombre de dés de vie (DV).
 
-Jusqu’à 2 : Inconscient pendant 5 rounds
-3 ou 4 : Aveuglé pendant 3 rounds
-5 ou plus : Étourdi pendant 1 round
+2 DV ou moins : perte de conscience pendant 5 rounds
+3 ou 4 DV : cécité pendant 3 rounds
+5 DV ou plus : étourdissement pendant 1 round
 
-Un jet de sauvegarde réussi contre les Réflexes avec +4 au Degré de Difficulté annule l’effet. Les créatures aveugles ne sont pas affectées par le Vapeur colorée.~
+Un jet de Réflexes réussi (DD augmenté de 2) annule l’effet. Les créatures aveugles sont insensibles à la Vapeur colorée.~
 
 @1857	= ~Brouillard létal~
 @1858	= ~Brouillard létal
@@ -2905,7 +2905,7 @@ Cette capacité peut être utilisée comme une action libre.~
 @30316=~… Convocation de monstres VI.~
 @30317=~… Ombres.~
 @30318=~… Transformation de Tenser.~
-@30319=~… Résistance de troll.~
+@30319=~… Robustesse trollesque.~
 @30320=~… Vision véritable.~
 @30321=~… Appel de wiverne.~
 @30322=~… Tempête acide.~
@@ -3667,7 +3667,7 @@ Temps d’incantation : 5
 Zone d’effet : 1 créature
 Jet de sauvegarde : Volonté annule
 
-Comme son nom l’indique, ce sort transforme la victime en débile profond. La victime peut effectuer un jet de sauvegarde de Volonté avec +4 au Degré de Difficulté pour résister à l’abrutissement. Les créatures affectées par le sort ne peuvent pas lancer de sorts.~
+À moins de réussir un jet de Volonté (DD augmenté de 2), la victime perd la raison et se met à bredouiller des propos incohérents. Elle ne peut plus lancer de sorts tant que dure la débilité.~
 
 @33514 	= ~Contrat : élémentaire de feu~
 @34514 	= ~Contrat : élémentaire de feu

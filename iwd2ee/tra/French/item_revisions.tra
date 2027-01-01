@@ -4312,35 +4312,38 @@ Poids : 2,27 kg (5 lb)
 Compétence : Arme courante, petite lame
 Type d’arme : À une main~
 @10817	= ~Cicatrice de Letto +1~
-@10818	= ~Cette épée courte enchantée a été taillée dans un unique morceau de schiste, sa surface maculée de venin de serpent du désert. Le venin ne sèche jamais, d’où l’apparence perpétuellement humide de la lame.
+@10818	= ~Cette épée courte enchantée a été taillée dans un seul bloc de schiste. Sa lame est enduite d’un venin prélevé sur la langue d’un serpent du désert. Ce venin ne sèche jamais et donne à la lame un éclat malsain.
 
-Cette épée courte est une arme maléfique à laquelle on attribue de nombreuses morts. Son nom lui vient de son dernier propriétaire connu, un pirate sans foi ni loi du nom de Letto qui pillait, sans vergogne et sans faire de prisonniers, les navires s’aventurant sur la Mer des Glaces Mouvantes. Il eut le malheur de croiser la route de la Tribu de la Grande Baleine au large de l’iceberg d’Hehnhold, dont les membres se firent un plaisir de couler son navire à grands coups de hache et de brûler l’équipage, histoire de se réchauffer. A la fin de la bataille, il ne restait qu’un peu de bois flotté et quelques débris du fier vaisseau pirate. Il faut toutefois noter qu’un morceau de la coque du vaisseau fut ramené dans le sud où il servit à l’ameublement d’une des chambres de l’auberge de la Veuve Éplorée. L’épée courte disparut au milieu des morceaux de bois pendant plus de trente ans, attendant d’être de nouveau utilisée au nom de Letto.
+On attribue à cette arme maléfique bien des morts lentes et douloureuses. Elle doit son nom à son dernier propriétaire connu, Letto, un pirate de sinistre réputation qui écumait la Mer des Glaces Mouvantes. On raconte que la tribu de la Grande Baleine le surprit à l’ombre de l’iceberg d’Hehnhold. À grands coups de hache, les barbares mirent son navire en pièces et brûlèrent l’équipage avec de la poix enflammée. Au terme du combat, il ne restait que du bois flotté. Une poutre de la coque finit sa course dans le Sud, où elle servit à bâtir l’une des chambres de l’étage de l’auberge de la Veuve Éplorée. L’épée, enfouie dans le bois depuis une trentaine d’années, attendait que quelqu’un la découvre et s’en serve à nouveau au nom de Letto.
 
 PARAMÈTRES :
 
-Dégâts : 1d6 + 1, +2 contre les créatures bonnes
-Bonus d’attaque : +1, +2 contre les créatures bonnes
+Dégâts : 1d6 + 1
+Bonus d’attaque : +1
 Enchantement : +1
 Type de dégâts : Tranchants
-Spécial : 10% de chances d’empoisonner la cible, -1 aux jets de Vigueur quand l’arme est tenue.
+Spécial :
+  Impie : +2d6 points de dégâts contre les créatures bonnes. L’arme est considérée comme d’alignement mauvais.
+  Venin : 10 % de chances d’empoisonner la cible, qui subit 2 points de dégâts par seconde pendant 12 secondes, sans jet de sauvegarde.
+  Malus de -1 aux jets de Vigueur du porteur.
 Poids : 1,36 kg (3 lb)
 Compétence : Arme courante, Petite lame
 Type d’arme : À une main~
 @10819	= ~Fin de Letto +5~
-@10820	= ~Cette épée courte enchantée a été forgée dans de l’argile durcie et sa surface recouverte du venin d’un serpent désertique. Ce venin a la particularité de ne jamais sécher, d’où l’aspect luisant de l’arme.
+@10820	= ~Cette épée courte enchantée a été taillée dans un seul bloc de schiste. Sa lame est enduite d’un venin prélevé sur la langue d’un serpent du désert. Ce venin ne sèche jamais et donne à la lame un éclat malsain.
 
-Cette épée courte est une arme maléfique à laquelle on attribue de nombreuses et atroces morts. Son nom lui vient de son dernier propriétaire connu, un pirate sans foi ni loi du nom de Letto qui pillait, sans vergogne et sans faire de prisonniers, les navires s’aventurant sur la Mer des Glaces Mouvantes. Il eut le malheur de croiser la route de la Tribu de la Grande Baleine au large de l’iceberg d’Hehnhold, dont les membres se firent un plaisir de couler son navire à grands coups de hache et de brûler l’équipage, histoire de se réchauffer. A la fin de la bataille, il ne restait qu’un peu de bois flotté et quelques débris du fier vaisseau pirate. Il faut toutefois noter qu’un morceau de la coque du vaisseau fut ramené dans le sud où il servit à l’ameublement d’une des chambres de l’auberge de la Veuve Éplorée. L’épée courte disparut au milieu des morceaux de bois pendant plus de trente ans, attendant d’être de nouveau utilisée au nom de Letto.
+On attribue à cette arme maléfique bien des morts lentes et douloureuses. Elle doit son nom à son dernier propriétaire connu, Letto, un pirate de sinistre réputation qui écumait la Mer des Glaces Mouvantes. On raconte que la tribu de la Grande Baleine le surprit à l’ombre de l’iceberg d’Hehnhold. À grands coups de hache, les barbares mirent son navire en pièces et brûlèrent l’équipage avec de la poix enflammée. Au terme du combat, il ne restait que du bois flotté. Une poutre de la coque finit sa course dans le Sud, où elle servit à bâtir l’une des chambres de l’étage de l’auberge de la Veuve Éplorée. L’épée, enfouie dans le bois depuis une trentaine d’années, attendait que quelqu’un la découvre et s’en serve à nouveau au nom de Letto.
 
 PARAMÈTRES :
 
-Dégâts : 1d6 +5
+Dégâts : 1d6 + 5
 Bonus d’attaque : +5
 Enchantement : +5
 Type de dégâts : Tranchants
 Spécial :
- Maudite : +3d6 points de dégâts contre les créatures bonnes. Considérée comme une arme maléfique.
- Venin : 25% de chances d’empoisonner la cible, qui subit 2 points de dégâts par seconde pendant 12 secondes (pas de jet de sauvegarde).
- Immunisé contre le poison tant que l’arme est équipée.
+  Impie : +3d6 points de dégâts contre les créatures bonnes. L’arme est considérée comme d’alignement mauvais.
+  Venin : 25 % de chances d’empoisonner la cible, qui subit 2 points de dégâts par seconde pendant 12 secondes, sans jet de sauvegarde.
+  Le porteur est immunisé contre le poison.
 Poids : 0,45 kg (1 lb)
 Compétence : Arme courante, petite lame
 Type d’arme : À une main~
@@ -6193,9 +6196,9 @@ Enchantement : +5
 Type de dégâts : Perforants
 Spécial :
   Bonus de bouclier : +5
-  Résistance : 35/- à la résistance au feu
-  Explosion : +2d6 de dégâts du feu et 10% de chances d’infliger 1d10 supplémentaires du feu
- Coup certain (infaillible) : Cette arme est considérée comme +5 pour ce qui est des créatures qui requièrent une arme magique pour être touchées
+  Résistance au feu : 35/-
+  Explosion de feu : +2d6 points de dégâts de feu et 10 % de chances d’infliger 2d10 points de dégâts de feu supplémentaires.
+  Coup assuré : l’arme est considérée comme une arme +5 pour toucher les créatures qui ne peuvent être blessées que par des armes magiques.
 Poids : 6,35 kg (14 lb)
 Compétence : Arme de guerre, arme d’hast
 Type d’arme : À deux mains~
@@ -6862,12 +6865,12 @@ Type d’arme : À une main~
 
 PARAMÈTRES :
 
-Dégâts : 1d8 +3
-Bonus d’attaque : +3
-Enchantement : +3
-Spécial :
- Acérée : chances de coups critiques augmentées
+Dégâts : 1d8 + 5
+Bonus d’attaque : +5
+Enchantement : +5
 Type de dégâts : Tranchants
+Spécial :
+  Acérée : augmente les chances de porter un coup critique.
 Poids : 3,18 kg (7 lb)
 Compétence : Arme de guerre, hache
 Type d’arme : À une main~
@@ -8574,48 +8577,48 @@ Type d’arme : arme à une main~
 
 PARAMÈTRES :
 
-Dégâts : 1d8 +2
-Bonus d’attaque : +2
-Enchantement : +2
-Type de dégâts : Contondants
-Spécial :
- Sort : 66% de chances d’aveugler la cible (DD de Vigueur de 18)
-Poids : 3,18 kg (7 lb)
-Compétence : Arme de guerre, marteau
-Type d’arme : À une main~
-//@11599	= ~Marteau vaillant~
-@11600	= ~Marteau vaillant est une arme terrifiante, forgée dans le but de mettre à mal le moral de l’ennemi avant de défoncer son armure et son crâne. Le nom de son créateur s’est depuis longtemps perdu dans les brumes des temps, alors que les registres duergars remontent pourtant sur de nombreux millénaires. Couvert de runes inquiétantes, il arbore l’inscription suivante dans la langue des Nains d’antan, qui n’est plus désormais utilisée que par les Duergars :
-
-"Ce n’est pas la mort qu’il faut craindre, mais la peur de la mort."
-
-Chaque coup de Marteau vaillant peut provoquer la terreur chez la cible, l’obligeant à s’enfuir à toutes jambes.
-
-PARAMÈTRES :
-
-Dégâts : 1d10 +2
-Bonus d’attaque : +2
-Enchantement : +2
-Type de dégâts : Contondants
-Spécial :
- Terreur : la cible a 33% de chances d’être terrifiée à chaque coup au but (jet de volonté annule)
-Poids : 3,18 kg (7 lb)
-Compétence : Arme de guerre, marteau
-Type d’arme : À une main~
-//@11601	= ~Marteau Vaillant Funeste~
-@11602	= ~"Marteau vaillant funeste" est une arme terrifiante, forgée dans le but de mettre à mal le moral de l’ennemi avant de défoncer son armure et son crâne. Le nom de son créateur s’est depuis longtemps perdu dans les brumes des temps, alors que les registres duergars remontent pourtant sur de nombreux millénaires. Couvert de runes inquiétantes, il arbore l’inscription suivante dans la langue des Nains d’antan, qui n’est plus désormais utilisée que par les Duergars :
-
-"Ce n’est pas la mort qu’il faut craindre, mais la peur de la mort."
-
-Chaque coup de Marteau vaillant funeste peut provoquer la terreur chez la cible, l’obligeant à s’enfuir à toutes jambes.
-
-PARAMÈTRES :
-
-Dégâts : 1d10 +3
+Dégâts : 1d8 + 3
 Bonus d’attaque : +3
 Enchantement : +3
 Type de dégâts : Contondants
 Spécial :
- Terreur : la cible s’enfuit de terreur à chaque coup au but (jet de volonté annule)
+  Cécité : 66 % de chances d’aveugler la cible (jet de Vigueur de DD 18 pour résister).
+Poids : 3,18 kg (7 lb)
+Compétence : Arme de guerre, marteau
+Type d’arme : À une main~
+//@11599	= ~Marteau vaillant~
+@11600	= ~Le Marteau vaillant a été forgé pour briser le moral de l’ennemi avant de lui fracasser l’armure et le crâne. Bien que les archives des duergars remontent à des millénaires, le nom de son créateur s’est perdu dans la nuit des temps. Parmi les runes inquiétantes qui le couvrent, on peut déchiffrer cette inscription dans la langue des nains d’antan, que seuls les duergars emploient encore.
+
+"Ce n’est pas la mort qu’il faut craindre, mais la peur de la mort."
+
+Chaque coup de ce marteau peut semer la terreur dans le cœur de sa victime et la mettre en fuite.
+
+PARAMÈTRES :
+
+Dégâts : 1d10 + 2
+Bonus d’attaque : +2
+Enchantement : +2
+Type de dégâts : Contondants
+Spécial :
+  Terreur : à chaque coup réussi, la cible a 33 % de chances de prendre la fuite (jet de Volonté de DD 15 pour résister).
+Poids : 3,18 kg (7 lb)
+Compétence : Arme de guerre, marteau
+Type d’arme : À une main~
+//@11601	= ~Marteau Vaillant Funeste~
+@11602	= ~Le Marteau Vaillant Funeste a été forgé pour briser le moral de l’ennemi avant de lui fracasser l’armure et le crâne. Bien que les archives des duergars remontent à des millénaires, le nom de son créateur s’est perdu dans la nuit des temps. Parmi les runes inquiétantes qui le couvrent, on peut déchiffrer cette inscription dans la langue des nains d’antan, que seuls les duergars emploient encore.
+
+"Ce n’est pas la mort qu’il faut craindre, mais la peur de la mort."
+
+Chaque coup de ce marteau peut semer la terreur dans le cœur de sa victime et la mettre en fuite.
+
+PARAMÈTRES :
+
+Dégâts : 1d10 + 5
+Bonus d’attaque : +5
+Enchantement : +3
+Type de dégâts : Contondants
+Spécial :
+  Terreur : à chaque coup réussi, la cible prend la fuite (jet de Volonté de DD 19 pour résister).
 Poids : 3,18 kg (7 lb)
 Compétence : Arme de guerre, marteau
 Type d’arme : À une main~
@@ -8903,14 +8906,14 @@ Malheureusement, alors qu’il lançait les derniers sorts sur l’objet, sa mère ent
 
 PARAMÈTRES :
 
-Dégâts : 1d4 + 2
-Bonus d’attaque : +2
-Enchantement : +2
+Dégâts : 1d4 + 3
+Bonus d’attaque : +3
+Enchantement : +3
 Type de dégâts : Projectile (perforants)
 Spécial :
-  Dissipation de la magie : 50 % de chances de lancer Dissipation de la magie sur la cible (jet de volonté pour y résister)
-  Sort : 10 % de chances de lancer Cécité sur le porteur (jet de vigueur pour y résister)
-  Boomerang : revient vers l’envoyeur
+  Dissipation : 50 % de chances de lancer Dissipation de la magie sur la cible (jet de Volonté de DD 18 pour résister).
+  Cécité : le porteur a 10 % de chances de perdre la vue (jet de Vigueur de DD 10 pour résister).
+  Retour : le dard revient dans la main de son propriétaire.
 Poids : 0,45 kg (1 lb)
 Compétence : Arme courante, projectile
 Type d’arme : À une main~
@@ -9690,7 +9693,7 @@ Type d’arme : À deux mains~
 
 PARAMÈTRES :
 
-Bonus d’attaque : +4
+Bonus d’attaque : +6
 Poids : 2,72 kg (6 lb)
 Compétence : Arme courante, arbalète
 Type d’arme : À deux mains~
@@ -10245,11 +10248,12 @@ Type d’arme : À une main~
 
 PARAMÈTRES :
 
-Dégâts : 1d6
+Dégâts : 1d6 + 1
 Bonus d’attaque : +1
 Enchantement : +1
-Type de dégâts : Projectile (perforant)
-Spécial : +1d6 de dégâts d’acide
+Type de dégâts : Projectile (perforants)
+Spécial :
+  Corrosion : +1d6 points de dégâts d’acide.
 Poids : 0
 Lanceur : arc~
 @11935	= ~Flèches mordantes +1~
@@ -10292,12 +10296,12 @@ Arme utilisée : arc~
 
 PARAMÈTRES :
 
-Dégâts : 1d6
+Dégâts : 1d6 + 1
 Bonus d’attaque : +1
 Enchantement : +1
-Type de dégâts : Projectile (perforant)
+Type de dégâts : Projectile (perforants)
 Spécial :
- Froid : +1d6 de dégâts du froid
+  Givre : +1d6 points de dégâts de froid.
 Poids : 0
 Lanceur : arc~
 @11943	= ~Flèches perforantes +3~
@@ -10328,12 +10332,12 @@ Arme utilisée : arc~
 
 PARAMÈTRES :
 
-Dégâts : 1d6 +2
+Dégâts : 1d6 + 2
 Bonus d’attaque : +2
 Enchantement : +2
 Type de dégâts : Projectile (perforants)
 Spécial :
- Disruption : les morts-vivants et les extérieurs touchés par cette arme doivent réussir un jet de Vigueur (à –4) pour ne pas être anéantis.
+  Destruction : les morts-vivants et les Extérieurs touchés par cette flèche doivent réussir un jet de Vigueur de DD 14 sous peine d’être détruits.
 Poids : 0
 Arme utilisée : arc~
 //@11949	= ~Flèche boomerang à pointe empoisonnée~
@@ -10428,12 +10432,12 @@ Arme utilisée : arc~
 
 PARAMÈTRES :
 
-Dégâts : 1d6
+Dégâts : 1d6 + 1
 Bonus d’attaque : +1
 Enchantement : +1
-Type de dégâts : Projectile (perforant)
+Type de dégâts : Projectile (perforants)
 Spécial :
- Décharge : +1d6 de dégâts d’électricité
+  Décharge : +1d6 points de dégâts d’électricité.
 Poids : 0
 Lanceur : arc~
 
@@ -10450,12 +10454,12 @@ Lanceur : arc~
 
 PARAMÈTRES :
 
-Dégâts : 1d8
+Dégâts : 1d8 + 1
 Bonus d’attaque : +1
 Enchantement : +1
-Type de dégâts : Projectile (perforant)
+Type de dégâts : Projectile (perforants)
 Spécial :
- Décharge : +1d6 de dégâts d’électricité
+  Décharge : +1d6 points de dégâts d’électricité.
 Poids : 0
 Lanceur : Arbalète~
 @11987	= ~Carreau de Silence +1~
@@ -10489,12 +10493,12 @@ Lanceur : Arbalète~
 
 PARAMÈTRES :
 
-Dégâts : 1d8 
+Dégâts : 1d8 + 1
 Bonus d’attaque : +1
 Enchantement : +1
-Type de dégâts : Projectile (perforant)
+Type de dégâts : Projectile (perforants)
 Spécial :
-  Froid : +1d6 de dégâts du froid
+  Givre : +1d6 points de dégâts de froid.
 Poids : 0
 Lanceur : Arbalète~
 //@11993	= ~Carreaux de Flammes +1~
@@ -10502,12 +10506,12 @@ Lanceur : Arbalète~
 
 PARAMÈTRES :
 
-Dégâts : 1d8 
+Dégâts : 1d8 + 1
 Bonus d’attaque : +1
 Enchantement : +1
-Type de dégâts : Projectile (perforant)
+Type de dégâts : Projectile (perforants)
 Spécial :
-  Flammes : +1d6 de dégâts du feu
+  Flammes : +1d6 points de dégâts de feu.
 Poids : 0
 Lanceur : Arbalète~
 //@11995	= ~Carreaux corrosifs +1~
@@ -10515,12 +10519,12 @@ Lanceur : Arbalète~
 
 PARAMÈTRES :
 
-Dégâts : 1d8 
+Dégâts : 1d8 + 1
 Bonus d’attaque : +1
 Enchantement : +1
-Type de dégâts : Projectile (perforant)
+Type de dégâts : Projectile (perforants)
 Spécial :
-  Corrosion : +1d6 de dégâts d’acide
+  Corrosion : +1d6 points de dégâts d’acide.
 Poids : 0
 Lanceur : Arbalète~
 //@11997	= ~Carreau +5~
@@ -11544,7 +11548,7 @@ Poids : 0,45 kg (1 lb)~
 PARAMÈTRES :
 
 Effet : éclair
-Dégâts : 8d6 (jet de réflexes pour moitié)
+Dégâts : 8d6 (jet de Réflexes de DD 21 pour réduire les dégâts de moitié)
 Portée : 30 m (100 pieds)
 Zone d’effet : trajet de l’éclair
 Poids : 0,45 kg (1 lb)~
@@ -11558,7 +11562,7 @@ Poids : 0,45 kg (1 lb)~
 PARAMÈTRES :
 
 Effet : colonne de feu
-Dégâts : 9d6 (jet de réflexes pour moitié)
+Dégâts : 9d6 (jet de Réflexes de DD 18 pour réduire les dégâts de moitié)
 Portée : 36,5 m (120 pieds)
 Zone d’effet : rayon de 3 m (10 pieds)
 Poids : 0,45 kg (1 lb)~
@@ -11779,7 +11783,7 @@ Poids : 0,45 kg (1 lb)~
 
 PARAMÈTRES :
 
-Lance le sort Renvoi
+Lance le sort Renvoi (jet de Volonté de DD 22 pour résister).
 Poids : 0,45 kg (1 lb)~
 //@12303	= ~Baguette de Lance d’Alicorne~
 @12304	= ~Cette baguette est taillée de sorte à ressembler à une corne de licorne ; un examen minutieux permet toutefois de découvrir qu’elle est en réalité faite d’orme et qu’il s’en dégage une étrange odeur de terre détrempée. Lorsqu’on l’utilise, la baguette lance le sort de prêtre Lance d’alicorne.
