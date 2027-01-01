@@ -35,7 +35,7 @@
 @55034=~Résistance à l’acide : ~
 @55035=~Résistance au poison : ~
 @55036=~Résistance aux dégâts magiques : ~
-@55037=~Résistance aux sorts : ~
+@55037=~Résistance à la magie : ~
 @55038=~Réduction des dégâts : ~
 @55039=~Jets de sauvegarde : ~
 @55040=~Vigueur : ~
@@ -53,7 +53,7 @@
 @55052=~<EXICNAME> peut étendre des sorts jusqu’au niveau <EXICVAL1>~
 @55053=~<EXICNAME> peut maximiser des sorts jusqu’au niveau <EXICVAL1>~
 @55054=~<EXICNAME> peut accélérer des sorts jusqu’au niveau <EXICVAL1>~
-@55055=~<EXICNAME> peut sécuriser des sorts jusqu’au niveau <EXICVAL1>~
+@55055=~<EXICNAME> peut rendre sélectifs des sorts jusqu’au niveau <EXICVAL1>~
 @55056=~<EXICNAME> peut lancer plusieurs sorts par round~
 @55057=~<EXICNAME> peut voir les créatures invisibles~
 @55058=~<EXICNAME> est protégé des coups critiques~
@@ -75,13 +75,13 @@
 @55074=~lenteur~
 @55075=~étourdissement~
 @55076=~dissipation~
-@55077=~échec du sort~
+@55077=~échec des sorts~
 @55078=~cécité~
 @55079=~débilité~
 @55080=~maladie~
 @55081=~surdité~
 @55082=~fatigue~
-@55083=~intoxication~
+@55083=~ébriété~
 @55084=~paralysie~
 @55085=~téléportation~
 @55086=~confusion~
@@ -99,16 +99,16 @@
 @55098=~Rage animale~
 @55099=~Sphère acide~
 @55100=~cri de harpie~
-@55101=~Regard de Chacal-Garou~
+@55101=~regard de chacal-garou~
 @55102=~désespoir~
 @55103=~nausée~
 @55104=~affaiblissement~
 @55105=~domination~
-@55106=~Sphère résistante d’Otiluke~
+@55106=~Sphère d’isolement d’Otiluke~
 @55107=~blessure~
 @55108=~renversement~
 @55109=~mort instantanée~
-@55110=~Arrêt des morts-vivants~
+@55110=~Immobilisation de morts-vivants~
 @55111=~Contrôle des morts-vivants~
 @55112=~bannissement~
 @55113=~absorption d’énergie~
@@ -227,22 +227,22 @@
 @55360=~50 dégâts résistés d’une arme d’enchantement inférieur à +10~
 @55370=~sonique~
 @55371=~magique~
-@55372=~énergie positive~
-@55373=~énergie négative~
+@55372=~d’énergie positive~
+@55373=~d’énergie négative~
 @55374=~psychique~
 @55375=~Jet d’attaque de contact ~
 @55376=~Jet d’attaque de contact à distance ~
 @55377=~Le corps de ce personnage a été détruit. Un sort de Résurrection sera nécessaire pour le ramener à la vie ; Rappel à la vie ne suffira pas.~
 @55378=~L’âme de ce personnage a été capturée. Le réceptacle de son âme doit être détruit avant qu’il ne puisse être ramené à la vie.~
 @55379=~Ce personnage ne peut pas être rappelé à la vie, mais peut être ressuscité par une magie plus puissante.~
-@55380=~Ce personnage ne peut pas être ni rappelé à la vie ni ressuscité.~
+@55380=~Ce personnage ne peut être ni rappelé à la vie ni ressuscité.~
 @55381=~Ce personnage est mort depuis trop longtemps pour être rappelé à la vie par ce sort.~
-@55382=~Sort interrompu : Main gauche en cours d’utilisation.~
+@55382=~Sort interrompu : Main non directrice occupée.~
 @55383=~L’attaque a échoué en raison d’une différence de taille~
 @55384=~Dégâts évités grâce à l’éthéréité~
-@55385=~Dégâts évités grâce à l’incorporation~
+@55385=~Dégâts évités grâce à l’intangibilité~
 @55386=~de feu~
-@55387=~feu sacré~
+@55387=~de feu sacré~
 @55390=~Utilisation du don : Combat en aveugle - Réussie~
 @55391=~Utilisation du don : Combat en aveugle - Échouée !~
 @55392=~Manqué en raison de la dissimulation.~
@@ -286,7 +286,7 @@
 @55492=~Métamagie ratée : Il ne vous reste aucun sort de <EXMMLEVEL> ou supérieur~
 @55493=~Métamagie ratée : Le sort résultant est d’un niveau trop élevé~
 
-@55500=~<EXACVAL1> n’est pas un sort valide pour Contingence de soin~
+@55500=~<EXACVAL1> n’est pas un sort valide pour Prévoyance de soin~
 @55580=~Copie de sort ratée : <EXCPNAM1> ne lance pas de sort~
 @55581=~Copie de sort ratée : <EXCPVAL1> est d’un niveau trop élevé pour que vous puissiez le copier~
 @55582=~Copie de sort ratée : <EXCPVAL1> ne peut pas être copié~
@@ -305,7 +305,7 @@
 @55596=~<EXACVAL1> ne peut pas être stocké dans ce séquenceur~
 @55597=~<EXACVAL1> a été stocké dans le séquenceur~
 @55598=~Le sort <EXACVAL1> a été stocké dans ce personnage et sera libéré dans les bonnes conditions~
-@55599=~Contingence déclenchée~
+@55599=~Prévoyance déclenchée~
 
 @55601=~Immunisé~
 @55602=~Absorbé~
@@ -337,7 +337,7 @@
 @55752=~Valeurs de caractéristiques non attribuées :\n<EXRRUNALLOCATED>\n\n~
 @55753=~Appuyez sur Z pour relancer, X pour enregistrer, C pour rappeler et V pour réattribuer les valeurs de caractéristiques.\n\n~
 @55754=~Appuyez sur Z pour relancer, X pour enregistrer et C pour rappeler.\n\n~
-@55755=~Cliquez sur le bouton plus d’une valeur de caractéristique pour attribuer le nombre restant le plus élevé à cette valeur de caractéristique. Cliquez sur le bouton moins pour désallouer le nombre.\n\n~
+@55755=~Cliquez sur le bouton plus d’une valeur de caractéristique pour attribuer le nombre restant le plus élevé à cette valeur de caractéristique. Cliquez sur le bouton moins pour retirer le nombre.\n\n~
 @55756=~Valeur de caractéristique suivante~
 @55757=~Relancer~
 @55758=~Enregistrer~
@@ -384,7 +384,7 @@
 
 @55901=~Options d’IEex~
 @55902=~Brouillard de guerre transparent~
-@55903=~Remplace le brouillard de guerre entrelacé par une version utilisant la transparence. Cela corrige le scintillement causé par l’implémentation vanilla.~
+@55903=~Remplace le brouillard de guerre entrelacé par une version utilisant la transparence. Cela corrige le scintillement causé par la version d’origine.~
 @55904=~Reformer le groupe~
 @55905=~Indicateurs d’action~
 @55906=~Active les indicateurs d'action au-dessus des portraits des personnages. Ces indicateurs représentent visuellement l'action (ou les actions) actuellement effectuée(s) par un personnage.~
