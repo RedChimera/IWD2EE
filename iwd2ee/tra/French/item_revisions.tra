@@ -2797,7 +2797,7 @@ Poids : 18,14 kg (40 lb)~
 //@10545	= ~Demi-harnois~
 //@10546	= ~Item description can remain the same; if new description is needed put it here~
 //@10547	= ~Harnois +1~
-@10548	= ~Cette armure est une cotte de mailles, mais des plaques de métal ont été ajoutées pour protéger les zones vitales. Des boucles et des sangles servent à assembler le tout et à répartir le poids, mais le harnois plain tient quand même mieux en place. De plus, ce demi-harnois est enchanté et confère un bonus supplémentaire de classe d’armure à son porteur.
+@10548	= ~Cette armure est une cotte de mailles, mais des plaques de métal ont été ajoutées pour protéger les zones vitales. Des boucles et des sangles servent à assembler le tout et à répartir le poids, mais le harnois plain tient quand même mieux en place. De plus, cette armure à plaques est enchantée et confère un bonus supplémentaire de classe d’armure à son porteur.
 
 PARAMÈTRES :
 
@@ -2807,7 +2807,7 @@ Bonus max de Dextérité : +0
 Malus de jet d’armure : -7
 Échec des sorts profanes : 40%
 Poids : 18,14 kg (40 lb)~
-@10549	= ~Armure de plates en mithral +3~
+@10549	= ~Harnois en mithral +3~
 @10550	= ~Le harnois est une forme plus courante du harnois plain. Il se compose de plaques de métal modelées et ajustées entre elles. Elles sont attachées au moyen de rivets pour recouvrir tout le corps. Cette armure en mithral a été enchantée pour offrir une meilleure protection et augmenter sa résistance.
 
 PARAMÈTRES :
@@ -2829,7 +2829,7 @@ Malus de jet d’armure : -6
 Échec des sorts profanes : 35%
 Poids : 20,41 kg (45 lb)~
 //@10553	= ~Demi-harnois, 1/4 du poids~
-@10554	= ~Ce demi-harnois est fait à partir de bandes de carapaces de scarabées. Il est extrêmement léger.
+@10554	= ~Cette armure à plaques est faite à partir de bandes de carapaces de scarabées. Elle est extrêmement légère.
 
 PARAMÈTRES :
 
@@ -2883,7 +2883,7 @@ Bonus de dextérité maxi : +1
 Malus de jet d’armure : -5
 Échec des sorts profanes : 35%
 Spécial :
- Légère : pèse deux fois moins qu’un demi-harnois.
+ Légère : pèse deux fois moins qu’une armure à plaques.
 Poids : 11,34 kg (25 lb)~
 @10565	= ~Plume de faucon~
 @10566	= ~En règle générale, le harnois est réservé aux guerriers suffisamment musclés pour la porter. Même si la plupart des combattants en ont besoin sur le champ de bataille, ceux qui ont la malchance d’être trop fluets doivent bien souvent se contenter d’une cotte de mailles. Du moins était-ce le cas jusqu’à ce qu’un habile forgeron découvre un enchantement permettant de forger des harnois pesant beaucoup moins qu’un harnois normal. Inutile de dire que sa gloire fut bien vite assurée auprès des guerriers les moins bien charpentés de la région.
@@ -2896,7 +2896,7 @@ Bonus de dextérité maxi : +1
 Malus de jet d’armure : -5
 Échec des sorts profanes : 35%
 Spécial :
- Légère : pèse un cinquième d’un demi-harnois normal.
+ Légère : pèse un cinquième d’une armure à plaques normale.
  Force : +5
 Poids : 4,54 kg (10 lb)~
 @10567	= ~Armure des Prêtres de Myrkul~
@@ -4389,7 +4389,7 @@ Spécial : Dommages doublés contre les morts-vivants
  Traverse les bonus d’armures et de boucliers
  Chaque coup au but désorganise les pouvoirs magiques de la cible. 50% de chances que les sorts jetés par la victime au prochain round échouent
 Poids : 0,91 kg (2 lb)
-Compétence : Arme de guerre, grande épée
+Compétence : Arme courante, petite lame
 Type d’arme : À une main~
 //@10835	= ~Lame de Lune de Séluné +5~
 @10836	= ~Le matériau dont est fait la lame de cette épée est d’un blanc pâle, légèrement translucide et semble luire dans la pénombre. Son tranchant terne ne paraît pas en mesure de trancher même la matière la plus tendre. Utilisée au combat, une lame de lune est néanmoins une arme incroyable qui traverse les armures, frappant directement ses victimes pour drainer leur énergie vitale et ne laissant aucune blessure visible, sauf contre les morts-vivants, à qui elle inflige de terribles dégâts. Leur substance semble presque fondre et ils subissent deux fois plus de dommages. Même si la lame n’est pas en argent, elle a le même effet contre les lycanthropes qu’une arme en argent.
@@ -4406,7 +4406,7 @@ Spécial : Dommages doublés contre les morts-vivants
  Traverse les bonus d’armures et de boucliers
  Chaque coup au but désorganise les pouvoirs magiques de la cible. 50% de chances que les sorts jetés par la victime au prochain round échouent
 Poids : 0,91 kg (2 lb)
-Compétence : Arme de guerre, grande épée
+Compétence : Arme courante, petite lame
 Type d’arme : À une main~
 //@10837	= ~Épée longue étourdissante +2~
 @10838	= ~Cette appellation regroupe les épées à double tranchant, les épées de guerre ou encore les épées militaires. De nombreuses épées longues n’ont qu’un seul tranchant. Il n’en existe pas de modèle unique : leur longueur et leur style varient d’une culture à l’autre et, au sein d’une même culture, d’une époque à l’autre. La caractéristique la plus commune à toutes les épées longues est la longueur, qui va de 90 à 120 cm. Dans ce dernier cas, la lame atteint près de 100 cm de la longueur totale de l’arme. La plupart des épées longues sont à double tranchant et se terminent par une pointe. Mais cette dernière est de peu d’utilité : l’épée longue est avant tout une arme destinée aux coups de taille, pas d’estoc.
@@ -4909,7 +4909,7 @@ Poids : 2,27 kg (5 lb)
 Compétence : Arme exotique, épée bâtarde
 Type d’arme : À une main~
 //@10917	= ~Épée bâtarde de miasmes~
-@10918	= ~Également appelée épée à une main et demie, l’épée bâtarde tire son nom du fait qu’elle se situe à mi-chemin entre l’espadon et l’épée longue. L’épée bâtarde possède une lame à double tranchant et une longue poignée, qui peut accueillir les deux mains si nécessaire. La longueur totale de l’épée bâtarde oscille entre 1,20 m et 1,50 m (4 et 4,83 pieds).
+@10918	= ~Également appelée épée à une main et demie, l’épée bâtarde tire son nom du fait qu’elle se situe à mi-chemin entre l’épée à deux mains et l’épée longue. L’épée bâtarde possède une lame à double tranchant et une longue poignée, qui peut accueillir les deux mains si nécessaire. La longueur totale de l’épée bâtarde oscille entre 1,20 m et 1,50 m (4 et 4,83 pieds).
 
 PARAMÈTRES :
 
@@ -4925,7 +4925,7 @@ Poids : 4,08 kg (9 lb)
 Compétence : Arme exotique, épée bâtarde
 Type d’arme : À une main~
 @10919	= ~Épée bâtarde +3 : Conflagration~
-@10920	= ~Également appelée épée à une main et demie, l’épée bâtarde tire son nom du fait qu’elle se situe à mi-chemin entre l’espadon et l’épée longue. L’épée bâtarde possède une lame à double tranchant et une longue poignée, qui peut accueillir les deux mains si nécessaire. La longueur totale de l’épée bâtarde oscille entre 1,20 m et 1,50 m.
+@10920	= ~Également appelée épée à une main et demie, l’épée bâtarde tire son nom du fait qu’elle se situe à mi-chemin entre l’épée à deux mains et l’épée longue. L’épée bâtarde possède une lame à double tranchant et une longue poignée, qui peut accueillir les deux mains si nécessaire. La longueur totale de l’épée bâtarde oscille entre 1,20 m et 1,50 m.
 
 PARAMÈTRES :
 
@@ -4940,7 +4940,7 @@ Poids : 4,08 kg (9 lb)
 Compétence : Arme exotique, épée bâtarde
 Type d’arme : À une main~
 //@10921	= ~Épée bâtarde +3 : Feu Glacial~
-@10922	= ~Également appelée épée à une main et demie, l’épée bâtarde tire son nom du fait qu’elle se situe à mi-chemin entre l’espadon et l’épée longue. L’épée bâtarde possède une lame à double tranchant et une longue poignée, qui peut accueillir les deux mains si nécessaire. La longueur totale de l’épée bâtarde oscille entre 1,20 m et 1,50 m.
+@10922	= ~Également appelée épée à une main et demie, l’épée bâtarde tire son nom du fait qu’elle se situe à mi-chemin entre l’épée à deux mains et l’épée longue. L’épée bâtarde possède une lame à double tranchant et une longue poignée, qui peut accueillir les deux mains si nécessaire. La longueur totale de l’épée bâtarde oscille entre 1,20 m et 1,50 m.
 
 PARAMÈTRES :
 
@@ -4957,7 +4957,7 @@ Poids : 4,08 kg (9 lb)
 Compétence : Arme exotique, épée bâtarde
 Type d’arme : À une main~
 //@10923	= ~Épée bâtarde +2, Vipère noire~
-@10924	= ~Également appelée épée à une main et demie, l’épée bâtarde tire son nom du fait qu’elle se situe à mi-chemin entre l’espadon et l’épée longue. L’épée bâtarde possède une lame à double tranchant et une longue poignée, qui peut accueillir les deux mains si nécessaire. La longueur totale de l’épée bâtarde oscille entre 1,20 m et 1,50 m (4 et 4,83 pieds).
+@10924	= ~Également appelée épée à une main et demie, l’épée bâtarde tire son nom du fait qu’elle se situe à mi-chemin entre l’épée à deux mains et l’épée longue. L’épée bâtarde possède une lame à double tranchant et une longue poignée, qui peut accueillir les deux mains si nécessaire. La longueur totale de l’épée bâtarde oscille entre 1,20 m et 1,50 m (4 et 4,83 pieds).
 
 PARAMÈTRES :
 
@@ -4972,7 +4972,7 @@ Poids : 4,08 kg (9 lb)
 Compétence : Arme exotique, épée bâtarde
 Type d’arme : À une main~
 @10925	= ~Épée bâtarde de faiblesse tranchante +2~
-@10926	= ~Également appelée épée à une main et demie, l’épée bâtarde tire son nom du fait qu’elle se situe à mi-chemin entre l’espadon et l’épée longue. L’épée bâtarde possède une lame à double tranchant et une longue poignée, qui peut accueillir les deux mains si nécessaire. La longueur totale de l’épée bâtarde oscille entre 1,20 m et 1,50 m.
+@10926	= ~Également appelée épée à une main et demie, l’épée bâtarde tire son nom du fait qu’elle se situe à mi-chemin entre l’épée à deux mains et l’épée longue. L’épée bâtarde possède une lame à double tranchant et une longue poignée, qui peut accueillir les deux mains si nécessaire. La longueur totale de l’épée bâtarde oscille entre 1,20 m et 1,50 m.
 
 PARAMÈTRES :
 
@@ -5339,7 +5339,7 @@ Type d’arme : À une main~
 //@10991	= ~Espadon +2~
 //@10992	= ~Vous pouvez conserver la description de l’objet, si vous n’avez pas besoin de la modifier.~
 //@10993	= ~Espadon Béni +2~
-@10994	= ~L’espadon est un dérivé de l’épée longue. En effet, les forgerons ont toujours cherché à améliorer les armes existantes. Dans ce but, la lame de l’épée longue s’est allongée. Il devint ensuite nécessaire d’agrandir la fusée, afin de pouvoir la saisir à deux mains, seul moyen de manier convenablement une telle lame. La fonction initiale de l’espadon était d’abattre les chevaliers et de briser les formations de piquiers. Celui-ci est particulièrement efficace car il est doté de certaines propriétés magiques.
+@10994	= ~L’épée à deux mains est un dérivé de l’épée longue. En effet, les forgerons ont toujours cherché à améliorer les armes existantes. Dans ce but, la lame de l’épée longue s’est allongée. Il devint ensuite nécessaire d’agrandir la fusée, afin de pouvoir la saisir à deux mains, seul moyen de manier convenablement une telle lame. La fonction initiale de l’épée à deux mains était d’abattre les chevaliers et de briser les formations de piquiers. Celle-ci est particulièrement efficace car elle est dotée de certaines propriétés magiques.
 
 PARAMÈTRES :
 
@@ -5351,14 +5351,14 @@ Spécial :
  Effet constant : Sous l’effet du sort Bénédiction
  Protection contre Imprécation : immunité contre le sort Imprécation et les effets négatifs de Cantique, Prière et Récitation
 Poids : 5,44 kg (12 lb)
-Compétence : Arme de guerre, grande épée
+Compétence : Arme de guerre, épée à deux mains
 Type d’arme : À deux mains~
 //@10995	= ~Espadon de Flammes +1~
 //@10996	= ~Vous pouvez conserver la description de l’objet, si vous n’avez pas besoin de la modifier.~
 //@10997	= ~Espadon infaillible~
 //@10998	= ~Vous pouvez conserver la description de l’objet, si vous n’avez pas besoin de la modifier.~
 //@10999	= ~Espadon des Sans- mes +5~
-@11000	= ~Les Chevaliers Tueurs de Xvim sont considérés comme l’un des groupes de guerriers les plus terrifiants qui soient. Ils doivent leur redoutable puissance non seulement à leur sang démoniaque, mais aussi à leur capacité à manier l’Espadon des Sans-Âmes, cette épée de grande taille qu’ils se font spécialement forger. L’espadon est l’arme par excellence du chevalier, conçue pour pouvoir venir à bout des cavaliers ennemis et pour briser les formations de piquiers. Toutefois, entre les mains expertes d’un Chevalier Tueur de Xvim, cet espadon tranche les corps de ses victimes pour littéralement absorber leur énergie vitale. L’Espadon des Sans-Âmes est donc logiquement devenu l’arme de prédilection des Chevaliers Tueurs de Xvim.
+@11000	= ~Les Chevaliers Tueurs de Xvim sont considérés comme l’un des groupes de guerriers les plus terrifiants qui soient. Ils doivent leur redoutable puissance non seulement à leur sang démoniaque, mais aussi à leur capacité à manier l’Épée à deux mains des Sans-Âmes, cette épée de grande taille qu’ils se font spécialement forger. L’épée à deux mains est l’arme par excellence du chevalier, conçue pour pouvoir venir à bout des cavaliers ennemis et pour briser les formations de piquiers. Toutefois, entre les mains expertes d’un Chevalier Tueur de Xvim, cette épée à deux mains tranche les corps de ses victimes pour littéralement absorber leur énergie vitale. L’Épée à deux mains des Sans-Âmes est donc logiquement devenu l’arme de prédilection des Chevaliers Tueurs de Xvim.
 
 PARAMÈTRES :
 
@@ -5370,10 +5370,10 @@ Spécial :
  Vampirique : 2d4 points de vie drainés de la cible et temporairement ajoutés à ceux du porteur (Degré de Difficulté de Vigueur de 25)
  Considérée comme une arme d’alignement mauvais
 Poids : 5,44 kg (12 lb)
-Compétence : Arme de guerre, espadon
+Compétence : Arme de guerre, épée à deux mains
 Type d’arme : À deux mains~
-@11001	= ~Espadon Dévoreur +5~
-@11002	= ~Les Chevaliers Tueurs de Xvim sont considérés comme l’un des groupes de guerriers les plus terrifiants qui soient. Ils doivent leur redoutable puissance non seulement à leur sang démoniaque, mais aussi à leur capacité à manier l’Espadon Dévoreur, cette épée de grande taille qu’ils se font spécialement forger. L’espadon est l’arme par excellence du chevalier, conçue pour pouvoir venir à bout des cavaliers ennemis et pour briser les formations de piquiers. Toutefois, entre les mains expertes d’un Chevalier Tueur de Xvim, cet espadon tranche les corps de ses victimes pour littéralement absorber leur énergie vitale. L’Espadon Dévoreur est donc logiquement devenu l’arme de prédilection des Chevaliers Tueurs de Xvim.
+@11001	= ~Épée à deux mains Dévoreuse +5~
+@11002	= ~Les Chevaliers Tueurs de Xvim sont considérés comme l’un des groupes de guerriers les plus terrifiants qui soient. Ils doivent leur redoutable puissance non seulement à leur sang démoniaque, mais aussi à leur capacité à manier l’Épée à deux mains Dévoreuse, cette épée de grande taille qu’ils se font spécialement forger. L’épée à deux mains est l’arme par excellence du chevalier, conçue pour pouvoir venir à bout des cavaliers ennemis et pour briser les formations de piquiers. Toutefois, entre les mains expertes d’un Chevalier Tueur de Xvim, cette épée à deux mains tranche les corps de ses victimes pour littéralement absorber leur énergie vitale. L’Épée à deux mains Dévoreuse est donc logiquement devenu l’arme de prédilection des Chevaliers Tueurs de Xvim.
 
 PARAMÈTRES :
 
@@ -5385,10 +5385,10 @@ Spécial :
  Vampirique : 3d4 points de vie drainés de la cible et temporairement ajoutés à ceux du porteur (Degré de Difficulté de Vigueur de 35)
  Considérée comme une arme d’alignement mauvais
 Poids : 5,44 kg (12 lb)
-Compétence : Arme de guerre, espadon
+Compétence : Arme de guerre, épée à deux mains
 Type d’arme : À deux mains~
 //@11003	= ~Espadon de Fureur +5~
-@11004	= ~L’espadon est un dérivé de l’épée longue. En effet, les forgerons ont toujours cherché à améliorer les armes existantes. Dans ce but, la lame de l’épée longue s’est allongée. Il devint ensuite nécessaire d’agrandir la fusée, afin de pouvoir la saisir à deux mains, seul moyen de manier convenablement une telle lame. La fonction initiale de l’espadon était d’abattre les chevaliers et de briser les formations de piquiers. Celui-ci est particulièrement efficace car il est doté de certaines propriétés magiques.
+@11004	= ~L’épée à deux mains est un dérivé de l’épée longue. En effet, les forgerons ont toujours cherché à améliorer les armes existantes. Dans ce but, la lame de l’épée longue s’est allongée. Il devint ensuite nécessaire d’agrandir la fusée, afin de pouvoir la saisir à deux mains, seul moyen de manier convenablement une telle lame. La fonction initiale de l’épée à deux mains était d’abattre les chevaliers et de briser les formations de piquiers. Celle-ci est particulièrement efficace car elle est dotée de certaines propriétés magiques.
 
 PARAMÈTRES :
 
@@ -5399,10 +5399,10 @@ Type de dégâts : Tranchants
 Spécial :
  Enchaînement : lorsque l’arme touche, il y a 20% de chance qu’une attaque supplémentaire soit portée, comme si le porteur venait de tuer une créature avec le don Enchaînement.
 Poids : 5,44 kg (12 lb)
-Compétence : Arme de guerre, espadon
+Compétence : Arme de guerre, épée à deux mains
 Type d’arme : À deux mains~
-@11005	= ~Espadon de Droiture~
-@11006	= ~L’espadon est une évolution de l’épée longue. En effet, les forgerons ont toujours cherché à améliorer les armes existantes. Dans ce but, la lame de l’épée longue s’est allongée. Il devint ensuite nécessaire d’agrandir la fusée, afin de pouvoir la saisir à deux mains, seul moyen de manier convenablement une telle lame. La fonction initiale de l’espadon était d’abattre les chevaliers et de briser les formations de piquiers. Celui-ci est particulièrement efficace puisqu’il a été imprégné de quelques propriétés magiques.
+@11005	= ~Épée à deux mains de Droiture~
+@11006	= ~L’épée à deux mains est une évolution de l’épée longue. En effet, les forgerons ont toujours cherché à améliorer les armes existantes. Dans ce but, la lame de l’épée longue s’est allongée. Il devint ensuite nécessaire d’agrandir la fusée, afin de pouvoir la saisir à deux mains, seul moyen de manier convenablement une telle lame. La fonction initiale de l’épée à deux mains était d’abattre les chevaliers et de briser les formations de piquiers. Celle-ci est particulièrement efficace puisqu’elle a été imprégnée de quelques propriétés magiques.
 
 PARAMÈTRES :
 
@@ -5414,12 +5414,12 @@ Spécial :
  Sainte : +1d6 de dégâts contre les créatures maléfiques. Considérée comme une arme d’alignement bon.
  Loyale : +1d6 de dégâts contre les créatures chaotiques. Considérée comme une arme d’alignement loyal.
 Poids : 5,44 kg (12 lb)
-Compétence : Arme de guerre, espadon
+Compétence : Arme de guerre, épée à deux mains
 Type d’arme : À deux mains
 Force requise : 18~
 
-@11007	= ~Espadon de Perfection~
-@11008	= ~L’espadon est un dérivé de l’épée longue. En effet, les forgerons ont toujours cherché à améliorer les armes existantes. Dans ce but, la lame de l’épée longue s’est allongée. Il devint ensuite nécessaire d’agrandir la fusée, afin de pouvoir la saisir à deux mains, seul moyen de manier convenablement une telle lame. La fonction initiale de l’espadon était d’abattre les chevaliers et de briser les formations de piquiers. Celui-ci est particulièrement efficace car il est doté de certaines propriétés magiques.
+@11007	= ~Épée à deux mains de Perfection~
+@11008	= ~L’épée à deux mains est un dérivé de l’épée longue. En effet, les forgerons ont toujours cherché à améliorer les armes existantes. Dans ce but, la lame de l’épée longue s’est allongée. Il devint ensuite nécessaire d’agrandir la fusée, afin de pouvoir la saisir à deux mains, seul moyen de manier convenablement une telle lame. La fonction initiale de l’épée à deux mains était d’abattre les chevaliers et de briser les formations de piquiers. Celle-ci est particulièrement efficace car elle est dotée de certaines propriétés magiques.
 
 PARAMÈTRES :
 
@@ -5430,10 +5430,10 @@ Spécial :
  Perfection : gagne un bonus d’attaque et de dégâts égal à la somme des bonus de Dextérité, Constitution, Intelligence, Sagesse et Charisme du porteur (jusqu’à un maximum de +20)
  Coup certain (infaillible) : cette arme est considérée comme +5 pour les créatures qui requièrent une arme magique pour être touchées
 Poids : 5,44 kg (12 lb)
-Compétence : Arme de guerre, espadon
+Compétence : Arme de guerre, épée à deux mains
 Type d’arme : À deux mains~
 //@11009	= ~Espadon, Défenseur de Givre~
-@11010	= ~L’espadon est un dérivé de l’épée longue. En effet, les forgerons ont toujours cherché à améliorer les armes existantes. Dans ce but, la lame de l’épée longue s’est allongée. Il devint ensuite nécessaire d’agrandir la fusée, afin de pouvoir la saisir à deux mains, seul moyen de manier convenablement une telle lame. La fonction initiale de l’espadon était d’abattre les chevaliers et de briser les formations de piquiers. Celui-ci est particulièrement efficace, car il a été imprégné de quelques propriétés magiques.
+@11010	= ~L’épée à deux mains est un dérivé de l’épée longue. En effet, les forgerons ont toujours cherché à améliorer les armes existantes. Dans ce but, la lame de l’épée longue s’est allongée. Il devint ensuite nécessaire d’agrandir la fusée, afin de pouvoir la saisir à deux mains, seul moyen de manier convenablement une telle lame. La fonction initiale de l’épée à deux mains était d’abattre les chevaliers et de briser les formations de piquiers. Celle-ci est particulièrement efficace, car elle a été imprégnée de quelques propriétés magiques.
 
 PARAMÈTRES :
 
@@ -5446,13 +5446,13 @@ Spécial :
   Résistance : 30/- à la résistance au froid
   Coup certain (infaillible) : cette arme est considérée comme +5 pour les créatures qui requièrent une arme magique pour être touchées
 Poids : 5,44 kg (12 lb)
-Compétence : Arme de guerre, espadon
+Compétence : Arme de guerre, épée à deux mains
 Type d’arme : À deux mains
 Force requise : 16~
 //@11011	= ~Espadon de Flammes +3~
 //@11012	= ~Vous pouvez conserver la description de l’objet, si vous n’avez pas besoin de la modifier.~
 //@11013	= ~Espadon du Défenseur~
-@11014	= ~L’espadon est un dérivé de l’épée longue. En effet, les forgerons ont toujours cherché à améliorer les armes existantes. Dans ce but, la lame de l’épée longue s’est allongée. Il devint ensuite nécessaire d’agrandir la fusée, afin de pouvoir la saisir à deux mains, seul moyen de manier convenablement une telle lame. La fonction initiale de l’espadon était d’abattre les chevaliers et de briser les formations de piquiers. Celui-ci est particulièrement efficace, car il a été imprégné de quelques propriétés magiques.
+@11014	= ~L’épée à deux mains est un dérivé de l’épée longue. En effet, les forgerons ont toujours cherché à améliorer les armes existantes. Dans ce but, la lame de l’épée longue s’est allongée. Il devint ensuite nécessaire d’agrandir la fusée, afin de pouvoir la saisir à deux mains, seul moyen de manier convenablement une telle lame. La fonction initiale de l’épée à deux mains était d’abattre les chevaliers et de briser les formations de piquiers. Celle-ci est particulièrement efficace, car elle a été imprégnée de quelques propriétés magiques.
 
 PARAMÈTRES :
 
@@ -5461,7 +5461,7 @@ Type de dégâts : Tranchants
 Spécial :
   Bonus de bouclier : +2
 Poids : 5,44 kg (12 lb)
-Compétence : Arme de guerre, espadon
+Compétence : Arme de guerre, épée à deux mains
 Type d’arme : À deux mains
 Force requise : 18~
 @11015	= ~Couperet +1~
@@ -5490,7 +5490,7 @@ Type de dégâts : Tranchants
 Spécial :
   Anathème : 20 % de chances par coup au but de lancer Anathème sur la cible
 Poids : 5,44 kg (12 lb)
-Compétence : Arme de guerre, espadon
+Compétence : Arme de guerre, épée à deux mains
 Type d’arme : À deux mains~
 //@11021	= ~Légende de Ciel Errant~
 //@11022	= ~Vous pouvez conserver la description de l’objet, si vous n’avez pas besoin de la modifier.~
@@ -5508,7 +5508,7 @@ Type de dégâts : Tranchants
 Spécial
  Imprécation : bonus de +3 au jet d’attaque contre les humains, +2d6+3 points de dégâts contre les humains
 Poids : 5,44 kg (12 lb)
-Compétence : Arme de guerre, espadon
+Compétence : Arme de guerre, épée à deux mains
 Type d’arme : À deux mains~
 //@11025	= ~Coup de Tonnerre~
 @11026	= ~Cette épée massive, qui a dû être forgée à l’attention d’un guerrier doté d’une force colossale, est aussi élégante que repoussante. Sa lame métallique a été renforcée par des ossements humains, tandis que son manche et son fourreau sont recouverts de chair humaine.
@@ -5525,7 +5525,7 @@ Spécial
  Imprécation : bonus de +3 au jet d’attaque contre les humains, +2d6+3 points de dégâts contre les humains
  Foudre intense : +1d6 points de dégâts (électricité) et 10% de chances d’infliger +1d10 points de dégâts supplémentaires (électricité)
 Poids : 5,44 kg (12 lb)
-Compétence : Arme de guerre, espadon
+Compétence : Arme de guerre, épée à deux mains
 Type d’arme : À deux mains~
 //@11027	= ~Bâton~
 //@11028	= ~Vous pouvez conserver la description de l’objet, si vous n’avez pas besoin de la modifier.~
@@ -5867,7 +5867,7 @@ Poids : 1,36 kg (3 lb)
 Compétence : Arme courante, bâton
 Type d’arme : À une main~
 //@11091	= ~Bâton Inoffensif de Ryomaru~
-@11092	= ~Ryomaru était l’un des plus grands espions et assassins du clan Kumo de Kozakura, à Kara-Tur, et son Bâton Inoffensif est tout sauf inoffensif. La majeure partie de sa longueur creuse est constituée d’une série de compartiments contenant des poudres toxiques, des fléchettes à ressort, des chaînes lestées, des pointes saillantes, des crochets d’enchevêtrement et diverses autres armes dissimulées. Lorsqu’il est utilisé au combat, il se peut toujours qu’un ou plusieurs des vilains petits "tours" du bâton se déclenchent contre un adversaire pris au dépourvu. Cependant, il faut faire très attention à son utilisation - l’arme peut facilement blesser un porteur négligent.
+@11092	= ~Ryomaru était l’un des plus grands espions et assassins du clan Kumo de Kozakura, à Kara-Tur, et son Bâton Inoffensif est tout sauf inoffensif. La majeure partie de sa longueur creuse est constituée d’une série de compartiments contenant des poudres toxiques, des dards à ressort, des chaînes lestées, des pointes saillantes, des crochets d’enchevêtrement et diverses autres armes dissimulées. Lorsqu’il est utilisé au combat, il se peut toujours qu’un ou plusieurs des vilains petits "tours" du bâton se déclenchent contre un adversaire pris au dépourvu. Cependant, il faut faire très attention à son utilisation - l’arme peut facilement blesser un porteur négligent.
 
 Ryomaru lui-même n’a utilisé le bâton que lors de trois missions, le confiant finalement au temple d’Hojori - une couverture pour le clan Kumo - et passant à des armes encore plus sournoises et dangereuses. Lorsque le célèbre voleur "Poulet" Wu Wei - ainsi nommé pour le tatouage de faucon sur sa poitrine - cambriola le temple, les Kumo découvrirent rapidement son implication et le traquèrent jusqu’à sa patrie de Shou Lung. Wu Wei fut contraint de fuir à travers la mer pour échapper à leur colère, ce qui provoqua l’envoi de trois autres groupes d’assassins Kumo : un pour traverser l’océan oriental et retrouver Wu Wei, un deuxième pour tuer le groupe initial qui n’avait pas réussi à l’attraper à Shou Lung, et un troisième pour torturer puis exécuter tous les parents vivants de Wu Wei.
 
@@ -5881,7 +5881,7 @@ Spécial :
  Brume des Trois Jades :
  	15% de chances d’empoisonner la cible (DD de Vigueur de 18)
    	1% de chances d’empoisonner le porteur (DD de Vigueur de 18)
- Fléchettes Volantes :
+ Dards Volants :
   	5% de chances d’infliger 8d4 de dégâts perforants
  Pieuvre de fer :
   	5% de chances d’infliger 1d8 de dégâts contondants à la cible
@@ -5902,7 +5902,7 @@ Poids : 2,72 kg (6 lb)
 Compétence : Arme courante, bâton
 Type d’arme : À deux mains~
 
-@11094	= ~Ryomaru était l’un des plus grands espions et assassins du clan Kumo de Kozakura, à Kara-Tur, et son Bâton Inoffensif est tout sauf inoffensif. La majeure partie de sa longueur creuse est constituée d’une série de compartiments contenant des poudres toxiques, des fléchettes à ressort, des chaînes lestées, des pointes saillantes, des crochets d’enchevêtrement et diverses autres armes dissimulées. Lorsqu’il est utilisé au combat, il se peut toujours qu’un ou plusieurs des vilains petits "tours" du bâton se déclenchent contre un adversaire pris au dépourvu. Cependant, il faut faire très attention à son utilisation - l’arme peut facilement blesser un porteur négligent.
+@11094	= ~Ryomaru était l’un des plus grands espions et assassins du clan Kumo de Kozakura, à Kara-Tur, et son Bâton Inoffensif est tout sauf inoffensif. La majeure partie de sa longueur creuse est constituée d’une série de compartiments contenant des poudres toxiques, des dards à ressort, des chaînes lestées, des pointes saillantes, des crochets d’enchevêtrement et diverses autres armes dissimulées. Lorsqu’il est utilisé au combat, il se peut toujours qu’un ou plusieurs des vilains petits "tours" du bâton se déclenchent contre un adversaire pris au dépourvu. Cependant, il faut faire très attention à son utilisation - l’arme peut facilement blesser un porteur négligent.
 
 Ryomaru lui-même n’a utilisé le bâton que lors de trois missions, le confiant finalement au temple d’Hojori - une couverture pour le clan Kumo - et passant à des armes encore plus sournoises et dangereuses. Lorsque le célèbre voleur "Poulet" Wu Wei - ainsi nommé pour le tatouage de faucon sur sa poitrine - cambriola le temple, les Kumo découvrirent rapidement son implication et le traquèrent jusqu’à sa patrie de Shou Lung. Wu Wei fut contraint de fuir à travers la mer pour échapper à leur colère, ce qui provoqua l’envoi de trois autres groupes d’assassins Kumo : un pour traverser l’océan oriental et retrouver Wu Wei, un deuxième pour tuer le groupe initial qui n’avait pas réussi à l’attraper à Shou Lung, et un troisième pour torturer puis exécuter tous les parents vivants de Wu Wei.
 
@@ -5918,7 +5918,7 @@ Spécial :
 Brume des Trois Jades :
  	20% de chances d’empoisonner la cible (DD de Vigueur de 24)
    	1% de chances d’empoisonner le porteur (DD de Vigueur de 24)
- Fléchettes Volantes :
+ Dards Volants :
  	10% de chances d’infliger 8d4+8 de dégâts perforants à la cible
  Pieuvre de fer :
  	10% de chances d’infliger 8d2 points de dégâts contondants à la cible
@@ -8689,7 +8689,7 @@ Type d’arme : À une main~
 //@11629	= ~Fléchette + 1~
 //@11630	= ~Vous pouvez conserver la description de l’objet, si vous n’avez pas besoin de la modifier.~
 //@11631	= ~Fléchette d’Étourdissement~
-@11632	= ~La fléchette d’étourdissement ressemble à n’importe quelle autre fléchette, mis à part qu’elle semble vibrer doucement lorsqu’on la tient en main. On ne se rend compte de sa véritable nature que quand elle est lancée avec succès sur une cible.
+@11632	= ~Le dard d’étourdissement ressemble à n’importe quel autre dard, mis à part qu’il semble vibrer doucement lorsqu’on la tient en main. On ne se rend compte de sa véritable nature que quand il est lancé avec succès sur une cible.
 
 PARAMÈTRES :
 
@@ -8700,7 +8700,7 @@ Poids : 0
 Compétence : Arme courante, projectile
 Type d’arme : À une main~
 //@11633	= ~Fléchette sanglante~
-@11634	= ~Cette fléchette dispose de nombreuses dentelures acérées destinées à aggraver les blessures.
+@11634	= ~Ce dard dispose de nombreuses dentelures acérées destinées à aggraver les blessures.
 
 PARAMÈTRES :
 
@@ -8711,8 +8711,8 @@ Spécial :
 Poids : 0
 Compétence : Arme courante, projectile
 Type d’arme : À une main~
-@11635	= ~Fléchette Merveilleuse de Zilzanzer +5~
-@11636	= ~Zilzanzer, le mage excentrique connu pour son Anneau de la Gorgone, a également créé plusieurs petites armes de jet magiques. Il vendit ses "Fléchettes Merveilleuses de Zilzanzer" à plusieurs de ses amis. Contrairement à bon nombre de ses créations, ces fléchettes avaient vraiment l’effet escompté. Il en créa un nombre assez important avant de mourir prématurément.
+@11635	= ~Dard Merveilleux de Zilzanzer +5~
+@11636	= ~Zilzanzer, le mage excentrique connu pour son Anneau de la Gorgone, a également créé plusieurs petites armes de jet magiques. Il vendit ses "Dards Merveilleux de Zilzanzer" à plusieurs de ses amis. Contrairement à bon nombre de ses créations, ces dards avaient vraiment l’effet escompté. Il en créa un nombre assez important avant de mourir prématurément.
 
 PARAMÈTRES :
 
@@ -8722,11 +8722,11 @@ Enchantement : +5
 Type de dégâts : Projectile (perforants)
 Spécial :
   Vitesse : 4 attaques supplémentaires par round de combat. Ces attaques peuvent ignorer le plafond de cinq attaques par round.
-Poids : 0 
+Poids : 0
 Compétence : Arme courante, projectile
 Type d’arme : À une main~
-@11637	= ~Fléchette de Rafale boomerang +1~
-@11638	= ~La fléchette est une flèche de petite taille qui se lance à la main. Des lignes de puissance ont été tracées avec soins sur celle-ci.
+@11637	= ~Dard de Rafale boomerang +1~
+@11638	= ~Le dard est une flèche de petite taille qui se lance à la main. Des lignes de puissance ont été tracées avec soins sur celui-ci.
 
 PARAMÈTRES :
 
@@ -8742,7 +8742,7 @@ Poids : 0
 Compétence : Arme courante, projectile
 Type d’arme : À une main~
 //@11639	= ~Fléchette boomerang à pointe empoisonnée~
-@11640	= ~La fléchette est une flèche de petite taille qui se lance à la main. Des lignes de puissance ont été tracées avec soins sur celle-ci.
+@11640	= ~Le dard est une flèche de petite taille qui se lance à la main. Des lignes de puissance ont été tracées avec soins sur celui-ci.
 
 PARAMÈTRES :
 
@@ -8755,7 +8755,7 @@ Poids : 0
 Compétence : Arme courante, projectile
 Type d’arme : À une main~
 //@11641	= ~Fléchette de Flammes +1~
-@11642	= ~La fléchette est une flèche de petite taille qui se lance à la main. Des lignes de puissance ont été tracées avec soins sur celle-ci.
+@11642	= ~Le dard est une flèche de petite taille qui se lance à la main. Des lignes de puissance ont été tracées avec soins sur celui-ci.
 
 PARAMÈTRES :
 
@@ -8769,7 +8769,7 @@ Poids : 0
 Compétence : Arme courante, projectile
 Type d’arme : À une main~
 //@11643	= ~Fléchette boomerang de Givre~
-@11644	= ~La fléchette est une flèche de petite taille qui se lance à la main. Des lignes de puissance ont été tracées avec soins sur celle-ci.
+@11644	= ~Le dard est une flèche de petite taille qui se lance à la main. Des lignes de puissance ont été tracées avec soins sur celui-ci.
 
 PARAMÈTRES :
 
@@ -8781,8 +8781,8 @@ Spécial :
 Poids : 0
 Compétence : Arme courante, projectile
 Type d’arme : À une main~
-@11645	= ~Fléchette électrique~
-@11646	= ~La fléchette est une flèche de petite taille qui se lance à la main. Des lignes de puissance ont été tracées avec soins sur celle-ci.
+@11645	= ~Dard électrique~
+@11646	= ~Le dard est une flèche de petite taille qui se lance à la main. Des lignes de puissance ont été tracées avec soins sur celui-ci.
 
 PARAMÈTRES :
 
@@ -8793,7 +8793,7 @@ Spécial :
 Poids : 0
 Compétence : Arme courante, projectile
 Type d’arme : À une main~
-@11647	= ~Fléchette infaillible~
+@11647	= ~Dard infaillible~
 //@11648	= ~Vous pouvez conserver la description de l’objet, si vous n’avez pas besoin de la modifier.~
 //@11649	= ~Fléchette de maître~
 //@11650	= ~Vous pouvez conserver la description de l’objet, si vous n’avez pas besoin de la modifier.~
@@ -8805,8 +8805,8 @@ Type d’arme : À une main~
 //@11656	= ~Vous pouvez conserver la description de l’objet, si vous n’avez pas besoin de la modifier.~
 //@11657	= ~Fléchette +2~
 //@11658	= ~Vous pouvez conserver la description de l’objet, si vous n’avez pas besoin de la modifier.~
-@11659	= ~Fléchette glaciale +5~
-@11660	= ~La fléchette est une flèche de petite taille qui se lance à la main. De fines runes argentées ont été gravées sur celles-ci pour en améliorer les performances.
+@11659	= ~Dard glacial +5~
+@11660	= ~Le dard est une flèche de petite taille qui se lance à la main. De fines runes argentées ont été gravées sur celui-ci pour en améliorer les performances.
 
 PARAMÈTRES :
 
@@ -8820,10 +8820,10 @@ Spécial :
 Poids : 0
 Compétence : Arme courante, projectile
 Type d’arme : À une main~
-@11661	= ~Fléchette de verre +1~
+@11661	= ~Dard de verre +1~
 //@11662	= ~Vous pouvez conserver la description de l’objet, si vous n’avez pas besoin de la modifier.~
-@11663	= ~Fléchettes de Folie +1~
-@11664	= ~La fléchette est une flèche de petite taille qui se lance à la main. De fines runes argentées ont été gravées sur celles-ci pour en améliorer les performances.
+@11663	= ~Dards de Folie +1~
+@11664	= ~Le dard est une flèche de petite taille qui se lance à la main. De fines runes argentées ont été gravées sur celui-ci pour en améliorer les performances.
 
 PARAMÈTRES :
 
@@ -8836,10 +8836,10 @@ Spécial :
 Poids : 0
 Compétence : Arme courante, projectile
 Type d’arme : À une main~
-@11665	= ~Fléchette de Flammes +5~
+@11665	= ~Dard de Flammes +5~
 //@11666	= ~Vous pouvez conserver la description de l’objet, si vous n’avez pas besoin de la modifier.~
-@11667	= ~Fléchette acérée +5~
-@11668	= ~La fléchette est une flèche de petite taille qui se lance à la main. Des lignes de puissance ont été tracées avec soins sur celle-ci.
+@11667	= ~Dard acéré +5~
+@11668	= ~Le dard est une flèche de petite taille qui se lance à la main. Des lignes de puissance ont été tracées avec soins sur celui-ci.
 
 PARAMÈTRES :
 
@@ -8852,8 +8852,8 @@ Spécial :
 Poids : 0
 Compétence : Arme courante, projectile
 Type d’arme : À une main~
-@11669	= ~Fléchette à pointe acide +3~
-@11670	= ~La fléchette est une flèche de petite taille qui se lance à la main. Des lignes de puissance ont été tracées avec soins sur celle-ci.
+@11669	= ~Dard à pointe acide +3~
+@11670	= ~Le dard est une flèche de petite taille qui se lance à la main. Des lignes de puissance ont été tracées avec soins sur celui-ci.
 
 PARAMÈTRES :
 
@@ -8867,9 +8867,9 @@ Poids : 0
 Compétence : Arme courante, projectile
 Type d’arme : À une main~
 @11671	= ~Théorèmes d’Adron +1~
-@11672	= ~Adron le sage était un grand professeur, qui se faisait un malin plaisir, dans chaque démonstration, d’asséner son argument final avec autant de force que possible. En guise de plaisanterie, plusieurs de ses élèves inscrivirent certains de ses théorèmes sur une série de fléchettes, qu’ils lui offrirent le jour de sa retraite. Leur choix de cadeau était fort discutable, car Adron était également connu pour ses sautes d’humeur, et il en fit la preuve en lançant aussitôt les fléchettes sur ses élèves… pour s’apercevoir que les théorèmes conféraient aux projectiles le pouvoir de mieux trouver leur cible. Fort heureusement pour les jeunes gens, ils se montrèrent aussi habiles pour éviter les dards que pour manquer leurs cours et il n’y eut aucun dégât en dehors de quelques robes souillées.
+@11672	= ~Adron le sage était un grand professeur, qui se faisait un malin plaisir, dans chaque démonstration, d’asséner son argument final avec autant de force que possible. En guise de plaisanterie, plusieurs de ses élèves inscrivirent certains de ses théorèmes sur une série de dards, qu’ils lui offrirent le jour de sa retraite. Leur choix de cadeau était fort discutable, car Adron était également connu pour ses sautes d’humeur, et il en fit la preuve en lançant aussitôt les dards sur ses élèves… pour s’apercevoir que les théorèmes conféraient aux projectiles le pouvoir de mieux trouver leur cible. Fort heureusement pour les jeunes gens, ils se montrèrent aussi habiles pour éviter les dards que pour manquer leurs cours et il n’y eut aucun dégât en dehors de quelques robes souillées.
 
-Les fléchettes d’Adron furent rangées dans un boîtier fait sur mesure et entreposées à l’université, où on les déroba bien des années plus tard. Depuis, elles ont été aperçues à plusieurs reprises aux quatre coins des Royaumes, et les théorèmes d’Adron les accompagnent comme au premier jour.
+Les dards d’Adron furent rangés dans un boîtier fait sur mesure et entreposées à l’université, où on les déroba bien des années plus tard. Depuis, ils ont été aperçus à plusieurs reprises aux quatre coins des Royaumes, et les théorèmes d’Adron les accompagnent comme au premier jour.
 
 PARAMÈTRES :
 
@@ -8884,9 +8884,9 @@ Compétence : Arme courante, projectile
 Type d’arme : À une main
 Intelligence minimale de 16 requise~
 @11673	= ~Théorèmes Interminables d’Adron +3~
-@11674	= ~Adron le sage était un grand professeur, qui se faisait un malin plaisir, dans chaque démonstration, d’asséner son argument final avec autant de force que possible. En guise de plaisanterie, plusieurs de ses élèves inscrivirent certains de ses théorèmes sur une série de fléchettes, qu’ils lui offrirent le jour de sa retraite. Leur choix de cadeau était fort discutable, car Adron était également connu pour ses sautes d’humeur, et il en fit la preuve en lançant aussitôt les fléchettes sur ses élèves… pour s’apercevoir que les théorèmes conféraient aux projectiles le pouvoir de mieux trouver leur cible. Fort heureusement pour les jeunes gens, ils se montrèrent aussi habiles pour éviter les dards que pour manquer leurs cours et il n’y eut aucun dégât en dehors de quelques robes souillées.
+@11674	= ~Adron le sage était un grand professeur, qui se faisait un malin plaisir, dans chaque démonstration, d’asséner son argument final avec autant de force que possible. En guise de plaisanterie, plusieurs de ses élèves inscrivirent certains de ses théorèmes sur une série de dards, qu’ils lui offrirent le jour de sa retraite. Leur choix de cadeau était fort discutable, car Adron était également connu pour ses sautes d’humeur, et il en fit la preuve en lançant aussitôt les dards sur ses élèves… pour s’apercevoir que les théorèmes conféraient aux projectiles le pouvoir de mieux trouver leur cible. Fort heureusement pour les jeunes gens, ils se montrèrent aussi habiles pour éviter les dards que pour manquer leurs cours et il n’y eut aucun dégât en dehors de quelques robes souillées.
 
-Les fléchettes d’Adron furent rangées dans un boîtier fait sur mesure et entreposées à l’université, où on les déroba bien des années plus tard. Depuis, elles ont été aperçues à plusieurs reprises aux quatre coins des Royaumes, et les théorèmes d’Adron les accompagnent comme au premier jour.
+Les dards d’Adron furent rangés dans un boîtier fait sur mesure et entreposées à l’université, où on les déroba bien des années plus tard. Depuis, ils ont été aperçus à plusieurs reprises aux quatre coins des Royaumes, et les théorèmes d’Adron les accompagnent comme au premier jour.
 
 PARAMÈTRES :
 
@@ -8937,9 +8937,9 @@ Spécial :
 Poids : 0,45 kg (1 lb)
 Compétence : Arme courante, projectile
 Type d’arme : À une main~
-@11679	= ~Fléchette de Peste +1~
+@11679	= ~Dard de Peste +1~
 //@11680	= ~Vous pouvez conserver la description de l’objet, si vous n’avez pas besoin de la modifier.~
-@11681	= ~Fléchette de Peste Néfaste +3~
+@11681	= ~Dard de Peste Néfaste +3~
 //@11682	= ~Vous pouvez conserver la description de l’objet, si vous n’avez pas besoin de la modifier.~
 
 //@11683	= ~Arc court~
@@ -12198,8 +12198,8 @@ Spécial :
 Poids : 0,45 kg (1 lb)
 Compétence : Arme courante, petite lame
 Type d’arme : À une main~
-@12471	= ~Fléchette boomerang de Météore Minuscule~
-@12472	= ~La fléchette est une flèche de petite taille qui se lance à la main. Des lignes de puissance ont été tracées avec soins sur celle-ci.
+@12471	= ~Dard boomerang de Météore Minuscule~
+@12472	= ~Le dard est une flèche de petite taille qui se lance à la main. Des lignes de puissance ont été tracées avec soins sur celui-ci.
 
 PARAMÈTRES :
 
@@ -12243,7 +12243,7 @@ Bonus d’armure générique : +1
 Effet constant : le porteur est sous l’effet du sort Expertise de bourreau.
 Poids : 0,91 kg (2 lb)~
 @12479	= ~Écailles de Dragon Gardien~
-@12480	= ~Coulon, le forgeron de Kuldahar, a fabriqué cette armure à partir des écailles de Chahopek, le dragon noir Gardien d’un Passage menant de Kuldahar au Chult. Cette fantastique armure offre une protection supérieure à celle d’une armure de plates complète, tout en étant aussi peu encombrante qu’une armure de cuir.
+@12480	= ~Coulon, le forgeron de Kuldahar, a fabriqué cette armure à partir des écailles de Chahopek, le dragon noir Gardien d’un Passage menant de Kuldahar au Chult. Cette fantastique armure offre une protection supérieure à celle d’un harnois plain, tout en étant aussi peu encombrante qu’une armure de cuir.
 
 PARAMÈTRES :
 
@@ -12256,7 +12256,7 @@ Résistance :
   30/- à la résistance à l’acide
 Poids : 4,54 kg (10 lb)~
 @12481	= ~Écailles de Dragon Gardien~ //CdF
-@12482	= ~Coulon, le forgeron de Kuldahar, a fabriqué cette armure à partir des écailles de Chahopek, le dragon noir Gardien d’un Passage menant de Kuldahar au Chult. Cette fantastique armure offre une protection supérieure à celle d’une armure de plates complète, tout en étant aussi peu encombrante qu’une armure de cuir.
+@12482	= ~Coulon, le forgeron de Kuldahar, a fabriqué cette armure à partir des écailles de Chahopek, le dragon noir Gardien d’un Passage menant de Kuldahar au Chult. Cette fantastique armure offre une protection supérieure à celle d’un harnois plain, tout en étant aussi peu encombrante qu’une armure de cuir.
 
 PARAMÈTRES :
 
@@ -12373,8 +12373,8 @@ Malus de jet d’armure : -6
 Spécial :
   Lorsque ses points de vie sont inférieurs à 50 %, le porteur bénéficie d’Héroïsme, comme s’il possédait le don.
 Poids : 20,41 kg (45 lb)~
-@12499	= ~Demi-harnois d’Expertise +4~
-@12500	= ~Cette armure est une cotte de mailles, mais des plaques de métal ont été rajoutées pour protéger les zones vitales. Des boucles et des sangles servent à assembler le tout et à répartir le poids, mais le harnois plain tient quand même mieux en place. De plus, ce demi-harnois est enchanté et confère un bonus supplémentaire de classe d’armure à son porteur.
+@12499	= ~Armure à plaques d’Expertise +4~
+@12500	= ~Cette armure est une cotte de mailles, mais des plaques de métal ont été rajoutées pour protéger les zones vitales. Des boucles et des sangles servent à assembler le tout et à répartir le poids, mais le harnois plain tient quand même mieux en place. De plus, cette armure à plaques est enchantée et confère un bonus supplémentaire de classe d’armure à son porteur.
 
 PARAMÈTRES :
 
@@ -12387,8 +12387,8 @@ Spécial :
   Bonus à la CA générique : +5
   Malus d’attaque : -5
 Poids : 18,14 kg (40 lb)~
-@12501	= ~Demi-harnois de Force divine +3~
-@12502	= ~Cette armure est une cotte de mailles, mais des plaques de métal ont été rajoutées pour protéger les zones vitales. Des boucles et des sangles servent à assembler le tout et à répartir le poids, mais le harnois plain tient quand même mieux en place. De plus, ce demi-harnois est enchanté et confère un bonus supplémentaire de classe d’armure à son porteur.
+@12501	= ~Armure à plaques de Force divine +3~
+@12502	= ~Cette armure est une cotte de mailles, mais des plaques de métal ont été rajoutées pour protéger les zones vitales. Des boucles et des sangles servent à assembler le tout et à répartir le poids, mais le harnois plain tient quand même mieux en place. De plus, cette armure à plaques est enchantée et confère un bonus supplémentaire de classe d’armure à son porteur.
 
 PARAMÈTRES :
 
@@ -12653,8 +12653,8 @@ Poids : 0,45 kg (1 lb)
 Compétence : Arme exotique, épée bâtarde
 Type d’arme : À une main~
 
-@12551	= ~Espadon du Bourreau +5~
-@12552	= ~L’espadon est un dérivé de l’épée longue. En effet, les forgerons ont toujours cherché à améliorer les armes existantes. Dans ce but, la lame de l’épée longue s’est allongée. Il devint ensuite nécessaire d’agrandir la fusée, afin de pouvoir la saisir à deux mains, seul moyen de manier convenablement une telle lame. La fonction initiale de l’espadon était d’abattre les chevaliers et de briser les formations de piquiers. Celui-ci est particulièrement efficace car il est doté de certaines propriétés magiques.
+@12551	= ~Épée à deux mains du Bourreau +5~
+@12552	= ~L’épée à deux mains est un dérivé de l’épée longue. En effet, les forgerons ont toujours cherché à améliorer les armes existantes. Dans ce but, la lame de l’épée longue s’est allongée. Il devint ensuite nécessaire d’agrandir la fusée, afin de pouvoir la saisir à deux mains, seul moyen de manier convenablement une telle lame. La fonction initiale de l’épée à deux mains était d’abattre les chevaliers et de briser les formations de piquiers. Celle-ci est particulièrement efficace car elle est dotée de certaines propriétés magiques.
 
 PARAMÈTRES :
 
@@ -12665,7 +12665,7 @@ Type de dégâts : Tranchants
 Spécial :
   Coup critique sur un jet de 12 à 20
 Poids : 5,44 kg (12 lb)
-Compétence : Arme de guerre, grande épée
+Compétence : Arme de guerre, épée à deux mains
 Type d’arme : À deux mains~
 @12553	= ~Flèches d’acide +4~
 @12554	= ~Cette flèche enduite d’acide transperce non seulement la chair de l’ennemi au moment de l’impact, mais augmente également la gravité de la blessure en rongeant les chairs autour.
@@ -13665,7 +13665,7 @@ PARAMÈTRES :
 Spécial : les attaques étourdissantes du porteur bénéficient de +2 au DD de sauvegarde.
 Poids : 0,91 kg (2 lb)~
 @12737 = ~Ceinture à munitions~
-@12738 = ~Ce baudrier est parfait pour transporter des projectiles de fronde, des fléchettes, des flèches, des carreaux, des dagues de jet, des haches de lancer ou des marteaux de jet.
+@12738 = ~Ce baudrier est parfait pour transporter des projectiles de fronde, des dards, des flèches, des carreaux, des dagues de jet, des haches de lancer ou des marteaux de jet.
 
 PARAMÈTRES :
 
@@ -14506,7 +14506,7 @@ Type de dégâts : Tranchants
 Spécial :
   Mort aux Piquiers dévie les premiers dégâts perforants (corps à corps) qui auraient dû toucher le porteur à chaque round.
 Poids : 5,44 kg (12 lb)
-Compétence : Arme de guerre, grande épée
+Compétence : Arme de guerre, épée à deux mains
 Type d’arme : À deux mains~
 @12913	= ~Ruine du Piquier~
 @12914	= ~Cette lame ébréchée et ternie a longtemps servi le seigneur de guerre Kath Tahl, un bandit qui parcourait les contrées du Mitan occidental. Kath aimait à décimer les milices des paysans afin de dissuader les autres communautés de lui résister et c’est à cette fin qu’il utilisait cette épée. Lorsque les défenseurs nerveux tentaient de former une ligne de piques, Kath et ses hommes lourdement armés se ruaient sur eux pour briser leurs armes et leurs rangs. Une fois les villageois mis en déroute, ses cavaliers entraient en action et s’emparaient de tout ce qu’ils pouvaient. Kath connut une fin peu enviable le jour où Marhap Barbenoire, un seigneur de guerre rival, anéantit son armée.
@@ -14520,7 +14520,7 @@ Type de dégâts : Tranchants
 Spécial :
   Ruine du Piquier renvoie les premiers dégâts perforants (corps à corps) qui auraient dû toucher le porteur à chaque round à la source.
 Poids : 5,44 kg (12 lb)
-Compétence : Arme de guerre, grande épée
+Compétence : Arme de guerre, épée à deux mains
 Type d’arme : À deux mains~
 @12915	= ~Robe de Résistance à l’Acide~
 @12916	= ~Les robes de résistance à l’acide sont parfois portées pour se protéger contre les limons acides monstrueux, mais elles sont plus souvent portées pour se protéger contre d’autres magiciens. Il n’existe pas beaucoup de sorts d’acide connus des mages, mais les quelques-uns qui sont connus sont largement utilisés. Comme les autres robes de mage, ces robes ne peuvent être portées que par des magiciens.

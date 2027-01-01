@@ -708,7 +708,7 @@ Temps d’incantation : 5
 Zone d’effet : lanceur
 Jet de sauvegarde : aucun
 
-Grâce à ce sort, le lanceur crée cinq sphères d’électricité qui peuvent être lancées en combat. Lorsqu’une boule de foudre est lancée sur un ennemi, elle inflige 2d6 dégâts électriques, et d’autres boules de foudre jaillissent simultanément vers tous les ennemis dans un rayon de 2,4 mètres (8 pieds) de la cible, infligeant les mêmes dégâts. Les boules de foudre touchent automatiquement et bénéficient de tous les bonus de dégâts que des fléchettes obtiendraient (elles bénéficient du don Maniement des Armes courantes, Projectile).~
+Grâce à ce sort, le lanceur crée cinq sphères d’électricité qui peuvent être lancées en combat. Lorsqu’une boule de foudre est lancée sur un ennemi, elle inflige 2d6 dégâts électriques, et d’autres boules de foudre jaillissent simultanément vers tous les ennemis dans un rayon de 2,4 mètres (8 pieds) de la cible, infligeant les mêmes dégâts. Les boules de foudre touchent automatiquement et bénéficient de tous les bonus de dégâts que des dards obtiendraient (elles bénéficient du don Maniement des Armes courantes, Projectile).~
 @1120	= ~Pétrification~
 @1121	= ~Pétrification
 (Transmutation)
@@ -1535,7 +1535,7 @@ Temps d’incantation : 1
 Zone d’effet : 1 créature
 Jet de sauvegarde : aucun
 
-Ce sort imprègne les mains du lanceur d’une puissante charge électrique qui sera libérée lors d’une attaque de contact réussie. L’attaque inflige 1d10 points de dégâts électriques par niveau de lanceur de sorts (maximum 5d10). Si la cible porte une armure métallique (cotte de mailles, clibanion, demi-harnois, harnois ou harnois plain), le jet d’attaque bénéficie d’un bonus de +3. Ce sort ne provoque pas d’attaque d’opportunité.~
+Ce sort imprègne les mains du lanceur d’une puissante charge électrique qui sera libérée lors d’une attaque de contact réussie. L’attaque inflige 1d10 points de dégâts électriques par niveau de lanceur de sorts (maximum 5d10). Si la cible porte une armure métallique (cotte de mailles, clibanion, armure à plaques, harnois ou harnois plain), le jet d’attaque bénéficie d’un bonus de +3. Ce sort ne provoque pas d’attaque d’opportunité.~
 @1690	= ~Morsure de serpent~
 @1691	= ~Morsure de serpent
 (Transmutation)
@@ -1725,7 +1725,7 @@ Temps d’incantation : 3
 Zone d’effet : 1 créature
 Jet de sauvegarde : aucun
 
-Ce sort crée un champ de force magique avec la résistance d’un demi-harnois (bonus d’armure +7). Il est cumulatif avec les bonus à la classe d’armure de Dextérité et de bouclier. Le sort d’Armure spectrale ne gêne pas le mouvement, n’ajoute pas de poids ou de charge, et n’empêche pas de lancer des sorts. Il dure jusqu’à ce qu’il soit dissipé ou jusqu’à l’expiration de la durée.~
+Ce sort crée un champ de force magique avec la résistance d’une armure à plaques (bonus d’armure +7). Il est cumulatif avec les bonus à la classe d’armure de Dextérité et de bouclier. Le sort d’Armure spectrale ne gêne pas le mouvement, n’ajoute pas de poids ou de charge, et n’empêche pas de lancer des sorts. Il dure jusqu’à ce qu’il soit dissipé ou jusqu’à l’expiration de la durée.~
 @1744	= ~Déblocage~
 @1745	= ~Déblocage
 (Transmutation)
@@ -3581,7 +3581,7 @@ Temps d’incantation : 3
 Zone d’effet : lanceur
 Jet de sauvegarde : aucun
 
-Ce sort crée quinze petits météores, qui peuvent être lancés par le lanceur de sorts. Chaque météore éclate en une sphère de 30 cm de diamètre (1 pied) à l’impact et inflige 1d4+6 points de dégâts de feu (plus le bonus de Force). Les météores utilisent le don Maniement des Armes courantes : projectiles (ils comptent comme des fléchettes), gagnent un bonus de +5 aux jets d’attaque, et frappent comme des armes +3. Le mage peut effectuer quatre attaques supplémentaires par round en lançant les météores.~
+Ce sort crée quinze petits météores, qui peuvent être lancés par le lanceur de sorts. Chaque météore éclate en une sphère de 30 cm de diamètre (1 pied) à l’impact et inflige 1d4+6 points de dégâts de feu (plus le bonus de Force). Les météores utilisent le don Maniement des Armes courantes : projectiles (ils comptent comme des dards), gagnent un bonus de +5 aux jets d’attaque, et frappent comme des armes +3. Le mage peut effectuer quatre attaques supplémentaires par round en lançant les météores.~
 
 @33323 	= ~Clignotement~
 @34323 	= ~Clignotement
@@ -3967,7 +3967,7 @@ Temps d’incantation : 6
 Zone d’effet : rayon de 6 mètres (20 pieds)
 Jet de sauvegarde : aucun
 
-Ce sort rend tout le métal dans la zone d’effet extrêmement chaud. Les créatures subissent 2d6 dégâts de feu pour chaque main tenant une arme ou un bouclier en métal. De plus, elles subissent 4d6 dégâts de feu si elles portent une cotte de mailles, un harnois, un clibanion, une armure de plate ou de plate complète.
+Ce sort rend tout le métal dans la zone d’effet extrêmement chaud. Les créatures subissent 2d6 dégâts de feu pour chaque main tenant une arme ou un bouclier en métal. De plus, elles subissent 4d6 dégâts de feu si elles portent une cotte de mailles, un clibanion, une armure à plaques, un harnois ou un harnois plain.
 
 Une créature subit également 10d6 dégâts de feu si elle est sous l’effet de Peau de fer, et 20d6 dégâts de feu si elle est sous l’effet de Corps de fer ou est autrement faite de métal (bien que les golems de fer soient immunisés contre le feu).~
 @35258 	= ~Réparation intégrale~
@@ -3980,7 +3980,7 @@ Temps d’incantation : 6
 Zone d’effet : Objets dans l’inventaire du lanceur
 Jet de sauvegarde : aucun
 
-Sort de réparation de puissance modérée, Réparation intégrale répare entièrement et dérouille tout l’équipement cassé de l’inventaire du lanceur, auquel il rend sa splendeur d’antan. Une armure cassée devient généralement un demi-harnois, une armure antique devient généralement une armure de plate complète, et les armes cassées redeviennent souvent des armes de maître. À tout le moins, l’équipement restauré a plus de valeur que lorsqu’il était cassé.
+Sort de réparation de puissance modérée, Réparation intégrale répare entièrement et dérouille tout l’équipement cassé de l’inventaire du lanceur, auquel il rend sa splendeur d’antan. Une armure cassée devient généralement une armure à plaques, une armure antique devient généralement un harnois plain, et les armes cassées redeviennent souvent des armes de maître. À tout le moins, l’équipement restauré a plus de valeur que lorsqu’il était cassé.
 
 Réparation intégrale ne peut pas réparer les objets énormes comme les bâtiments, les murs ou les dirigeables. Pour ceux-ci, des sorts de réparation plus puissants sont nécessaires.~
 @35259 	= ~Métal brûlant~
@@ -3998,7 +3998,7 @@ Ce sort chauffe tout l’équipement en métal que la cible a actuellement équipé, i
 Arme à une main en métal ou bouclier équipé : 2d6 par objet
 Arme à deux mains en métal équipée : 4d6
 Porte une cotte de mailles ou un clibanion : 6d6
-Porte une demi-plaque, un harnois ou une armure de plate complète : 8d6
+Porte une armure à plaques, un harnois ou un harnois plain : 8d6
 A Peau de fer actif : 10d6
 A Corps de fer actif ou est une créature faite de métal : 15d6
 

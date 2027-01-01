@@ -837,7 +837,7 @@ Niveau 7-9 : 4 attaques
 Niveau 10-12 : 5 attaques
 Niveau 13-15 : 6 attaques. Tous les 3 niveaux après le niveau 13, le moine gagne une attaque supplémentaire par round.
 
-* Armes de moine : Le moine peut manier des bâtons, des dagues, des dagues de lancer et des fléchettes avec très peu de pénalités (une attaque de moins par round qu’avec les poings, mais le moine obtient quand même une attaque supplémentaire par round tous les 3 niveaux).
+* Armes de moine : Le moine peut manier des bâtons, des dagues, des dagues de lancer et des dards avec très peu de pénalités (une attaque de moins par round qu’avec les poings, mais le moine obtient quand même une attaque supplémentaire par round tous les 3 niveaux).
 
 * Plus un moine progresse dans les niveaux, plus ses poings infligent de dégâts :
 
@@ -927,7 +927,7 @@ Points de vie par niveau : 1-6
 Avantages :
 * Compétent avec toutes les armes courantes, les arcs et les armures légères.
 * Les roublards reçoivent un plus grand nombre de points de compétence par niveau que toute autre classe. Ils peuvent utiliser ces points de compétence supplémentaires pour acheter des compétences de classe telles que Désamorçage/Sabotage, Discrétion, Vol à la tire et Utilisation d’objets magiques.
-* Attaque Sournoise : Les roublards peuvent effectuer des attaques sournoises pour infliger 1d6 dégâts supplémentaires, plus 1d6 tous les 2 niveaux après le niveau 1. Une attaque est considérée comme une attaque sournoise si elle touche un ennemi par derrière, si elle se produit dans les 2 secondes après être sorti de la furtivité ou de l’invisibilité, ou si la cible est paralysée, immobilisée, étourdie, endormie, confuse, frappée de débilité, saisie ou victime d’une feinte. Les épées courtes, les dagues de lancer, les fléchettes, les arcs courts, les arcs courts composites, les arbalètes légères, les frondes, les gourdins et les attaques à mains nues infligent un dé supplémentaire de dégâts d’attaque sournoise. Les dagues de mêlée infligent deux dés supplémentaires de dégâts d’attaque sournoise.
+* Attaque Sournoise : Les roublards peuvent effectuer des attaques sournoises pour infliger 1d6 dégâts supplémentaires, plus 1d6 tous les 2 niveaux après le niveau 1. Une attaque est considérée comme une attaque sournoise si elle touche un ennemi par derrière, si elle se produit dans les 2 secondes après être sorti de la furtivité ou de l’invisibilité, ou si la cible est paralysée, immobilisée, étourdie, endormie, confuse, frappée de débilité, saisie ou victime d’une feinte. Les épées courtes, les dagues de lancer, les dards, les arcs courts, les arcs courts composites, les arbalètes légères, les frondes, les gourdins et les attaques à mains nues infligent un dé supplémentaire de dégâts d’attaque sournoise. Les dagues de mêlée infligent deux dés supplémentaires de dégâts d’attaque sournoise.
 * Niveau 2 : Esquive totale. Lorsqu’un roublard atteint le niveau 2, il ou elle gagne la capacité d’éviter les dégâts des sorts à effet de zone. Chaque fois qu’un roublard réussit un jet de sauvegarde de Réflexes contre un sort à effet de zone qui permet un jet de Réflexes pour réduire les dégâts de moitié, il ou elle ne subit aucun dégât.
 * Niveau 3 : Esquive instinctive. Les roublards conservent leur bonus de Dextérité à la classe d’armure s’ils sont attaqués par des ennemis invisibles.
 * Niveau 6 : Esquive instinctive améliorée : Les roublards ne peuvent pas être attaqués sournoisement par un autre roublard à moins que l’attaquant ait au moins quatre niveaux de plus.
@@ -1252,9 +1252,9 @@ Normal : Un personnage qui utilise une arme hors de sa compétence (donc sans un 
 
 Spécial : Les barbares, guerriers, paladins et rôdeurs sont compétents avec toutes les armes de guerre. Vous pouvez prendre ce don plusieurs fois.~
 
-@678	= ~MANIEMENT DES ARMES DE GUERRE, ESPADON :
+@678	= ~MANIEMENT DES ARMES DE GUERRE, ÉPÉE À DEUX MAINS :
 
-Le personnage est spécialisé dans le maniement des espadons (très grandes épées).
+Le personnage est spécialisé dans le maniement des épées à deux mains.
 
 Avantage : vous lancez normalement vos jets d’attaque avec l’arme. Deux rangs dans ce don correspondent à Arme de prédilection, qui confère un bonus de +2 aux jets d’attaque et de dégâts. Trois rangs dans ce don correspondent à Spécialisation martiale, qui confère un bonus de +5 aux jets d’attaque et de dégâts. Seuls les personnages ayant quatre niveaux ou plus de guerrier peuvent prendre Spécialisation martiale.
 
@@ -1304,7 +1304,7 @@ Avantage : vous lancez normalement vos jets d’attaque avec l’arme. Deux rangs da
 Normal : Un personnage qui utilise une arme hors de sa compétence (donc sans un seul rang de ce don) subit une pénalité de -4 aux jets d’attaque.~
 @684	= ~MANIEMENT DES ARMES COURANTES, PROJECTILE :
 
-Vous savez manier les armes à projectiles telles que les fléchettes et les frondes. Vous savez aussi comment effectuer des attaques magiques de contact à distance qui nécessitent un jet d’attaque.
+Vous savez manier les armes à projectiles telles que les dards et les frondes. Vous savez aussi comment effectuer des attaques magiques de contact à distance qui nécessitent un jet d’attaque.
 
 Avantage : vous lancez normalement vos jets d’attaque avec l’arme. Deux rangs dans ce don correspondent à Arme de prédilection, qui confère un bonus de +2 aux jets d’attaque et de dégâts. Trois rangs dans ce don correspondent à Spécialisation martiale, qui confère un bonus de +5 aux jets d’attaque et de dégâts. Seuls les personnages ayant quatre niveaux ou plus de guerrier peuvent prendre Spécialisation martiale.
 
@@ -1522,9 +1522,9 @@ Avantage : vous lancez normalement vos jets d’attaque avec l’arme. Deux rangs da
 Normal : Un personnage qui utilise une arme hors de sa compétence (donc sans un seul rang de ce don) subit une pénalité de -4 aux jets d’attaque.
 
 Spécial : Les Barbares, les Guerriers, les Paladins et les Rôdeurs sont compétents avec toutes les armes de guerre. Vous pouvez prendre ce don plusieurs fois.~
-@720	= ~MANIEMENT DES ARMES DE GUERRE, ESPADON :
+@720	= ~MANIEMENT DES ARMES DE GUERRE, ÉPÉE À DEUX MAINS :
 
-Le personnage est spécialisé dans le maniement des espadons (très grandes épées).
+Le personnage est spécialisé dans le maniement des épées à deux mains.
 
 Avantage : vous lancez normalement vos jets d’attaque avec l’arme. Deux rangs dans ce don correspondent à Arme de prédilection, ce qui confère +1 à l’attaque. Un Guerrier de niveau 4 peut prendre un troisième rang dans ce don pour la Spécialisation martiale, ce qui confère +2 aux dégâts. Un Guerrier de niveau 8 peut prendre un quatrième rang dans ce don pour l’Arme de prédilection supérieure, ce qui confère un autre +1 à l’attaque. Un Guerrier de niveau 12 peut prendre un cinquième rang dans ce don pour la Spécialisation martiale supérieure, ce qui confère un autre +2 aux dégâts.
 
@@ -1575,7 +1575,7 @@ Normal : Un personnage qui utilise une arme hors de sa compétence (donc sans un 
 
 @726	= ~MANIEMENT DES ARMES COURANTES, PROJECTILE :
 
-Vous savez manier les armes à projectiles telles que les fléchettes et les frondes. Vous savez aussi comment effectuer des attaques magiques de contact à distance qui nécessitent un jet d’attaque.
+Vous savez manier les armes à projectiles telles que les dards et les frondes. Vous savez aussi comment effectuer des attaques magiques de contact à distance qui nécessitent un jet d’attaque.
 
 Avantage : vous lancez normalement vos jets d’attaque avec l’arme. Deux rangs dans ce don correspondent à Arme de prédilection, ce qui confère +1 à l’attaque. Un Guerrier de niveau 4 peut prendre un troisième rang dans ce don pour la Spécialisation martiale, ce qui confère +2 aux dégâts. Un Guerrier de niveau 8 peut prendre un quatrième rang dans ce don pour l’Arme de prédilection supérieure, ce qui confère un autre +1 à l’attaque. Un Guerrier de niveau 12 peut prendre un cinquième rang dans ce don pour la Spécialisation martiale supérieure, ce qui confère un autre +2 aux dégâts.
 
@@ -2384,7 +2384,7 @@ Niveau 29 : +12 en Force et en Constitution et +6 aux jets de sauvegarde de Volo
 
 Avec cette capacité, le moine peut récupérer des points de vie égaux à son niveau de moine multiplié par son modificateur de Sagesse.~
 @980	= ~Si vous laissez tomber un objet au sol au lieu de le stocker, il finira par disparaître après plusieurs heures. Les objets clés ne disparaîtront pas de cette manière.~
-@981	= ~Dans les combats en espace exigu, utilisez des lances, des hallebardes, des bâtons, des espadons et des haches à deux mains pour allonger votre portée au corps à corps. Les lances ont la plus grande portée parmi ces armes.~
+@981	= ~Dans les combats en espace exigu, utilisez des lances, des hallebardes, des bâtons, des épées à deux mains et des haches à deux mains pour allonger votre portée au corps à corps. Les lances ont la plus grande portée parmi ces armes.~
 @982	= ~Si vous avez des difficultés avec un combat, essayez d’utiliser des sorts comme Bénédiction, Grâce Féline, Rapidité et Émotion : Espoir avant d’engager l’ennemi.~
 @983	= ~Faites un clic droit sur le bouton d’inventaire pour activer le ramassage rapide, ce qui vous permet de ramasser les objets beaucoup plus rapidement.~
 @984	= ~~

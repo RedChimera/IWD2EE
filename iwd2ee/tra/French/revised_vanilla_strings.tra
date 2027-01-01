@@ -47,6 +47,7 @@ Désavantages :
 * Perd beaucoup de bonus s'il porte une armure et/ou utilise des armes.~
 @100054 = ~Bâton de l'Éclair multiple~
 @100055 = ~Bâton de l'Éclair multiple~
+@100267 = ~Armure à plaques~
 @100465 = ~Ces anneaux d'argent et d'ébène étaient portés par les suivants d'un mage charismatique nommé Aramite du Vent du Nord. Il y a de cela plusieurs centaines d'années, Aramite avait établi un culte qui révérait les adorateurs de l'antique Néthéril. Désireux de recréer la culture néthérisse, Aramite et ses suivants s'embarquèrent dans une campagne de fouilles de d'excavations de ruines dans tout Féérune. Aramite parvint à retrouver de nombreux écrits néthérisses et autres artefacts, depuis longtemps considérés comme perdus à jamais. La rumeur dit que la reine-liche néthérisse Larloch mit un point final aux recherches d'Aramite et de ses adeptes. Ces anneaux sont les seuls signes encore tangibles de la réalité de leur confrérie.
 
 PARAMETRES :
@@ -67,13 +68,158 @@ Bryn Shander : Les terres étant occupées par nos armées et le Gué de Shaengarne 
 @100782 = ~Élémentaire du Feu~
 @100783 = ~Élémentaire de l'Eau~
 @100784 = ~Élémentaire de la Terre~
+@101046 = ~Dard +3~
+@101054 = ~Le dard est une flèche de petite taille qui se lance à la main. Des lignes de puissance ont été tracées avec soins sur celui-ci.
+
+PARAMETRES :
+
+Dégâts : 1d4 + 2
+Bonus d'attaque : +2
+Enchantement : +2
+Type de dégâts : projectile (perforant)
+Poids : 0
+Compétence : arme courante, projectile
+Type d'arme : à une main~
+@101055 = ~Dard +2~
+@101059 = ~Le dard est une flèche de petite taille qui se lance à la main. Des lignes de puissance ont été tracées avec soins sur celui-ci.
+
+PARAMETRES :
+
+Dégâts : 1d4 +3
+Bonus d'attaque : +3
+Enchantement : +3
+Type de dégâts : projectile (perforant)
+Poids : 0
+Compétence : arme courante, projectile
+Type d'arme : à une main~
+@101061 = ~Dard +4~
+@101062 = ~Le dard est une flèche de petite taille qui se lance à la main. Des lignes de puissance ont été tracées avec soins sur celui-ci.
+
+PARAMETRES :
+
+Dégâts : 1d4 +4
+Bonus d'attaque : +4
+Enchantement : +4
+Type de dégâts : projectile (perforant)
+Poids : 0
+Compétence : arme courante, projectile
+Type d'arme : à une main~
+@101063 = ~Dard +5~
+@101064 = ~Le dard est une flèche de petite taille qui se lance à la main. Des lignes de puissance ont été tracées avec soins sur celui-ci.
+
+PARAMETRES :
+
+Dégâts : 1d4 +5
+Bonus d'attaque : +5
+Enchantement : +5
+Type de dégâts : projectile (perforant)
+Poids : 0
+Compétence : arme courante, projectile
+Type d'arme : à une main~
 @101310 = ~Impossible d’utiliser une arme avec la main non directrice lorsque le personnage est équipé d’une arme à distance.~
 @101311 = ~Impossible d’utiliser une arme avec la main non directrice lorsque le personnage est équipé d’une arme à projectiles.~
 @101312 = ~Impossible d’équiper le personnage d’une arme à distance lorsqu'il utilise une arme dans la main non directrice.~
 @101313 = ~Impossible d’équiper le personnage d’une arme à projectiles lorsqu'il utilise une arme dans la main non directrice.~
 @101314 = ~Impossible d’équiper le personnage d’une arme à distance dans sa main non directrice.~
+@101618 = ~L’épée à deux mains est une évolution de l’épée longue. En effet, les forgerons ont toujours cherché à améliorer les armes existantes. Dans ce but, la lame de l'épée longue s'est allongée. Il devint ensuite nécessaire d'agrandir la fusée, afin de pouvoir la saisir à deux mains, seul moyen de manier convenablement une telle lame. La fonction initiale de l'épée à deux mains était d'abattre les chevaliers et de briser les formations de piquiers. Celle-ci est particulièrement efficace puisqu'elle a été imprégnée de quelques propriétés magiques.
+
+PARAMETRES :
+
+Dégâts : 2d6 +2
+Bonus d'attaque : +2
+Enchantement : +2
+Type de dégâts : tranchants
+Poids : 6
+Compétence : arme de guerre, épée à deux mains
+Type d'arme : à deux mains~
+@101620 = ~Épée à deux mains +3~
+@101621 = ~L’épée à deux mains est une évolution de l’épée longue. En effet, les forgerons ont toujours cherché à améliorer les armes existantes. Dans ce but, la lame de l'épée longue s'est allongée. Il devint ensuite nécessaire d'agrandir la fusée, afin de pouvoir la saisir à deux mains, seul moyen de manier convenablement une telle lame. La fonction initiale de l'épée à deux mains était d'abattre les chevaliers et de briser les formations de piquiers. Celle-ci est particulièrement efficace puisqu'elle a été imprégnée de quelques propriétés magiques.
+
+PARAMETRES :
+
+Dégâts : 2d6 +3
+Bonus d'attaque : +3
+Enchantement : +3
+Type de dégâts : tranchants
+Poids : 6
+Compétence : arme de guerre, épée à deux mains
+Type d'arme : à deux mains~
+@101622 = ~Épée à deux mains +4~
+@101623 = ~L’épée à deux mains est une évolution de l’épée longue. En effet, les forgerons ont toujours cherché à améliorer les armes existantes. Dans ce but, la lame de l'épée longue s'est allongée. Il devint ensuite nécessaire d'agrandir la fusée, afin de pouvoir la saisir à deux mains, seul moyen de manier convenablement une telle lame. La fonction initiale de l'épée à deux mains était d'abattre les chevaliers et de briser les formations de piquiers. Celle-ci est particulièrement efficace puisqu'elle a été imprégnée de quelques propriétés magiques.
+
+PARAMETRES :
+
+Dégâts : 2d6 +4
+Bonus d'attaque : +4
+Enchantement : +4
+Type de dégâts : tranchants
+Poids : 6
+Compétence : arme de guerre, épée à deux mains
+Type d'arme : à deux mains~
+@101624 = ~Épée à deux mains +5~
+@101625 = ~L’épée à deux mains est une évolution de l’épée longue. En effet, les forgerons ont toujours cherché à améliorer les armes existantes. Dans ce but, la lame de l'épée longue s'est allongée. Il devint ensuite nécessaire d'agrandir la fusée, afin de pouvoir la saisir à deux mains, seul moyen de manier convenablement une telle lame. La fonction initiale de l'épée à deux mains était d'abattre les chevaliers et de briser les formations de piquiers. Celle-ci est particulièrement efficace puisqu'elle a été imprégnée de quelques propriétés magiques.
+
+PARAMETRES :
+
+Dégâts : 2d6 +5
+Bonus d'attaque : +5
+Enchantement : +5
+Type de dégâts : tranchants
+Poids : 6
+Compétence : arme de guerre, épée à deux mains
+Type d'arme : à deux mains~
 @101903 = ~Dans ce cas, allez-y ! Vous croyez que j'ai tout le temps de Féérune à perdre dans ce froid ?~
 @101930 = ~Ces solides caisses de bois ont l'air d'être remplies de fourrures et de peaux provenant de Bois Isolé.~
+@102067 = ~Dard de maître~
+@102068 = ~Le dard est une flèche de petite taille qui se lance à la main.
+
+PARAMETRES :
+
+Dégâts : 1d4
+Bonus d'attaque : +1
+Type de dégâts : projectile (perforant)
+Poids : 0
+Compétence : arme courante, projectile
+Type d'arme : à une main~
+@102069 = ~Le dard est une flèche de petite taille qui se lance à la main. Des lignes de puissance ont été tracées avec soins sur celui-ci.
+
+PARAMETRES :
+
+Dégâts : 1d4
+Type de dégâts : projectile (perforants)
+Spécial :
+ Corrosion : +1d6 de dégâts d'acide
+Poids : 0
+Compétence : arme courante, projectile
+Type d'arme : à une main~
+@102070 = ~Dards à pointe acide~
+@102071 = ~Dards de Flammes +5~
+@102072 = ~Dards de Feu Intense acérés~
+@102073 = ~Le dard est une flèche de petite taille qui se lance à la main. Des lignes de puissance ont été tracées avec soins sur celui-ci.
+
+PARAMETRES :
+
+Dégâts : 1d4
+Type de dégâts : projectile (perforants)
+Spécial :
+ Feu intense : +1d6 de dégâts du feu et 10% de chances d'infliger 1d10 de dégâts supplémentaires du feu
+ Acérée : augmente les chances d’infliger un coup critique
+Poids : 0
+Compétence : arme courante, projectile
+Type d'arme : à une main~
+@102074 = ~Le dard est une flèche de petite taille qui se lance à la main. Des lignes de puissance ont été tracées avec soins sur celui-ci.
+
+PARAMETRES :
+
+Dégâts : 1d4 +5
+Bonus d'attaque : +5
+Enchantement : +5
+Type de dégâts : projectile (perforants)
+Spécial :
+ De flammes : +1d6 de dégâts du feu
+Poids : 0
+Compétence : arme courante, projectile
+Type d'arme : à une main~
 @102118 = ~Masse du Châtiment sacré~
 @102119 = ~La masse est la descendante directe du gourdin : on y a simplement rajouté une tête métallique. Pour cette arme, la tête est métallique et émet une lueur bleutée. Le manche est de chêne verni.
 
@@ -132,6 +278,20 @@ Type d'arme : à une main~
 @102874 = ~Élémentaire du Feu~
 @102878 = ~Élémentaire du Feu mineur~
 @102879 = ~Élémentaire du Feu mineur~
+@102903 = ~Cette arme est une évolution de l’épée longue. En effet, les forgerons ont toujours cherché à améliorer les armes existantes. Dans ce but, la lame de l'épée longue s'est allongée. Il devint ensuite nécessaire d'agrandir la fusée, afin de pouvoir la saisir à deux mains, seul moyen de manier convenablement une telle lame. La fonction originelle de l'épée à deux mains était d'abattre les chevaliers et de briser les formations de piquiers.
+
+Cette épée était autrefois utilisée par Kesselack, le roi barbare. Cette arme a été imprégnée de quelques propriétés magiques.
+
+PARAMETRES :
+
+Dégâts : 1d10 +1
+Toucher : bonus de +1
+Spécial : résistance au froid
+Type de dégâts : tranchants
+Poids : 6
+Facteur de vitesse : 9
+Compétence : épée à deux mains
+Type d'arme : à deux mains~
 @102948 = ~Arme des plus simples, le bâton n'est autre qu'un bout de bois d'une longueur variant entre 2 et 3 m. Les meilleurs bâtons sont faits en chêne et voient leurs extrémités renforcées par des pièces de métal. Celui-ci est particulier car il bénéficie de multiples sortilèges.
 
 PARAMETRES :
@@ -156,7 +316,7 @@ Bonus d'attaque : +1, +3 contre les squelettes
 Type de dégâts : tranchants
 Poids : 7
 Facteur de vitesse : 9
-Compétence : espadon
+Compétence : épée à deux mains
 Type d'arme : à deux mains~
 @103100 = ~Cette hache d'arme à l'apparence trop banale a une histoire très courte, mais tout aussi étrange. D'après les philosophes de la magie, Tueuse de Foi fut enchantée par la non-croyance de son propriétaire, le guerrier Erion le Sceptique. Les personnes qui, comme Erion, niaient l'existence de la magie divine et des dieux étaient assez rares dans Féérune. Il s'était fait une réputation en essayant de démontrer que les prêtres n'étaient que des charlatans et que la magie divine n'était rien de plus qu'une autre forme de magie classique. Les sages pensent que sa farouche opposition à toutes les personnes de foi a insufflé des pouvoirs magiques à cette arme. Les prêtres de Séluné de Port-Ponant confisquèrent la hache lorsqu'il tuèrent Erion en état de légitime défense. On prétend que les ossements d'Erion se trouvaient parmi les os des non-croyants utilisés pour construire la Forteresse d'Ossements de Myrkul.
 
@@ -186,6 +346,7 @@ Spécial :
 Poids : 2
 Compétence : arme courante, bâton
 Type d'arme : à deux mains~
+@103250 = ~Épée à deux mains +2~
 @103302 = ~Chaîne de prévoyances - Renvoi des sorts~
 @103340 = ~Les représentants d'Umberlie la Reine Garce recevaient ce bouclier pour l'exhiber à la cour d'Ishtishia lorsqu'ils se rendaient dans le plan élémentaire de l'Eau. Il protégea ses porteurs à de nombreuses reprises. Les émissaires de la Reine de la Mer n'abusaient jamais des pouvoirs du bouclier, mais il suffit d'un seul prêtre malveillant pour causer la perte de l'objet. D'après la légende, Herren d'Umberlie se servit du sanctuaire du bouclier pour attaquer et éliminer plusieurs élémentaires avant qu'Ishtishia, le dieu de l'eau, ne l'envoie dans le plan para-élémentaire de la glace où il mourut de froid. On pense qu'à partir de ce moment, le bouclier flotta dans les plans, pour ne réapparaître que très récemment dans Féérune.
 
@@ -255,6 +416,19 @@ Cet instrument lance le sort Bénédiction, centré sur l'utilisateur
 Ne fonctionne qu'une fois par jour.
 
 Poids : 0,5~
+@104401 = ~Épée à deux mains du Défenseur~
+@104402 = ~L’épée à deux mains est une évolution de l’épée longue. Les armuriers, ayant toujours cherché à améliorer les armes existantes, en rallongèrent la lame dans ce but. La poignée dut par la suite être allongée et l'usage des deux mains devint nécessaire pour manier correctement cette arme. La fonction initiale de l'épée à deux mains était de désarçonner les chevaliers et de briser les formations de piquiers. Celle-ci est particulièrement efficace, car elle a été imprégnée de quelques propriétés magiques.
+
+PARAMETRES :
+
+Dégâts : 2d6
+Type de dégâts : tranchants
+Spécial :
+ Bonus de parade : +1
+Poids : 6
+Compétence : arme de guerre, épée à deux mains
+Type d'arme : à deux mains
+Force requise : 18~
 @104639 = ~Cette appellation regroupe les épées à double tranchant, les épées de guerre ou encore les épées militaires. Souvent, la lame d'une épée longue ne possède qu'un seul tranchant. Il n'en existe pas de modèle bien défini, sa conception et sa longueur variant d'une culture à une autre, et parfois au sein d'une même culture, selon l'époque. Une des caractéristiques les plus communes d'une épée longue est sa taille, pouvant aller jusqu'à un mètre ou un mètre vingt, auquel cas pratiquement toute sa longueur est constituée par sa lame. Dans ce dernier cas, la lame atteint près de 100 cm de la longueur totale de l'arme. La plupart ont tout de même un double tranchant et une pointe acérée, Cette dernière est cependant peu utile, l'épée longue étant avant tout destinée aux coups de taille et non d'estoc.
 
 PARAMETRES :
@@ -269,6 +443,66 @@ Poids : 2
 Compétence : arme de guerre, grande épée
 Type d'arme : à une main~
 @104643 = ~Convocation d'ombres~
+@105027 = ~L’épée à deux mains est une évolution de l’épée longue. Les armuriers, ayant toujours cherché à améliorer les armes existantes, en rallongèrent la lame dans ce but. La poignée dut par la suite être allongée et l'usage des deux mains devint nécessaire pour manier correctement cette arme. La fonction initiale de l'épée à deux mains était de désarçonner les chevaliers et de briser les formations de piquiers. Celle-ci est particulièrement efficace, car elle a été imprégnée de quelques propriétés magiques.
+
+PARAMETRES :
+
+Dégâts : 2d6
+Enchantement : +5
+Type de dégâts : tranchants
+Spécial :
+ Loyale : +2d6 de dégâts contre les créatures chaotiques
+ Sainte : +2d6 de dégâts contre les créatures maléfiques
+ Infaillible : cette arme est considérée comme +5 pour les créatures qui requièrent une arme magique pour être touchées
+ Flammes : +1d6 de dégâts du feu
+Poids : 6
+Compétence : arme de guerre, épée à deux mains
+Type d'arme : à deux mains~
+@105028 = ~Épée à deux mains de Flammes +3~
+@105029 = ~L’épée à deux mains est une évolution de l’épée longue. Les armuriers, ayant toujours cherché à améliorer les armes existantes, en rallongèrent la lame dans ce but. La poignée dut par la suite être allongée et l'usage des deux mains devint nécessaire pour manier correctement cette arme. La fonction initiale de l'épée à deux mains était de désarçonner les chevaliers et de briser les formations de piquiers. Celle-ci est particulièrement efficace, car elle a été imprégnée de quelques propriétés magiques.
+
+PARAMETRES :
+
+Dégâts : 2d6 +3
+Bonus d'attaque : +3
+Enchantement : +3
+Type de dégâts : tranchants
+Spécial :
+ Flammes : +1d6 de dégâts du feu
+Poids : 6
+Compétence : arme de guerre, épée à deux mains
+Type d'arme : à deux mains~
+@105042 = ~Épée à deux mains, Tueuse de morts-vivants +2~
+@105043 = ~L’épée à deux mains est une évolution de l’épée longue. Les armuriers, ayant toujours cherché à améliorer les armes existantes, en rallongèrent la lame dans ce but. La poignée dut par la suite être allongée et l'usage des deux mains devint nécessaire pour manier correctement cette arme. La fonction initiale de l'épée à deux mains était de désarçonner les chevaliers et de briser les formations de piquiers. Celle-ci est particulièrement efficace, car elle a été imprégnée de quelques propriétés magiques.
+
+PARAMETRES :
+
+Dégâts : 2d6 +2
+Bonus d'attaque : +2
+Enchantement : +4
+Type de dégâts : tranchants
+Spécial :
+ Imprécation : bonus d’attaque de +2 et +2d6+2 de dégâts contre les morts-vivants
+ Feu intense : +1d6 de dégâts du feu et 10% de chances d'infliger 1d10 de dégâts du feu supplémentaires
+Poids : 6
+Compétence : arme de guerre, épée à deux mains
+Type d'arme : à deux mains~
+@105050 = ~Épée à deux mains de Droiture +2~
+@105051 = ~L’épée à deux mains est une évolution de l’épée longue. Les armuriers, ayant toujours cherché à améliorer les armes existantes, en rallongèrent la lame dans ce but. La poignée dut par la suite être allongée et l'usage des deux mains devint nécessaire pour manier correctement cette arme. La fonction initiale de l'épée à deux mains était de désarçonner les chevaliers et de briser les formations de piquiers. Celle-ci est particulièrement efficace, car elle a été imprégnée de quelques propriétés magiques.
+
+PARAMETRES :
+
+Dégâts : 2d6 +2
+Bonus d'attaque : +2
+Enchantement : +2
+Type de dégâts : tranchants
+Spécial :
+ Sainte : +2d6 de dégâts contre les créatures maléfiques
+ Loyale : +2d6 de dégâts contre les créatures chaotiques
+Poids : 6
+Compétence : arme de guerre, épée à deux mains
+Type d'arme : à deux mains
+Force requise : 18~
 @105053 = ~Le cimeterre est un proche parent du sabre, une épée incurvée avec une protection pour la main. La lame est bien plus incurvée et se prolonge par une pointe. Le cimeterre a des origines plutôt obscures, mais il est assez populaire dans les régions méridionales des Royaumes Oubliés.
 
 PARAMETRES :
@@ -283,7 +517,35 @@ Spécial :
 Poids : 2
 Compétence : arme de guerre, grande épée
 Type d'arme : à une main~
+@105057 = ~Épée à deux mains, Défenseur de Givre~
+@105058 = ~L’épée à deux mains est une évolution de l’épée longue. Les armuriers, ayant toujours cherché à améliorer les armes existantes, en rallongèrent la lame dans ce but. La poignée dut par la suite être allongée et l'usage des deux mains devint nécessaire pour manier correctement cette arme. La fonction initiale de l'épée à deux mains était de désarçonner les chevaliers et de briser les formations de piquiers. Celle-ci est particulièrement efficace, car elle a été imprégnée de quelques propriétés magiques.
+
+PARAMETRES :
+
+Dégâts : 2d6
+Enchantement : +5
+Type de dégâts : tranchants
+Spécial :
+ Bonus de parade : +3
+ Givre : +1d6 de dégâts de froid
+ Infaillible : cette arme est considérée comme +5 pour les créatures qui requièrent une arme magique pour être touchées
+Poids : 6
+Compétence : arme de guerre, épée à deux mains
+Type d'arme : à deux mains
+Force requise : 16~
 @105064 = ~Vous avez offert une peau de loup arctique à Jari en guise de cadeau de fiançailles.~
+@105113 = ~L’épée à deux mains est une évolution de l’épée longue. Les armuriers, ayant toujours cherché à améliorer les armes existantes, en rallongèrent la lame dans ce but. La poignée dut par la suite être allongée et l'usage des deux mains devint nécessaire pour manier correctement cette arme. La fonction initiale de l'épée à deux mains était de désarçonner les chevaliers et de briser les formations de piquiers. Celle-ci est particulièrement efficace, car elle a été imprégnée de quelques propriétés magiques.
+
+PARAMETRES :
+
+Dégâts : 1d10
+Bonus d'attaque : bonus de +1
+Type de dégâts : tranchants
+Poids : 6
+Facteur de vitesse : 9
+Compétence : épée à deux mains
+Type d'arme : à deux mains~
+@105115 = ~Épée à deux mains de Vertu~
 @105126 = ~Élémentaire de l'Eau mineur~
 @105127 = ~Élémentaire de l'Eau mineur~
 @105168 = ~La hachette n'est en fait qu'une version plus petite de la hache d'armes, sSa tête plus légère et son manche plus court permettent de la manier avec une vitesse et une précision mortelles. Bien qu'elle puisse faire office d'arme principale, sa taille la rend idéale pour s'en servir en tant qu'arme secondaire ou se battre de la main non directrice.~
@@ -390,6 +652,8 @@ Désavantages :
 * -2 Force.
 * -4 Charisme.
 Ajustement de niveau +3 : un Svirfnebelin est légèrement plus puissant que les autres races de Féérune et gagne des niveaux à un rythme plus lent (environ - 3 niveaux).~
+@105672 = ~Épée à deux mains de maître~
+@105673 = ~Épée à deux mains de maître~
 @105739 = ~Décharge mentale~
 @105740 = ~Effet d'élémentaire de l'Air~
 @105754 = ~Les frondes existent depuis des temps presque immémoriaux. Elles se composent d'une corde de cuir ou de tissu et d'une bourse pour contenir le projectile. Cependant, celle-ci bénéficie d'un charme léger. On tient la fronde par l’extrémité des deux lanières et on la fait tourner au-dessus de sa tête pour donner de la puissance. Il suffit alors de relâcher une des lanières pour projeter la bille.
@@ -423,7 +687,19 @@ PARAMETRES :
 
 Résistance à la magie : 3/- en résistance aux dégâts magiques
 Poids : 0~
+@106324 = ~L'épée à deux mains est dérivée de l'épée longue : Les armuriers, ayant toujours cherché à améliorer les armes existantes, en rallongèrent la lame dans ce but. La poignée dut par la suite être allongée et l'usage des deux mains devint nécessaire pour manier correctement cette arme, dont la fonction première est de pouvoir venir à bout des chevaliers montés et de rompre les haies de piques.
+
+PARAMETRES :
+
+Dégâts : 2d6
+Bonus d'attaque : +1
+Type de dégâts : tranchants
+Poids : 7,5
+Compétence : arme de guerre, épée à deux mains
+Type d'arme : à deux mains~
 @106522 = ~État gazeux~
+@106647 = ~Épée à deux mains~
+@106669 = ~Armure à plaques~
 @106676 = ~Cette armure est constituée d'anneaux de métal imbriqués les uns dans les autres. On la porte sur une tunique matelassée pour réduire les frottements et amortir l'impact des coups. Une faible lueur bleutée semble émaner de l’armure.
 
 PARAMETRES :
@@ -434,13 +710,45 @@ Bonus max de Dextérité : +2
 Malus de jet d'armure : -4
 Echec des sorts profanes : 30%
 Poids : 17,5~
+@106682 = ~Cette armure est une cotte de mailles, mais des plaques de métal ont été rajoutées pour protéger les zones vitales. Des boucles et des sangles servent à assembler le tout et à répartir le poids, mais le harnois tient quand même mieux en place. De plus, cette armure à plaques est enchantée et confère un bonus supplémentaire de classe d’armure à son porteur.
+
+PARAMETRES :
+
+Armure lourde
+Bonus à la CA : +8
+Bonus max de Dextérité : +0
+Malus de jet d'armure : -6
+Echec des sorts profanes : 40%
+Poids : 20~
+@106751 = ~Épée à deux mains~
+@106752 = ~L’épée à deux mains est un dérivé de l’épée longue. Les armuriers n’ont eut de cesse d’améliorer les armes existantes et dans le but de perfectionner l’épée longue, la lame fut allongée. Finalement, la poignée dut aussi être agrandie pour que l’épée puisse être correctement tenue à deux mains. La fonction primaire de l’épée à deux mains est de désarçonner les cavaliers et de rompre les formations de piquiers.~
+@106753 = ~Épée à deux mains + 1~
+@106754 = ~Épée à deux mains +3, Berserker~
 @106800 = ~Gants de Maladresse~
 @106834 = ~Anneau de Gaucherie~
+@106919 = ~Dard~
+@106920 = ~Dard~
+@106922 = ~Le dard est une flèche de petite taille qui se lance à la main.~
+@106927 = ~Dard + 1~
+@106929 = ~Dard d'Etourdissement~
+@106931 = ~Dard sanglant~
 @107154 = ~Manuel de Vitalité~
 @107155 = ~Manuel de Remise en Forme~
 @107156 = ~Manuel de Coordination Physique~
 @107157 = ~Traité de Perspicacité~
 @107162 = ~Le commerçant de Nashkel est prêt à nous donner beaucoup d'or pour une peau de loup arctique.~
+@107345 = ~Epée bâtarde +1, +3 contre les métamorphes : 'Kondar'
+Au premier abord, rien ne permet de différencier cette épée d’une autre. En présence de métamorphes, la lame devient toutefois chaude alors que son pouvoir s’éveille. Elle porte le nom de son premier propriétaire, dont l’histoire, bien que depuis longtemps oubliée, était entourée de traîtrise et de tromperie. Il aurait acheté cette arme à un prix exorbitant, mais elle lui aurait permis de découvrir la véritable nature de ceux qui cherchaient à le trahir. Leurs noms et leurs crimes sont cependant tombés dans l’oubli depuis longtemps.
+
+PARAMETRES :
+
+Dégâts : 2d4 +1, +3 contre les métamorphes
+Bonus d'attaque : +1
+Type de dégâts : tranchants
+Poids : 4
+Facteur de vitesse : 7
+Compétence : épée à deux mains
+Type d'arme : à une main~
 @107360 = ~Il existe sept anneaux comme celui-ci. Le Seigneur Sennel en offrit un à chacune des personnes chargées de garder son trésor. Ils leur permettaient de traverser le bouclier paralysant protégeant la salle du trésor. Malheureusement pour Sennel, la tentation fut trop grande pour les gardes qui s’enfuirent avec son trésor.
 
 PARAMETRES :
@@ -524,10 +832,104 @@ Ce sort transforme une créature en pierre.  Un jet de Vigueur réussi permet de r
 @108096 = ~Anneau de Contrôle des Éléments (Feu)~
 @108113 = ~Bâton de Thaumaturge~
 @108121 = ~Bâton de Surpuissance~
+@108122 = ~Dards de Folie +1~
+@108123 = ~Le dard est une flèche de petite taille qui se lance à la main. De fines runes argentées ont été gravées sur celui-ci pour en améliorer les performances.
+
+PARAMETRES :
+
+Dégâts : 1d4 +1
+Bonus d'attaque : +1
+Enchantement : +1
+Type de dégâts : projectile (perforant)
+Spécial :
+ Sort : Place la cible sous les effets d'un sort de charme (jet de Volonté réussi annule)
+Poids : 0
+Compétence : arme courante, projectile
+Type d'arme : à une main~
+@108124 = ~Dards de verre +1~
+@108125 = ~Le dard est une flèche de petite taille qui se lance à la main. De fines runes argentées ont été gravées sur celui-ci pour en améliorer les performances.
+
+PARAMETRES :
+
+Dégâts : 1d4 +1
+Bonus d'attaque : +1
+Enchantement : +1
+Type de dégâts : projectile (perforant)
+Spécial :
+ Tranchant : +3d4 de dégâts tranchants
+Poids : 0
+Compétence : arme courante, projectile
+Type d'arme : à une main~
+@108204 = ~Dards glacials +4~
+@108205 = ~Le dard est une flèche de petite taille qui se lance à la main. De fines runes argentées ont été gravées sur celui-ci pour en améliorer les performances.
+
+PARAMETRES :
+
+Dégâts : 1d4 +4
+Bonus d'attaque : +4
+Enchantement : +4
+Type de dégâts : projectile (perforant)
+Spécial :
+ Froid : +1d6 de dégâts du froid
+Poids : 0
+Compétence : arme courante, projectile
+Type d'arme : à une main~
 @108489 = ~Anathème~
 @108772 = ~Loup sanguinaire~
 @108774 = ~Loup arctique~
 @108775 = ~Loup arctique~
+@108832 = ~Cette gigantesque arme dentelée, dont émane une aura bleutée, est intégralement faite d'os. Occasionnellement, elle peut infliger de terribles dégâts dus au froid, frigorifiant son porteur.
+
+PARAMETRES :
+
+Dégâts : 1D10+3
+Bonus d'attaque : +3
+Type de dégâts : tranchants
+Spécial : 20% de chances d'infliger 1D10 points de dégâts de froid
+Poids : 12,5
+Facteur de vitesse : 10
+Compétence : épée à deux mains
+Type d'arme : à deux mains~
+@108850 = ~Épée à deux mains de Fureur +5~
+@108851 = ~L’épée à deux mains est une évolution de l’épée longue. Les armuriers, ayant toujours cherché à améliorer les armes existantes, en rallongèrent la lame dans ce but . La poignée dut par la suite être allongée et l'usage des deux mains devint nécessaire pour manier correctement cette arme La fonction originelle de l'épée à deux mains était d'abattre les chevaliers et de briser les formations de piquiers. Celle-ci est particulièrement efficace puisqu'elle a été imprégnée de quelques fonctionnalités magiques.
+
+PARAMETRES :
+
+Dégâts : 2d6 +5
+Bonus d'attaque : +5
+Enchantement : +5
+Type de dégâts : tranchants
+Spécial :
+ Tranchant : +1d6 de dégâts tranchants
+Poids : 6
+Compétence : arme de guerre, épée à deux mains
+Type d'arme : à 2 mains~
+@108852 = ~Épée à deux mains des Sans-Ames +5~
+@108853 = ~L’épée à deux mains est une évolution de l’épée longue. Les armuriers, ayant toujours cherché à améliorer les armes existantes, en rallongèrent la lame dans ce but . La poignée dut par la suite être allongée et l'usage des deux mains devint nécessaire pour manier correctement cette arme La fonction originelle de l'épée à deux mains était d'abattre les chevaliers et de briser les formations de piquiers. Celle-ci est particulièrement efficace puisqu'elle a été imprégnée de quelques fonctionnalités magiques.
+
+PARAMETRES :
+
+Dégâts : 1d10 +5
+Bonus d'attaque : +5
+Type de dégâts : tranchants
+Spécial :
+ Vampirique : 2d4 pv sont drainés de la cible et s'ajoutent à ceux du porteur (jet de Vigueur pour annuler)
+Poids : 6
+Facteur de vitesse : 9
+Compétence : arme de guerre, épée à deux mains
+Type d'arme : à deux mains~
+@109092 = ~Kresselack le roi barbare portait autrefois cette épée lors de ses conquêtes dans les contrées du grand nord. Nul ne sait, en revanche, comment il l'obtint, même si la plupart des érudits s'accordent à dire qu'il l'aurait tout simplement trouvée. Certaines rumeurs laissent toutefois entendre que c'est Kresselack lui-même qui en aurait commandé l'élaboration à un puissant magicien. Quoi qu'il en soit, il semblerait que personne ne saura jamais la vérité à ce sujet.
+
+PARAMETRES :
+
+Dégâts : 1d10 +1
+Bonus d'attaque : bonus de +1
+Type de dégâts : tranchants
+Bonus à la résistance : +10% de résistance au froid
+Poids : 6
+Facteur de vitesse : 8
+Compétence : épée à deux mains
+Type d'arme : à deux mains~
 @109169 = ~Les bûches de cette charrette portent les marques des marchands de Bois Isolé et de Bremen. Vous remarquez que des planches semblant provenir d'une maison se trouvent au milieu des bûches.~
 @109180 = ~Regain d’assurance~
 @109360 = ~Charognard rampant~
@@ -591,6 +993,7 @@ Avantages :
 Désavantages :
 * Les druides n'ont pas accès à de puissants sorts défensifs.
 * Au combat, les druides sont moins puissants que les guerriers, les rôdeurs, les paladins ou les barbares.~
+@109596 = ~ARME A PROJECTILE : Cette classe d’armes permet au personnage d’utiliser des frondes et des dards. Les prêtres sont autorisés à choisir cette classe d’armes, mais sont limités à l’utilisation de la fronde.~
 @109932 = ~C'est une longue histoire... Elle parle des barbares Uthgardt et raconte comment Valas hérita du surnom de Corbeau Noir. Elle évoque ses voyages et ses aventures dans Féérune et comment il rassembla des étudiants avant de revenir construire ce monastère. Cela vous intéresse toujours ?~
 @110017 = ~Anathème~
 @110022 = ~Cercle de guérison~
@@ -602,6 +1005,38 @@ Bonus de parade : +5
 Résistance : 1/- en résistance aux dégâts magiques
 Jet de sauvegarde : bonus de +1
 Poids : 3~
+@110043 = ~Le dard est une flèche de petite taille qui se lance à la main. Des lignes de puissance ont été tracées avec soins sur celui-ci.
+
+PARAMETRES :
+
+Dégâts : 1d4 +1
+Bonus d'attaque : +1
+Enchantement : +1
+Type de dégâts : projectile (perforant)
+Poids : 25
+Compétence : arme courante, projectile
+Type d'arme : à une main~
+@110044 = ~Le dard d'étourdissement ressemble à n'importe quel autre dard, mis à part qu'il semble vibrer doucement lorsqu'on la tient en main. On ne se rend compte de sa véritable nature que quand il est lancé avec succès sur une cible.
+
+PARAMETRES :
+
+Dégâts : 1d4
+Type de dégâts : projectile (perforant)
+Spécial : Jet de Vigueur ou étourdi pendant 1 round
+Poids : 0
+Compétence : arme courante, projectile
+Type d'arme : à une main~
+@110045 = ~Ce dard dispose de nombreuses dentelures acérées destinées à aggraver les blessures.
+
+PARAMETRES :
+
+Dégâts : 1d4
+Type de dégâts : projectile (perforant)
+Spécial :
+ Hémorragie : inflige 1 point de dégâts supplémentaire par round pendant 10 rounds (jet de vigueur pour annuler).
+Poids : 0
+Compétence : arme courante, projectile
+Type d'arme : à une main~
 @110063 = ~Cette puissante robe de magicien offre une protection certaine contre tous les types d'attaques physiques tout en augmentant la résistance magique de son porteur et en lui accordant des bonus aux jets de sauvegarde. Elle ne peut être portée que par un magicien d'alignement neutre.
 
 PARAMETRES :
@@ -619,6 +1054,18 @@ Résistance à la magie : 1/- en résistance aux dégâts magiques
 Jet de sauvegarde : bonus de +1
 Poids : 3~
 @110146 = ~Le hurlement terrifiant du loup arctique vous réveille en sursaut. Vous êtes encore à reprendre vos esprits lorsque les loups se jettent sur vous.~
+@110292 = ~Le premier Fléau des Araignées fut forgé par les nains de la tribu Orothiar de Bois-Manteau. Ils créèrent cette épée afin d'entretenir de bonnes relations avec les Grands Ducs de la Porte de Baldur. Maniée pendant presque un siècle par les Grand Ducs, cette épée fut ensuite bêtement perdue lors d'un combat entre les ettercaps et les araignées. Personne ne sait qui possède cette épée aujourd'hui, mais elle serait fort utile pour combattre les araignées qui infestent actuellement Bois-Manteau.
+
+PARAMETRES :
+
+Dégâts : 1d10 +2
+Toucher : bonus de +2
+Spécial : Liberté de mouvement (une fois muni) : protège celui qui la manie de tout sort magique affectant la liberté de déplacement comme les sorts Immobilisation ou Toile d'araignée.
+Type de dégâts : tranchants
+Poids : 5
+Facteur de vitesse : 8
+Compétence : épée à deux mains
+Type d'arme : à deux mains~
 @110305 = ~Parchemin de Transmutation de la pierre en chair~
 @110306 = ~Parchemin de Transmutation de la pierre en chair~
 @110312 = ~Traqueur invisible~
@@ -644,6 +1091,53 @@ Zone d'effet : lanceur
 Jet de sauvegarde : aucun
 
 Ce puissant sort fait rebondir les sorts lancés sur la cible, en direction de leur propre incantateur. Un total de 9 niveaux de sorts est affecté, par exemple, 3 sorts de niveau 3 ou 1 du 4e et 1 du 5e, etc.. Il renvoie les sorts issus de parchemins ou de capacités similaires, mais n'inclut pas les sorts suivants : sorts à zone d'effet non centrée sur la cible ou sorts de zone stationnaires comme Brume mortelle. Tant que le sort est centré sur la cible, il est renvoyé. Tant qu'il reste au moins un niveau de sort à renvoyer, le sort est renvoyé. Par exemple, s'il ne reste qu'un niveau à renvoyer et qu'un sort de 3e niveau est lancé sur la cible, ce dernier est renvoyé. Impossible de savoir comment ce sort se comportera avec Dissipation de la magie.~
+@110939 = ~DRUIDE :
+
+Le druide sert la cause de la nature et de la neutralité ; il vit en osmose avec sa communauté. Il utilise ses pouvoirs spéciaux pour se protéger et préserver l’équilibre du monde.
+ATTENTION : les druides ne peuvent utiliser que les dagues (petites épées), les gourdin et bâtons (armes contondantes), les frondes et les dards (armes à projectiles) et la lance (lances). Si vous vous multiclassez en druide, vous risquez de PERDRE DEFINITIVEMENT les armes que vous aviez choisies de manier dans votre classe précédente.~
+@111055 = ~Le cimeterre est un proche parent du sabre, une épée incurvée avec une protection pour la main. La lame est bien plus incurvée et se prolonge par une pointe. Les origines du cimeterre sont plutôt obscures, mais ils sont assez populaires dans les régions méridionales des Royaumes Oubliés. Cette arme est le Cimeterre de Givre +3.
+
+PARAMETRES :
+
+Dégâts : 1d8 +3
+Toucher : bonus de +3
+Résistance : +50% de résistance au feu
+Type de dégâts : tranchants
+Poids : 2
+Compétence : grande épée
+Facteur de vitesse : 2
+Type d'arme : arme à une main~
+@111057 = ~Ce cimeterre magique +5, Défenseur est appelé "Scintillant". C'est l'arme personnelle de Drizzt. Seuls les coeurs purs peuvent l'utiliser de par sa nature magique.
+
+PARAMETRES :
+
+Dégâts : 1d8 +3
+Toucher : bonus de +3
+Spécial : +2 de bonus à la CA
+Type de dégâts : tranchants
+Poids : 2
+Compétence : grande épée
+Facteur de vitesse : 2
+Type d'arme : arme à une main~
+@111582 = ~Cette épée longue forme avec l'épée courte Malamion une paire d'armes assorties. La lame d'Alamion est légèrement plus fine que les épées longues habituelles et comporte une étroite rainure en son centre. Des motifs en forme de flacons de neige sont tracés à l'acide sur la lame, principalement autour de la garde. La garde de l'épée est faite de bronze et la poignée de nacre serti d'ivoire, représentant des nuages déchaînant vents et tempêtes de neige. Elle est recouverte de nacre, fixé fermement grâce à des fils de bronze. Le pommeau de l'arme est un globe de bronze sur lequel a été gravé le losange d'Aurile avec son flocon.
+
+Il existe de nombreux documents relatifs à l'histoire de cette lame et de sa soeur. Il y a environ deux siècles, un mage de Shannath, du nom de Obren le Gaucher fut engagé pour créer une paire d'épées à la gloire d'Aurile. Obren exécuta cette requête, avec toutefois une certaine réticence, et créa Alamion ("Père du Givre") et Malamion ("Bébé du Givre") sur une période de 5 ans. Les prêtres d'Aurile trouvant les honoraires de Obren trop élevés, ils tentèrent de lui prendre les épées par la force. L'issue exacte du combat est incertaine, mais les épées d'Obren ne tombèrent pas entre les mains des adorateurs d'Aurile. Trente ans plus tard, un guerrier du nom de Berdino à Procampain se vanta de posséder une épée pouvant tuer les démons d'un seul coup. On retrouva son corps sur une plage 15 jours plus tard, transpercé de nombreux carreaux empoisonnés.
+
+Le nouveau propriétaire d'Alamion était un voleur vaniteux et égoiste, du nom de Pellas le Juste. Pellas était entré en possession de Malamion quatorze ans plus tôt, presque par accident, et souhaita à tout pris acquérir sa soeur lorsqu'il fut mis au fait de son existence. Pellas resta en possession des épées jusqu'à ce qu'un paladin du nom de Garijon Renold de Torm ne vienne abréger sa vie. Garijon trouva ces lames d'une aide incomparable pour lutter contre les habitants des plans extérieurs et ces deux épées furent donc transmises de générations en générations de paladins.
+
+Heleban de Ithmong, paladin de Tyr, est le dernier guerrier connu à avoir brandi ces épées. Il luttait contre l'esclavagisme et les pirates sur la Côte des Epées et aurait ainsi connu une mort prématurée.
+
+PARAMETRES :
+
+Dégâts : 1d8 +3, +5 contre les Salamandres
+Bonus d'attaque : +3, +5 contre les Salamandres
+Type de dégâts : tranchants
+Bonus à la résistance : +10% de résistance au feu
+Pénalité de résistance: -5% de résistance au froid
+Poids : 2,5
+Facteur de vitesse : 2
+Compétence : grande épée
+Type d'arme : arme à une main~
 @111845 = ~Cette armure en métal gris sombre a été forgée par les maîtres artisans duergars. Des runes finement tracées à sa surface permettent de dévier les sorts ainsi que les souffles et l'armure pèse moitié moins qu'un harnois normal.
 
 PARAMETRES :
@@ -676,6 +1170,15 @@ Zone d'effet : lanceur
 Jet de sauvegarde : aucun
 
 Le lanceur et son équipement deviennent éthérés. Il ne peut plus être touché que par des attaques magiques, incluant les armes +1 ou mieux, ou par des créatures pouvant toucher ceux qui ne peuvent l'être que pas les armes magiques.  Le lanceur bénéficie également de 25% de résistance magique.  Cependant, il ne peut lancer de sorts.~
+@112153 = ~Armure spectrale (Invocation)
+Niveau : Bar 3, Ens/Mag 3, Séluné 4
+Portée : toucher
+Durée : 1 round par niveau
+Temps d'incantation : 1
+Zone d'effet : 1 créature
+Jet de sauvegarde : aucun
+
+Ce sort permet au personnage de générer un champ de force magique qui le protège aussi efficacement qu’une cotte de mailles (bonus de parade de +5 à la CA). Ce bonus est cumulatif avec la Dextérité et un bouclier. Ce sort ne gêne pas les déplacements, n’ajoute aucun poids et n’empêche pas de lancer d’autres incantations. Il dure jusqu’au terme de la durée indiquée, à moins qu’on ne le dissipe prématurément.~
 @112191 = ~Couleurs dansantes
 (Illusion)
 Niveau : Bar 1, Ens/Mag 1
@@ -776,10 +1279,327 @@ Zone d'effet : spéciale
 Jet de sauvegarde : Réflexes, 1/2 dégâts
 
 Cette incantation crée des projectiles qui apparaissent dans l’inventaire du personnage (2 au niveau 10, 3 au niveau 15, etc.).  Lancées, ces semences explosent pour 5d8 de dégâts dans un rayon de 1,5 m.  Un jet de Réflexes réussi permet de réduire de moitié ces dégâts.~
+@114283 = ~La beauté de cette arme finement ciselée est rehaussée par les minuscules runes de puissance qui sont gravées sur sa surface. Beaucoup de temps et d'efforts ont été consacrés à sa confection. Une faible lueur bleue semble émaner des runes qui la recouvrent.
+
+PARAMETRES :
+
+Dégâts : 2d4 +1
+Toucher : +1
+Type de dégâts : tranchants
+Spécial : +15% de chances de déphaser la cible
+Poids : 5
+Facteur de vitesse : 8
+Compétence : épée à deux mains
+Type d'arme : arme à une main~
 @114292 = ~Identification~
+@114298 = ~La beauté de cette arme finement ciselée est rehaussée par les minuscules runes de puissance qui sont gravées sur sa surface. Beaucoup de temps et d'efforts ont été consacrés à sa confection. Une faible lueur bleue semble émaner des runes qui la recouvrent.
+
+PARAMETRES :
+
+Dégâts : 2d4 +1
+Toucher : +1
+Type de dégâts : tranchants
+Spécial : 25% de chances d'infliger +2d3 de dégâts du feu
+Poids : 5
+Facteur de vitesse : 8
+Compétence : épée à deux mains
+Type d'arme : arme à une main~
+@114300 = ~La beauté de cette arme finement ciselée est rehaussée par les minuscules runes de puissance qui sont gravées sur sa surface. Beaucoup de temps et d'efforts ont été consacrés à sa confection. Une faible lueur bleue semble émaner des runes qui la recouvrent.
+
+PARAMETRES :
+
+Dégâts : 2d4 +2
+Toucher : +2
+Type de dégâts : tranchants
+Spécial : 5% de chances de soigner 1d10 points de vie au porteur
+Poids : 5
+Facteur de vitesse : 8
+Compétence : épée à deux mains
+Type d'arme : arme à une main~
+@114302 = ~La beauté de cette arme finement ciselée est rehaussée par les minuscules runes de puissance qui sont gravées sur sa surface. Beaucoup de temps et d'efforts ont été consacrés à sa confection. Une faible lueur bleue semble émaner des runes qui la recouvrent.
+
+PARAMETRES :
+
+Dégâts : 2d4 +1
+Toucher : +1
+Type de dégâts : tranchants
+Spécial : 1 attaque supplémentaire par round
+Poids : 5
+Facteur de vitesse : 8
+Compétence : épée à deux mains
+Type d'arme : arme à une main~
+@114305 = ~La beauté de cette arme finement ciselée est rehaussée par les minuscules runes de puissance qui sont gravées sur sa surface. Beaucoup de temps et d'efforts ont été consacrés à sa confection. Une faible lueur bleue semble émaner des runes qui la recouvrent.
+
+PARAMETRES :
+
+Dégâts : 2d4 +3
+Toucher : +3
+Type de dégâts : tranchants
+Bonus à la CA : 2
+Bonus de résistance :
+ +10% de résistance aux dégâts tranchants
+ +10% de résistance aux dégâts perforants
+ +10% de résistance aux dégâts contondants
+ +10% de résistance aux projectiles
+ +1 à tous les jets de sauvegarde
+Poids : 5
+Facteur de vitesse : 8
+Compétence : épée à deux mains
+Type d'arme : arme à une main~
+@114308 = ~La beauté de cette arme finement ciselée est rehaussée par les minuscules runes de puissance qui sont gravées sur sa surface. Beaucoup de temps et d'efforts ont été consacrés à sa confection. Une faible lueur bleue semble émaner des runes qui la recouvrent.
+
+PARAMETRES :
+
+Dégâts : 2d4 +3
+Toucher : +3
+Type de dégâts : tranchants
+Spécial : +15% de chances de déphaser la cible
+Poids : 5
+Facteur de vitesse : 8
+Compétence : épée à deux mains
+Type d'arme : arme à une main~
+@114311 = ~La beauté de cette arme finement ciselée est rehaussée par les minuscules runes de puissance qui sont gravées sur sa surface. Beaucoup de temps et d'efforts ont été consacrés à sa confection. Une faible lueur bleue semble émaner des runes qui la recouvrent.
+
+PARAMETRES :
+
+Dégâts : 2d4 +2
+Toucher : +2
+Type de dégâts : tranchants
+Spécial : 10% de chances qu'une boule de feu de 5 DV soit lancée
+Poids : 5
+Facteur de vitesse : 8
+Compétence : épée à deux mains
+Type d'arme : arme à une main~
+@114313 = ~La beauté de cette arme finement ciselée est rehaussée par les minuscules runes de puissance qui sont gravées sur sa surface. Beaucoup de temps et d'efforts ont été consacrés à sa confection. Une faible lueur bleue semble émaner des runes qui la recouvrent.
+
+PARAMETRES :
+
+Dégâts : 2d4 +4
+Toucher : +4
+Type de dégâts : tranchants
+Spécial : 15% de chances de rendre la cible malade
+Poids : 5
+Facteur de vitesse : 8
+Compétence : épée à deux mains
+Type d'arme : arme à une main~
+@114317 = ~La beauté de cette arme finement ciselée est rehaussée par les minuscules runes de puissance qui sont gravées sur sa surface. Beaucoup de temps et d'efforts ont été consacrés à sa confection. Une faible lueur bleue semble émaner des runes qui la recouvrent.
+
+PARAMETRES :
+
+Dégâts : 2d4 +3
+Toucher : +3
+Type de dégâts : tranchants
+Spécial :
+ 50% de chances d'infliger +1d8 de dégâts du feu
+ 10% de chances d'étourdir la cible.
+Poids : 5
+Facteur de vitesse : 8
+Compétence : épée à deux mains
+Type d'arme : arme à une main~
+@114339 = ~Dards-marteaux~
+@114340 = ~Le dard est une flèche de petite taille qui se lance à la main. Des lignes de puissance ont été soigneusement creusées sur celui-ci.
+
+PARAMETRES :
+
+Dégâts : 1d3
+Toucher : +1
+Type de dégâts : projectile (perforant)
+Spécial : 15% de chances d'étourdir la cible
+Poids : 0
+Facteur de vitesse : 2
+Compétence : arme à projectile
+Type d'arme : arme à une main~
+@114341 = ~Dards berserkers~
+@114342 = ~Le dard est une flèche de petite taille qui se lance à la main. Des lignes de puissance ont été tracées avec soins sur celui-ci.
+
+PARAMETRES :
+
+Dégâts : 1d3
+Toucher : +2
+Type de dégâts : projectile (perforant)
+Spécial : 10% de chances d'entrer dans une rage de berserker
+Poids : 0
+Facteur de vitesse : 2
+Compétence : arme à projectile
+Type d'arme : arme à une main~
+@114343 = ~Dards de Feu +2~
+@114344 = ~Le dard est une flèche de petite taille qui se lance à la main. De fines runes argentées ont été gravées sur celui-ci pour en améliorer les performances.
+
+PARAMETRES :
+
+Dégâts : 1d3 +2 (+1d4 de dégâts du feu)
+Toucher : +2
+Type de dégâts : projectile (perforant)
+Poids : 0
+Facteur de vitesse : 2
+Compétence : arme à projectile
+Type d'arme : arme à une main~
+@114345 = ~Dards aveuglants +2~
+@114346 = ~Le dard est une flèche de petite taille qui se lance à la main. De fines runes argentées ont été gravées sur celui-ci pour en améliorer les performances.
+
+PARAMETRES :
+
+Dégâts : 1d3 +2
+Toucher : +2
+Type de dégâts : projectile (perforant)
+Spécial : 25% de chances d'aveugler la cible
+Poids : 0
+Facteur de vitesse : 2
+Compétence : arme à projectile
+Type d'arme : arme à une main~
+@114350 = ~Dards électriques +3~
+@114351 = ~Le dard est une flèche de petite taille qui se lance à la main. De fines runes argentées ont été gravées sur celui-ci pour en améliorer les performances.
+
+PARAMETRES :
+
+Dégâts : 1d3 +3 (+2d3 de dégâts électriques)
+Toucher : +3
+Type de dégâts : projectile (perforant)
+Poids : 0
+Facteur de vitesse : 2
+Compétence : arme à projectile
+Type d'arme : arme à une main~
+@114352 = ~Dards infernaux +4~
+@114353 = ~Le dard est une flèche de petite taille qui se lance à la main. De fines runes argentées ont été gravées sur celui-ci pour en améliorer les performances.
+
+PARAMETRES :
+
+Dégâts : 1D3 +4
+Toucher : +4
+Type de dégâts : projectile (perforant)
+Spécial : 20% de chances d'infliger +2d6 de dégâts du feu
+Poids : 0
+Facteur de vitesse : 2
+Compétence : arme à projectile
+Type d'arme : arme à une main~
 @114452 = ~Pendant toutes les années durant lesquelles mon oncle a piloté son vaisseau, je ne saurais honnêtement dire s'il a atterri plus souvent qu'il ne s'est écrasé, mais même lui ne pouvait imaginer les difficultés qui l'attendaient dans la Passe Occidentale de l'Epine Dorsale du Monde. Une fois les aventuriers à bord, le vol vers Targos fut accompagné par le bruissement du vol des grives qui étaient venues se percher sur les toits de la ville endommagée. Pendant tout le survol de la toundra, le pilote et ses passagers ne virent que des cadavres balayés par le vent d'hiver. C'était comme un message, un présage.
 
 Les plaines s'arrondirent en collines, le vent devint tempête. Mon oncle avait déjà vu des tempêtes se lever en un instant, mais celle qui balaya l'Epine Dorsale du Monde fit l'effet d'un coup de poing d'un dieu en colère. Il parvint à échapper à ce qu'il considère aujourd'hui comme la pire tempête de sa vie et demanda aux aventuriers de se mettre à l'abri. Lorsque le regard de mon oncle put passer outre le tourbillon de neige qui balayait le pont, il vit un mur de glace qui barrait le défilé de la Passe Occidentale. D'étranges hommes aux gestes magiques étaient perchés au sommet de la barrière de glace, leurs robes d'un blanc immaculé couvrant à peine leur peau couverte de givre. Mon oncle eut le souffle coupé lorsqu'il entendit le ballon se crever et se déchirer. Il n'en parla plus pendant des années, mais il me confia que ce qui l'avait effrayé le plus ce jour-là, avant que le vaisseau ne s'écrase dans les montagnes, c'était le silence. Lorsque le vaisseau tomba, les hommes s'immobilisèrent sur le mur de glace, et la tempête se calma en un instant. Il n'y eut plus un bruit, plus le moindre mouvement, seulement la chute qui les précipitait inévitablement vers Féérune.~ [NARR002]
+@114489 = ~Cette appellation regroupe les épées à double tranchant, les épées de guerre ou encore les épées militaires. De nombreuses épées longues n'ont qu'un seul tranchant. Il n'en existe aucune version officielle : la longueur et le style sont très variables, même au sein d'une même culture et époque. La caractéristique la plus commune à toutes les épées longues est la longueur, qui va de 90 à 120 cm. Dans ce dernier cas, la lame atteint près de 100 cm de la longueur totale de l'arme. La plupart des épées longues sont à double tranchant et se terminent par une pointe. Mais cette dernière est de peu d'utilité : l'épée longue est avant tout une arme destinée aux coups de taille, pas d'estoc.
+
+PARAMETRES :
+
+Dégâts : 1d8
+Toucher : +2
+Type de dégâts : tranchants
+Poids : 2
+Facteur de vitesse : 5
+Compétence : grande épée
+Type d'arme : à une main~
+@114491 = ~Cette appellation regroupe les épées à double tranchant, les épées de guerre ou encore les épées militaires. De nombreuses épées longues n'ont qu'un seul tranchant. Il n'en existe aucune version officielle : la longueur et le style sont très variables, même au sein d'une même culture et époque. La caractéristique la plus commune à toutes les épées longues est la longueur, qui va de 90 à 120 cm. Dans ce dernier cas, la lame atteint près de 100 cm de la longueur totale de l'arme. La plupart des épées longues sont à double tranchant et se terminent par une pointe. Mais cette dernière est de peu d'utilité : l'épée longue est avant tout une arme destinée aux coups de taille, pas d'estoc. La lame de cette épée est recouverte de symboles ésotériques.
+
+PARAMETRES :
+
+Dégâts : 1d8 +1
+Toucher : bonus de +2
+Type de dégâts : tranchants
+Poids : 2
+Facteur de vitesse : 4
+Compétence : grande épée
+Type d'arme : à une main~
+@114493 = ~Cette appellation regroupe les épées à double tranchant, les épées de guerre ou encore les épées militaires. De nombreuses épées longues n'ont qu'un seul tranchant. Il n'en existe aucune version officielle : la longueur et le style sont très variables, même au sein d'une même culture et époque. La caractéristique la plus commune à toutes les épées longues est la longueur, qui va de 90 à 120 cm. Dans ce dernier cas, la lame atteint près de 100 cm de la longueur totale de l'arme. La plupart des épées longues sont à double tranchant et se terminent par une pointe. Mais cette dernière est de peu d'utilité : l'épée longue est avant tout une arme destinée aux coups de taille, pas d'estoc. La lame de cette épée est recouverte de symboles ésotériques.
+
+PARAMETRES :
+
+Dégâts : 1d8 +1
+Toucher : bonus de +1
+Type de dégâts : tranchants
+Spécial : 25% de chances d'infliger +2d6 de dégâts perforants
+Poids : 2
+Facteur de vitesse : 4
+Compétence : grande épée
+Type d'arme : à une main~
+@114495 = ~Cette appellation regroupe les épées à double tranchant, les épées de guerre ou encore les épées militaires. De nombreuses épées longues n'ont qu'un seul tranchant. Il n'en existe aucune version officielle : la longueur et le style sont très variables, même au sein d'une même culture et époque. La caractéristique la plus commune à toutes les épées longues est la longueur, qui va de 90 à 120 cm. Dans ce dernier cas, la lame atteint près de 100 cm de la longueur totale de l'arme. La plupart des épées longues sont à double tranchant et se terminent par une pointe. Mais cette dernière est de peu d'utilité : l'épée longue est avant tout une arme destinée aux coups de taille, pas d'estoc. La lame de cette épée est recouverte de symboles ésotériques.
+
+PARAMETRES :
+
+Dégâts : 1d8 +2 (+1d3 de dégâts du feu)
+Toucher : bonus de +2
+Type de dégâts : tranchants
+Bonus de résistance : +10% de résistance au feu
+Poids : 2
+Facteur de vitesse : 4
+Compétence : grande épée
+Type d'arme : à une main~
+@114497 = ~Cette appellation regroupe les épées à double tranchant, les épées de guerre ou encore les épées militaires. De nombreuses épées longues n'ont qu'un seul tranchant. Il n'en existe aucune version officielle : la longueur et le style sont très variables, même au sein d'une même culture et époque. La caractéristique la plus commune à toutes les épées longues est la longueur, qui va de 90 à 120 cm. Dans ce dernier cas, la lame atteint près de 100 cm de la longueur totale de l'arme. La plupart des épées longues sont à double tranchant et se terminent par une pointe. Mais cette dernière est de peu d'utilité : l'épée longue est avant tout une arme destinée aux coups de taille, pas d'estoc. La lame de cette épée est recouverte de symboles ésotériques.
+
+PARAMETRES :
+
+Dégâts : 1d8 +2
+Toucher : bonus de +2
+Type de dégâts : tranchants
+Spécial : 25% de chances que la cible soit prise de Confusion
+Poids : 2
+Facteur de vitesse : 4
+Compétence : grande épée
+Type d'arme : à une main~
+@114502 = ~Cette appellation regroupe les épées à double tranchant, les épées de guerre ou encore les épées militaires. De nombreuses épées longues n'ont qu'un seul tranchant. Il n'en existe aucune version officielle : la longueur et le style sont très variables, même au sein d'une même culture et époque. La caractéristique la plus commune à toutes les épées longues est la longueur, qui va de 90 à 120 cm. Dans ce dernier cas, la lame atteint près de 100 cm de la longueur totale de l'arme. La plupart des épées longues sont à double tranchant et se terminent par une pointe. Mais cette dernière est de peu d'utilité : l'épée longue est avant tout une arme destinée aux coups de taille, pas d'estoc. La lame de cette épée est recouverte de symboles ésotériques.
+
+PARAMETRES :
+
+Dégâts : 1d8 +2
+Toucher : bonus de +2
+Type de dégâts : tranchants
+Spécial : 15% de chances de soigner 1D6 points de vie au porteur
+Poids : 2
+Facteur de vitesse : 4
+Compétence : grande épée
+Type d'arme : à une main~
+@114504 = ~Cette appellation regroupe les épées à double tranchant, les épées de guerre ou encore les épées militaires. De nombreuses épées longues n'ont qu'un seul tranchant. Il n'en existe aucune version officielle : la longueur et le style sont très variables, même au sein d'une même culture et époque. La caractéristique la plus commune à toutes les épées longues est la longueur, qui va de 90 à 120 cm. Dans ce dernier cas, la lame atteint près de 100 cm de la longueur totale de l'arme. La plupart des épées longues sont à double tranchant et se terminent par une pointe. Mais cette dernière est de peu d'utilité : l'épée longue est avant tout une arme destinée aux coups de taille, pas d'estoc. La lame de cette épée est recouverte de symboles ésotériques.
+
+PARAMETRES :
+
+Dégâts : 1d8 +3
+Toucher : bonus de +3
+Type de dégâts : tranchants
+CA : bonus de +1
+Spécial : 15% de chances de lancer le sort Immobilisation de personne
+Bonus de résistance : +15% de résistance aux dégâts tranchants
+Poids : 2
+Facteur de vitesse : 4
+Compétence : grande épée
+Type d'arme : à une main~
+@114509 = ~Cette appellation regroupe les épées à double tranchant, les épées de guerre ou encore les épées militaires. De nombreuses épées longues n'ont qu'un seul tranchant. Il n'en existe aucune version officielle : la longueur et le style sont très variables, même au sein d'une même culture et époque. La caractéristique la plus commune à toutes les épées longues est la longueur, qui va de 90 à 120 cm. Dans ce dernier cas, la lame atteint près de 100 cm de la longueur totale de l'arme. La plupart des épées longues sont à double tranchant et se terminent par une pointe. Mais cette dernière est de peu d'utilité : l'épée longue est avant tout une arme destinée aux coups de taille, pas d'estoc. La lame de cette épée est recouverte de symboles ésotériques.
+
+PARAMETRES :
+
+Dégâts : 1d8 +2
+Toucher : bonus de +2
+Type de dégâts : tranchants
+Dextérité : bonus de +1
+Poids : 2
+Facteur de vitesse : 4
+Compétence : grande épée
+Type d'arme : à une main~
+@114511 = ~Cette appellation regroupe les épées à double tranchant, les épées de guerre ou encore les épées militaires. De nombreuses épées longues n'ont qu'un seul tranchant. Il n'en existe aucune version officielle : la longueur et le style sont très variables, même au sein d'une même culture et époque. La caractéristique la plus commune à toutes les épées longues est la longueur, qui va de 90 à 120 cm. Dans ce dernier cas, la lame atteint près de 100 cm de la longueur totale de l'arme. La plupart des épées longues sont à double tranchant et se terminent par une pointe. Mais cette dernière est de peu d'utilité : l'épée longue est avant tout une arme destinée aux coups de taille, pas d'estoc. La lame de cette épée est recouverte de symboles ésotériques.
+
+PARAMETRES :
+
+Dégâts : 1d8 +3
+Toucher : bonus de +3
+Type de dégâts : tranchants
+Bonus de résistance : +5% de résistance à la magie
+Spécial :
+ mémorisation d'un sort de magicien supplémentaire de 1er niveau
+ mémorisation d'un sort de magicien supplémentaire de 2e niveau
+Poids : 2
+Facteur de vitesse : 4
+Compétence : grande épée
+Type d'arme : à une main~
+@114513 = ~Cette appellation regroupe les épées à double tranchant, les épées de guerre ou encore les épées militaires. De nombreuses épées longues n'ont qu'un seul tranchant. Il n'en existe aucune version officielle : la longueur et le style sont très variables, même au sein d'une même culture et époque. La caractéristique la plus commune à toutes les épées longues est la longueur, qui va de 90 à 120 cm. Dans ce dernier cas, la lame atteint près de 100 cm de la longueur totale de l'arme. La plupart des épées longues sont à double tranchant et se terminent par une pointe. Mais cette dernière est de peu d'utilité : l'épée longue est avant tout une arme destinée aux coups de taille, pas d'estoc. La lame de cette épée est recouverte de symboles ésotériques.
+
+PARAMETRES :
+
+Dégâts : 1d8 +4
+Toucher : bonus de +4
+Type de dégâts : tranchants
+Bonus à la CA : 1
+Bonus de résistance : +15% de résistance aux dégâts tranchants
+Spécial : +1 attaque supplémentaire par round
+Poids : 2
+Facteur de vitesse : 4
+Compétence : grande épée
+Type d'arme : à une main~
 @114667 = ~Sous l'effet de Rapidité~
 @114722 = ~Les potions sont généralement contenues dans des fioles, flasques et autres flacons de céramique, de cristal ou de verre. Ces récipients contiennent généralement une dose complète de potion pour une personne.
 
@@ -800,6 +1620,145 @@ PARAMETRES :
 Permanent : +1 en Intelligence
 Permanent : 1/- résistance aux dégâts magiques
 Poids : 0,5~
+@114863 = ~Épée à deux mains parfaite~
+@114864 = ~L'épée à deux mains est une évolution de l'épée longue. En effet, les forgerons ont toujours cherché à améliorer les armes existantes. Dans ce but, la lame de l'épée longue s'est allongée. Il devint ensuite nécessaire d'agrandir la fusée, afin de pouvoir la saisir à deux mains, seul moyen de manier convenablement une telle lame. La fonction initiale de l'épée à deux mains était d'abattre les chevaliers et de briser les formations de piquiers.
+
+PARAMETRES :
+
+Dégâts : 1d10
+Toucher : bonus de +2
+Type de dégâts : tranchants
+Poids : 6
+Facteur de vitesse : 9
+Compétence : épée à deux mains
+Type d'arme : à deux mains~
+@114865 = ~Épée à deux mains géante~
+@114866 = ~L'épée à deux mains est une évolution de l'épée longue. En effet, les forgerons ont toujours cherché à améliorer les armes existantes. Dans ce but, la lame de l'épée longue s'est allongée. Il devint ensuite nécessaire d'agrandir la fusée, afin de pouvoir la saisir à deux mains, seul moyen de manier convenablement une telle lame. La fonction initiale de l'épée à deux mains était d'abattre les chevaliers et de briser les formations de piquiers. Celle-ci est particulièrement efficace car elle est dotée de certaines propriétés magiques.
+
+PARAMETRES :
+
+Dégâts : 1d10 +4
+Toucher : malus de -1
+Type de dégâts : tranchants
+Pénalité de CA : 1
+Poids : 9
+Facteur de vitesse : 9
+Compétence : épée à deux mains
+Type d'arme : à deux mains
+Force requise : 18~
+@114867 = ~Épée à deux mains +1, Marteleuse~
+@114868 = ~L'épée à deux mains est une évolution de l'épée longue. En effet, les forgerons ont toujours cherché à améliorer les armes existantes. Dans ce but, la lame de l'épée longue s'est allongée. Il devint ensuite nécessaire d'agrandir la fusée, afin de pouvoir la saisir à deux mains, seul moyen de manier convenablement une telle lame. La fonction initiale de l'épée à deux mains était d'abattre les chevaliers et de briser les formations de piquiers. Celle-ci est particulièrement efficace car elle est dotée de certaines propriétés magiques.
+
+PARAMETRES :
+
+Dégâts : 1d10 +1
+Toucher : bonus de +1
+Type de dégâts : tranchants
+Spécial : 20% de chances d'étourdir la cible
+Poids : 6
+Facteur de vitesse : 9
+Compétence : épée à deux mains
+Type d'arme : à deux mains~
+@114869 = ~Épée à deux mains de Résistance +1~
+@114870 = ~L'épée à deux mains est une évolution de l'épée longue. En effet, les forgerons ont toujours cherché à améliorer les armes existantes. Dans ce but, la lame de l'épée longue s'est allongée. Il devint ensuite nécessaire d'agrandir la fusée, afin de pouvoir la saisir à deux mains, seul moyen de manier convenablement une telle lame. La fonction initiale de l'épée à deux mains était d'abattre les chevaliers et de briser les formations de piquiers. Celle-ci est particulièrement efficace car elle est dotée de certaines propriétés magiques.
+
+PARAMETRES :
+
+Dégâts : 1d10 +1
+Bonus d'attaque : +1
+Type de dégâts : tranchants
+Bonus de résistance :
+ +5% de résistance à la magie
+ +1 aux jets de réflexes
+Poids : 6
+Facteur de vitesse : 9
+Compétence : épée à deux mains
+Type d'arme : à deux mains~
+@114871 = ~Épée à deux mains +2, Marteleuse~
+@114872 = ~L'épée à deux mains est une évolution de l'épée longue. En effet, les forgerons ont toujours cherché à améliorer les armes existantes. Dans ce but, la lame de l'épée longue s'est allongée. Il devint ensuite nécessaire d'agrandir la fusée, afin de pouvoir la saisir à deux mains, seul moyen de manier convenablement une telle lame. La fonction initiale de l'épée à deux mains était d'abattre les chevaliers et de briser les formations de piquiers. Celle-ci est particulièrement efficace car elle est dotée de certaines propriétés magiques.
+
+PARAMETRES :
+
+Dégâts : 1d10 +2
+Toucher : bonus de +2
+Type de dégâts : tranchants
+Spécial : 20% de chances d'étourdir la cible
+Poids : 6
+Facteur de vitesse : 9
+Compétence : épée à deux mains
+Type d'arme : à deux mains
+Force requise : 18~
+@114873 = ~Épée à deux mains +2, Défenseur~
+@114874 = ~L'épée à deux mains est une évolution de l'épée longue. En effet, les forgerons ont toujours cherché à améliorer les armes existantes. Dans ce but, la lame de l'épée longue s'est allongée. Il devint ensuite nécessaire d'agrandir la fusée, afin de pouvoir la saisir à deux mains, seul moyen de manier convenablement une telle lame. La fonction initiale de l'épée à deux mains était d'abattre les chevaliers et de briser les formations de piquiers. Celle-ci est particulièrement efficace car elle est dotée de certaines propriétés magiques.
+
+PARAMETRES :
+
+Dégâts : 1d10 +2
+Toucher : bonus de +2
+Type de dégâts : tranchants
+Bonus à la CA : 1
+Bonus de résistance : +10% de résistance aux dégâts tranchants
+Poids : 6
+Facteur de vitesse : 9
+Compétence : épée à deux mains
+Type d'arme : à deux mains~
+@114875 = ~Épée à deux mains +4, Maudite~
+@114876 = ~L'épée à deux mains est une évolution de l'épée longue. En effet, les forgerons ont toujours cherché à améliorer les armes existantes. Dans ce but, la lame de l'épée longue s'est allongée. Il devint ensuite nécessaire d'agrandir la fusée, afin de pouvoir la saisir à deux mains, seul moyen de manier convenablement une telle lame. La fonction initiale de l'épée à deux mains était d'abattre les chevaliers et de briser les formations de piquiers. Celle-ci est particulièrement efficace car elle est dotée de certaines propriétés magiques.
+
+PARAMETRES :
+
+Dégâts : 1d10 +4 (+1d6 de dégâts perforants)
+Toucher : bonus de +4
+Type de dégâts : tranchants
+Spécial : 25% de chances que l'utilisateur reçoive +1d4 de dégâts perforants
+Poids : 6
+Facteur de vitesse : 9
+Compétence : épée à deux mains
+Type d'arme : à deux mains~
+@114877 = ~Épée à deux mains +3, Peste~
+@114878 = ~L'épée à deux mains est une évolution de l'épée longue. En effet, les forgerons ont toujours cherché à améliorer les armes existantes. Dans ce but, la lame de l'épée longue s'est allongée. Il devint ensuite nécessaire d'agrandir la fusée, afin de pouvoir la saisir à deux mains, seul moyen de manier convenablement une telle lame. La fonction initiale de l'épée à deux mains était d'abattre les chevaliers et de briser les formations de piquiers. Celle-ci est particulièrement efficace car elle est dotée de certaines propriétés magiques.
+
+PARAMETRES :
+
+Dégâts : 1d10 +3
+Toucher : bonus de +3
+Type de dégâts : tranchants
+Spécial : 25% de chances de provoquer une Maladie sur la cible
+Bonus de résistance : +10% de résistance à la magie
+Poids : 6
+Facteur de vitesse : 9
+Compétence : épée à deux mains
+Type d'arme : à deux mains~
+@114879 = ~Épée à deux mains électrique +4~
+@114880 = ~L'épée à deux mains est une évolution de l'épée longue. En effet, les forgerons ont toujours cherché à améliorer les armes existantes. Dans ce but, la lame de l'épée longue s'est allongé. Il devint ensuite nécessaire d'agrandir la fusée, afin de pouvoir la saisir à deux mains, seul moyen de manier convenablement une telle lame. La fonction initiale de l'épée à deux mains était d'abattre les chevaliers et de briser les formations de piquiers. Celle-ci est particulièrement efficace car elle est dotée de certaines propriétés magiques.
+
+PARAMETRES :
+
+Dégâts : 1d10 +4
+Toucher : bonus de +4
+Type de dégâts : tranchants
+Spécial :
+ 50% de chances d'infliger +2d3 de dégâts électriques
+ 25% de chances d'étourdir la cible
+Poids : 6
+Facteur de vitesse : 9
+Compétence : épée à deux mains
+Type d'arme : à deux mains~
+@114881 = ~Épée à deux mains +4, Revitalisante~
+@114882 = ~L'épée à deux mains est une évolution de l'épée longue. En effet, les forgerons ont toujours cherché à améliorer les armes existantes. Dans ce but, la lame de l'épée longue s'est allongée. Il devint ensuite nécessaire d'agrandir la fusée, afin de pouvoir la saisir à deux mains, seul moyen de manier convenablement une telle lame. La fonction initiale de l'épée à deux mains était d'abattre les chevaliers et de briser les formations de piquiers. Celle-ci est particulièrement efficace car elle est dotée de certaines propriétés magiques.
+
+PARAMETRES :
+
+Dégâts : 1d10 +4
+Toucher : bonus de +4
+Type de dégâts : tranchants
+Spécial :
+ Régénération accélérée
+ 5% de chances de soigner 1D20 points de vie au porteur
+Poids : 6
+Facteur de vitesse : 9
+Compétence : épée à deux mains
+Type d'arme : à deux mains~
 @114961 = ~Mort rampante~
 @114963 = ~Mort rampante~
 @114996 = ~Si les gobelins attaquent et que la catapulte se brise, ils auront le champ libre. Si tous les nains de Féérune travaillaient aussi bêtement que vous, votre race aurait déjà disparu.~
@@ -813,6 +1772,86 @@ Le charognard rampant est un charognard qui vit dans les zones souterraines et s
 Ce ver ressemble à un croisement entre un vers gris géant et un céphalopode. Comme tant d'autres monstres hybrides, le charognard rampant peut très bien être le résultat d'une expérience génétique d'un magicien dément et maléfique.
 La tête de ce monstre est recouverte d'une peau résistante mais, le reste de son corps n'est pas très bien protégé. Ce monstre dégage une odeur fétide et rance qui signale généralement sa présence.
 ~
+@116278 = ~On l'appelle également “épée à une main et demie” du fait de sa taille intermédiaire entre l'épée longue et l'épée à deux mains. L'épée bâtarde a un double tranchant et une longue fusée qui peut accueillir, si besoin est, les deux mains. La longueur totale de l'épée bâtarde oscille entre 120 et 150 cm.
+
+PARAMETRES :
+
+Dégâts : 2d4 +1
+Poids : 5
+Facteur de vitesse : 7
+Compétence : grande épée~
+@116279 = ~Cette appellation regroupe les épées à double tranchant, les épées de guerre ou encore les épées militaires. De nombreuses épées longues n'ont qu'un seul tranchant. Il n'en existe aucune version officielle : leur longueur et leur style sont très variables, même au sein d'une même culture et époque. La caractéristique la plus commune à toutes les épées longues est la longueur, qui va de 90 à 120 cm. Dans ce dernier cas, la lame atteint près de 100 cm de la longueur totale de l'arme. La plupart des épées longues sont à double tranchant et se terminent par une pointe. Mais cette dernière est de peu d'utilité : l'épée longue est avant tout une arme destinée aux coups de taille, pas d'estoc.
+
+PARAMETRES :
+
+Dégâts : 1d8 + 1
+Type de dégâts : tranchants
+Poids : 2
+Facteur de vitesse : 4
+Compétence : grande épée~
+@116281 = ~L'épée à deux mains est une évolution de l'épée longue. En effet, les forgerons ont toujours cherché à améliorer les armes existantes. Dans ce but, la lame de l'épée longue s'est allongée. Il devint ensuite nécessaire d'agrandir la fusée, afin de pouvoir la saisir à deux mains, seul moyen de manier convenablement une telle lame. La fonction initiale de l'épée à deux mains était d'abattre les chevaliers et de briser les formations de piquiers.
+
+PARAMETRES :
+
+Dégâts : 1d10 +1
+Type de dégâts : tranchants
+Poids : 6
+Facteur de vitesse : 9
+Compétence : épée à deux mains~
+@116387 = ~Cette appellation regroupe les épées à double tranchant, les épées de guerre ou encore les épées militaires. De nombreuses épées longues n'ont qu'un seul tranchant. Il n'en existe aucune version officielle : leur longueur et leur style sont très variables, même au sein d'une même culture et époque. La caractéristique la plus commune à toutes les épées longues est la longueur, qui va de 90 à 120 cm. Dans ce dernier cas, la lame atteint près de 100 cm de la longueur totale de l'arme. La plupart des épées longues sont à double tranchant et se terminent par une pointe. Mais cette dernière est de peu d'utilité : l'épée longue est avant tout une arme destinée aux coups de taille, pas d'estoc.
+
+PARAMETRES :
+
+Dégâts : 1d8+2
+Toucher : +2
+Type de dégâts : tranchants
+Spécial :
+ Feu : 50% de chances d'infliger +1d6 de dégâts du feu
+Poids : 2
+Facteur de vitesse : 4
+Compétence : grande épée
+Type d'arme : à une main~
+@116419 = ~Épée à deux mains infaillible~
+@116420 = ~L'épée à deux mains est une évolution de l'épée longue. En effet, les forgerons ont toujours cherché à améliorer les armes existantes. Dans ce but, la lame de l'épée longue s'est allongée. Il devint ensuite nécessaire d'agrandir la fusée, afin de pouvoir la saisir à deux mains, seul moyen de manier convenablement une telle lame. La fonction initiale de l'épée à deux mains était d'abattre les chevaliers et de briser les formations de piquiers. Celle-ci est particulièrement efficace car elle est dotée de certaines propriétés magiques.
+
+PARAMETRES :
+
+Dégâts : 2d6
+Enchantement : +5
+Type de dégâts : tranchants
+Spécial :
+ Coup certain (infaillible) : Cette arme est considérée comme +5 pour les créatures qui requièrent une arme magique pour être touchées
+Poids : 6
+Compétence : arme de guerre, épée à deux mains
+Type d'arme : à deux mains~
+@116421 = ~Épée à deux mains de Flammes +1~
+@116422 = ~L'épée à deux mains est une évolution de l'épée longue. En effet, les forgerons ont toujours cherché à améliorer les armes existantes. Dans ce but, la lame de l'épée longue s'est allongée. Il devint ensuite nécessaire d'agrandir la fusée, afin de pouvoir la saisir à deux mains, seul moyen de manier convenablement une telle lame. La fonction initiale de l'épée à deux mains était d'abattre les chevaliers et de briser les formations de piquiers. Celle-ci est particulièrement efficace car elle est dotée de certaines propriétés magiques.
+
+PARAMETRES :
+
+Dégâts : 2d6 + 1
+Bonus d'attaque : +1
+Enchantement : +1
+Type de dégâts : tranchants
+Spécial :
+ Flammes : 50% de chances d'infliger +1d6 de dégâts du feu
+Poids : 6
+Compétence : arme de guerre, épée à deux mains
+Type d'arme : à deux mains~
+@116423 = ~Épée à deux mains bénie +2~
+@116424 = ~L'épée à deux mains est une évolution de l'épée longue. En effet, les forgerons ont toujours cherché à améliorer les armes existantes. Dans ce but, la lame de l'épée longue s'est allongée. Il devint ensuite nécessaire d'agrandir la fusée, afin de pouvoir la saisir à deux mains, seul moyen de manier convenablement une telle lame. La fonction initiale de l'épée à deux mains était d'abattre les chevaliers et de briser les formations de piquiers. Celle-ci est particulièrement efficace car elle est dotée de certaines propriétés magiques.
+
+PARAMETRES :
+
+Dégâts : 2d6 +2
+Bonus d'attaque : +2
+Enchantement : +2
+Type de dégâts : tranchants
+Spécial :
+ Sort : Bénédiction 1 fois par jour
+Poids : 6
+Compétence : arme de guerre, épée à deux mains
+Type d'arme : à deux mains~
 @116538 = ~La dague diffère du couteau par sa lame, qui est à la fois plus longue, plus pointue et à double tranchant.
 
 PARAMETRES :
@@ -908,10 +1947,95 @@ Spécial :
 Poids : 3
 Compétence : arme courante, arbalète
 Type d'arme : à deux mains~
+@116839 = ~Dards infaillibles~
+@116840 = ~Le dard est une flèche de petite taille qui se lance à la main. Des lignes de puissance ont été tracées avec soins sur celui-ci.
+
+PARAMETRES :
+
+Dégâts : 1d4
+Type de dégâts : projectile (perforants)
+Enchantement : +5
+Spécial :
+ Coup certain (infaillible) : cette arme est considérée comme +5 pour les créatures qui requièrent une arme magique pour être touchées
+Poids : 0
+Compétence : arme courante, missile
+Type d'arme : à une main~
+@116841 = ~Dards de Foudre~
+@116842 = ~Le dard est une flèche de petite taille qui se lance à la main. Des lignes de puissance ont été tracées avec soins sur celui-ci.
+
+PARAMETRES :
+
+Dégâts : 1d4
+Type de dégâts : projectile (perforants)
+Spécial :
+ Décharge : 25% de chances d'infliger +1d6 de dégâts électriques
+Poids : 0
+Compétence : arme courante, projectile
+Type d'arme : à une main~
+@116843 = ~Dard boomerang de Givre~
+@116844 = ~Le dard est une flèche de petite taille qui se lance à la main. Des lignes de puissance ont été tracées avec soins sur celui-ci.
+
+PARAMETRES :
+
+Dégâts : 1d4
+Type de dégâts : projectile (perforants)
+Spécial :
+ Froid : 25% de chances d'infliger +1D6 de dégâts du froid
+ Boomerang : revient à son utilisateur
+Poids : 0
+Compétence : arme courante, projectile
+Type d'arme : à une main~
+@116845 = ~Dard de Flammes +1~
+@116846 = ~Le dard est une flèche de petite taille qui se lance à la main. Des lignes de puissance ont été tracées avec soins sur celui-ci.
+
+PARAMETRES :
+
+Dégâts : 1d4 +1
+Bonus d'attaque : +1
+Enchantement : +1
+Type de dégâts : projectile (perforants)
+Spécial :
+ Flammes : 50% de chances d'infliger +1d6 de dégâts du feu
+Poids : 0
+Compétence : arme courante, projectile
+Type d'arme : à une main~
+@116847 = ~Dard boomerang à pointe empoisonnée~
+@116848 = ~Le dard est une flèche de petite taille qui se lance à la main. Des lignes de puissance ont été tracées avec soins sur celui-ci.
+
+PARAMETRES :
+
+Dégâts : 1d4
+Type de dégâts : projectile (perforants)
+Spécial :
+ Venin : +2 points de dégâts du poison par seconde pendant 6 secondes (jet de vigueur pour annuler)
+ Boomerang : revient à son utilisateur
+Poids : 0
+Compétence : arme courante, projectile
+Type d'arme : à une main~
+@116849 = ~Dard boomerang étourdissant +1~
+@116850 = ~Le dard est une flèche de petite taille qui se lance à la main. Des lignes de puissance ont été tracées avec soins sur celui-ci.
+
+PARAMETRES :
+
+Dégâts : 1d4 +1
+Bonus d'attaque : +1
+Enchantement : +1
+Type de dégâts : projectile (perforants)
+Spécial :
+ Etourdissement : 25% de chances que la cible soit étourdie pour 1/2 round de combat (jet de vigueur pour annuler)
+ Returning: revient à son utilisateur
+Poids : 0
+Compétence : arme courante, projectile
+Type d'arme : à une main~
 @116906 = ~Grand loup arctique~
 @116907 = ~Grand loup arctique~
 @116948 = ~Assassin imaginaire~
 @116970 = ~Brume mentale~
+@117245 = ~Un magicien qui se consacre à l’enseignement prodigué par une seule école de magie est appelé "spécialiste". Le nombre de sorts qu’il peut lancer augmente, mais il perd la capacité de lancer les sorts de l’école opposée à la sienne. Pesez les avantages et les désavantages avec soin.
+
+Points de vie par niveau : 1-4
+Armes autorisées : gourdin, dague, dard, arbalète lourde, arbalète légère, bâton.
+Armure autorisée : Aucune.~
 @117262 = ~Ce bol magique est investi d'un immense pouvoir, car il confère à son utilisateur un certain contrôle sur les élémentaires de l'Eau. A l'instar de toute force élémentaire, ce contrôle peut être mis au service du bien comme du mal, et de la loi comme du chaos. Il convient de bien peser le pour et le contre avant que de traiter avec de telles créatures.
 ~
 @117349 = ~Baguette de Couleurs dansantes~
@@ -942,6 +2066,18 @@ Echec des sorts profanes : 10%
 Spécial :
  Résistance : 2/- de résistance aux dégâts magiques
 Poids : 5~
+@117737 = ~Cette arme, dont les seules parties matérielles sont le pommeau et la garde d'argent et de métal poli, fut créée en 1099 CV par Ihanora la Miséricordieuse, élue d'Aurile. Ihanora parcourait le nord et attaquait tous ceux qui tentaient de se protéger du froid ou de combattre ses effets. Elle était toujours accompagnée d'un groupe très hétéroclite de yétis, de vers polaires, de géants du givre et d'un dragon blanc, gelant tous ceux qui croisaient leur chemin. Ihanora fut vaincue en 1108 CV par la Brigade du Masque rouge, avec à sa tête le tueur impitoyable Bitter Harley.
+
+PARAMETRES :
+
+Dégâts : 2d4 +2
+Bonus d'attaque : +2
+Spécial : 2% de chances de transformer la cible en glace
+Type de dégâts : froid
+Poids : 5
+Facteur de vitesse : 6
+Compétence : épée à deux mains
+Type d'arme : à une main~
 @117757 = ~Méphite aérien~
 @117758 = ~Méphite aérien~
 @117847 = ~Pavois de Résistance à la Magie~
@@ -968,11 +2104,23 @@ Spécial :
 Malus de jet d'armure : -9
 Echec des sorts profanes : 50%
 Poids : 12,5~
+@117924 = ~La Lame du Tumulus tient son nom de sa capacité à mettre à terre les guerriers. Elle appartenait au mercenaire Adal Kerrn. Ce fantassin très doué était à la tête de la compagnie des Briseurs de Kernn, qui vendait ses services à toutes sortes de seigneurs de guerre, de bandits, de mages et de chefs religieux. On les plaçait généralement en première ligne pour qu'ils interceptent la charge de la cavalerie lourde et brisent leur formation. Kernn mourut en 1054 CV lorsqu'il tua accidentellement le cheval d'un ennemi lourdement armé. Le cheval lui tomba dessus et il périt écrasé sous son poids. La plupart de ses compagnons furent mis en déroute durant la féroce bataille qui s'ensuivit. Le corps de Kernn ne fut jamais retrouvé, mais son épée sans pareille réapparut entre les mains du groupe qui avait loué ses services pour l'église de Heaum.
+
+PARAMETRES :
+
+Dégâts : 1d10 +4
+Bonus d'attaque : +4
+Type de dégâts : tranchants
+Poids : 10
+Facteur de vitesse : 6
+Compétence : épée à deux mains
+Type d'arme : à deux mains~
 @118053 = ~Des gens sont venus me trouver de tout Féérune pour recevoir le don de lycanthropie… D’autres pourtant le condamnent, comme une malédiction.~
 @118149 = ~Méphite enflammé~
 @118151 = ~Méphite enflammé~
 @118154 = ~Méphite gelé~
 @118155 = ~Méphite gelé~
+@118331 = ~ÉPÉE À DEUX MAINS : cette classe d’armes permet au personnage d’utiliser des épées à deux mains et des épées bâtardes.~
 @118360 = ~Boules de foudre~
 @118361 = ~Boules de foudre (Evocation)
 Niveau : Ens/Mag 5, Talos 5
@@ -985,12 +2133,50 @@ Jet de sauvegarde : aucun
 Ce sort fait apparaître de petites sphères d'électricité que le personnage peut lancer au rythme de 5 par round.  S'il réussit une attaque de contact à distance, la boule éclate et inflige 2d6 points de dégâts électriques à toutes les créatures comprises dans 1,50 m de rayon.  Si le lanceur de sorts rate la cible, la sphère se dissipe sans exploser.  Le sort permet de faire apparaître 1 boule par niveau, jusqu'à un maximum de 8.~
 @118362 = ~Boules de foudre~
 @118363 = ~Boules de foudre~
+@118510 = ~Dards volants~
+@118765 = ~Armure à plaques 1/4 de poids~
+@118766 = ~Armure à plaques 1/4 de poids~
+@118767 = ~Cette armure à plaques est faite à partir de bandes de carapaces de scarabées. Elle est extrêmement légère.
+
+PARAMETRES :
+
+Armure lourde
+Bonus à la CA : +6
+Bonus max de Dextérité : +0
+Malus de jet d'armure : -7
+Echec des sorts profanes : 40%
+Poids : 6~
 @118875 = ~Créées grâce au sort Germes de feu, ces graines à l'apparence inoffensive sont imprégnées de pouvoirs explosifs.
 
 PARAMETRES :
 
 Lorsqu'elles sont lancées, toutes les créatures se trouvant à moins de 1,5 mètres du point d'impact reçoivent 5d8 points de dégâts, avec un jet de sauvegarde pour n'en recevoir que la moitié.~
 @118906 = ~Même si je marche dans les flammes des Neuf Enfers, je ne tremblerai ni ne faillirai, car je SAIS que les terres de Féérune seront balayées par le souffle glacé de Sa majesté et que je serai délivrée. Aurile, je m'offre à Toi pour être l'instrument de Ta vengeance et de Ta fureur.~ [LYSA030]
+@119044 = ~Cette épée maudite satisfait tous les besoins, sauf ceux de la bataille. Lorsqu'il se lance dans la bataille, l'utilisateur devient immédiatement berserk et attaque toute créature croisant son chemin, jusqu'à ce qu'il se calme ou sombre dans l'inconscience. Cette épée est très puissante, mais reste à savoir si cela en vaut vraiment la peine. Même lorsque la bataille est terminée, l'utilisateur ne peut se débarrasser de l'épée qu'avec un exorcisme ou un sort de Délivrance des malédictions.
+
+PARAMETRES :
+
+Dégâts : 1d10 +3
+Bonus d'attaque : +3
+Type de dégâts : tranchants
+Spécial :
+ L'utilisateur devient berserk
+ Ne s'enlève qu'avec un sort de Délivrance des malédictions.
+Poids : 2,5
+Facteur de vitesse : 7
+Compétence : épée à deux mains
+Type d'arme : à deux mains~
+@119045 = ~L'épée à deux mains est une évolution de l'épée longue. En effet, les forgerons ont toujours cherché à améliorer les armes existantes. Dans ce but, la lame de l'épée longue s'est allongée. Il devint ensuite nécessaire d'agrandir la fusée, afin de pouvoir la saisir à deux mains, seul moyen de manier convenablement une telle lame. La fonction initiale de l'épée à deux mains était d'abattre les chevaliers et de briser les formations de piquiers. Celle-ci est particulièrement efficace puisqu'elle a été imprégnée de quelques fonctionnalités magiques.
+
+PARAMETRES :
+
+Dégâts : 2d6 + 1
+Bonus d'attaque : +1
+Enchantement : +1
+Type de dégâts : tranchants
+Poids : 6
+Compétence : arme de guerre, épée à deux mains
+Type d'arme : à deux mains~
 @119224 = ~Résistance à la magie~
 @119341 = ~Cette potion a été découverte par des savants derros travaillant à l'élaboration d'un onguent magique. Quand on s'en enduit le corps, l'huile annule tous les effets magiques, ce qui inclut malédictions, prévoyances et autres quêtes.~
 @119396 = ~Souhait limité~
@@ -1021,6 +2207,18 @@ Zone d'effet : 1 créature
 Jet de sauvegarde : aucun
 
 Ce sort confère une résistance à la magie de +40 et aux dégâts de 30, pour toute la durée du sort.~
+@121481 = ~Cette épée de cuivre étincelante est extrêmement vieille. Elle fut forgée environ trois millénaires avant le Calendrier des Vaux. Elle fut créée par Pouldinus, un archimage néthérisse qui en fit don à l'un de ses amis guerriers. Cet ami, Kalamin, était un fervent adorateur d'Amaunator, un dieu dur et impitoyable, aujourd'hui presque oublié des sages. Amaunator était le dieu de la justice et du soleil. Il demandait à ses fidèles de suivre ses édits à la lettre. Kalamin fit de son mieux pour respecter les lois d'Amaunator au cours de ses voyages. Cette épée fut perdue lorsque Kalamin fut tué dans un combat qui l'opposa à une douzaine de nycadémons. Ylmandi, le sorcier qui avait convoqué les créatures, conserva cette épée dans sa famille jusqu'à le chute de Néthéril.
+
+PARAMETRES :
+
+Dégâts : 2D4+3
+Bonus d'attaque : +3
+Spécial : +2d4 de dégâts du feu contre les morts-vivants, 5% de chances de lancer Sang brûlant de Beltyn par coup réussi, lance le sort Rayon de soleil 1/jour.
+Type de dégâts : tranchants
+Poids : 1,5
+Facteur de vitesse : 1
+Compétence : épée à deux mains
+Type d'arme : à une main~
 @121578 = ~En parlant à Sherincal, nous avons découvert que cette Légion de la Chimère est une armée de monstres bannis de Féérune.~
 @121600 = ~Cette arme était utilisée par Kadan Ibn-Kadur, un parieur zakharien bien connu. Elle l'aurait aidé à remporter plusieurs paris stupides qu'il aurait normalement dû perdre. Kadan perdit toutefois son arme lorsqu'il croisa le chemin de Nido Ochita Inazuma dans l'ouest de Féérune. Inazuma était le fils d'un chevalier du Cormyr et d'une noble de Kara-Tur. Il affirmait que sa mère avait été frappée deux fois par la foudre durant sa grossesse : la première fois lorsqu'elle avait appris qu'elle était enceinte, la seconde quelques minutes avant d'accoucher. D'après la légende, la Pièce Fatidique que Tymora et Beshaba utilisent pour déterminer si le nouveau-né sera heureux ou malheureux durant sa vie serait tombée sur la tranche pour Inazuma. Les sages pensent donc que de ce fait, Inazuma ne pourrait connaître ni le bonheur, ni le malheur. Lorsqu'il rencontra Kadan et son cimeterre, ce dernier paria avec lui son arme et sa vie.
 
@@ -1051,6 +2249,19 @@ PARAMETRES :
 
 Lancent le sort Tremblement de terre 1/jour.
 Poids : 2~
+@121643 = ~Dard Merveilleux de Zilzanzer~
+@121644 = ~Zilzanzer, le mage excentrique connu pour son Anneau de la Gorgone, a également créé plusieurs petites armes de jet magiques. Il vendit ses "Dards Merveilleux de Zilzanzer" à plusieurs de ses amis. Contrairement à bon nombre de ses créations, ces dards avaient vraiment l'effet escompté. Il en créa un nombre assez important avant de mourir prématurément.
+
+PARAMETRES :
+
+Dégâts : 1d4 +2
+Type de dégâts : projectile (perforants)
+Enchantement : +1
+Spécial :
+ Vitesse : +2 attaques par round de combat
+Poids : 0
+Compétence : arme courante, projectile
+Type d'arme : à une main~
 @121923 = ~Faites en sorte que tout Féérune craigne la Fille du Gel.~
 @122020 = ~Les bâtons de contrecoup sont fabriqués par les Elfes dorés de Drelagara sur l'Eternelle-Rencontre. Ces bâtons sont doués de vie et attaquent d'eux même les adversaires du porteur. Les artisans Elfes vendent rarement ces bâtons à d'autres races, mais on trouve parfois ces armes de corps à corps très puissantes dans Féérune. Ces bâtons contiennent toutefois un nombre limité de charges qui s'épuisent à chaque coup porté et l'arme disparaît lorsqu'il n'en reste aucune.
 
@@ -1108,8 +2319,31 @@ Bonus d'attaque : +1, +4 contre les Trolls
 Type de dégâts : Tranchants (1D4) et feu (1D4)
 Poids : 4
 Facteur de vitesse : 6
-Compétence : espadon
+Compétence : épée à deux mains
 Type d'arme : à une main~
+@124322 = ~Cette épée ternie fut autrefois la fidèle compagne de Kath Tahl, seigneur de guerre mais aussi bandit qui écumait les campagnes du Mitan occidental. Kath adorait par-dessus tout massacrer les milices paysannes pour faire comprendre aux communautés concernées qui régnait dans la région, et cette épée l'aida notablement dans cette entreprise. Alors que les défenseurs tentaient généralement de former une ligne de piquiers, Kath et ses hommes lourdement harnachés chargeaient les rangs ennemis, brisant les lances et taillant dans les chairs avec délectation. La cavalerie légère n'avait plus alors qu'à achever les fuyards et à piller le village. Kath fut finalement vaincu par un rival du nom de Marhap Barbenoire, qui reprit sa technique à son compte.
+
+PARAMETRES :
+
+Dégâts : 1d10 +3
+Bonus d'attaque : +3
+Type de dégâts : tranchants
+Poids : 4
+Facteur de vitesse : 7
+Compétence : épée à deux mains
+Type d'arme : à deux mains~
+@124326 = ~Vous avez forgé cette arme sous les directives du nain Tiernon. Elaborée à partir de la glace des murs du glacier, cette lame bénéficie de sa force ainsi que de la vôtre. Bien que faite de glace, cette arme n'est qu'assez peu froide et ne fond pas, même exposée aux flammes les plus intenses.
+
+PARAMETRES :
+
+Dégâts : 1d10 +4
+Toucher : +4
+Type de dégâts : tranchants
+Spécial : +10% résistance au feu, +10% résistance au froid, Protection antitempêtes 1/jour, 5% de chances de lancer Suffocation sur la cible
+Poids : 5
+Facteur de vitesse : 6
+Compétence : épée à deux mains
+Type d'arme : à deux mains~
 @124736 = ~Mise à mort~
 @124781 = ~Fièrement arboré par de nombreux paladins du nord et du centre de Féérune, ce bouclier émaillé rouge et blanc est consacré à la trinité de Torm, Tyr et Ilmater. Les paladins le trouvèrent particulièrement efficace dans leur lutte contre les mort-vivants, d'autant qu'ils occupent souvent les premières lignes lors des affrontements, au contraire des prêtres qui restent en retrait : ce bouclier leur permet en effet de créer une zone de magie sainte autour d'eux avant de se jeter dans la mêlée. Kardod de Tyr l'utilisait encore récemment, avant d'être submergé par des dizaines de nécrophages. L'adversaire qui le vainquit, un nécromancien du nom de Shanin, vendit le bouclier à un prêtre de Myrkul.
 
@@ -1289,7 +2523,7 @@ Type de dégâts : tranchants
 Spécial :
  Sort : Anathème une fois
 Poids : 6
-Compétence : arme de guerre, espadon
+Compétence : arme de guerre, épée à deux mains
 Type d'arme : à deux mains~
 @127377 = ~Tous les érudits de Féérune connaissent l'histoire de l'ascencion de Baine, Bhaal et Myrkul, respectivement dieux de la haine et des querelles, du meurtre et de la mort. La plupart des théologiens ignorent en revanche tout du sort du malheureux dieu qui dut céder sa place au trio infernal avant leur rencontre avec Jergal. Tout ce que l'on sait, c'est qu'une infime partie de l'essence du dieu mort se retrouva dans le Plan Astral où elle se fondit en une minuscule île. C'est un enchanteur du nom de Merdros qui en prit possession plusieurs siècles après les événements ; ses serviteurs duergars l'utilisèrent pour créer une arme destinée au plus puissant allié du magicien. Les propriétaires successifs de cette lame prétendirent tous pouvoir ressentir les dernières pensées du dieu disparu lorsqu'ils la tenaient en main.
 
@@ -1368,7 +2602,7 @@ Spécial :
  La cible est sous l'effet du sort Anathème si elle est touchée
  Protection magique : le porteur est immunisé aux sorts Exécution, Mise à mal et Doigt de mort
 Poids : 6
-Compétence : arme de guerre, espadon
+Compétence : arme de guerre, épée à deux mains
 Type d'arme : à deux mains~
 @128380 = ~Venin de wiverne~
 @128381 = ~Venin de wiverne~
@@ -1506,6 +2740,7 @@ PARAMETRES :
 
 Bonus de parade : +1
 Poids : 0,5~
+@129609 = ~Dard de Dissipation de Delnar~
 @129736 = ~Prévoyance - Peau de pierre~
 @129749 = ~A l'origine, Mandeuse d'esprits fut forgée pour être offerte en cadeau à un général Nain. Cette hache possédait alors la faculté de soigner les blessures et de ramener à la vie les soldats tombés au champ d'honneur. Malheureusement, elle tomba aux mains des Drows lors d'une escarmouche dans l'Ombre-Terre.
 
@@ -1522,6 +2757,35 @@ Spécial :
 Poids : 1,5
 Facteur de vitesse : 5
 Compétence : hache
+Type d'arme : à une main~
+@130033 = ~Adron le sage était un grand professeur, qui se faisait un malin plaisir, dans chaque démonstration, d'asséner son argument final avec autant de force que possible. En guise de plaisanterie, plusieurs de ses élèves inscrivirent certains de ses théorèmes sur une série de dards, qu'ils lui offrirent le jour de sa retraite. Leur choix de cadeau était fort discutable, car Adron était également connu pour ses sautes d'humeur, et il en fit la preuve en lançant aussitôt les dards sur ses élèves... pour s'apercevoir que les théorèmes conféraient aux projectiles le pouvoir de mieux trouver leur cible. Fort heureusement pour les jeunes gens, ils se montrèrent aussi habiles pour éviter les dards que pour manquer leurs cours et il n'y eut aucun dégât en dehors de quelques robes souillées.
+
+Les dards d'Adron furent rangés dans un boîtier fait sur mesure et entreposées à l'université, où on les déroba bien des années plus tard. Depuis, ils ont été aperçus à plusieurs reprises aux quatre coins des Royaumes, et les théorèmes d'Adron les accompagnent comme au premier jour.
+
+PARAMETRES :
+
+Dégâts : 1d4 + 2
+Bonus d'attaque : +1
+Enchantement : +1
+Type de dégâts : projectile (perforants)
+Spécial :
+ Sort : 1% de chances d'infliger Débilité à chaque coup au but
+Poids : 0
+Compétence : arme courante, projectile
+Type d'arme : à une main~
+@130035 = ~Adron le sage était un grand professeur, qui se faisait un malin plaisir, dans chaque démonstration, d'asséner son argument final avec autant de force que possible. En guise de plaisanterie, plusieurs de ses élèves inscrivirent certains de ses théorèmes sur une série de dards, qu'ils lui offrirent le jour de sa retraite. Leur choix de cadeau était fort discutable, car Adron était également connu pour ses sautes d'humeur, et il en fit la preuve en lançant aussitôt les dards sur ses élèves... pour s'apercevoir que les théorèmes conféraient aux projectiles le pouvoir de mieux trouver leur cible. Fort heureusement pour les jeunes gens, ils se montrèrent aussi habiles pour éviter les dards que pour manquer leurs cours et il n'y eut aucun dégât en dehors de quelques robes souillées.
+
+Les dards d'Adron furent rangés dans un boîtier fait sur mesure et entreposées à l'université, où on les déroba bien des années plus tard. Depuis, ils ont été aperçus à plusieurs reprises aux quatre coins des Royaumes, et les théorèmes d'Adron les accompagnent comme au premier jour.
+
+PARAMETRES :
+
+Dégâts : 1d4 +5
+Bonus d'attaque : +3
+Enchantement : +3
+Spécial :
+ Sort : 10% de chances d'infliger Débilité à chaque coup au but
+Poids : 0
+Compétence : arme courante, projectile
 Type d'arme : à une main~
 @130066 = ~Personne ne sait d'où vient cette dague de parade magique, mais elle est devenue célèbre entre les mains du célèbre corsaire Sulo de Luskan, qui s'était autoproclamé "baron" des mers. Quand il décida de s'emparer des bijoux de la famille Leberm sur un petit navire évoluant au large de Port Llast, ses hommes et lui se retrouvèrent face à un groupe d'aventuriers expérimentés déguisés en gardes. L'un d'eux se battait comme un diable, utilisant son épée et sa dague avec une redoutable efficacité. Ce héros, dont l'histoire n'a pas retenu le nom, tua la majeure partie des hommes de Sulo et trancha la main gauche de ce dernier. Le "baron" aurait lui aussi péri si, par un caprice du destin, une flèche de baliste tirée au hasard n'avait transpercé l'aventurier qui s'apprêtait à l'achever, le projetant en mer et ne laissant derrière lui que cette belle dague de parade tourbillonnant sur le pont.
 
@@ -1541,8 +2805,70 @@ Poids : 0,5
 Compétence : arme courante, petite lame
 Type d'arme : à une main~
 @130602 = ~Targos ? Oui, enfin j'voulais dire Havre du Levant. Une des Dix-Cités, quoi ! C'était p'têt bien Bois Isolé... Ils avaient pas besoin d'aide, eux aussi ? Ah j'ai la mémoire qui flanche, vous savez... J'ai l'crâne qui se ramollit.~
+@130710 = ~Ryomaru était l'un des plus grands espions et assassins du clan Kumo de Kozakura, l'une des provinces de Kara-Tur, et son Bâton Inoffensif porte très mal son nom. Creux sur presque toute sa longueur, il contient une série de compartiments renfermant poudres toxiques, lance-dards, chaînes lestées, pointes, crochets et autres armes dissimulées. Quand on l'utilise au combat, il y a toujours une chance que la cible subisse une attaque imprévue de la part du bâton. Mais le possesseur de ce dernier doit se méfier, car il peut se retrouver blessé par sa propre arme s'il n'y prend pas garde.
+
+Ryomaru n'utilisa ce bâton que lors de trois missions avant de le confier au temple d'Hojori et de choisir des armes encore plus dangereuses. Quand le célèbre voleur Wu Wei, surnommé "le Poulet" en raison du tatouage de faucon stylisé ornant sa poitrine, dévalisa le temple, le clan Kumo l'apprit et ne perdit pas un instant pour le traquer jusqu'à sa province natale de Shou Lung. Wu Wei dut fuir par-delà les mers pour échapper au courroux du clan, lequel dépêcha aussitôt trois nouveaux groupes d'assassins : le premier pour retrouver et abattre Wu Wei, le second pour tuer les assassins qui n'avaient pas réussi à éliminer le voleur à Shou Lung, le troisième pour torturer puis exécuter tous les parents de Wu Wei.
+
+Wu Wei prit une retraite paisible sur la côte du Mitan occidental, où il ouvrit une petite boutique de tabac, ne pensant plus que très rarement à son père, un ivrogne dévoré par la passion du jeu qui avait battu sa femme et sa fille à mort alors que Wu Wei n'était encore qu'un enfant. Quand les tueurs du clan le retrouvèrent enfin, ils arrivèrent trop tard : le vieil homme avait dilapidé toutes ses richesses mal acquises et était mort heureux.
+
+PARAMETRES :
+
+Dégâts : 1d6
+Type de dégâts : contondants
+Spécial :
+ Brume des Trois Jades :
+ 15% de chances d'empoisonner la cible (jet de vigueur annule)
+ 1% de chances d'empoisonner le porteur (jet de vigueur annule)
+ Dards volants :
+ 5% de chances d'infliger 1d4 points de dégâts perforants à la cible
+ Pieuvre de fer :
+ 5% de chances d'infliger 1d8 points de dégâts contondants à la cible
+ 1% de chances d'infliger 1d6 points de dégâts contondants au porteur
+ Eventail du sage :
+ 10% de chances d'infliger 1d6 points de dégâts perforants à la cible
+ 1% de chances d'infliger 1d4 points de dégâts perforants au porteur
+ Enfant irritant :
+ 5% de chances d'étourdir la cible (jet de vigueur annule)
+ Double bonheur :
+ 10% de chances d'infliger 1d6 points de dégâts contondants à la cible
+ Vieille bique :
+ 5% de chances d'infliger 1d4 points de dégâts d'acide à la cible
+ 1% de chances d'infliger 1d4 points de dégâts d'acide au porteur
+     Meurtre infernal :
+ 1% de lancer Exécution sur la cible
+Poids : 3
+Compétence : arme courante, bâton
+Type d'arme : à deux mains~
 @130942 = ~Prévoyance - Immunité contre les sorts~
+@131130 = ~Dard~
 @131246 = ~Prévoyance permet de déclencher automatiquement certains sorts en choisissant vous-même les conditions.~
+@131376 = ~En règle générale, le harnois est réservé aux guerriers suffisamment musclés pour la porter. Même si la plupart des combattants en ont besoin sur le champ de bataille, ceux qui ont la malchance d’être trop fluets doivent bien souvent se contenter d’une cotte de mailles. Du moins était-ce le cas jusqu’à ce qu’un habile forgeron découvre un enchantement permettant de forger des harnois pesant beaucoup moins qu'un harnois normal. Inutile de dire que sa gloire fut bien vite assurée auprès des guerriers les moins bien charpentés de la région.
+
+
+PARAMETRES :
+
+Armure lourde
+Bonus à la CA : +7
+Bonus de dextérité maxi : +0
+Malus de jet d'armure : -6
+Echec des sorts profanes : 40%
+Spécial :
+ Légère : pèse deux fois moins qu’une armure à plaques
+Poids : 12,5~
+@131378 = ~En règle générale, le harnois est réservé aux guerriers suffisamment musclés pour la porter. Même si la plupart des combattants en ont besoin sur le champ de bataille, ceux qui ont la malchance d’être trop fluets doivent bien souvent se contenter d’une cotte de mailles. Du moins était-ce le cas jusqu’à ce qu’un habile forgeron découvre un enchantement permettant de forger des harnois pesant beaucoup moins qu'un harnois normal. Inutile de dire que sa gloire fut bien vite assurée auprès des guerriers les moins bien charpentés de la région.
+
+
+PARAMETRES :
+
+Armure lourde
+Bonus à la CA : +9
+Bonus de dextérité maxi : +1
+Malus de jet d'armure : -6
+Echec des sorts profanes : 40%
+Spécial :
+  Légère : pèse deux fois moins qu’une armure à plaques
+ Force requise : +4
+Poids : 12,5~
 @131408 = ~Il est indéniable que les genesi de l’Air sont d’excellents combattants, comme tous les autres genesi, d’ailleurs. Il n’est donc pas étonnant que les armures qu’ils se confectionnent possèdent une partie de leurs pouvoirs innés.
 
 Une armure de tempête de genesi de l’Air protège aussi bien que n’importe quelle armure du même type, tout en immunisant son porteur contre les sorts de l’Air et en augmentant sa Dextérité.
@@ -1560,6 +2886,23 @@ Spécial :
  Protection magique : immunité aux sorts Nuage pestilentiel, Brume acide, Brume mortelle, Suffocation, Nuage de pestilence et Cyclone
  Dextérité : +2
 Poids : 35~
+@131529 = ~Couperet n'est pas une arme faisant dans la subtilité. Elle a été forgée dans un seul but : éliminer les ennemis de son possesseur le plus efficacement possible. Sa lame longue de 1,20 m est en acier et son pommeau comme sa poignée sont vierges de toute ornementation. Couperet est donc une épée qui n'a l'air de rien.
+
+Mais sa puissance se révèle au combat : malgré sa taille, elle est étonnamment légère et aisée à manier. De plus, la lame enchantée traverse armures et boucliers comme s'ils n'existaient pas, affectant directement l'énergie vitale de la cible. Malheureusement, elle reste sans effet contre les créatures dénuées d'énergie vitale, ce qui signifie que morts-vivants et créatures artificielles sont immunisés contre ses coups.
+
+Elle fut à l'origine forgée pour Dwelnar le Pieux, un guerrier qui rêvait de devenir paladin. C'est lui qui voulait que la lame soit aussi simple que possible afin de refléter son humilité. Ce n'est qu'au combat qu'elle se révélait pleinement. Malheureusement pour Dwelnar, ses ennemis apprirent bien vite la nature de son épée et lancèrent une horde de morts-vivants à ses trousses. Dwelnar périt et l'arme fut perdue.
+
+PARAMETRES :
+
+Dégâts : 2d6 + 1
+Bonus d'attaque : +1
+Enchantement : +1
+Type de dégâts : tranchants
+Spécial :
+   Arme d'énergie : les attaques ne tiennent pas compte de l'armure ou du bouclier de la cible
+Poids : 5
+Compétence : arme de guerre, épée à deux mains
+Type d'arme : à deux mains~
 @131559 = ~Oursin noir est un bouclier fabriqué par les duergars. Son nom vient de son apparence, qui n’est pas sans rappeler celle des oursins à sang noir des mers de l'Ombre-Terre. Forgé dans le fer noir et partiellement rouillé, il présente un grand nombre de pointes, elles aussi attaquées par la corrosion, sur sa face extérieure.
 
 Chaque fois que le porteur du bouclier est touché au corps à corps, son adversaire risque de se piquer sur l’une des pointes et de succomber au poison du bouclier.
@@ -1654,8 +2997,56 @@ Spécial :
 Poids : 7,5
 Compétence : arme de guerre, arme d'hast
 Type d'arme : à deux mains~
+@131613 = ~Ryomaru était l'un des plus grands espions et assassins du clan Kumo de Kozakura, l'une des provinces de Kara-Tur, et son Bâton Inoffensif porte très mal son nom. Creux sur presque toute sa longueur, il comprend d'une série de compartiments renfermant poudres toxiques, lance-dards, chaînes lestées, pointes, crochets et autres armes dissimulées. Quand on l'utilise au combat, il y a toujours une chance que la cible subisse une attaque imprévue de la part du bâton. Mais le possesseur de ce dernier doit se méfier, car lui aussi peut se retrouver blessé par sa propre arme s'il n'y prend pas garde.
+
+Ryomaru ne se servit de ce bâton qu'au cours de trois missions seulement avant de le confier au temple d'Hojori et de choisir des armes encore plus dangereuses. Quand le célèbre voleur Wu Wei, surnommé "le Poulet" en raison du tatouage de faucon stylisé ornant sa poitrine, dévalisa le temple, le clan Kumo l'apprit rapidement et ne perdit pas un instant pour le traquer jusqu'à sa province natale de Shou Lung. Wu Wei dut fuir par-delà les mers pour échapper au courroux du clan, lequel dépêcha aussitôt trois nouveaux groupes d'assassins : le premier pour retrouver et abattre Wu Wei, le second pour tuer les assassins qui n'avaient pas réussi à éliminer le voleur à Shou Lung, le troisième pour torturer puis exécuter tous les parents de Wu Wei.
+
+Wu Wei prit une retraite paisible sur la côte du Mitan occidental, où il ouvrit une petite boutique de tabac, ne pensant que très rarement à son père, un ivrogne dévoré par la passion du jeu qui avait frappé sa femme et sa fille à mort alors que Wu Wei n'était encore qu'un jeune garçon. Quand les tueurs du clan le retrouvèrent enfin, ils arrivèrent trop tard : le vieil homme avait dilapidé toutes ses richesses mal acquises et était mort heureux.
+
+PARAMETRES :
+
+Dégâts : 1d6 +2
+Bonus d'attaque : +2
+Enchantement : +2
+Type de dégâts : contondants
+Spécial :
+Brume des Trois Jades :
+   20% de chances d'empoisonner la cible (jet de Vigueur annule)
+   1% de chances d'empoisonner le porteur (jet de Vigueur annule)
+ Dards volants :
+   10% de chances d'infliger 1d4 points de dégâts perforants à la cible
+ Pieuvre de fer :
+   10% de chances d'infliger 1d8 points de dégâts contondants à la cible
+   1% de chances d'infliger 1d6 points de dégâts contondants au porteur
+ Eventail du sage :
+   15% de chances d'infliger 1d6 points de dégâts perforants à la cible
+   1% de chances d'infliger 1d4 points de dégâts perforants au porteur
+ Enfant irritant :
+    10% de chances d'étourdir la cible (jet de vigueur annule)
+ Double bonheur :
+   10% de chances d'infliger 1d6 points de dégâts contondants à la cible
+ Vieille bique :
+    10% de chances d'infliger 1d4 points de dégâts (acide) à la cible
+    1% de chances d'infliger 1d4 points de dégâts (acide) au porteur
+ Meurtre infernal : 10% de chances de lancer Exécution sur la cible
+ Brume du matin :
+   5% de chances de conférer un bonus d'armure de +1 au porteur (pendant 2 rounds)
+   10% d'aveugler la cible en cas de coup au but (jet de vigueur annule)
+   1% de chances d'aveugler le porteur (jet de vigueur annule)
+Poids : 3
+Compétence : arme courante, bâton
+Type d'arme : à deux mains~
 @132055 = ~Des gens sont venus me trouver de tout Féérune pour recevoir le don de la lycanthropie… D’autres pourtant le condamnent, comme une malédiction.~
 @132303 = ~Je suis venu vous enseigner la parole d'un vrai dieu, serpent... et débarrasser Féérune de vos croyances pourrissantes.~ ~Je suis venue vous enseigner la parole d'un vrai dieu, serpent... et débarrasser Féérune de vos croyances pourrissantes.~
+@132633 = ~Le dard est une flèche de petite taille qui se lance à la main.
+
+PARAMETRES :
+
+Dégâts : 1d4
+Type de dégâts : projectile (perforant)
+Poids : 0
+Compétence : arme courante, projectile
+Type d'arme : à une main~
 @132635 = ~Cette armure est constituée d'anneaux de métal imbriqués les uns dans les autres. On la porte sur une tunique matelassée pour réduire les frottements et amortir l'impact des coups.
 
 PARAMETRES :
@@ -1677,8 +3068,48 @@ Malus de jet d'armure : -3
 Echec des sorts profanes : 20%
 Poids : 12,5~
 @132665 = ~Etes-vous sûr de vouloir dissiper cette prévoyance ?~
+@132683 = ~L'épée à deux mains est un dérivé de l'épée longue. En effet, les forgerons ont toujours cherché à améliorer les armes existantes. Dans ce but, la lame de l'épée longue s'est allongée. Il devint ensuite nécessaire d'agrandir la fusée, afin de pouvoir la saisir à deux mains, seul moyen de manier convenablement une telle lame. Les épées à deux mains sont principalement destinées aux chevaliers isolés et aux haies de pique dispersées.
+
+PARAMETRES :
+
+Dégâts : 2d6
+Type de dégâts : tranchants
+Poids : 7,5
+Compétence : arme de guerre, épée à deux mains
+Type d'arme : à deux mains~
 @132771 = ~Main non directrice utilisée.~
 @132876 = ~Il vous est impossible d'avoir plusieurs prévoyances similaires.~
+@132916 = ~Cette épée massive, qui a dû être forgée à l'attention d'un guerrier doté d'une force colossale, est aussi élégante que repoussante. Sa lame métallique a été renforcée par des ossements humains, tandis que son manche et son fourreau sont recouverts de chair humaine.
+
+On ne sait pas grand-chose sur les origines de cette épée, mais les aristocrates de la Mulhorande évoquent son existence depuis de nombreuses générations. Selon une de leurs légendes, à chaque fois qu'une femme de leur pays donnait naissance à une fille après avoir été réduite en esclavage, elle priait l'ancien pharaon Tyrish par une nuit de pleine lune. Entendant ses suppliques, ce dernier lui envoyait l'arme, qui n'était alors pas plus grosse qu'une dague, en la faisant descendre du ciel jusqu'à la malheureuse. Celle-ci n'avait plus alors qu'à s'en servir pour défigurer sa fille, après quoi l'arme repartait, non sans avoir légèrement grandi au passage. Jugées sans valeur par leurs gardiens, les fillettes pouvaient racheter leur liberté, ce qui leur permettait d'échapper à l'enfer de l'esclavage. Et les blessures physiques finissent toutes par se refermer avec le temps...
+
+PARAMETRES :
+
+Dégâts : 2d6 + 1
+Bonus d'attaque : +1
+Enchantement : +1
+Type de dégâts : tranchants
+Spécial
+ Imprécation : bonus de +3 au jet d'attaque contre les humains, +2d6+3 points de dégâts contre les humains
+Poids : 6
+Compétence : arme de guerre, épée à deux mains
+Type d'arme : à deux mains~
+@132938 = ~Cette épée massive, qui a dû être forgée à l'attention d'un guerrier doté d'une force colossale, est aussi élégante que repoussante. Sa lame métallique a été renforcée par des ossements humains, tandis que son manche et son fourreau sont recouverts de chair humaine.
+
+On ne sait pas grand-chose sur les origines de cette épée, mais les aristocrates de la Mulhorande évoquent son existence depuis de nombreuses générations. Selon une de leurs légendes, à chaque fois qu'une femme de leur pays donnait naissance à une fille après avoir été réduite en esclavage, elle priait l'ancien pharaon Tyrish par une nuit de pleine lune. Entendant ses suppliques, ce dernier lui envoyait l'arme, qui n'était alors pas plus grosse qu'une dague, en la faisant descendre du ciel jusqu'à la malheureuse. Celle-ci n'avait plus alors qu'à s'en servir pour défigurer sa fille, après quoi l'arme repartait, non sans avoir légèrement grandi au passage. Jugées sans valeur par leurs gardiens, les fillettes pouvaient racheter leur liberté, ce qui leur permettait d'échapper à l'enfer de l'esclavage. Et les blessures physiques finissent toutes par se refermer avec le temps...
+
+PARAMETRES :
+
+Dégâts : 2d6 + 1
+Bonus d'attaque : +1
+Enchantement : +3
+Type de dégâts : tranchants
+Spécial
+Imprécation : bonus de +3 au jet d'attaque contre les humains, +2d6+3 points de dégâts contre les humains
+ Foudre intense : +1d6 points de dégâts (électricité) et 10% de chances d'infliger +1d10 points de dégâts supplémentaires (électricité)
+Poids : 6
+Compétence : arme de guerre, épée à deux mains
+Type d'arme : à deux mains~
 @133190 = ~Ce petit bouclier en métal poli est utilisé par les combattants du Nord depuis de longues décennies. Des générations durant, on l'a offert en guise de récompense aux valeureux soldats de Padhiver. Malheureusement, la malchance semble s'attacher à ce bouclier. En effet, la plupart de ses porteurs semblaient penser qu'il les protégerait contre n'importe quel adversaire, mais ses enchantements n'étaient pas assez puissants pour cela, et c'est ainsi qu'il a acquis son nom actuel.
 
 PARAMETRES :
@@ -1691,6 +3122,7 @@ Spécial :
 Malus de jet d'armure : -0
 Echec des sorts profanes : 5%
 Poids : 3~
+@133265 = ~Dards de Peste~
 @133271 = ~Black Donald était un ascète doté d’un sens de l’humour très particulier. Bien qu’il ne fût pas véritablement mauvais, il n’avait que peu d’estime pour le genre humain. Lorsque sa compagnie d’aventuriers, la Compagnie du dragon geignard, lui demanda de supprimer un ennemi, il s’y attela donc sans poser la moindre question. En plus de sa robustesse et de son tempérament calme, Donald était connu pour la méticulosité avec laquelle il s’occupait des armes et des armures. Sa grande hache était en toutes occasions affilée et éclatante. Lorsqu’il s’engageait dans la bataille, sa lame étincelante faisait gicler du sang cramoisi dans toutes les directions. Tim Rootfield, l’ami Halfelin de Donald, prétendit un jour que cette hache était si aiguisée qu’elle pourrait plonger la moitié des femmes de Féérune dans le veuvage. Black Donald sourit au Halfelin et déclara que sa hache pouvait tuer les maris et leurs femmes, dans la même foulée.
 
 PARAMETRES :
@@ -1779,7 +3211,38 @@ Spécial :
 Poids : 3,5
 Compétence : arme de guerre, marteau
 Type d'arme : à une main~
+@133985 = ~La Folie de Dwelnar n'est pas une arme faisant dans la subtilité. Elle a été forgée dans un seul et unique but : éliminer les ennemis de son possesseur le plus efficacement possible. Sa lame longue de 1,20 m est en acier et son pommeau comme sa poignée sont vierges de tout ornement. C'est donc une épée qui n'a l'air de rien.
+
+Mais sa puissance se révèle au combat : malgré sa taille, elle est étonnamment légère et aisée à manier. De plus, la lame enchantée traverse armures et boucliers comme s'ils n'existaient pas, affectant directement l'énergie vitale de la cible. Malheureusement, elle reste sans effet contre les créatures dénuées d'énergie vitale, ce qui signifie que morts-vivants et créatures artificielles sont immunisés contre ses coups.
+
+Elle fut à l'origine forgée pour Dwelnar le Pieux, guerrier qui aspirait à devenir paladin. C'est lui qui voulait que la lame soit aussi simple que possible, afin de refléter son humilité. Ce n'est qu'au combat qu'elle se révélait pleinement. Malheureusement pour Dwelnar, ses ennemis apprirent bien vite la nature de son épée et lancèrent une horde de morts-vivants à ses trousses. Dwelnar périt et l'arme fut perdue.
+
+PARAMETRES :
+
+Dégâts : 2d6 +5
+Bonus d'attaque : +5
+Enchantement : +5
+Type de dégâts : tranchants
+Spécial :
+ Arme d'énergie : les attaques ne tiennent pas compte de l'armure ou du bouclier de la cible
+Poids : 5
+Compétence : arme de guerre, épée à deux mains
+Type d'arme : à deux mains~
 @134003 = ~Le loup arctique répond par un profond bâillement à vos efforts de communication. Un léger nuage de givre se forme à la commissure de sa mâchoire.~
+@134090 = ~Lawrence Lilarcor était connu dans tout le pays, non pas comme un brave et noble héros, mais comme un crétin. Les bardes commencèrent à chanter ses exploits alors qu'il était encore jeune. Selon l'histoire, il serait parti vers le Nord combattre un sylvanien (poussé par ses "amis"). Après deux jours de marche au creux de l'hiver, il trouva le sylvanien et engagea un terrible combat avec le monstre. Malheureusement pour lui (quoique...), ce n'était qu'un arbre normal. Ses amis s'étaient moqués de lui, sans penser un seul instant qu'il s'en prendrait à un arbre. Lawrence n'eut jamais conscience de son erreur. Après avoir déraciné son adversaire, il le débita en morceaux et rentra chez lui en héros... pour devenir la risée du pays.
+Peu après, on l'affubla du qualificatif de "Brillant... mais pas trop".
+Lilarcor est une arme utile, mais nombre de guerriers ont fini par s'en débarrasser. Ses commentaires incessants énervent même les plus patients ("Ouille ! Ça a dû faire mal !", "Prends ça !", "Bien fait !" ou encore "Attention, sinon... sinon... tu vas souffrir !”). La plupart de ses possesseurs craquent rapidement.
+On ignore si cette épée est Lilarcor, enfermé là par un mage maléfique, ou s'il s'agit juste d'une coïncidence. Mais il est hautement improbable que deux êtres aussi stupides que Lilarcor aient pu exister dans les Royaumes. Si c'est bien lui, il ne s'est jamais plaint de sa condition actuelle. Sans doute ne s'est-il même pas rendu compte qu'il n'était plus humain...
+
+PARAMETRES :
+
+Dégâts : 1d10
+Type de dégâts : tranchants
+Poids : 7,5
+Facteur de vitesse : 8
+Compétence : épée à deux mains
+Type d'arme : à deux mains~
+@134165 = ~DARD : cette classe d'armes permet au personnage d'utiliser des dards.~
 @134458 = ~Les yuan-ti ne savaient peut-être pas ce qu'ils avaient en leur possession dans les profondeurs de l'Oeil du Dragon, et pourtant il suffit de prendre ce médaillon en main et de fermer les yeux pour qu'il révèle sa longue et sanglante histoire à son nouveau possesseur.
 
 Cette pierre ébréchée était autrefois sertie dans le pommeau de Cera Sumat, épée de justice maniée par le duc Kholsa Ehld alors que celui-ci traquait les Disciples Perdus et les obligeait à répondre de leurs crimes dans le Royaume des Larmes. La chronique de sa quête est inscrite sur la pierre, qui raconte la façon dont chacun des six Disciples Perdus passa de vie à trépas :
@@ -1801,6 +3264,7 @@ De retour au Royaume des Larmes, il décrocha la gemme ornant le pommeau de son é
 Si ce médaillon est apporté un jour là où l'épée d'Ehld est enterrée, la lame jaillira du sol pour reprendre son combat contre les forces du Mal.
 
 Poids : 0~
+@134491 = ~Dards de Peste Néfaste~
 @134660 = ~La Corne Joyeuse fut autrefois la propriété de Prophia Cuivrefeu, la célèbre barde demi-elfe qui avait pour habitude de ne jamais se séparer de ce petit instrument. Malgré ses faibles capacités magiques, la Corne Joyeuse fait sans doute partie des objets qui ont le plus voyagé dans toute l'histoire de Féérune. Prophia l'aurait ainsi emportée dans les plans élémentaires, d'Elysium à Baator et de l'Epine Dorsale du Monde aux rivages éloingés de Wa. Elle a diverti les pachas de Calimshan, adouci les humeurs des tueurs saints de Zakhara et donné du baume au coeur de nombreux marins de la Mer des Etoiles Déchues. La Corne Joyeuse disparut le jour où Prophia la perdit au milieu du désert d'Anauroch.
 
 PARAMETRES :
@@ -1898,6 +3362,7 @@ Type de dégâts : tranchants
 Poids : 2
 Compétence : arme de guerre, hache
 Type d'arme : à une main~
+@135770 = ~Arme de guerre : Épée à deux mains~
 @135988 = ~Le niveau du Maer Duaidon montera. Des villes comme Targos et Bois Isolé seront complètement inondées... Mais ce n'est qu'une hypothèse. Qui sait quelle est la véritable fonction de ce barrage ?~
 @136153 = ~AMBIDEXTRIE :
 
@@ -1915,6 +3380,24 @@ Le personnage est un spécialiste des attaques sournoises et peut infliger des bl
 Conditions : au moins 1 niveau de roublard, bonus de base à l'attaque au moins égal à +4.
 
 Avantage : permet au roublard de sacrifier 1d6 points de dégâts d'attaque sournoise pour infliger une blessure qui saigne et inflige des dégâts pendant plusieurs rounds.~
+@136301 = ~MANIEMENT DES ARMES DE GUERRE, ÉPÉE À DEUX MAINS :
+
+Le personnage est spécialisé dans le maniement des épées à deux mains.
+
+Avantage : vous lancez normalement vos jets d'attaque avec l'arme. Le second niveau de ce don est Arme de prédilection, qui confère +1 au toucher. Le troisième niveau de ce don est Spécialisation martiale, qui confère +2 aux dégâts. La Spécialisation martiale n'est accessible qu'aux personnages dont le niveau de Guerrier est égal ou supérieur à 4.
+
+Normal : un personnage qui utilise une arme hors de sa compétence subit une pénalité de -4 aux jets d'attaque.
+
+Spécial : les barbares, guerriers, paladins et rôdeurs sont compétents avec toutes les armes de guerre. Vous pouvez gagner ce don plusieurs fois.~
+@136305 = ~MANIEMENT DES ARMES COURANTES, PROJECTILE :
+Le personnage sait manier les armes à projectiles telles que les dards et les frondes.
+
+Avantage : vous lancez vos jets d'attaque normalement avec les armes courantes. Le second niveau de ce don est Arme de prédilection, qui confère +1 au toucher. Le troisième niveau de ce don est Spécialisation martiale, qui confère +2 aux dégâts. La Spécialisation martiale n'est accessible qu'aux personnages dont le niveau de Guerrier est égal ou supérieur à 4.
+
+Normal : un personnage qui utilise une arme hors de sa compétence subit une pénalité de -4 aux jets d'attaque.
+
+Remarque : les arcs courts et longs requièrent la compétence Maniement des armes de guerre, Arc.~
+@136337 = ~Maniement des Armes de guerre, Épée à deux mains~
 @136548 = ~COMBAT DELOYAL :
 
 Le personnage connaît les zones à toucher afin d'aveugler ou d'handicaper ses ennemis.
@@ -1922,6 +3405,26 @@ Le personnage connaît les zones à toucher afin d'aveugler ou d'handicaper ses en
 Conditions : Dex 13+, bonus de base à l'attaque au moins égal à +2
 
 Avantage : sur un coup critique, le personnage inflige soit Cécité (50% de chances) soit Lenteur (50% de chances) pour 5 rounds, sauf si la cible réussit un jet de Vigueur. Les morts-vivants, les golems et les élémentaires sont immunisés contre ces effets.~
+@136884 = ~Les croisés de Xvim sont considérés, à juste titre, comme les combattants les plus dangereux de tous les royaumes. Outre leurs origines démoniaques, ce qui est toutefois notable, leur puissance réside leur faculté à manier cette terrifiante épée qu'est la fameuse Épée à deux mains des Sans-Ames. L'épée à deux mains est l'une des armes classiques du chevalier, dont la fonction première est de désarçonner les cavaliers ennemis ou de briser les formations de piquiers. Toutefois, entre les mains expertes d'un croisé de Xvim, cette épée à deux mains va non seulement déséquilibrer, mais aussi littéralement couper en deux l'adversaire et le vider de son essence vitale. L'Épée à deux mains des Sans-Ames est donc fort logiquement devenu l'arme préférée des croisés de Xvim.
+
+PARAMETRES :
+
+Dégâts : 2d6 +5
+Bonus d'attaque : +5
+Enchantement : +5
+Type de dégâts : tranchants
+Spécial :
+ Vampirique : 2d4 points de vie drainés de la cible et temporairement ajoutés à ceux du porteur (jet de Vigueur annule)
+Poids : 6
+Compétence : arme de guerre, épée à deux mains
+Type d'arme : à deux mains~
+@137281 = ~POURFENDEUR :
+
+Le personnage est particulièrement doué pour la chasse aux ennemis maléfiques classiques.
+
+Conditions : niveau 8 de paladin ; Arme de prédilection : Grande épée ou épée à deux mains.
+
+Avantage : accorde au paladin un bonus de +2 de toucher et de dégâts contre les chimères, les démons, les dragons et les demi-dragons.~
 @137282 = ~FORESTIER :
 
 Les grandes forêts de Féérune s'étendent sur des centaines de kilomètres au Nord des Royaumes. Le personnage connaît tous leurs secrets.
@@ -2033,5 +3536,6 @@ AVERTISSEMENT : les paladins multiclassés dans une classe autre que paladin ou q
 @140225 = ~Les guerriers de haut niveau peuvent utiliser Expertise du combat pour produire un effet dévastateur. Leur bonus de base à l'attaque est suffisamment important pour compenser la pénalité de toucher.~
 @140231 = ~Bien utilisés, les dons École renforcée et École supérieure rendent les sorts d'un lanceur très difficiles à contrer.~
 @140232 = ~Les sorts qui retardent ou divisent les rangs ennemis peuvent être très utiles. Utilisez les sorts Sommeil, Couleurs dansantes ou Enchevêtrement si vous êtes face à de grands groupes de créatures de faible puissance.~
+@140237 = ~Dans les situations délicates, utilisez des lances, des hallebardes, des bâtons, des épées à deux mains ou des haches à deux mains pour maintenir vos ennemis à distance.~
 @140853 = ~Lorsque le vaisseau tomba, les mages s'immobilisèrent sur le mur de glace et la tempête se calma en un instant. Il n'y eut plus un bruit, plus le moindre mouvement, seulement la chute qui les précipitait inévitablement vers Féérune.~
 @141317 = ~Bois Isolé~
