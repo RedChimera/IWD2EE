@@ -64,7 +64,7 @@ En tant que scrag - un troll aquatique - Vrek subit également des dégâts doublés
 PARAMÈTRES:
 
 Bonus d’armure: +6
-Bonus de Dextérité maximum: Aucun
+Bonus max de Dextérité: Aucun
 Spécial:
  Résistance: -20 faiblesse aux dégâts de feu et d’acide
  Régénération: Régénère 1 point de vie par seconde
@@ -78,13 +78,13 @@ En tant que scrag - un troll aquatique - Vrek subit également des dégâts doublés
 PARAMÈTRES:
 
 Bonus d’armure: +10
-Bonus de Dextérité maximum: Aucun
+Bonus max de Dextérité: Aucun
 Spécial:
  Résistance: -20 faiblesse aux dégâts de feu et d’acide
  Régénération: Régénère 2 points de vie par seconde
  Résistance: 5/- résistance aux dégâts de froid
 Poids: 0~
-@4814 = ~Hache de jet de Vunarg~
+@4814 = ~Hache de lancer de Vunarg~
 @4815 = ~Cette hache de jet est le bien le plus précieux de Vunarg, gagné lors d’un combat contre un groupe d’aventuriers qui n’ont pas réussi à vaincre le clan Vunarg. La lame est gravée de runes peu profondes qui la font voler avec plus de précision et revenir dans la main de son porteur lorsqu’elle est lancée. Le manche porte encore une inscription en commun, probablement gravée par l’ancien propriétaire de la hache, un humain :
 
 Soyez toujours digne
@@ -98,11 +98,11 @@ Bonus d’attaque: +1
 Enchantement: +1
 Type de dégâts: Missile (perforant)
 Spécial:
- Retour: Retourne à la main de l’utilisateur une fois lancée
+ Boomerang: Retourne à la main de l’utilisateur une fois lancée
 Poids: 1,81 kg (4 lb)
 Condition de prérequis: Arme de guerre, Hache
 Type: Une main~
-@4816 = ~Hache de jet de Vunarg~
+@4816 = ~Hache de lancer de Vunarg~
 @4817 = ~Cette hache de jet est le bien le plus précieux de Vunarg, gagnée lors d’un combat avec un groupe d’aventuriers qui n’ont pas réussi à vaincre le clan Vunarg. La lame est gravée de runes peu profondes qui la font voler avec plus de précision et aussi retourner à la main du porteur lorsqu’elle est lancée. Elle contient toujours une gravure sur le manche écrite en Commun, probablement de l’ancien propriétaire humain de la hache:
 
 Soyez toujours digne
@@ -116,7 +116,7 @@ Bonus d’attaque: +5
 Enchantement: +5
 Type de dégâts: Missile (perforant)
 Spécial:
- Retour: Retourne à la main de l’utilisateur une fois lancée
+ Boomerang: Retourne à la main de l’utilisateur une fois lancée
 Poids: 1,81 kg (4 lb)
 Condition de prérequis: Arme de guerre, Hache
 Type: Une main~
@@ -131,7 +131,7 @@ Enchantement: +1
 Type de dégâts: Tranchants
 Spécial:
  Compte comme aligné sur le mal et aligné sur la loi pour la réduction des dégâts
- Givre: +1d6 dégâts de froid
+ Froid: +1d6 dégâts de froid
 Poids: 0
 Condition de prérequis: Arme simple, Attaque de contact
 Type: Une main~
@@ -146,17 +146,17 @@ Enchantement: +5
 Type de dégâts: Tranchants
 Spécial:
  Compte comme aligné sur le mal et aligné sur la loi pour la réduction des dégâts
- Givre: +2d6 dégâts de froid
+ Froid: +2d6 dégâts de froid
 Poids: 0
 Condition de prérequis: Arme simple, Attaque de contact
 Type: Une main~
-@4822 = ~Peau d’Abishai~
-@4823 = ~En tant qu’abishai blanc, Xhaan est naturellement résistant aux sorts et aux dégâts élémentaires. Sa peau épaisse et sa biologie extraplanaire lui confèrent également l’immunité au poison et aux maladies, ainsi que la capacité de se régénérer de ses blessures. En tant que baatezu, il ne ressent aucune peur, et les charmes mineurs sont inutiles sur son esprit étranger.
+@4822 = ~Peau d’Abishaï~
+@4823 = ~En tant qu’abishaï blanc, Xhaan est naturellement résistant aux sorts et aux dégâts élémentaires. Sa peau épaisse et sa biologie extraplanaire lui confèrent également l’immunité au poison et aux maladies, ainsi que la capacité de se régénérer de ses blessures. En tant que baatezu, il ne ressent aucune peur, et les charmes mineurs sont inutiles sur son esprit étranger.
 
 PARAMÈTRES:
 
 Bonus d’armure: +5
-Bonus de Dextérité maximum: Aucun
+Bonus max de Dextérité: Aucun
 Spécial:
  Résistance: 10/- Résistance à l’acide
  Résistance: 100/- Résistance au feu
@@ -167,13 +167,13 @@ Spécial:
  Immunité aux maladies, au poison, au charme et aux effets de peur
  Peut voir parfaitement même dans les ténèbres magiques
 Poids: 0~
-@4824 = ~Peau d’Abishai~
-@4825 = ~En tant qu’abishai blanc, Xhaan est naturellement résistant aux sorts et aux dégâts élémentaires. Sa peau épaisse et sa biologie extraplanaire lui confèrent également l’immunité au poison et aux maladies, ainsi que la capacité de se régénérer de ses blessures. En tant que baatezu, il ne ressent aucune peur, et les charmes mineurs sont inutiles sur son esprit étranger.
+@4824 = ~Peau d’Abishaï~
+@4825 = ~En tant qu’abishaï blanc, Xhaan est naturellement résistant aux sorts et aux dégâts élémentaires. Sa peau épaisse et sa biologie extraplanaire lui confèrent également l’immunité au poison et aux maladies, ainsi que la capacité de se régénérer de ses blessures. En tant que baatezu, il ne ressent aucune peur, et les charmes mineurs sont inutiles sur son esprit étranger.
 
 PARAMÈTRES:
 
 Bonus d’armure: +9
-Bonus de Dextérité maximum: Aucun
+Bonus max de Dextérité: Aucun
 Spécial:
  Résistance: 10/- Résistance à l’acide
  Résistance: 100/- Résistance au feu
@@ -224,7 +224,7 @@ Type: Une main~
 PARAMÈTRES:
 
 Bonus d’armure: +18
-Bonus de Dextérité maximum: Aucun
+Bonus max de Dextérité: Aucun
 Spécial:
  Résistance: 10/- Résistance à l’acide
  Résistance: 100/- Résistance au feu
@@ -241,7 +241,7 @@ Poids: 0~
 PARAMÈTRES:
 
 Bonus d’armure: +24
-Bonus de Dextérité maximum: Aucun
+Bonus max de Dextérité: Aucun
 Spécial:
  Résistance: 10/- Résistance à l’acide
  Résistance: 100/- Résistance au feu

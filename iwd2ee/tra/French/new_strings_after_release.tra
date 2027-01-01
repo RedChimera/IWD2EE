@@ -46,10 +46,10 @@ Poids : 0,5 kg (1 lb)
 Compétence : arme courante, petite lame/à mains nues
 Type d’arme : à une main~
 
-@10809	= ~Tueuse du Silence +3~
-@10810	= ~L’histoire de Tueuse du Silence est connue de tous, mais il est difficile de dire si elle est véridique ou non. Elle évoque deux frères qui se disputaient le trône de leur père malade. Quand l’aîné fut nommé roi par le monarque mourant, le cadet, fou de rage, jura de s’emparer du trône. Il fit forger cette épée afin de tuer son frère.
+@10809	= ~Tueuse silencieuse +3~
+@10810	= ~L’histoire de Tueuse silencieuse est connue de tous, mais il est difficile de dire si elle est véridique ou non. Elle évoque deux frères qui se disputaient le trône de leur père malade. Quand l’aîné fut nommé roi par le monarque mourant, le cadet, fou de rage, jura de s’emparer du trône. Il fit forger cette épée afin de tuer son frère.
 
-Beaucoup d’histoires similaires circulent à propos de nombreuses armes, et il est bien difficile de dire si elles sont vérifiées ou non. Reste que Tueuse du Silence est une arme rêvée pour un assassin, puisqu’elle permet à son possesseur de se fondre dans l’ombre et de faire aussi peu de bruit qu’un félin traquant sa proie.
+Beaucoup d’histoires similaires circulent à propos de nombreuses armes, et il est bien difficile de dire si elles sont vérifiées ou non. Reste que Tueuse silencieuse est une arme rêvée pour un assassin, puisqu’elle permet à son possesseur de se fondre dans l’ombre et de faire aussi peu de bruit qu’un félin traquant sa proie.
 
 PARAMÈTRES :
 
@@ -61,7 +61,7 @@ Spécial :
  Déplacement silencieux : +6
  Discrétion : +6
  Véritable attaque sournoise : si le porteur attaque depuis l’ombre ou alors qu’il est invisible, et s’il frappe sa victime dans le dos avec cette arme, les dégâts infligés sont augmentés de 6d6.
-Poids : 1,4 kg (3 lb)
+Poids : 1,4 kg (3 lb)
 Compétence : arme courante, petite lame/à mains nues
 Type d’arme : à une main~
 @10811	= ~Lame de l’Assassin +5~
@@ -731,7 +731,7 @@ Poids : 2,3 kg (5 lb)
 Compétence : armes de guerre, fléau
 Type d’arme : à une main~
 
-@11535	= ~Le Crâne Hurlant de Svirfnebelin +4~
+@11535	= ~Crâne de Svirfneblin hurlant +4~
 @11536	= ~Le Crâne Hurlant de Svirfnebelin, dont on pense généralement qu’il a été fabriqué par les gnomes des profondeurs, est un fléau d’aspect particulièrement inhabituel, puisqu’il se compose d’un manche en bois de près d’un mètre de long, surmonté d’une tête en pierre taillée en forme de crâne et au front hérissé de pointes de cristal scintillant et d’une dureté incroyable.
 
 Lorsque les cristaux enchantés frappent un objet, ils vibrent et émettent un gémissement aigu : ces harmoniques surnaturelles peuvent déchirer les auras magiques et dissiper la sorcellerie qui entoure la cible. Ce même son aigu peut également assourdir la cible.
@@ -785,8 +785,8 @@ Type de dégâts : contondants
 Spécial :
  Sonique : +1d6 de dégâts soniques
  Lorsqu’il frappe une créature, le carillon réveille tous les membres du groupe (s’ils dorment) et leur confère un bonus d’attaque de +3 pendant 1 round (non cumulable).
- Protection Magique : Immunité aux sorts Mot de pouvoir : Silence et Silence
-Poids : 2,3 kg (5 lb)
+ Protection magique : Immunité aux sorts Mot de pouvoir : Silence et Silence
+Poids : 2,3 kg (5 lb)
 Compétence : armes de guerre, fléau
 Type d’arme : à une main~
 
@@ -912,7 +912,7 @@ Désavantages :
 PARAMÈTRES :
 
 Bonus à la classe d’armure : +5
-Bonus de Dextérité maxi : aucun
+Bonus max de Dextérité : aucun
 Spécial :
  Résistance : 10/- de résistance à l’acide
  Résistance : 100/- de résistance au feu
@@ -928,7 +928,7 @@ Poids : 0~
 PARAMÈTRES :
 
 Bonus à la classe d’armure : +9
-Bonus de Dextérité maxi : aucun
+Bonus max de Dextérité : aucun
 Spécial :
  Résistance : 10/- de résistance à l’acide
  Résistance : 100/- de résistance au feu
@@ -945,7 +945,7 @@ Poids : 0~
 PARAMÈTRES :
 
 Bonus à la classe d’armure : +18
-Bonus de Dextérité maxi : aucun
+Bonus max de Dextérité : aucun
 Spécial :
  Résistance : 10/- de résistance à l’acide
  Résistance : 100/- de résistance au feu
@@ -962,7 +962,7 @@ Poids : 0~
 PARAMÈTRES :
 
 Bonus à la classe d’armure : +24
-Bonus de Dextérité maxi : aucun
+Bonus max de Dextérité : aucun
 Spécial :
  Résistance : 10/- de résistance à l’acide
  Résistance : 100/- de résistance au feu
@@ -982,11 +982,11 @@ PARAMÈTRES :
 Armure intermédiaire
 Bonus à la classe d’armure : +4
 Bonus max de Dextérité : +4
-Malus de jet d’armure : -3
+Pénalité d’armure : -3
 Échec des sorts profanes : 20%
 Spécial :
   Réduction des dégâts : 5/bon, chaotique ou argent
-Poids : 6,8 kg (15 lb)~
+Poids : 6,8 kg (15 lb)~
 
 @10500	= ~Un grand mystère entoure cette armure de cuir, dont personne ne connaît l’origine. Tout ce que l’on sait, c’est qu’elle a été confectionnée à partir de la peau d’un cornugon. De couleur noire, elle s’orne d’écailles couvertes de pointes redoutables et dégage une étrange odeur de vinaigre, heureusement assez discrète.
 
@@ -997,12 +997,12 @@ PARAMÈTRES :
 Armure intermédiaire
 Bonus à la classe d’armure : +7
 Bonus max de Dextérité : +4
-Malus de jet d’armure : -3
+Pénalité d’armure : -3
 Échec des sorts profanes : 20%
 Spécial :
   Réduction des dégâts : 10/bon, chaotique ou argent
   Régénération : 1 pv par round
-Poids : 6,8 kg (15 lb)~
+Poids : 6,8 kg (15 lb)~
 
 @38256	= ~Ténèbres
 (Illusion)
@@ -1297,12 +1297,12 @@ Type de dégâts : contondants
 Spécial :
   Inflige l’un des types de dégâts supplémentaires suivants. Vous pouvez changer le type de dégâts qu’il inflige en appuyant sur le bouton Capacités après avoir fait un clic droit sur cette arme dans l’écran Inventaire.
 Option 1 :
-  Explosion corrosive : +1d6 de dégâts d’acide et 30% de chances d’infliger 1d10 de dégâts supplémentaires d’acide
+  Corrosion intense : +1d6 de dégâts d’acide et 30% de chances d’infliger 1d10 de dégâts supplémentaires d’acide
 Option 2 :
-  Explosion enflammée : +1d6 de dégâts de feu et 20% de chances d’infliger 2d10 de dégâts supplémentaires de feu
+  Feu intense : +1d6 de dégâts de feu et 20% de chances d’infliger 2d10 de dégâts supplémentaires de feu
 Option 3 :
-  Explosion de givre : +1d6 de dégâts de froid et 10% de chances d’infliger 3d10 de dégâts supplémentaires de froid
-Poids : 3,2 kg (7 lb)
+  Froid intense : +1d6 de dégâts de froid et 10% de chances d’infliger 3d10 de dégâts supplémentaires de froid
+Poids : 3,2 kg (7 lb)
 Compétence : Arme de guerre, marteau
 Type d’arme : À une main~
 @11585    = ~Broyeur +5~
@@ -1330,12 +1330,12 @@ Spécial :
   Impact : Augmente les chances de réussir un coup critique
   Inflige l’un des types de dégâts supplémentaires suivants. Vous pouvez changer le type de dégâts qu’il inflige en appuyant sur le bouton Capacités après avoir fait un clic droit sur cette arme dans l’écran Inventaire.
 Option 1 :
-  Explosion corrosive : +1d6 dégâts d’acide et 60% de chances d’infliger 2d10 dégâts supplémentaires d’acide
+  Corrosion intense : +1d6 dégâts d’acide et 60% de chances d’infliger 2d10 dégâts supplémentaires d’acide
 Option 2 :
-  Explosion enflammée : +1d6 dégâts de feu et 40% de chances d’infliger 4d10 dégâts supplémentaires de feu
+  Feu intense : +1d6 dégâts de feu et 40% de chances d’infliger 4d10 dégâts supplémentaires de feu
 Option 3 :
-  Explosion de givre : +1d6 dégâts de froid et 20% de chances d’infliger 6d10 dégâts supplémentaires de froid
-Poids : 3,2 kg (7 lb)
+  Froid intense : +1d6 dégâts de froid et 20% de chances d’infliger 6d10 dégâts supplémentaires de froid
+Poids : 3,2 kg (7 lb)
 Compétence : Arme de guerre, marteau
 Type d’arme : À une main~
 @56022=~FIBRE COMMERCIALE :
@@ -1565,7 +1565,7 @@ Enchantement : +2
 Type de dégâts : tranchants
 Spécial :
  La griffe est considérée comme une arme d’alignement loyal et mauvais pour surmonter la réduction des dégâts.
- Givre : +1d6 points de dégâts de froid.
+ Froid : +1d6 points de dégâts de froid.
 Poids : 0
 Prérequis : arme courante, attaque de contact
 Type d’arme : à une main~
@@ -1579,7 +1579,7 @@ Enchantement : +5
 Type de dégâts : tranchants
 Spécial :
  La griffe est considérée comme une arme d’alignement loyal et mauvais pour surmonter la réduction des dégâts.
- Givre : +1d6 points de dégâts de froid.
+ Froid : +1d6 points de dégâts de froid.
 Poids : 0
 Prérequis : arme courante, attaque de contact
 Type d’arme : à une main~
@@ -1607,7 +1607,7 @@ Enchantement : +3
 Type de dégâts : tranchants
 Spécial :
  La griffe est considérée comme une arme d’alignement loyal et mauvais pour surmonter la réduction des dégâts.
- Givre : +1d6 points de dégâts de froid.
+ Froid : +1d6 points de dégâts de froid.
 Poids : 0
 Prérequis : arme courante, attaque de contact
 Type d’arme : à une main~
@@ -1621,7 +1621,7 @@ Enchantement : +4
 Type de dégâts : tranchants
 Spécial :
  La griffe est considérée comme une arme d’alignement loyal et mauvais pour surmonter la réduction des dégâts.
- Givre : +1d6 points de dégâts de froid.
+ Froid : +1d6 points de dégâts de froid.
 Poids : 0
 Prérequis : arme courante, attaque de contact
 Type d’arme : à une main~
@@ -1635,7 +1635,7 @@ Enchantement : +5
 Type de dégâts : tranchants
 Spécial :
  La griffe est considérée comme une arme d’alignement loyal et mauvais pour surmonter la réduction des dégâts.
- Givre : +2d6 points de dégâts de froid.
+ Froid : +2d6 points de dégâts de froid.
 Poids : 0
 Prérequis : arme courante, attaque de contact
 Type d’arme : à une main~
@@ -1649,7 +1649,7 @@ Enchantement : +5
 Type de dégâts : tranchants
 Spécial :
  Compte comme étant d’alignement mauvais et loyal afin de surmonter la réduction de dégâts
- Givre : +3d6 dégâts de froid
+ Froid : +3d6 dégâts de froid
 Poids : 0
 Prérequis : arme courante, attaque de contact
 Type d’arme : à une main~
@@ -1663,7 +1663,7 @@ Enchantement : +5
 Type de dégâts : tranchants
 Spécial :
  Compte comme étant d’alignement mauvais et loyal afin de surmonter la réduction de dégâts
- Givre : +4d6 dégâts de froid
+ Froid : +4d6 dégâts de froid
 Poids : 0
 Prérequis : arme courante, attaque de contact
 Type d’arme : à une main~
@@ -1677,7 +1677,7 @@ Enchantement : +5
 Type de dégâts : tranchants
 Spécial :
  Compte comme étant d’alignement mauvais et loyal afin de surmonter la réduction de dégâts
- Givre : +5d6 dégâts de froid
+ Froid : +5d6 dégâts de froid
 Poids : 0
 Prérequis : arme courante, attaque de contact
 Type d’arme : à une main~
@@ -1691,7 +1691,7 @@ Enchantement : +5
 Type de dégâts : tranchants
 Spécial :
  Compte comme étant d’alignement mauvais et loyal afin de surmonter la réduction de dégâts
- Givre : +6d6 dégâts de froid
+ Froid : +6d6 dégâts de froid
 Poids : 0
 Prérequis : arme courante, attaque de contact
 Type d’arme : à une main~
@@ -1759,7 +1759,7 @@ PARAMÈTRES :
 Armure intermédiaire
 Bonus à la classe d’armure : +7
 Bonus max de Dextérité : +4
-Malus de jet d’armure : -3
+Pénalité d’armure : -3
 Échec des sorts profanes : 20%
 Spécial :
   Bonus aux dégâts : +4
@@ -2036,7 +2036,7 @@ Enchantement : +3
 Type de dégâts : tranchants
 Spécial :
  La griffe est considérée comme une arme d’alignement loyal et mauvais pour surmonter la réduction des dégâts.
- Givre : +1d6 points de dégâts de froid.
+ Froid : +1d6 points de dégâts de froid.
 Poids : 0
 Prérequis : arme courante, attaque de contact
 Type d’arme : à une main~
@@ -2136,17 +2136,17 @@ Compétence : arme courante, petite lame/à mains nues
 Type d’arme : à une main~
 @10956    = ~Le cimeterre est étroitement lié au sabre, une épée courbe à un seul tranchant, dotée d’une garde protectrice. La lame a une courbe plus prononcée et se termine en une pointe allongée et acérée. Les origines du cimeterre sont largement inconnues, mais il est très répandu dans la région méridionale des Royaumes oubliés.
 
-PARAMÈTRES :
+PARAMÈTRES :
 
-Dégâts : 1d6
-Enchantement : +5
-Type de dégâts : tranchants
-Spécial :
-  Flamme : +4d6 dégâts de feu
-  Frappe sûre : L’arme est traitée comme ayant un enchantement +5 pour toucher les créatures qui nécessitent des armes magiques pour être touchées
-Poids : 1,8 kg (4 lb)
+Dégâts : 1d6
+Enchantement : +5
+Type de dégâts : tranchants
+Spécial :
+  Feu : +4d6 dégâts de feu
+  Infaillible : L’arme est traitée comme ayant un enchantement +5 pour toucher les créatures qui nécessitent des armes magiques pour être touchées
+Poids : 1,8 kg (4 lb)
 Compétence : arme de guerre, grande épée
-Type d’arme : à une main~
+Type d’arme : à une main~
 @11577    = ~Marteau de résistance +3~
 @11578    = ~Comme d’autres de son type, ce marteau de guerre est entièrement fait d’acier, avec un marteau broyeur d’os monté sur un manche de 18 pouces. Il a toutefois été doté de quelques propriétés magiques, qui le rendent plus efficace au combat.
 
@@ -2166,16 +2166,16 @@ Type : à une main~
 @11749    = ~Arc long d’acide et de flamme +2~
 @11750    = ~L’arc long est similaire à l’arc court, mais sa longueur est à peu près égale à la hauteur de son archer, c’est-à-dire environ 2 m. Il présente deux avantages par rapport à l’arc court : une plus grande portée et donc une plus grande précision. Celui-ci a été enchanté, ce qui lui confère une aura de perfection.
 
-PARAMÈTRES :
+PARAMÈTRES :
 
-Dégâts : +3 (projectile)
-Bonus d’attaque : +2
-Spécial :
+Dégâts : +3 (projectile)
+Bonus d’attaque : +2
+Spécial :
   Toute instance de dégâts de feu ou d’acide provenant des sorts, capacités ou munitions du porteur inflige 5 points de dégâts supplémentaires (pour les sources qui infligent des dégâts de feu ou d’acide plusieurs fois, ces dégâts sont ajoutés à chaque fois).
-  Garde-sort : Protection contre les sorts Flèche acide de Melf et Flèches enflammées
-Poids : 1,4 kg (3 lb)
-Compétence : arme de guerre, arc
-Type d’arme : à deux mains~
+  Protection magique : Protection contre les sorts Flèche acide de Melf et Flèches enflammées
+Poids : 1,4 kg (3 lb)
+Compétence : arme de guerre, arc
+Type d’arme : à deux mains~
 @11859    = ~Arbalète lourde +8~
 @11860    = ~Une arbalète est un arc monté sur un châssis de bois ou de métal, ce dernier étant appelé un arbrier. L’arc est généralement fait de frêne ou d’if. L’arbalète utilise des carreaux et non des flèches.
 
@@ -2616,12 +2616,12 @@ PARAMÈTRES :
 
 Armure lourde
 Bonus d’armure : +12
-Bonus de Dex maximum : +1
-Malus de jet d’armure : -5
+Bonus max de Dextérité : +1
+Pénalité d’armure : -5
 Échec des sorts profanes : 35%
 Spécial :
   Les créatures mauvaises ont un malus de -2 pour toucher le porteur, et le Degré de Difficulté de sauvegarde de leurs sorts et capacités utilisés contre le porteur est réduit de 2 (se cumule avec Protection contre le mal)
-  Garde-sort : Immunité à Ténèbres maudites et Blasphème
+  Protection magique : Immunité à Ténèbres maudites et Blasphème
 Poids : 22,7 kg (50 lb)~
 @10588    = ~Les aasimars naissent des unions entre mortels et célestes. La plupart d’entre eux disposent d’importants pouvoirs innés, mais il n’est pas rare qu’ils revêtent une armure bénie. C’est ce qui explique l’existence de l’Aura Céleste, qui dégage une lueur argentée et dont la cuirasse s’orne de splendides filigranes bleus. Il suffit de la voir pour comprendre qu’elle confère une importante protection à son porteur.
 
@@ -2633,17 +2633,17 @@ PARAMÈTRES :
 
 Armure lourde
 Bonus d’armure : +14
-Bonus de Dex maximum : +1
-Malus de jet d’armure : -5
+Bonus max de Dextérité : +1
+Pénalité d’armure : -5
 Échec des sorts profanes : 35%
 Spécial :
   Les créatures mauvaises ont un malus de -4 pour toucher le porteur, et le Degré de Difficulté de sauvegarde de leurs sorts et capacités utilisés contre le porteur est réduit de 4 (se cumule avec Protection contre le mal)
   Le porteur est sous l’effet d’Aura sacrée
   Résistance : 20/- Résistance au feu
   Bonus de sauvegarde : +3 aux jets de Vigueur
-  Garde-sort : Immunité à Ténèbres maudites et Blasphème
+  Protection magique : Immunité à Ténèbres maudites et Blasphème
 Poids : 22,7 kg (50 lb)~
-@12537    = ~Rondache de vitesse +5~
+@12537    = ~Rondache de Rapidité +5~
 @12538    = ~La rondache est généralement circulaire et se place sur l’avant-bras pour être tenue par la main libre du combattant. Elle est bien plus légère que l’écu et permet au porteur de tenir un autre objet dans la main bien que cela ne puisse être une arme. Cette rondache a des runes gravées dessus qui brillent étrangement dans la pénombre.
 
 PARAMÈTRES :
@@ -2651,8 +2651,8 @@ PARAMÈTRES :
 Bonus de bouclier : +6
 Bonus d’armure : +1 vs. armes de jet
 Spécial :
-  Vitesse : 1 attaque supplémentaire par round de combat
-Malus de jet d’armure : -1
+  Rapidité : 1 attaque supplémentaire par round de combat
+Pénalité d’armure : -1
 Échec des sorts profanes : 5%
 Poids : 1,4 kg (3 lb)~
 @10972    = ~L’archidruide Caernach ne se déplaçait jamais sans ses nombreux objets magiques, qu’il avait pour la plupart fabriqués de ses propres mains. Ses bottes, qui faisaient pousser fleurs et arbustes sur son passage, restent sans aucun doute ses plus impressionnants objets, mais d’autres étaient également très puissants, comme sa serpe en argent, qui lui servait tout autant à cueillir du gui qu’à trancher la tête de ses ennemis. En fait, cette arme inhabituelle est à mi-chemin entre une serpe classique et une épée, sa longue lame courbe faisant davantage penser à celle d’un cimeterre. Son manche en chêne et sa lame en argent s’ornent de motifs naturels.
@@ -2696,7 +2696,7 @@ Spécial :
 Poids : 1,8 kg (4 lb)
 Prérequis : arme courante, bâton
 Type d’arme : à deux mains~
-@11081    = ~Bâton d’éclair de Delnar~
+@11081    = ~Bâton de Foudre de Delnar~
 @11082    = ~Mage timide, Delnar n’était pas du genre à rechercher l’aventure. Il passa la majeure partie de son existence au côté de sa mère, à essayer d’apprendre comment fabriquer des objets magiques. Malheureusement, sa mère avait tendance à l’interrompre au plus mauvais moment, et ses tentatives d’enchantement s’achevaient fréquemment de manière désastreuse. Le Bâton magique de Delnar se distingue par le fait que sa fabrication ne fut jamais interrompue (et c’est peut-être le seul objet fabriqué par Delnar qui fonctionne comme prévu).
 
 PARAMÈTRES :
@@ -2970,8 +2970,8 @@ PARAMÈTRES :
 
 Armure légère
 Bonus d’armure : +3
-Bonus de Dex maximum : +6
-Malus de jet d’armure : -0
+Bonus max de Dextérité : +6
+Pénalité d’armure : -0
 Échec des sorts profanes : 10%
 Spécial :
   Résistance à la magie : Fixée à 14 si inférieure
@@ -2982,8 +2982,8 @@ PARAMÈTRES :
 
 Armure lourde
 Bonus d’armure : +11
-Bonus de Dex maximum : +0
-Malus de jet d’armure : -6
+Bonus max de Dextérité : +0
+Pénalité d’armure : -6
 Échec des sorts profanes : 40%
 Spécial :
   Résistance : 5/- Résistance aux dégâts magiques
@@ -2996,8 +2996,8 @@ PARAMÈTRES :
 
 Armure lourde
 Bonus d’armure : +13
-Bonus de Dex maximum : +0
-Malus de jet d’armure : -6
+Bonus max de Dextérité : +0
+Pénalité d’armure : -6
 Échec des sorts profanes : 40%
 Spécial :
   Résistance : 10/- Résistance aux dégâts magiques
@@ -3012,7 +3012,7 @@ Bonus de bouclier : +6
 Spécial :
   Résistance à la magie : Fixée à 22 si inférieure
   Malus d’attaque : -2
-Malus de jet d’armure : -10
+Pénalité d’armure : -10
 Échec des sorts profanes : 50%
 Poids : 11,3 kg (25 lb)~
 @10894    = ~L’épée de justice est l’arme ultime du paladin contre les forces du Mal. Même les créatures des plans inférieurs hésitent à se mesurer à un paladin équipé d’une telle arme, plus encore de cette épée bien précise. Autrefois, elle n’avait rien de particulier, jusqu’à ce qu’elle soit transformée par le courage et la foi de son possesseur.
@@ -3049,7 +3049,7 @@ Enchantement : +5
 Type de dégâts : tranchants
 Spécial :
   Résistance à la magie : Fixée à 30 si inférieure
-  Vengeur sacré : +2d6 dégâts magiques contre les créatures maléfiques. Ces dégâts bonus sont doublés contre les fiélons et les morts-vivants. Compte comme une arme d’alignement bon.
+  Épée de justice : +2d6 dégâts magiques contre les créatures maléfiques. Ces dégâts bonus sont doublés contre les fiélons et les morts-vivants. Compte comme une arme d’alignement bon.
   Dissipation : lance Dissipation de la magie sur la cible à chaque coup au but (Degré de Difficulté de Volonté de 21). Lancer ce sort sur un allié dissipe la magie sans jet de sauvegarde.
 Poids : 2,3 kg (5 lb)
 Compétence : arme de guerre, grande épée
@@ -3089,7 +3089,7 @@ Enchantement : +10
 Type de dégâts : tranchants
 Spécial :
   Résistance à la magie : Fixée à 40 si inférieure
-  Vengeur sacré : +4d6 dégâts magiques contre les créatures maléfiques. Ces dégâts supplémentaires sont doublés contre les fiélons et les morts-vivants. Considérée comme une arme d’alignement bon.
+  Épée de justice : +4d6 dégâts magiques contre les créatures maléfiques. Ces dégâts supplémentaires sont doublés contre les fiélons et les morts-vivants. Considérée comme une arme d’alignement bon.
   Dissipation : lance Dissipation de la magie sur la cible à chaque coup au but (Degré de Difficulté de Volonté de 32). Lancer ce sort sur un allié dissipe la magie sans jet de sauvegarde.
 Poids : 2,3 kg (5 lb)
 Compétence : arme de guerre, grande épée
@@ -3116,7 +3116,7 @@ Bonus de bouclier : +9
 Spécial :
   Résistance à la magie : Fixée à 28 si inférieure
   Malus d’attaque : -2
-Malus de jet d’armure : -10
+Pénalité d’armure : -10
 Échec des sorts profanes : 50%
 Poids : 11,3 kg (25 lb)~
 @4751     = ~Ce sirop rougeâtre épais, composé du nectar et de la sève de plusieurs fleurs et arbres, brûle d’une énergie antimagie. En versant le sirop sur un objet magique puis en le détruisant, un alchimiste peut imprégner le sirop de forces perturbatrices. Cela peut nécessiter de détruire plusieurs objets magiques selon leur puissance.
@@ -3147,7 +3147,7 @@ PARAMÈTRES :
 Bonus de bouclier : +6
 Spécial :
   Le porteur n’est pas affecté par les sorts à zone d’effet nuisibles lancés par ses alliés
-Malus de jet d’armure : -2
+Pénalité d’armure : -2
 Échec des sorts profanes : 15%
 Poids : 2,7 kg (6 lb)~
 @12850    = ~La Robe de la Sentinelle, conçue à l’origine pour un puissant magicien de Rilauven, est un symbole de pouvoir pour la communauté drow. Elle est généralement portée par le meilleur élève de l’école de divination de Rilauven. Malavon eut le privilège de porter cette robe à l’époque où il était encore un personnage en vue de la cité. Il l’imprégna d’enchantements supplémentaires afin de compléter ses sorts personnels. La Résistance à la magie accordée par la robe fonctionne mieux pour renforcer un porteur qui a déjà une résistance à la magie, comme un drow.
@@ -3585,7 +3585,7 @@ Enchantement : +4
 Type de dégâts : contondants
 Spécial :
  Terreur : 20% de chances que la cible soit terrifiée pendant 4 rounds (Volonté DD 22)
- Fléau : +3d6 de dégâts contre les elfes et demi-elfes
+ Tueuse : +3d6 de dégâts contre les elfes et demi-elfes
  Compte comme une arme en fer froid
 Poids : 2,27 kg (5 lb)
 Compétence : arme de guerre, fléau
@@ -3601,7 +3601,7 @@ Enchantement : +6
 Type de dégâts : contondants
 Spécial :
  Terreur : 30% de chances que la cible soit terrifiée pendant 4 rounds (Volonté DD 28)
- Fléau : +4d6 de dégâts contre les elfes et demi-elfes
+ Tueuse : +4d6 de dégâts contre les elfes et demi-elfes
  Compte comme une arme en fer froid
 Poids : 2,27 kg (5 lb)
 Compétence : arme de guerre, fléau

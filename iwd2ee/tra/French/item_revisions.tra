@@ -853,7 +853,7 @@ Résistance : 2/- à la résistance au froid
 Charisme : +1
 Poids : 0,45 kg (1 lb)~
 //@10244	= ~Bandeaux soudés~
-@10245	= ~Les Bandeaux Soudés sont enchantés de sorte qu’ils "absorbent" la puissance et l’inertie des coups portés par les ennemis du porteur, lui procurant ainsi une protection supplémentaire sans les inconvénients qu’entraîne d’ordinaire le port d’une armure lourde.
+@10245	= ~Les Bandeaux d’Airain sont enchantés de sorte qu’ils "absorbent" la puissance et l’inertie des coups portés par les ennemis du porteur, lui procurant ainsi une protection supplémentaire sans les inconvénients qu’entraîne d’ordinaire le port d’une armure lourde.
 
 PARAMÈTRES :
 
@@ -958,7 +958,7 @@ Les bracelets connus sous le nom de Claquement de Tonnerre font la fierté des mo
 PARAMÈTRES :
 
 Spécial :
- Décharge : les attaques à mains nues infligent 1d6 points de dégâts d’électricité supplémentaires
+ Foudre : les attaques à mains nues infligent 1d6 points de dégâts d’électricité supplémentaires
 Poids : 0,45 kg (1 lb)~
 //@10266	= ~Force de la Foudre~
 @10267	= ~D’après les témoignages de quelques rares survivants, recevoir un coup de la part d’un moine expérimenté correspond peu ou prou à être frappé par la foudre.
@@ -968,7 +968,7 @@ Les bracelets connus sous le nom de Force de la Foudre font la fierté des moines
 PARAMÈTRES :
 
 Spécial :
- Décharge : les attaques à mains nues infligent 2d4 points de dégâts d’électricité supplémentaires.
+ Foudre : les attaques à mains nues infligent 2d4 points de dégâts d’électricité supplémentaires.
 Poids : 0,45 kg (1 lb)~
 //@10268	= ~Charme de Coagulation~
 @10269	= ~Cette pierre magique semble identique à toutes ses congénères. La personne qui entre en sa possession n’a plus rien à craindre des blessures ouvertes, car le charme qu’elle renferme empêche toute hémorragie. Ce charme permet en outre de multiplier la vitesse de guérison et permet même la guérison naturelle de blessures qui, sans lui, ne se refermeraient pas.
@@ -1043,7 +1043,7 @@ PARAMÈTRES :
 
 Bonus au jet de sauvegarde : +4 aux jets de Réflexes
 Poids : 1,36 kg (3 lb)~
-@10292	= ~Ceinture du Dragon enchantée~
+@10292	= ~Ceinture de Garde du Dragon~
 @10293	= ~Un barbare du nom d’Edhan demanda au chaman de sa tribu de lui enchanter cette ceinture ; Edhan risquait en effet quotidiennement sa vie, chassant les jeunes dragons blancs dans la toundra au nord du Val de Bise. Cette occupation particulièrement dangereuse lui permit d’engranger plus d’or qu’un barbare ne peut en rêver, mais, l’âge avançant, Edhan perdit de ses réflexes ; sa ceinture lui fut donc d’un grand secours dans ses dernières années. Il succomba toutefois aux assauts de deux jeunes dragons blancs alors qu’il venait de fêter ses cinquante-six hivers. Les membres de la tribu du Grand Dracosire finirent par retrouver son corps, mais ne l’enterrèrent pas, préférant vendre sa ceinture et le reste de son équipement…
 
 La boucle de la ceinture est ornée d’une grande écaille de dragon blanc. Le reste de la ceinture est fait de cuir et de fourrure d’ours polaire.
@@ -1091,7 +1091,7 @@ Les bracelets connus sous le nom de Claquement de Tonnerre font la fierté des mo
 PARAMÈTRES :
 
 Spécial :
- Décharge : les attaques à mains nues infligent 1d6 points de dégâts d’électricité supplémentaires
+ Foudre : les attaques à mains nues infligent 1d6 points de dégâts d’électricité supplémentaires
 Poids : 0,45 kg (1 lb)~
 //@10266	= ~Force de la Foudre~
 @10267	= ~D’après les témoignages de quelques rares survivants, recevoir un coup de la part d’un moine expérimenté correspond peu ou prou à être frappé par la foudre.
@@ -1101,7 +1101,7 @@ Les bracelets connus sous le nom de Force de la Foudre font la fierté des moines
 PARAMÈTRES :
 
 Spécial :
- Décharge : les attaques à mains nues infligent 2d4 points de dégâts d’électricité supplémentaires.
+ Foudre : les attaques à mains nues infligent 2d4 points de dégâts d’électricité supplémentaires.
 Poids : 0,45 kg (1 lb)~
 //@10268	= ~Charme de Coagulation~
 @10269	= ~Cette pierre magique semble identique à toutes ses congénères. La personne qui entre en sa possession n’a plus rien à craindre des blessures ouvertes, car le charme qu’elle renferme empêche toute hémorragie. Ce charme permet en outre de multiplier la vitesse de guérison et permet même la guérison naturelle de blessures qui, sans lui, ne se refermeraient pas.
@@ -1176,7 +1176,7 @@ PARAMÈTRES :
 
 Bonus au jet de sauvegarde : +4 aux jets de Réflexes
 Poids : 1,36 kg (3 lb)~
-@10292	= ~Ceinture du Dragon enchantée~
+@10292	= ~Ceinture de Garde du Dragon~
 @10293	= ~Un barbare du nom d’Edhan demanda au chaman de sa tribu de lui enchanter cette ceinture ; Edhan risquait en effet quotidiennement sa vie, chassant les jeunes dragons blancs dans la toundra au nord du Val de Bise. Cette occupation particulièrement dangereuse lui permit d’engranger plus d’or qu’un barbare ne peut en rêver, mais, l’âge avançant, Edhan perdit de ses réflexes ; sa ceinture lui fut donc d’un grand secours dans ses dernières années. Il succomba toutefois aux assauts de deux jeunes dragons blancs alors qu’il venait de fêter ses cinquante-six hivers. Les membres de la tribu du Grand Dracosire finirent par retrouver son corps, mais ne l’enterrèrent pas, préférant vendre sa ceinture et le reste de son équipement…
 
 La boucle de la ceinture est ornée d’une grande écaille de dragon blanc. Le reste de la ceinture est fait de cuir et de fourrure d’ours polaire.
@@ -1717,7 +1717,7 @@ PARAMÈTRES :
 Armure légère
 Bonus à la CA : +4
 Bonus max de Dextérité : +5
-Malus de jet d’armure : -1
+Pénalité d’armure : -1
 Échec des sorts profanes : 15%
 Poids : 6,80 kg (15 lb)~
 @10425	= ~Cuir clouté +4, Attraction de projectiles~
@@ -1728,7 +1728,7 @@ PARAMÈTRES :
 Armure légère
 Bonus à la CA : +7
 Bonus max de Dextérité : +5
-Malus de jet d’armure : -1
+Pénalité d’armure : -1
 Échec des sorts profanes : 15%
 Spécial :
  Pénalité de classe d’armure : -10 contre les projectiles
@@ -1742,7 +1742,7 @@ PARAMÈTRES :
 Armure légère
 Bonus à la CA : +5
 Bonus max de Dextérité : +5
-Malus de jet d’armure : -1
+Pénalité d’armure : -1
 Échec des sorts profanes : 15%
 Poids : 6,80 kg (15 lb)~
 @10429	= ~Armure du Pleureur +3~
@@ -1753,7 +1753,7 @@ PARAMÈTRES :
 Armure légère
 Bonus à la CA : +5
 Bonus max de Dextérité : +6
-Malus de jet d’armure : -0
+Pénalité d’armure : -0
 Échec des sorts profanes : 10%
 Spécial : lorsqu’on l’a revêtue, il n’est possible de la retirer qu’au moyen d’un sort de Délivrance des malédictions. Tant qu’il en est équipé, le porteur ne peut pas connaître son nombre de points de vie et subit un malus de -3 à toutes ses compétences de voleur. Par contre, il bénéficie aussi d’un bonus de +3 aux jets d’attaque et de dégâts.
 Poids : 4,54 kg (10 lb)~
@@ -1765,7 +1765,7 @@ PARAMÈTRES :
 Armure légère
 Bonus à la CA : +4
 Bonus max de Dextérité : +6
-Malus de jet d’armure : -0
+Pénalité d’armure : -0
 Échec des sorts profanes : 10%
 Spécial :
  Le bonus à la CA de cette armure augmente de 1 point pour 10 points de Sens de la nature du porteur
@@ -1778,7 +1778,7 @@ PARAMÈTRES :
 Armure légère
 Bonus à la CA : +5
 Bonus max de Dextérité : +5
-Malus de jet d’armure : -0
+Pénalité d’armure : -0
 Échec des sorts profanes : 15%
 Spécial :
  Chance : +2
@@ -1791,7 +1791,7 @@ PARAMÈTRES :
 Armure légère
 Bonus à la CA : +4
 Bonus max de Dextérité : +6
-Malus de jet d’armure : -0
+Pénalité d’armure : -0
 Échec des sorts profanes : 10%
 Spécial :
  Résistance : 15/- à la résistance au feu.
@@ -1804,7 +1804,7 @@ PARAMÈTRES :
 Armure légère
 Bonus à la CA : +4
 Bonus max de Dextérité : +5
-Malus de jet d’armure : -0
+Pénalité d’armure : -0
 Échec des sorts profanes : 15%
 Spécial :
  Ombre : +5 en Discrétion
@@ -1818,7 +1818,7 @@ PARAMÈTRES :
 Armure légère
 Bonus à la CA : +4
 Bonus max de Dextérité : +5
-Malus de jet d’armure : -0
+Pénalité d’armure : -0
 Échec des sorts profanes : 15%
 Spécial :
  Crée deux images miroir pendant 5 rounds (2/jour)
@@ -1831,7 +1831,7 @@ PARAMÈTRES :
 Armure légère
 Bonus à la CA : +4
 Bonus max de Dextérité : +5
-Malus de jet d’armure : -0
+Pénalité d’armure : -0
 Échec des sorts profanes : 15%
 Spécial :
  Jets de Vigueur : bonus de +2
@@ -1845,7 +1845,7 @@ PARAMÈTRES :
 Armure légère
 Bonus à la CA : +4
 Bonus max de Dextérité : +5
-Malus de jet d’armure : -0
+Pénalité d’armure : -0
 Échec des sorts profanes : 15%
 Spécial :
  Courage : immunité à la terreur, +1 à l’attaque et aux dégâts
@@ -1858,7 +1858,7 @@ PARAMÈTRES :
 Armure légère
 Bonus à la CA : +3
 Bonus max de Dextérité : +6
-Malus de jet d’armure : -0
+Pénalité d’armure : -0
 Échec des sorts profanes : 10%
 Spécial :
  Chance : +1
@@ -1871,7 +1871,7 @@ PARAMÈTRES :
 Armure légère
 Bonus à la CA : +3
 Bonus max de Dextérité : +6
-Malus de jet d’armure : -0
+Pénalité d’armure : -0
 Échec des sorts profanes : 10%
 Spécial :
  Protection magique : immunité aux sorts Sommeil, Charme-personne, Charme-personne ou animal, Charme funeste, Imprécation, Anathème et Immobilisation de personne
@@ -1884,7 +1884,7 @@ PARAMÈTRES :
 Armure légère
 Bonus à la CA : +3
 Bonus max de Dextérité : +6
-Malus de jet d’armure : -0
+Pénalité d’armure : -0
 Échec des sorts profanes : 10%
 Spécial :
  Dextérité : +2
@@ -1940,7 +1940,7 @@ PARAMÈTRES :
 Armure légère
 Bonus à la CA : +4
 Bonus max de Dextérité : +5
-Malus de jet d’armure : -1
+Pénalité d’armure : -1
 Échec des sorts profanes : 15%
 Poids : 6,80 kg (15 lb)~
 @10425	= ~Cuir clouté +4, Attraction de projectiles~
@@ -1951,7 +1951,7 @@ PARAMÈTRES :
 Armure légère
 Bonus à la CA : +7
 Bonus max de Dextérité : +5
-Malus de jet d’armure : -1
+Pénalité d’armure : -1
 Échec des sorts profanes : 15%
 Spécial :
   Pénalité de classe d’armure : -10 contre les projectiles
@@ -1965,7 +1965,7 @@ PARAMÈTRES :
 Armure légère
 Bonus à la CA : +5
 Bonus max de Dextérité : +5
-Malus de jet d’armure : -1
+Pénalité d’armure : -1
 Échec des sorts profanes : 15%
 Poids : 6,80 kg (15 lb)~
 @10429	= ~Armure du Pleureur +3~
@@ -1976,7 +1976,7 @@ PARAMÈTRES :
 Armure légère
 Bonus à la CA : +5
 Bonus max de Dextérité : +6
-Malus de jet d’armure : -0
+Pénalité d’armure : -0
 Échec des sorts profanes : 10%
 Spécial : lorsqu’on l’a revêtue, il n’est possible de la retirer qu’au moyen d’un sort de Délivrance des malédictions. Tant qu’il en est équipé, le porteur ne peut pas connaître son nombre de points de vie et subit un malus de -3 à toutes ses compétences de voleur. Par contre, il bénéficie aussi d’un bonus de +3 aux jets d’attaque et de dégâts.
 Poids : 4,54 kg (10 lb)~
@@ -1988,7 +1988,7 @@ PARAMÈTRES :
 Armure légère
 Bonus à la CA : +4
 Bonus max de Dextérité : +6
-Malus de jet d’armure : -0
+Pénalité d’armure : -0
 Échec des sorts profanes : 10%
 Spécial :
  Le bonus à la CA de cette armure augmente de 1 point pour 10 points de Sens de la nature du porteur
@@ -2001,7 +2001,7 @@ PARAMÈTRES :
 Armure légère
 Bonus à la CA : +5
 Bonus max de Dextérité : +5
-Malus de jet d’armure : -0
+Pénalité d’armure : -0
 Échec des sorts profanes : 15%
 Spécial :
  Chance : +2
@@ -2014,7 +2014,7 @@ PARAMÈTRES :
 Armure légère
 Bonus à la CA : +4
 Bonus max de Dextérité : +6
-Malus de jet d’armure : -0
+Pénalité d’armure : -0
 Échec des sorts profanes : 10%
 Spécial :
  Résistance : 15/- à la résistance au feu.
@@ -2027,7 +2027,7 @@ PARAMÈTRES :
 Armure légère
 Bonus à la CA : +4
 Bonus max de Dextérité : +5
-Malus de jet d’armure : -0
+Pénalité d’armure : -0
 Échec des sorts profanes : 15%
 Spécial :
  Ombre : +5 en Discrétion
@@ -2041,7 +2041,7 @@ PARAMÈTRES :
 Armure légère
 Bonus à la CA : +4
 Bonus max de Dextérité : +5
-Malus de jet d’armure : -0
+Pénalité d’armure : -0
 Échec des sorts profanes : 15%
 Spécial :
  Crée deux images miroir pendant 5 rounds (2/jour)
@@ -2054,7 +2054,7 @@ PARAMÈTRES :
 Armure légère
 Bonus à la CA : +4
 Bonus max de Dextérité : +5
-Malus de jet d’armure : -0
+Pénalité d’armure : -0
 Échec des sorts profanes : 15%
 Spécial :
  Jets de Vigueur : bonus de +2
@@ -2068,7 +2068,7 @@ PARAMÈTRES :
 Armure légère
 Bonus à la CA : +4
 Bonus max de Dextérité : +5
-Malus de jet d’armure : -0
+Pénalité d’armure : -0
 Échec des sorts profanes : 15%
 Spécial :
  Courage : immunité à la terreur, +1 à l’attaque et aux dégâts
@@ -2081,7 +2081,7 @@ PARAMÈTRES :
 Armure légère
 Bonus à la CA : +3
 Bonus max de Dextérité : +6
-Malus de jet d’armure : -0
+Pénalité d’armure : -0
 Échec des sorts profanes : 10%
 Spécial :
  Chance : +1
@@ -2094,7 +2094,7 @@ PARAMÈTRES :
 Armure légère
 Bonus à la CA : +3
 Bonus max de Dextérité : +6
-Malus de jet d’armure : -0
+Pénalité d’armure : -0
 Échec des sorts profanes : 10%
 Spécial :
  Protection magique : immunité aux sorts Sommeil, Charme-personne, Charme-personne ou animal, Charme funeste, Imprécation, Anathème et Immobilisation de personne
@@ -2107,7 +2107,7 @@ PARAMÈTRES :
 Armure légère
 Bonus à la CA : +3
 Bonus max de Dextérité : +6
-Malus de jet d’armure : -0
+Pénalité d’armure : -0
 Échec des sorts profanes : 10%
 Spécial :
  Dextérité : +2
@@ -2120,12 +2120,12 @@ PARAMÈTRES :
 Armure légère
 Bonus à la CA : +3
 Bonus max de Dextérité : +6
-Malus de jet d’armure : -0
+Pénalité d’armure : -0
 Échec des sorts profanes : 10%
 Spécial :
  Bonus aux PV : +15 au nombre maximum de points de vie
 Poids : 4,54 kg (10 lb)~
-@10453	= ~Armure de cuir de Résistance à la Magie Mineure +1~
+@10453	= ~Armure de cuir de Résistance Mineure à la Magie +1~
 @10454	= ~L’armure de cuir, contrairement aux idées reçues, n’est pas souple. Son cuir est différent de celui utilisé pour les bottes ou les robes. En effet, ce dernier n’offrirait pas plus de protection que des habits normaux. Cette armure de cuir bénéficie d’enchantements qui en améliorent la résistance.
 
 PARAMÈTRES :
@@ -2133,7 +2133,7 @@ PARAMÈTRES :
 Armure légère
 Bonus à la CA : +3
 Bonus max de Dextérité : +6
-Malus de jet d’armure : -0
+Pénalité d’armure : -0
 Échec des sorts profanes : 10%
 Spécial :
  Résistance à la magie : passe à 12
@@ -2146,7 +2146,7 @@ PARAMÈTRES :
 Armure légère
 Bonus à la CA : +3
 Bonus max de Dextérité : +6
-Malus de jet d’armure : -0
+Pénalité d’armure : -0
 Échec des sorts profanes : 10%
 Spécial :
  Ombre : +5 en Discrétion
@@ -2160,7 +2160,7 @@ PARAMÈTRES :
 Armure légère
 Bonus à la CA : +3
 Bonus max de Dextérité : +6
-Malus de jet d’armure : -0
+Pénalité d’armure : -0
 Échec des sorts profanes : 10%
 Spécial :
  +3 en vitesse de déplacement
@@ -2177,7 +2177,7 @@ PARAMÈTRES :
 Armure intermédiaire
 Bonus à la CA : +4
 Bonus max de Dextérité : +4
-Malus de jet d’armure : -3
+Pénalité d’armure : -3
 Échec des sorts profanes : 20%
 Spécial :
  Force : +2
@@ -2194,7 +2194,7 @@ PARAMÈTRES :
 Armure légère
 Bonus à la CA : +5
 Bonus max de Dextérité : +4
-Malus de jet d’armure : -3
+Pénalité d’armure : -3
 Échec des sorts profanes : 20%
 Spécial :
  Force : +4
@@ -2211,8 +2211,8 @@ PARAMÈTRES :
 
 Armure légère
 Bonus à la CA : +5
-Bonus de dextérité maxi : +6
-Malus de jet d’armure : -0
+Bonus max de Dextérité : +6
+Pénalité d’armure : -0
 Échec des sorts profanes : 15%
 Spécial :
  Résistance : 2/- à la résistance au poison
@@ -2228,16 +2228,16 @@ PARAMÈTRES :
 
 Armure légère
 Bonus à la CA : +7
-Bonus de dextérité maxi : +6
-Malus de jet d’armure : -0
+Bonus max de Dextérité : +6
+Pénalité d’armure : -0
 Échec des sorts profanes : 15%
 Spécial :
  Résistance : 5/- à la résistance au poison
  Résistance : 10/- à la résistance à l’acide
  Bonus au jet de sauvegarde : +5 aux jets de Vigueur
 Poids : 11,34 kg (25 lb)~
-@10467	= ~Armure de Milton Sixdoigts +2~
-@10468	= ~À l’origine, l’Armure de Milton Sixdoigts était une armure de cuir cloutée banale, portée par un voleur qui l’était plus encore, Milton Sixdoigts (ainsi appelé car il avait six orteils au pied gauche). Milton faisait partie de la guilde des voleurs de la ville minière de Mirabar, et il recevait souvent pour mission de délester les habitants de leur bourse.
+@10467	= ~Armure de Milton Sixorteils +2~
+@10468	= ~À l’origine, l’Armure de Milton Sixorteils était une armure de cuir cloutée banale, portée par un voleur qui l’était plus encore, Milton Sixorteils (ainsi appelé car il avait six orteils au pied gauche). Milton faisait partie de la guilde des voleurs de la ville minière de Mirabar, et il recevait souvent pour mission de délester les habitants de leur bourse.
 
 Tout alla bien jusqu’au jour où un voleur aux remarquables talents magiques entra à son tour dans la guilde. Il se retrouva associé à Milton pour l’aider dans son entreprise lucrative, bien que peu glorieuse. Mais Milton ignorait que son partenaire ne pouvait se satisfaire de si peu. Bien au contraire, l’homme était ambitieux et cela faillit causer de sérieux problèmes à Milton. En effet, au cours de leurs missions communes, Milton se mit à prendre de plus en plus de risques, en ayant la sensation qu’il n’était plus maître de ses actes. Il n’eut heureusement jamais de problème, mais il savait que sa chance finirait bien par l’abandonner.
 
@@ -2250,13 +2250,13 @@ PARAMÈTRES :
 Armure légère
 Bonus à la CA : +5
 Bonus max de Dextérité : +5
-Malus de jet d’armure : -1
+Pénalité d’armure : -1
 Échec des sorts profanes : 15%
 Spécial :
  Protection magique : immunité aux sorts de Charme et Domination
 Poids : 9,07 kg (20 lb)~
-@10469	= ~Armure de Soi Absolu de Milton Sixdoigts +4~
-@10470	= ~À l’origine, l’Armure de Soi Absolu était une armure de cuir cloutée banale, portée par un voleur qui l’était plus encore, Milton Sixdoigts (ainsi appelé car il avait six orteils au pied gauche). Milton faisait partie de la guilde des voleurs de la ville minière de Mirabar, et il recevait souvent pour mission de délester les habitants de leur bourse.
+@10469	= ~Armure du Soi Absolu de Milton Sixorteils +4~
+@10470	= ~À l’origine, l’Armure de Soi Absolu était une armure de cuir cloutée banale, portée par un voleur qui l’était plus encore, Milton Sixorteils (ainsi appelé car il avait six orteils au pied gauche). Milton faisait partie de la guilde des voleurs de la ville minière de Mirabar, et il recevait souvent pour mission de délester les habitants de leur bourse.
 
 Tout alla bien jusqu’au jour où un voleur aux remarquables talents magiques entra à son tour dans la guilde. Il se retrouva associé à Milton pour l’aider dans son entreprise lucrative, bien que peu glorieuse. Mais Milton ignorait que son partenaire ne pouvait se satisfaire de si peu. Bien au contraire, l’homme était ambitieux et cela faillit causer de sérieux problèmes à Milton. En effet, au cours de leurs missions communes, Milton se mit à prendre de plus en plus de risques, en ayant la sensation qu’il n’était plus maître de ses actes. Il n’eut heureusement jamais de problème, mais il savait que sa chance finirait bien par l’abandonner.
 
@@ -2268,8 +2268,8 @@ PARAMÈTRES :
 
 Armure légère
 Bonus à la CA : +7
-Bonus de dextérité maxi : +5
-Malus de jet d’armure : -1
+Bonus max de Dextérité : +5
+Pénalité d’armure : -1
 Échec des sorts profanes : 15%
 Spécial :
  Le porteur bénéficie en permanence du sort Esprit impénétrable
@@ -2283,8 +2283,8 @@ PARAMÈTRES :
 
 Armure légère
 Bonus à la CA : +5
-Bonus de dextérité maxi : +5
-Malus de jet d’armure : -1
+Bonus max de Dextérité : +5
+Pénalité d’armure : -1
 Échec des sorts profanes : 15%
 Spécial :
  Maudite : une fois enfilée, cette armure ne peut être ôtée qu’à l’aide du sort Délivrance des malédictions
@@ -2302,7 +2302,7 @@ PARAMÈTRES :
 Armure légère
 Bonus à la CA : +7
 Bonus max de Dextérité : +5
-Malus de jet d’armure : -0
+Pénalité d’armure : -0
 Échec des sorts profanes : 15%
 Spécial :
  Maudite : une fois enfilée, cette armure ne peut être ôtée qu’à l’aide du sort Délivrance des malédictions
@@ -2321,8 +2321,8 @@ PARAMÈTRES :
 
 Armure légère
 Bonus à la CA : +5
-Bonus de dextérité maxi : +5
-Malus de jet d’armure : -1
+Bonus max de Dextérité : +5
+Pénalité d’armure : -1
 Échec des sorts profanes : 15%
 Spécial :
   Le porteur est sous l’effet d’Antidétection.
@@ -2340,8 +2340,8 @@ PARAMÈTRES :
 
 Armure légère
 Bonus à la CA : +6
-Bonus de dextérité maxi : +5
-Malus de jet d’armure : -1
+Bonus max de Dextérité : +5
+Pénalité d’armure : -1
 Échec des sorts profanes : 15%
 Spécial :
   Le porteur est sous l’effet d’Antidétection.
@@ -2357,7 +2357,7 @@ PARAMÈTRES :
 Armure légère
 Bonus à la CA : +2
 Bonus max de Dextérité : +6
-Malus de jet d’armure : -0
+Pénalité d’armure : -0
 Échec des sorts profanes : 10%
 Spécial :
  Résistance : 2/- à la résistance au feu
@@ -2371,7 +2371,7 @@ PARAMÈTRES :
 Armure légère
 Bonus à la CA : +3
 Bonus max de Dextérité : +5
-Malus de jet d’armure : -1
+Pénalité d’armure : -1
 Échec des sorts profanes : 15%
 Spécial :
  Résistance : 3/- à la résistance au feu
@@ -2384,7 +2384,7 @@ PARAMÈTRES :
 
 Bonus à la CA : +7
 Bonus max de Dextérité : +0
-Malus de jet d’armure : -7
+Pénalité d’armure : -7
 Échec des sorts profanes : 40%
 Spécial :
  Résistance au feu : 5/-
@@ -2426,7 +2426,7 @@ PARAMÈTRES :
 Armure légère
 Bonus à la CA : +6
 Bonus max de Dextérité : +6
-Malus de jet d’armure : -0
+Pénalité d’armure : -0
 Échec des sorts profanes : 10%
 Résistance :
   20/- à la résistance à l’acide
@@ -2439,7 +2439,7 @@ PARAMÈTRES :
 Armure intermédiaire
 Bonus à la CA : +4
 Bonus max de Dextérité : +4
-Malus de jet d’armure : -3
+Pénalité d’armure : -3
 Échec des sorts profanes : 20%
 Poids : 11,34 kg (25 lb)~
 @10493	= ~Armure de chasseur itinérant +1~
@@ -2450,7 +2450,7 @@ PARAMÈTRES :
 Armure intermédiaire
 Bonus à la CA : +4
 Bonus max de Dextérité : +4
-Malus de jet d’armure : -3
+Pénalité d’armure : -3
 Échec des sorts profanes : 20%
 Spécial :
   Résistance : 10/- à la résistance au froid
@@ -2463,7 +2463,7 @@ PARAMÈTRES :
 Armure intermédiaire
 Bonus à la CA : +7
 Bonus max de Dextérité : +4
-Malus de jet d’armure : -3
+Pénalité d’armure : -3
 Échec des sorts profanes : 20%
 Spécial :
   Résistance : 20/- à la résistance au froid
@@ -2477,8 +2477,8 @@ PARAMÈTRES :
 
 Armure intermédiaire
 Bonus à la CA : +4
-Bonus de dextérité maxi : +4
-Malus au jet d’armure : -3
+Bonus max de Dextérité : +4
+Pénalité d’armure : -3
 Échec des sorts profanes : 20%
 Spécial :
   Réduction de dégâts : 5/bon, chaotique ou argent
@@ -2492,8 +2492,8 @@ PARAMÈTRES :
 
 Armure intermédiaire
 Bonus à la CA : +7
-Bonus de dextérité maxi : +4
-Malus au jet d’armure : -3
+Bonus max de Dextérité : +4
+Pénalité d’armure : -3
 Échec des sorts profanes : 20%
 Spécial :
   Réduction de dégâts : 10/bon, chaotique ou argent
@@ -2510,7 +2510,7 @@ PARAMÈTRES :
 Armure intermédiaire
 Bonus à la CA : +6
 Bonus max de Dextérité : +2
-Malus de jet d’armure : -5
+Pénalité d’armure : -5
 Échec des sorts profanes : 30%
 Poids : 15,88 kg (35 lb)~
 //@10505	= ~Cotte de mailles +2~
@@ -2521,7 +2521,7 @@ PARAMÈTRES :
 Armure intermédiaire
 Bonus à la CA : +7
 Bonus max de Dextérité : +2
-Malus de jet d’armure : -5
+Pénalité d’armure : -5
 Échec des sorts profanes : 30%
 Poids : 15,88 kg (35 lb)~
 //@10507	= ~Clibanion~
@@ -2536,7 +2536,7 @@ PARAMÈTRES :
 Armure intermédiaire
 Bonus à la CA : +7
 Bonus max de Dextérité : +2
-Malus de jet d’armure : -5
+Pénalité d’armure : -5
 Échec des sorts profanes : 30%
 Spécial :
   Immunité aux sorts Charme funeste, Charme-personne, Confusion, Injonction, Obstination bornée, Immobilisation de personne et Injonction Suprême.
@@ -2553,7 +2553,7 @@ PARAMÈTRES :
 Aucune compétence en port d’armure nécessaire
 Bonus à la CA : +6
 Bonus max de Dextérité : aucun
-Malus de jet d’armure : -0
+Pénalité d’armure : -0
 Échec des sorts profanes : 0%
 Spécial :
  Lancer des sorts et Vol à la tire sans pénalité d’armure.
@@ -2566,7 +2566,7 @@ PARAMÈTRES :
 Armure intermédiaire
 Bonus à la CA : +8
 Bonus max de Dextérité : +2
-Malus de jet d’armure : -5
+Pénalité d’armure : -5
 Échec des sorts profanes : 30%
 Spécial :
  Régénération : chaque round, le porteur de l’armure regagne l’équivalent de son bonus de Constitution en PV.
@@ -2579,7 +2579,7 @@ PARAMÈTRES :
 Armure intermédiaire
 Bonus à la CA : +10
 Bonus max de Dextérité : +2
-Malus de jet d’armure : -5
+Pénalité d’armure : -5
 Échec des sorts profanes : 30%
 Spécial :
  Régénération : chaque round, le porteur de l’armure regagne l’équivalent de son bonus de Constitution en PV.
@@ -2592,7 +2592,7 @@ PARAMÈTRES :
 Armure intermédiaire
 Bonus à la CA : +8
 Bonus max de Dextérité : +2
-Malus de jet d’armure : -5
+Pénalité d’armure : -5
 Échec des sorts profanes : 30%
 Spécial :
  Sort : le porteur peut lancer le sort Rage animale (1/jour)
@@ -2606,13 +2606,13 @@ PARAMÈTRES :
 Armure intermédiaire
 Bonus à la CA : +10
 Bonus max de Dextérité : +2
-Malus de jet d’armure : -5
+Pénalité d’armure : -5
 Échec des sorts profanes : 30%
 Spécial :
  Sort : le porteur peut lancer le sort Rage animale et Rage sanguinaire (1/jour)
  Lorsque le porteur est sous l’effet de Rage de berserker, Rage animale ou Rage sanguinaire, il obtient une résistance de 5/- à tous les dégâts.
 Poids : 9,07 kg (20 lb)~
-@10525	= ~Fatalité du mercenaire~
+@10525	= ~Destin du Mercenaire~
 @10526	= ~Le sort du mercenaire n’avait rien de joyeux dans le Val de Bise, où les occasions d’employer ses talents de combattant sont rares… du moins jusqu’à récemment. Cette armure était portée par les membres d’une compagnie de mercenaires, la Phalange d’Argent, qui fut chassée du nord après un débat houleux au conseil des Dix-Cités, lequel interdit tout nouvel engagement de mercenaires dans la plupart des dix villes pour une durée n’excédant pas trois saisons. La conclusion du conseil était que les mercenaires utilisés jusque-là n’étaient que de piètres combattants dont les qualités martiales n’étaient pas à la mesure de leur coût d’entretien faramineux…
 
 La Phalange d’Argent dut vendre nombre de ses armures pour payer le passage de ses membres et de son matériel (chevaux, machines de siège, etc.) vers le sud, et elle jura bien de ne jamais revenir dans cette région désolée, quand bien même elle croulerait sous une avalanche de gobelins ou de monstres sanguinaires. Il semblerait donc que ces mêmes mercenaires n’auraient guère fait fortune en prédisant l’avenir…
@@ -2624,13 +2624,13 @@ PARAMÈTRES :
 Armure intermédiaire
 Bonus à la CA : +7
 Bonus max de Dextérité : +2
-Malus de jet d’armure : -5
+Pénalité d’armure : -5
 Échec des sorts profanes : 30%
 Spécial :
  Légèreté : cette armure pèse la moitié d’une cotte de mailles normale
  Résistance : 10/- à la résistance au froid
 Poids : 9,07 kg (20 lb)~
-@10527	= ~Destin du Mercenaire~
+@10527	= ~Fin du Mercenaire~
 @10528	= ~Cette armure était la propriété du commandant d’une compagnie de mercenaires nommée la Phalange d’Argent qui fut expulsée des Dix-Cités après un débat houleux sur les compétences martiales de ses membres (et du coût relatif de leur entretien). Ce commandant aurait péri au cours d’une bagarre d’ivrognes avant que sa compagnie ne reparte vers le sud, son armure fut ensuite confisquée par les autorités de Bryn Shander. Elle a maintes fois changé de mains depuis, dans le grand nord.
 
 Cette armure est très prisée dans le nord, autant pour la protection qu’elle accorde que pour sa maniabilité et sa souplesse, qui permettent une grande liberté de mouvement. De plus, son porteur ne ressent jamais les effets de la fatigue et peut faire profiter de cette capacité à tout son groupe une fois par jour.
@@ -2640,7 +2640,7 @@ PARAMÈTRES :
 Armure intermédiaire
 Bonus à la CA : +10
 Bonus max de Dextérité : +2
-Malus de jet d’armure : -5
+Pénalité d’armure : -5
 Échec des sorts profanes : 30%
 Spécial :
  Résistance : 20/- à la résistance au froid
@@ -2660,14 +2660,14 @@ PARAMÈTRES :
 
 Aucune compétence en port d’armure nécessaire
 Bonus à la CA : +7
-Bonus de dextérité maxi : aucun
-Malus de jet d’armure : -0
+Bonus max de Dextérité : aucun
+Pénalité d’armure : -0
 Échec des sorts profanes : 0%
 Spécial :
  Le porteur de la cotte de mailles peut lancer des sorts ou faire appel à ses compétences de voleur sans pénalité d’armure.
  Bonus d’attaque : bonus de +2
 Poids : 2,27 kg (5 lb)~
-@10531	= ~Chaîne de Fureur de Drakkas~
+@10531	= ~Chaîne de la Fureur de Drakkas~
 @10532	= ~Drakkas Ranul était un elfe de la lune banni et particulièrement aigri. Très jeune, il fut capturé par les Drows et forcé de combattre dans une fosse à esclaves. Il dut tout d’abord affronter les autres elfes enlevés avec lui, mais tous périrent les uns après les autres, jusqu’à ce que ses adversaires deviennent des monstres choisis par les Drows. Motivé par sa haine envers ses ravisseurs, Drakkas continua de combattre avec autant de rage, dans l’espoir qu’il pourrait un jour s’évader et se venger.
 
 Un jour, son vœu se réalisa et il réussit à s’enfuir dans l’Ombre-Terre après avoir subtilisé les clefs des cellules à un garde peu consciencieux. Parvenant à récupérer deux cimeterres, il en fit bon usage dans les galeries souterraines. Et quand il rejoignit enfin la surface, il se mit aussitôt en quête de ses frères, les elfes de la lune.
@@ -2680,13 +2680,13 @@ PARAMÈTRES :
 
 Aucune compétence en port d’armure nécessaire
 Bonus à la CA : +8
-Bonus de dextérité maxi : aucun
-Malus de jet d’armure : -0
+Bonus max de Dextérité : aucun
+Pénalité d’armure : -0
 Échec des sorts profanes : 0%
 Spécial :
   Le porteur de la cotte de mailles peut lancer des sorts ou faire appel à ses compétences de voleur sans pénalité d’armure.
   Bonus d’attaque : bonus de +3
-  Vitesse : 1 attaque supplémentaire par round
+  Rapidité : 1 attaque supplémentaire par round
 Poids : 2,27 kg (5 lb)~
 @10533	= ~Sainteté~
 @10534	= ~Maya Selvinis était une rôdeuse demi-elfe qui vivait dans les environs de Padhiver. Se sentant différente des autres en raison de son sang-mêlé, elle les fréquentait rarement, sauf quand on l’appelait en cas de crise. Car, même si elle préférait vivre seule, elle était toujours disposée à aider ceux qui avaient besoin d’aide. Mais, cela fait, elle retournait toujours vers sa solitude, et ce malgré la tolérance que les habitants de Padhiver montraient à son égard.
@@ -2701,8 +2701,8 @@ PARAMÈTRES :
 
 Armure lourde
 Bonus à la CA : +7
-Bonus de dextérité maxi : +0
-Malus de jet d’armure : -7
+Bonus max de Dextérité : +0
+Pénalité d’armure : -7
 Échec des sorts profanes : 40%
 Spécial :
   À chaque fois que le porteur est touché au corps à corps, il a une chance (5% x bonus de sagesse du porteur) d’être protégé par Sanctuaire pendant les 3 rounds suivants
@@ -2720,8 +2720,8 @@ PARAMÈTRES :
 
 Armure lourde
 Bonus à la CA : +10
-Bonus de dextérité maxi : +0
-Malus de jet d’armure : -7
+Bonus max de Dextérité : +0
+Pénalité d’armure : -7
 Échec des sorts profanes : 40%
 Spécial :
   À chaque fois que le porteur est touché au corps à corps, il a une chance (10% x bonus de sagesse du porteur) d’être protégé par Sanctuaire pendant les 3 rounds suivants.
@@ -2737,7 +2737,7 @@ PARAMÈTRES :
 Armure intermédiaire
 Bonus à la CA : +11
 Bonus max de Dextérité : +2
-Malus de jet d’armure : -5
+Pénalité d’armure : -5
 Échec des sorts profanes : 40%
 Spécial :
   Malus d’armure générique : -8
@@ -2752,8 +2752,8 @@ PARAMÈTRES :
 
 Armure intermédiaire
 Bonus à la CA : +14
-Bonus de dextérité maxi : +2
-Malus de jet d’armure : -5
+Bonus max de Dextérité : +2
+Pénalité d’armure : -5
 Échec des sorts profanes : 40%
 Spécial :
   Malus d’armure générique : -10
@@ -2770,8 +2770,8 @@ PARAMÈTRES :
 
 Armure lourde
 Bonus à la CA : +9
-Bonus de dextérité maxi : +0
-Malus de jet d’armure : -7
+Bonus max de Dextérité : +0
+Pénalité d’armure : -7
 Échec des sorts profanes : 40%
 Spécial :
  Vengeance : l’attaquant subit 1d6 points de dégâts (froid) chaque fois qu’il touche le porteur de Dureglace (corps à corps uniquement)
@@ -2786,8 +2786,8 @@ PARAMÈTRES :
 
 Armure lourde
 Bonus à la CA : +11
-Bonus de dextérité maxi : +0
-Malus de jet d’armure : -7
+Bonus max de Dextérité : +0
+Pénalité d’armure : -7
 Échec des sorts profanes : 40%
 Spécial :
  Vengeance : l’attaquant subit 2d6 points de dégâts (froid) chaque fois qu’il touche le porteur de Tempête Glaciale (corps à corps uniquement)
@@ -2804,7 +2804,7 @@ PARAMÈTRES :
 Armure lourde
 Bonus à la CA : +8
 Bonus max de Dextérité : +0
-Malus de jet d’armure : -7
+Pénalité d’armure : -7
 Échec des sorts profanes : 40%
 Poids : 18,14 kg (40 lb)~
 @10549	= ~Harnois en mithral +3~
@@ -2814,7 +2814,7 @@ PARAMÈTRES :
 
 Bonus à la CA : +10
 Bonus max de Dextérité : +2
-Malus de jet d’armure : -5
+Pénalité d’armure : -5
 Échec des sorts profanes : 30%
 Poids : 11,34 kg (25 lb)~
 //@10551	= ~Harnois plain +1~
@@ -2825,7 +2825,7 @@ PARAMÈTRES :
 Armure lourde
 Bonus à la CA : +9
 Bonus max de Dextérité : +1
-Malus de jet d’armure : -6
+Pénalité d’armure : -6
 Échec des sorts profanes : 35%
 Poids : 20,41 kg (45 lb)~
 //@10553	= ~Demi-harnois, 1/4 du poids~
@@ -2836,7 +2836,7 @@ PARAMÈTRES :
 Armure lourde
 Bonus à la CA : +7
 Bonus max de Dextérité : +0
-Malus de jet d’armure : -7
+Pénalité d’armure : -7
 Échec des sorts profanes : 40%
 Poids : 5,44 kg (12 lb)~
 //@10555	= ~Harnois 1/4 de poids~
@@ -2851,7 +2851,7 @@ PARAMÈTRES :
 Armure lourde
 Bonus à la CA : +11
 Bonus max de Dextérité : +0
-Malus de jet d’armure : -6
+Pénalité d’armure : -6
 Échec des sorts profanes : 40%
 Spécial :
  Résistance : 5/- aux dégâts magiques
@@ -2865,7 +2865,7 @@ PARAMÈTRES :
 Armure lourde
 Bonus à la CA : +13
 Bonus max de Dextérité : +0
-Malus de jet d’armure : -6
+Pénalité d’armure : -6
 Échec des sorts profanes : 40%
 Spécial :
  Résistance : 10/- aux dégâts magiques
@@ -2879,8 +2879,8 @@ PARAMÈTRES :
 
 Armure lourde
 Bonus à la CA : +8
-Bonus de dextérité maxi : +1
-Malus de jet d’armure : -5
+Bonus max de Dextérité : +1
+Pénalité d’armure : -5
 Échec des sorts profanes : 35%
 Spécial :
  Légère : pèse deux fois moins qu’une armure à plaques.
@@ -2892,8 +2892,8 @@ PARAMÈTRES :
 
 Armure lourde
 Bonus à la CA : +10
-Bonus de dextérité maxi : +1
-Malus de jet d’armure : -5
+Bonus max de Dextérité : +1
+Pénalité d’armure : -5
 Échec des sorts profanes : 35%
 Spécial :
  Légère : pèse un cinquième d’une armure à plaques normale.
@@ -2908,8 +2908,8 @@ PARAMÈTRES :
 
 Armure lourde
 Bonus à la CA : +9
-Bonus de dextérité maxi : +0
-Malus de jet d’armure : -6
+Bonus max de Dextérité : +0
+Pénalité d’armure : -6
 Échec des sorts profanes : 40%
 Spécial :
  Bonus au jet de sauvegarde : +5 aux jets de vigueur
@@ -2923,8 +2923,8 @@ PARAMÈTRES :
 
 Armure lourde
 Bonus à la CA : +12
-Bonus de dextérité maxi : +1
-Malus de jet d’armure : -5
+Bonus max de Dextérité : +1
+Pénalité d’armure : -5
 Échec des sorts profanes : 35%
 Spécial :
  Bonus au jet de sauvegarde : +7 aux jets de vigueur
@@ -2941,8 +2941,8 @@ PARAMÈTRES :
 
 Armure lourde
 Bonus à la CA : +11
-Bonus de dextérité maxi : +0
-Malus de jet d’armure : -6
+Bonus max de Dextérité : +0
+Pénalité d’armure : -6
 Échec des sorts profanes : 40%
 Spécial :
  Vengeance : 10% de chances de lancer Feu solaire chaque fois que le porteur de l’armure est touché (uniquement au corps à corps)
@@ -2960,8 +2960,8 @@ PARAMÈTRES :
 
 Armure lourde
 Bonus à la CA : +14
-Bonus de dextérité maxi : +0
-Malus de jet d’armure : -6
+Bonus max de Dextérité : +0
+Pénalité d’armure : -6
 Échec des sorts profanes : 40%
 Spécial :
  Vengeance : 10% de chances de lancer Feu solaire chaque fois que le porteur de l’armure est touché
@@ -2969,10 +2969,10 @@ Spécial :
  Protection magique : immunité aux sorts Charme-personne, Charme funeste, Confusion, Horreur et Manteau de terreur
 Poids : 22,68 kg (50 lb)~
 
-@10575	= ~Armure de genesi de l’Air~
-@10576	= ~Il est indéniable que les genesi de l’Air sont d’excellents combattants, comme la plupart des genesi, d’ailleurs. Il n’est donc pas étonnant que les armures qu’ils se confectionnent possèdent une partie des protections magiques innées de leur propre corps.
+@10575	= ~Armure de génasi de l’Air~
+@10576	= ~Il est indéniable que les génasi de l’Air sont d’excellents combattants, comme la plupart des génasi, d’ailleurs. Il n’est donc pas étonnant que les armures qu’ils se confectionnent possèdent une partie des protections magiques innées de leur propre corps.
 
-Un harnois de genesi de l’Air protège aussi bien que n’importe quelle armure du même type, tout en protégeant son porteur contre la plupart des sorts et effets d’air.
+Un harnois de génasi de l’Air protège aussi bien que n’importe quelle armure du même type, tout en protégeant son porteur contre la plupart des sorts et effets d’air.
 
 Un combattant portant une telle armure est aisément reconnaissable, car le harnois luit d’un éclat bleu clair et s’orne de centaines de petits tourbillons gravés sur toute sa surface.
 
@@ -2980,17 +2980,17 @@ PARAMÈTRES :
 
 Armure lourde
 Bonus à la CA : +9
-Bonus de dextérité maxi : +1
-Malus de jet d’armure : -5
+Bonus max de Dextérité : +1
+Pénalité d’armure : -5
 Échec des sorts profanes : 35%
 Spécial :
   Protection magique : immunité aux sorts Nuage nauséabond, Brume mortelle, Nuage de pestilence, Bourrasque, Cyclone et Tornade
  Bonus au jet de sauvegarde : +2 aux jets de Réflexes
 Poids : 22,68 kg (50 lb)~
-@10577	= ~Armure de tempête de genesi de l’Air~ //Without Spell Revisions Installed
-@10578	= ~Il est indéniable que les genesi de l’Air sont d’excellents combattants, comme la plupart des genesi, d’ailleurs. Il n’est donc pas étonnant que les armures qu’ils se confectionnent possèdent une partie des protections magiques innées de leur propre corps.
+@10577	= ~Armure de tempête de génasi de l’Air~ //Without Spell Revisions Installed
+@10578	= ~Il est indéniable que les génasi de l’Air sont d’excellents combattants, comme la plupart des génasi, d’ailleurs. Il n’est donc pas étonnant que les armures qu’ils se confectionnent possèdent une partie des protections magiques innées de leur propre corps.
 
-Une armure de tempête de genesi de l’Air protège aussi bien que n’importe quelle armure du même type, tout en protégeant son porteur contre la plupart des sorts et effets d’air. De plus, cette armure enchantée améliore la dextérité de son porteur ainsi que sa capacité à repousser ses assaillants.
+Une armure de tempête de génasi de l’Air protège aussi bien que n’importe quelle armure du même type, tout en protégeant son porteur contre la plupart des sorts et effets d’air. De plus, cette armure enchantée améliore la dextérité de son porteur ainsi que sa capacité à repousser ses assaillants.
 
 Un combattant portant une telle armure est aisément reconnaissable, car le harnois luit d’un éclat bleu clair et s’orne de centaines de petits tourbillons gravés sur toute sa surface.
 
@@ -2998,17 +2998,17 @@ PARAMÈTRES :
 
 Armure lourde
 Bonus à la CA : +12
-Bonus de dextérité maxi : +1
-Malus de jet d’armure : -5
+Bonus max de Dextérité : +1
+Pénalité d’armure : -5
 Échec des sorts profanes : 35%
 Spécial :
  Protection magique : immunité aux sorts Nuage nauséabond, Brume mortelle, Brume acide, Suffocation, Nuage de pestilence, Bourrasque, Cyclone et Tornade
  Bonus au jet de sauvegarde : +6 aux jets de Réflexes
 Poids : 31,75 kg (70 lb)~
 //@10579	= ~Armure de Tempête de Genesi aérien~ //With Spell Revisions Installed
-@10580	= ~Il est indéniable que les genesi de l’Air sont d’excellents combattants, comme la plupart des genesi, d’ailleurs. Il n’est donc pas étonnant que les armures qu’ils se confectionnent possèdent une partie des protections magiques innées de leur propre corps.
+@10580	= ~Il est indéniable que les génasi de l’Air sont d’excellents combattants, comme la plupart des génasi, d’ailleurs. Il n’est donc pas étonnant que les armures qu’ils se confectionnent possèdent une partie des protections magiques innées de leur propre corps.
 
-Une armure de tempête de genesi de l’Air protège aussi bien que n’importe quelle armure du même type, tout en protégeant son porteur contre la plupart des sorts et effets d’air. De plus, cette armure enchantée améliore la dextérité de son porteur ainsi que sa capacité à repousser ses assaillants.
+Une armure de tempête de génasi de l’Air protège aussi bien que n’importe quelle armure du même type, tout en protégeant son porteur contre la plupart des sorts et effets d’air. De plus, cette armure enchantée améliore la dextérité de son porteur ainsi que sa capacité à repousser ses assaillants.
 
 Un combattant portant une telle armure est aisément reconnaissable, car le harnois luit d’un éclat bleu clair et s’orne de centaines de petits tourbillons gravés sur toute sa surface.
 
@@ -3016,8 +3016,8 @@ PARAMÈTRES :
 
 Armure lourde
 Bonus à la CA : +12
-Bonus de dextérité maxi : +1
-Malus de jet d’armure : -5
+Bonus max de Dextérité : +1
+Pénalité d’armure : -5
 Échec des sorts profanes : 35%
 Spécial :
  Protection magique : immunité aux sorts Nuage nauséabond, Brume mortelle, Brouillard létal, Suffocation, Nuage de pestilence, Bourrasque, Cyclone et Tornade
@@ -3034,8 +3034,8 @@ PARAMÈTRES :
 
 Armure lourde
 Bonus à la CA : +10
-Bonus de dextérité maxi : +1
-Malus de jet d’armure : -5
+Bonus max de Dextérité : +1
+Pénalité d’armure : -5
 Échec des sorts profanes : 35%
 Spécial :
   Résistance : 5/- aux dégâts contondants
@@ -3054,8 +3054,8 @@ PARAMÈTRES :
 
 Armure lourde
 Bonus à la CA : +13
-Bonus de dextérité maxi : +1
-Malus de jet d’armure : -5
+Bonus max de Dextérité : +1
+Pénalité d’armure : -5
 Échec des sorts profanes : 35%
 Spécial :
  Résistance : 10/- aux dégâts contondants
@@ -3074,8 +3074,8 @@ PARAMÈTRES :
 
 Armure lourde
 Bonus à la CA : +12
-Bonus de dextérité maxi : +1
-Malus de jet d’armure : -5
+Bonus max de Dextérité : +1
+Pénalité d’armure : -5
 Échec des sorts profanes : 35%
 Spécial :
  +2 à la CA et aux jets de sauvegarde contre les créatures maléfiques (cumulable avec Protection contre le Mal)
@@ -3092,8 +3092,8 @@ PARAMÈTRES :
 
 Armure lourde
 Bonus à la CA : +14
-Bonus de dextérité maxi : +1
-Malus de jet d’armure : -5
+Bonus max de Dextérité : +1
+Pénalité d’armure : -5
 Échec des sorts profanes : 35%
 Spécial :
  +4 à la CA et aux jets de sauvegarde contre les créatures maléfiques (cumulable avec Protection contre le Mal)
@@ -3121,7 +3121,7 @@ PARAMÈTRES :
 Bonus de bouclier : +4
 Spécial :
   Malus d’attaque : -2
-Malus de jet d’armure : -10
+Pénalité d’armure : -10
 Échec des sorts profanes : 50%
 Poids : 11,34 kg (25 lb)~
 //@10601	= ~Pavois +1~
@@ -3132,7 +3132,7 @@ PARAMÈTRES :
 Bonus de bouclier : +5
 Spécial :
  Malus d’attaque : -2
-Malus de jet d’armure : -10
+Pénalité d’armure : -10
 Échec des sorts profanes : 50%
 Poids : 11,34 kg (25 lb)~
 //@10603	= ~Pavois +1, +4 contre les projectiles~
@@ -3144,7 +3144,7 @@ Bonus de bouclier : +5
 Bonus à la CA : +4 contre les projectiles
 Spécial :
   Malus d’attaque : -2
-Malus de jet d’armure : -10
+Pénalité d’armure : -10
 Échec des sorts profanes : 50%
 Poids : 5,44 kg (12 lb)~
 @10605	= ~Pavois de Résistance à la Magie +2~
@@ -3156,7 +3156,7 @@ Bonus de bouclier : +6
 Spécial :
  Résistance à la magie : passe à 18
  Malus d’attaque : -2
-Malus de jet d’armure : -10
+Pénalité d’armure : -10
 Échec des sorts profanes : 50%
 Poids : 11,34 kg (25 lb)~
 @10607	= ~Pavois de Résistance +2~
@@ -3171,7 +3171,7 @@ Spécial :
  Résistance : 2/- aux dégâts contondants
  Résistance : 2/- aux projectiles
  Malus d’attaque : -2
-Malus de jet d’armure : -10
+Pénalité d’armure : -10
 Échec des sorts profanes : 50%
 Poids : 11,34 kg (25 lb)~
 @10609	= ~Pavois de Résistance à la Force Magique +4~
@@ -3184,7 +3184,7 @@ Bonus à la CA : +1 contre les projectiles
 Spécial :
  Résistance aux dégâts magiques : 25/-
  Malus aux jets d’attaque : -2
-Malus de jet d’armure : -10
+Pénalité d’armure : -10
 Échec des sorts profanes : 50%
 Poids : 11,34 kg (25 lb)~
 @10611	= ~Écu de Résistance +2~
@@ -3195,7 +3195,7 @@ PARAMÈTRES :
 Bonus de bouclier : +4
 Spécial :
  Bonus au jet de sauvegarde : +2
-Malus de jet d’armure : -2
+Pénalité d’armure : -2
 Échec des sorts profanes : 15%
 Poids : 6,80 kg (15 lb)~
 @10613	= ~Écu de Résistance à l’Électricité +3~
@@ -3206,7 +3206,7 @@ PARAMÈTRES :
 Bonus de bouclier : +5
 Spécial :
  Résistance : 30/- à la résistance à l’électricité
-Malus de jet d’armure : -2
+Pénalité d’armure : -2
 Échec des sorts profanes : 15%
 Poids : 2,72 kg (6 lb)~
 
@@ -3219,7 +3219,7 @@ Bonus de bouclier : +3
 Malus d’armure générique : -1
 Spécial :
  +1 à l’attaque et aux dégâts
-Malus de jet d’armure : -2
+Pénalité d’armure : -2
 Échec des sorts profanes : 15%
 Poids : 6,80 kg (15 lb)~
 @10617 = ~Rondache d’Invisibilité +2~
@@ -3231,7 +3231,7 @@ Bonus de bouclier : +3
 Bonus à la CA : +1 contre les armes à projectiles
 Spécial :
  Sort : lance Invisibilité (niveau 10) 1/jour
-Malus de jet d’armure : -1
+Pénalité d’armure : -1
 Échec des sorts profanes : 5%
 Poids : 2,72 kg (6 lb)~
 @10619 = ~Rondache de Liberté +2~
@@ -3243,7 +3243,7 @@ Bonus de bouclier : +3
 Bonus à la CA : +1 contre les armes à projectiles
 Spécial :
  Liberté de mouvement : le porteur est immunisé contre tout ce qui peut affecter sa mobilité, les sorts comme le reste. Il reste toutefois réceptif aux effets de Rapidité.
-Malus de jet d’armure : -1
+Pénalité d’armure : -1
 Échec des sorts profanes : 5%
 Poids : 2,72 kg (6 lb)~
 @10621 = ~Rondache d’Images~
@@ -3255,7 +3255,7 @@ Bonus de bouclier : +1
 Bonus à la CA : +1 contre les armes à projectiles
 Spécial :
  Chaque fois que le porteur subit des dégâts qui ne sont pas dus au poison, il a 25% de chances d’obtenir une image, comme avec le sort Image reflet.
-Malus de jet d’armure : -1
+Pénalité d’armure : -1
 Échec des sorts profanes : 5%
 Poids : 2,72 kg (6 lb)~
 @10623 = ~Targe de Dénégation +2~
@@ -3266,7 +3266,7 @@ PARAMÈTRES :
 Bonus de bouclier : +3
 Spécial :
  Protection magique : immunité au sort Désintégration
-Malus de jet d’armure : -1
+Pénalité d’armure : -1
 Échec des sorts profanes : 5%
 Poids : 2,27 kg (5 lb)~
 //@10625	= ~Targe de Sanctuaire +1~
@@ -3277,7 +3277,7 @@ PARAMÈTRES :
 Bonus de bouclier : +2
 Spécial :
  Sort : lance Sanctuaire 1/jour
-Malus de jet d’armure : -1
+Pénalité d’armure : -1
 Échec des sorts profanes : 5%
 Poids : 2,27 kg (5 lb)~
 @10627	= ~Targe de Dextérité +3~
@@ -3288,7 +3288,7 @@ PARAMÈTRES :
 Bonus de bouclier : +4
 Spécial :
  Dextérité : +3 (cumulable avec d’autres bonus de Dextérité)
-Malus de jet d’armure : -1
+Pénalité d’armure : -1
 Échec des sorts profanes : 5%
 Poids : 2,27 kg (5 lb)~
 //@10629	= ~Pavois +2~
@@ -3299,7 +3299,7 @@ PARAMÈTRES :
 Bonus de bouclier : +6
 Spécial :
  Malus d’attaque : -2
-Malus de jet d’armure : -10
+Pénalité d’armure : -10
 Échec des sorts profanes : 50%
 Poids : 11,34 kg (25 lb)~
 //@10631	= ~Ecu +2~
@@ -3308,7 +3308,7 @@ Poids : 11,34 kg (25 lb)~
 PARAMÈTRES :
 
 Bonus de bouclier : +4
-Malus de jet d’armure : -2
+Pénalité d’armure : -2
 Échec des sorts profanes : 15%
 Poids : 6,80 kg (15 lb)~
 //@10633	= ~Targe +1~
@@ -3317,7 +3317,7 @@ Poids : 6,80 kg (15 lb)~
 PARAMÈTRES :
 
 Bonus de bouclier : +2
-Malus de jet d’armure : -1
+Pénalité d’armure : -1
 Échec des sorts profanes : 5%
 Poids : 2,27 kg (5 lb)~
 @10635	= ~Oursin noir +2~
@@ -3331,7 +3331,7 @@ Bonus de bouclier : +3
 Bonus à la CA : +1 contre les armes à projectiles
 Spécial :
   Vengeance : 25% de chances que l’attaquant subisse les effets du sort Empoisonnement en cas de coup au but (jet de Vigueur DD 13, corps à corps uniquement)
-Malus de jet d’armure : -1
+Pénalité d’armure : -1
 Échec des sorts profanes : 15%
 Poids : 2,72 kg (6 lb)~
 @10637	= ~Oursin Noir à pointes +4~
@@ -3345,7 +3345,7 @@ Bonus de bouclier : +5
 Bonus à la CA : +1 contre les armes à projectiles
 Spécial :
  Vengeance : 50% de chances que l’attaquant subisse les effets du sort Empoisonnement en cas de coup au but (jet de Vigueur DD 27, corps à corps uniquement)
-Malus de jet d’armure : -1
+Pénalité d’armure : -1
 Échec des sorts profanes : 5%
 Poids : 2,72 kg (6 lb)~
 @10639	= ~Folie de Fantassin +1~
@@ -3355,7 +3355,7 @@ PARAMÈTRES :
 
 Bonus de bouclier : +2
 Bonus à la CA : +1 contre les armes à projectiles
-Malus de jet d’armure : -1
+Pénalité d’armure : -1
 Échec des sorts profanes : 5%
 Spécial :
  Bonus d’attaque : +1
@@ -3370,7 +3370,7 @@ Bonus à la CA : +1 contre les projectiles
 Spécial :
  Bonus d’attaque : +3
  Résistance : 5/- contre les dégâts magiques
-Malus de jet d’armure : -1
+Pénalité d’armure : -1
 Échec des sorts profanes : 5%
 Poids : 2,72 kg (6 lb)~
 @10643	= ~Flanc de la Vierge +1~
@@ -3379,7 +3379,7 @@ Poids : 2,72 kg (6 lb)~
 PARAMÈTRES :
 
 Bonus de bouclier : +3
-Malus de jet d’armure : -2
+Pénalité d’armure : -2
 Échec des sorts profanes : 15%
 Spécial :
  Dextérité : +2
@@ -3390,7 +3390,7 @@ Poids : 6,80 kg (15 lb)~
 PARAMÈTRES :
 
 Bonus de bouclier : +5
-Malus de jet d’armure : -2
+Pénalité d’armure : -2
 Échec des sorts profanes : 15%
 Spécial :
  Dextérité : +5
@@ -3403,7 +3403,7 @@ PARAMÈTRES :
 Bonus de bouclier : +4
 Spécial :
  Sort : lance Châtiment sacré (niveau 10) (1/jour)
-Malus de jet d’armure : -2
+Pénalité d’armure : -2
 Échec des sorts profanes : 15%
 Poids : 6,80 kg (15 lb)~
 @10649	= ~Gong Sacré de Myo-Myo +4~
@@ -3414,7 +3414,7 @@ PARAMÈTRES :
 Bonus de bouclier : +6
 Spécial :
  Sort : lance Châtiment sacré (niveau 25) 10/jour
-Malus de jet d’armure : -2
+Pénalité d’armure : -2
 Échec des sorts profanes : 15%
 Poids : 6,80 kg (15 lb)~
 @10651	= ~Tombe de Croc Rouge +5~
@@ -3432,7 +3432,7 @@ Spécial :
  Résistance : 20/- à la résistance au feu.
  Souffle de Croc rouge : une fois par jour, lance un cône de feu, infligeant 10d6 points de dégâts du feu (jet de Réflexes DD 25 pour moitié)
  Malus d’attaque : -2
-Malus de jet d’armure : -10
+Pénalité d’armure : -10
 Échec des sorts profanes : 50%
 Poids : 13,61 kg (30 lb)~
 @10653	= ~Bouclier-Dragon de la Vipère Mortelle +8~
@@ -3450,14 +3450,14 @@ Spécial :
  Résistance : 30/- à la résistance au feu.
  Souffle de Croc rouge : une fois par jour, lance un cône de feu, infligeant 25d6 points de dégâts du feu (jet de Réflexes DD 40 pour moitié)
  Malus d’attaque : -2
-Malus de jet d’armure : -10
+Pénalité d’armure : -10
 Échec des sorts profanes : 50%
 Poids : 13,61 kg (30 lb)~
 @10655	= ~Falaises de Targos +1~
 //@10656	= ~Item description can remain the same; if new description is needed put it here~
 @10657	= ~Falaises surplombant Maer Dualdon +3~
 //@10658	= ~Item description can remain the same; if new description is needed put it here~
-@10659	= ~Tête de Truite +2~
+@10659	= ~Bouclier de la Truite +2~
 @10660	= ~Cette surprenante targe d’ivoire a été taillée dans le crâne d’une truite géante. La solidité de l’os, alliée à sa grande légèreté, en fait un bouclier d’une grande efficacité. Il a été ciselé avec art, et son créateur a laissé sa marque sous la forme d’un symbole indiquant "Apsel". En raison de ses origines naturelles, ce bouclier peut être utilisé par les druides.
 
 Cette matière peu commune fait un bruit surprenant, aussi est-il extrêmement tentant de frapper sur ce bouclier pour l’entendre résonner.
@@ -3465,11 +3465,11 @@ Cette matière peu commune fait un bruit surprenant, aussi est-il extrêmement ten
 PARAMÈTRES :
 
 Bonus de bouclier : +3
-Malus de jet d’armure : -1
+Pénalité d’armure : -1
 Échec des sorts profanes : 5%
 Poids : 0,91 kg (2 lb)~
 
-@10661 = ~Bouclier Cornedentelle d’Apsel +4~
+@10661 = ~Bouclier-truite d’Apsel +4~
 @10662 = ~Cette surprenante targe d’ivoire a été taillée dans le crâne d’une truite géante. La solidité de l’os, alliée à sa grande légèreté, en fait un bouclier d’une grande efficacité. Il a été ciselé avec art, et son créateur a laissé sa marque sous la forme d’un symbole indiquant "Apsel". En raison de ses origines naturelles, ce bouclier peut être utilisé par les druides.
 
 Cette matière peu commune fait un bruit surprenant, aussi est-il extrêmement tentant de frapper sur ce bouclier pour l’entendre résonner.
@@ -3477,7 +3477,7 @@ Cette matière peu commune fait un bruit surprenant, aussi est-il extrêmement ten
 PARAMÈTRES :
 
 Bonus de bouclier : +5
-Malus de jet d’armure : -1
+Pénalité d’armure : -1
 Échec des sorts profanes : 5%
 Poids : 0,91 kg (2 lb)~
 @10663 = ~Calotte du Géant Triste +3~
@@ -3488,10 +3488,10 @@ Gohji et de nombreux nains du clan de Brueghor périrent finalement au cours d’un
 PARAMÈTRES :
 
 Bonus de bouclier : +4
-Malus de jet d’armure : -1
+Pénalité d’armure : -1
 Échec des sorts profanes : 5%
 Poids : 1,36 kg (3 lb)~
-@10665	= ~Calotte de Gohji +5~
+@10665	= ~Calotte de Gohji le Triste +5~
 @10666	= ~Cette targe un peu tordue fut à l’origine fabriquée pour servir de rotule à Gohji, un géant des pierres sourd-muet qui vivait dans les Montagnes du Couchant il y a de nombreuses décennies de cela. De nature pacifique, Gohji évitait les ennuis chaque fois qu’il le pouvait, ne sortant de sa grotte que pour aller chercher des pierres et de quoi manger. C’est au cours de l’une de ses sorties qu’il surprit un groupe de mineurs nains du clan de Brueghor, qui venait d’arriver dans la région. Avant de pouvoir lever les mains pour montrer qu’il n’était pas dangereux, Gohji eut le genou fracassé par un marteau de guerre magique. Mais alors que les Nains s’apprêtaient à l’achever, ils furent stupéfaits de le voir pleurer et ne purent se résoudre à porter le coup de grâce. Appelant un guérisseur afin de soigner Gohji, qu’ils baptisèrent instantanément le "Géant Triste", ils ramenèrent ensuite ce dernier chez lui. Au cours des semaines qui suivirent, ils le nourrirent et lui forgèrent une rotule magique qu’ils baptisèrent "Calotte de Gohji", lui permettant ainsi de marcher à nouveau et forgeant ainsi une amitié indéfectible entre Gohji et le clan de Brueghor.
 
 Gohji et de nombreux nains du clan de Brueghor périrent finalement au cours d’une invasion de gnolls et d’ogres dans les Montagnes du Couchant et la rotule du Géant Triste fut arrachée à sa dépouille par les gnolls du clan de l’Œil Ardent. Plus tard, elle refit surface dans le Nord entre les mains d’un marchand de Bremen qui la conserva comme une curiosité, puis fut perdue à nouveau lorsque les gobelinoïdes mirent la ville à sac avant de descendre vers le sud, en direction de Targos.
@@ -3499,7 +3499,7 @@ Gohji et de nombreux nains du clan de Brueghor périrent finalement au cours d’un
 PARAMÈTRES :
 
 Bonus de bouclier : +6
-Malus de jet d’armure : -1
+Pénalité d’armure : -1
 Échec des sorts profanes : 5%
 Poids : 1,36 kg (3 lb)~
 //@10667	= ~Bouclier de Tabard~
@@ -3509,7 +3509,7 @@ PARAMÈTRES :
 
 Bonus de bouclier : +3
 Bonus à la CA : +1 contre les projectiles
-Malus de jet d’armure : -2
+Pénalité d’armure : -2
 Échec des sorts profanes : 15%
 Poids : 4,54 kg (10 lb)~
 @10669	= ~Bouclier de Mooncalf~
@@ -3521,7 +3521,7 @@ Bonus de bouclier : +6
 Bonus à la CA : +1 contre les projectiles
 Spécial :
  Effet constant : Utilisateur sous l’effet du sort de Protection contre les projectiles non-magiques tant qu’il en est équipé
-Malus de jet d’armure : -2
+Pénalité d’armure : -2
 Échec des sorts profanes : 15%
 Poids : 4,54 kg (10 lb)~
 @10671	= ~Bouclier de Vigueur +2~
@@ -3532,7 +3532,7 @@ PARAMÈTRES :
 Bonus de bouclier : +4
 Spécial :
  Bonus aux PV : +15 au nombre maximum de points de vie
-Malus de jet d’armure : -2
+Pénalité d’armure : -2
 Échec des sorts profanes : 15%
 Poids : 6,80 kg (15 lb)~
 @10673	= ~Bouclier de Vigueur duergar +4~
@@ -3543,7 +3543,7 @@ PARAMÈTRES :
 Bonus de bouclier : +6
 Spécial :
  Bonus aux PV : +30 au nombre maximum de points de vie
-Malus de jet d’armure : -2
+Pénalité d’armure : -2
 Échec des sorts profanes : 15%
 Poids : 6,80 kg (15 lb)~
 
@@ -3583,7 +3583,7 @@ Type de dégâts : Projectile (perforants)
 Type de dégâts : corps à corps (perforants)
 Spécial :
  Boomerang : revient à son utilisateur
- Flammes : +1d4 de dégâts du feu
+ Feu : +1d4 de dégâts du feu
 Poids : 0
 Compétence : Arme courante, petite lame
 Type d’arme : À une main~
@@ -3641,7 +3641,7 @@ Bonus d’attaque : +1
 Enchantement : +1
 Type de dégâts : Perforants
 Spécial :
- Givre : +1d6 de dégâts de froid
+ Froid : +1d6 de dégâts de froid
 Poids : 0,45 kg (1 lb)
 Compétence : Arme courante, petite lame
 Type d’arme : À une main~
@@ -3659,7 +3659,7 @@ Spécial :
 Poids : 0,45 kg (1 lb)
 Compétence : Arme courante, petite lame
 Type d’arme : À une main~
-@10711	= ~Dague de Vitesse +1~
+@10711	= ~Dague de Rapidité +1~
 @10712	= ~La dague diffère du couteau par sa lame, qui est à la fois plus longue, plus pointue et à double tranchant.
 
 PARAMÈTRES :
@@ -3669,7 +3669,7 @@ Bonus d’attaque : +1
 Enchantement : +1
 Type de dégâts : Perforants
 Spécial :
- Vitesse : 1 attaque supplémentaire par round
+ Rapidité : 1 attaque supplémentaire par round
 Poids : 0,45 kg (1 lb)
 Compétence : Arme courante, petite lame
 Type d’arme : À une main~
@@ -3695,7 +3695,7 @@ Bonus d’attaque : +2
 Enchantement : +2
 Type de dégâts : Perforants
 Spécial :
- Défense : bonus à la CA (générique) de +4
+ Gardienne : bonus à la CA (générique) de +4
 Poids : 0,45 kg (1 lb)
 Compétence : Arme courante, petite lame
 Type d’arme : À une main~
@@ -3713,7 +3713,7 @@ Spécial :
 Poids : 0,45 kg (1 lb)
 Compétence : Arme courante, petite lame
 Type d’arme : À une main~
-@10719	= ~Dague de Pensée +3~
+@10719	= ~Dague de l’Œil de l’Esprit +3~
 @10720	= ~La dague diffère du couteau par sa lame, qui est à la fois plus longue, plus pointue et à double tranchant.
 
 PARAMÈTRES :
@@ -4159,7 +4159,7 @@ Bonus d’attaque : +5
 Enchantement : +5
 Type de dégâts : Perforants
 Spécial :
- Vitesse : 1 attaque supplémentaire par round
+ Rapidité : 1 attaque supplémentaire par round
  Après une attaque sournoise, il n’y a plus de délai avant de pouvoir la relancer.
 Poids : 1,36 kg (3 lb)
 Compétence : Arme courante, petite lame
@@ -4178,7 +4178,7 @@ Bonus d’attaque : +4
 Enchantement : +4
 Type de dégâts : Perforants
 Spécial :
- Hémorragie : inflige 4 points de dégâts supplémentaires par round pendant 10 rounds (jet de vigueur DD 32)
+ Sanglante : inflige 4 points de dégâts supplémentaires par round pendant 10 rounds (jet de vigueur DD 32)
 Poids : 1,36 kg (3 lb)
 Compétence : Arme courante, petite lame
 Type d’arme : À une main~
@@ -4245,10 +4245,10 @@ Spécial :
 Poids : 1,36 kg (3 lb)
 Compétence : Arme courante, petite lame
 Type d’arme : À une main~
-@10809	= ~Tueuse du Silence +3~
-@10810	= ~L’histoire de Tueuse du Silence est connue de tous, mais il est difficile de dire si elle est véridique ou non. Elle évoque deux frères qui se disputaient le trône de leur père malade. Quand l’aîné fut nommé roi par le monarque mourant, le cadet, fou de rage, jura de s’emparer du trône. Il fit forger cette épée afin de tuer son frère.
+@10809	= ~Tueuse silencieuse +3~
+@10810	= ~L’histoire de Tueuse silencieuse est connue de tous, mais il est difficile de dire si elle est véridique ou non. Elle évoque deux frères qui se disputaient le trône de leur père malade. Quand l’aîné fut nommé roi par le monarque mourant, le cadet, fou de rage, jura de s’emparer du trône. Il fit forger cette épée afin de tuer son frère.
 
-Beaucoup d’histoires similaires circulent à propos de nombreuses armes, et il est bien difficile de dire si elles sont vraies ou non. Reste que Tueuse du Silence est une arme rêvée pour un assassin, puisqu’elle permet à son possesseur de se fondre dans l’ombre et de faire aussi peu de bruit qu’un félin traquant sa proie.
+Beaucoup d’histoires similaires circulent à propos de nombreuses armes, et il est bien difficile de dire si elles sont vraies ou non. Reste que Tueuse silencieuse est une arme rêvée pour un assassin, puisqu’elle permet à son possesseur de se fondre dans l’ombre et de faire aussi peu de bruit qu’un félin traquant sa proie.
 
 PARAMÈTRES :
 
@@ -4325,7 +4325,7 @@ Bonus d’attaque : +1
 Enchantement : +1
 Type de dégâts : Tranchants
 Spécial :
-  Impie : +2d6 points de dégâts contre les créatures bonnes. L’arme est considérée comme d’alignement mauvais.
+  Maudite : +2d6 points de dégâts contre les créatures bonnes. L’arme est considérée comme d’alignement mauvais.
   Venin : 10 % de chances d’empoisonner la cible, qui subit 2 points de dégâts par seconde pendant 12 secondes, sans jet de sauvegarde.
   Malus de -1 aux jets de Vigueur du porteur.
 Poids : 1,36 kg (3 lb)
@@ -4343,7 +4343,7 @@ Bonus d’attaque : +5
 Enchantement : +5
 Type de dégâts : Tranchants
 Spécial :
-  Impie : +3d6 points de dégâts contre les créatures bonnes. L’arme est considérée comme d’alignement mauvais.
+  Maudite : +3d6 points de dégâts contre les créatures bonnes. L’arme est considérée comme d’alignement mauvais.
   Venin : 25 % de chances d’empoisonner la cible, qui subit 2 points de dégâts par seconde pendant 12 secondes, sans jet de sauvegarde.
   Le porteur est immunisé contre le poison.
 Poids : 0,45 kg (1 lb)
@@ -4358,7 +4358,7 @@ Type d’arme : À une main~
 //@10826	= ~Item description can remain the same; if new description is needed put it here~
 //@10827	= ~Épée longue +2~
 //@10828	= ~Item description can remain the same; if new description is needed put it here~
-@10829	= ~Épée du Val de Myrloch +3~
+@10829	= ~L’Épée du Val de Myrloch +3~
 @10830	= ~On pense que des créatures féeriques ont participé à la création de cette magnifique épée. D’après la légende, elle aurait été forgée dans les profondeurs glacées de Myrloch, le grand lac situé au centre de Gwynneth dans les Sélénae. On dit qu’elle est très ancienne et qu’elle ne semble pas provenir de Féérune. Le seul propriétaire connu de cette arme est un barde demi-elfe du nom de Daen Brosshiver. On dit qu’après avoir trouvé cette épée par hasard, il aurait été pris d’une créativité exceptionnelle et d’une grande sensibilité pour tout ce qui l’entourait. Il voyagea pendant près de quarante ans et créa certaines des mélodies les plus envoûtantes de Féérune. On pense qu’il aurait été gagné par la mélancolie à force de voir la misère et l’oppression durant ses voyages et que les forgerons féeriques des îles Sélénae l’auraient accueilli au cœur de Myrloch.
 
 PARAMÈTRES :
@@ -4493,7 +4493,7 @@ Bonus d’attaque : +3
 Enchantement : +3
 Type de dégâts : Tranchants
 Spécial :
- Flammes : +2d4 de dégâts du feu
+ Feu : +2d4 de dégâts du feu
  Étourdissement : 25% de chances que la cible soit étourdie pour 1/2 round (jet de vigueur DD 28)
 Poids : 1,81 kg (4 lb)
 Compétence : Arme de guerre, grande épée
@@ -4511,7 +4511,7 @@ Spécial :
  Bonus de parade : +5
  Résistance : 25/- à la résistance au feu
  Résistance : 25/- à la résistance au froid
- Flammes : +1d6 de dégâts du feu
+ Feu : +1d6 de dégâts du feu
 Poids : 1,81 kg (4 lb)
 Compétence : Arme de guerre, grande épée
 Type d’arme : À une main~
@@ -4539,7 +4539,7 @@ Dégâts : 1d8
 Enchantement : +5
 Type de dégâts : Tranchants
 Spécial :
- Corrosion : +2d6 de dégâts d’acide et 10% de chance d’infliger +2d10 de dégâts d’acide
+ Corrosion intense : +2d6 de dégâts d’acide et 10% de chance d’infliger +2d10 de dégâts d’acide
  Venin : +2 points de dégâts du poison par seconde pendant 6 secondes (Jet de vigueur DD 33)
  Infaillible : cette arme est considérée comme +5 pour les créatures qui requièrent une arme magique pour être touchées
 Poids : 1,81 kg (4 lb)
@@ -4555,7 +4555,7 @@ Bonus d’attaque : +5
 Enchantement : +5
 Type de dégâts : Tranchants
 Spécial :
- Givre : +1d6 de dégâts du froid
+ Froid : +1d6 de dégâts du froid
  Lenteur : la cible est ralentie pour 1 round (jet de vigueur DD 30)
 Poids : 1,81 kg (4 lb)
 Compétence : Arme de guerre, grande épée
@@ -4613,7 +4613,7 @@ Bonus d’attaque : +2
 Enchantement : +2
 Type de dégâts : Tranchants
 Spécial :
- Décharge : +1d6 de dégâts d’électricité
+ Foudre : +1d6 de dégâts d’électricité
 Poids : 1,81 kg (4 lb)
 Compétence : Arme de guerre, grande épée
 Type d’arme : À une main~
@@ -4658,7 +4658,7 @@ Bonus d’attaque : +2
 Type de dégâts : aucun
 Spécial :
   La Force, les compétences et autres bonus aux dégâts améliorent les facultés curatives de l’arme.
-  Arme d’énergie : ignore les bonus d’armure et de bouclier de la cible
+  De lumière : ignore les bonus d’armure et de bouclier de la cible
 Poids : 1,81 kg (4 lb)
 Compétence : Arme de guerre, grande épée
 Type d’arme : À une main~
@@ -4676,12 +4676,12 @@ Bonus d’attaque : +5
 Type de dégâts : aucun
 Spécial :
  La Force, les compétences et autres bonus aux dégâts améliorent les facultés curatives de l’arme.
- Arme d’énergie : ignore les bonus d’armure et de bouclier de la cible
+ De lumière : ignore les bonus d’armure et de bouclier de la cible
 Poids : 1,81 kg (4 lb)
 Compétence : Arme de guerre, grande épée
 Type d’arme : À une main~
 @10881 = ~Épée de Dykhast~
-@10882 = ~Les légendes des Nains évoquent une époque reculée au cours de laquelle le plus noble des métaux n’était pas l’acier Nain, ni le fer météorique, ni le mithril… mais le dykhast, un alliage si résistant qu’une lame en dykhast peut trancher l’adamantium, et si parfait qu’il luisait à des centaines de mètres à la ronde. Les plus vieux Nains évoquent encore les épées en dykhast de leur jeunesse, les yeux embués de larmes, et n’ont que mépris pour les piètres créations de notre époque.
+@10882 = ~Les légendes des Nains évoquent une époque reculée au cours de laquelle le plus noble des métaux n’était pas l’acier Nain, ni le fer météorique, ni le mithral… mais le dykhast, un alliage si résistant qu’une lame en dykhast peut trancher l’adamantium, et si parfait qu’il luisait à des centaines de mètres à la ronde. Les plus vieux Nains évoquent encore les épées en dykhast de leur jeunesse, les yeux embués de larmes, et n’ont que mépris pour les piètres créations de notre époque.
 
 Certaines rumeurs mentionnent un temple ancien et secret appelé Chogoh Kyn, où l’on continuerait de forger des épées en dykhast. Leur prix est peut-être élevé mais, pour les vrais connaisseurs, aucun autre alliage ne peut approcher la perfection du dykhast.
 
@@ -4692,12 +4692,12 @@ Bonus d’attaque : +6
 Enchantement : +6
 Type de dégâts : Tranchants
 Spécial :
- Affûtage : chances de coups critiques augmentées
+ Acérée : chances de coups critiques augmentées
 Poids : 0,45 kg (1 lb)
 Compétence : Arme exotique, épée bâtarde
 Type d’arme : À une main~
-@10883	= ~Épée de Dykhast Luisant~
-@10884	= ~Les légendes des Nains évoquent une époque reculée au cours de laquelle le plus noble des métaux n’était pas l’acier Nain, ni le fer météorique, ni le mithril… mais le dykhast, un alliage si résistant qu’une lame en dykhast peut trancher l’adamantium, et si parfait qu’il luisait à des centaines de mètres à la ronde. Les plus vieux Nains évoquent encore les épées en dykhast de leur jeunesse, les yeux embués de larmes, et n’ont que mépris pour les piètres créations de notre époque.
+@10883	= ~Lame luisante de Dykhast~
+@10884	= ~Les légendes des Nains évoquent une époque reculée au cours de laquelle le plus noble des métaux n’était pas l’acier Nain, ni le fer météorique, ni le mithral… mais le dykhast, un alliage si résistant qu’une lame en dykhast peut trancher l’adamantium, et si parfait qu’il luisait à des centaines de mètres à la ronde. Les plus vieux Nains évoquent encore les épées en dykhast de leur jeunesse, les yeux embués de larmes, et n’ont que mépris pour les piètres créations de notre époque.
 
 Certaines rumeurs mentionnent un temple ancien et secret appelé Chogoh Kyn, où l’on continuerait de forger des épées en dykhast. Leur prix est peut-être élevé mais, pour les vrais connaisseurs, aucun autre alliage ne peut approcher la perfection du dykhast.
 
@@ -4708,7 +4708,7 @@ Bonus d’attaque : +12
 Enchantement : +12
 Type de dégâts : Tranchants
 Spécial :
- Affûtage : chances de coups critiques augmentées
+ Acérée : chances de coups critiques augmentées
 Poids : 0,45 kg (1 lb)
 Compétence : Arme exotique, épée bâtarde
 Type d’arme : À une main~
@@ -4755,7 +4755,7 @@ Poids : 0,45 kg (1 lb)
 Compétence : Arme de guerre, grande épée
 Type d’arme : À une main~
 //@10889	= ~Lame de Nécrophage~
-@10890	= ~Les spectres de tumulus se distinguent de nombreuses façons des spectres moins puissants. Le plus important, aux yeux de l’aventurier moyen, est sans doute qu’ils préfèrent généralement utiliser l’arme qu’ils brandissaient de leur vivant plutôt que leur contact drainant l’énergie.
+@10890	= ~Les nécrophages des tertres se distinguent de nombreuses façons des spectres moins puissants. Le plus important, aux yeux de l’aventurier moyen, est sans doute qu’ils préfèrent généralement utiliser l’arme qu’ils brandissaient de leur vivant plutôt que leur contact drainant l’énergie.
 
 Mais il arrive toutefois que la haine qui guide ces morts-vivants se transmette à leur arme, laquelle devient alors extrêmement redoutable, car la malédiction de son possesseur vient s’ajouter aux propriétés qu’elle possédait déjà.
 
@@ -4771,7 +4771,7 @@ Poids : 1,81 kg (4 lb)
 Compétence : Arme de guerre, grande épée
 Type d’arme : À une main~
 //@10891	= ~Lame de spectre de tumulus~
-@10892	= ~Les spectres de tumulus se distinguent de nombreuses façons des spectres moins puissants. Le plus important, aux yeux de l’aventurier moyen, est sans doute qu’ils préfèrent généralement utiliser l’arme qu’ils brandissaient de leur vivant plutôt que leur toucher d’absorption de vie.
+@10892	= ~Les nécrophages des tertres se distinguent de nombreuses façons des spectres moins puissants. Le plus important, aux yeux de l’aventurier moyen, est sans doute qu’ils préfèrent généralement utiliser l’arme qu’ils brandissaient de leur vivant plutôt que leur toucher d’absorption de vie.
 
 Mais il arrive toutefois que la haine qui guide ces morts-vivants se transmette à leur arme, laquelle devient alors extrêmement redoutable, car la malédiction de son possesseur vient s’ajouter aux propriétés qu’elle possédait déjà.
 
@@ -4917,9 +4917,9 @@ Dégâts : 1d10
 Enchantement : +5
 Type de dégâts : Tranchants
 Spécial :
-  Explosion corrosive : +1d6 de dégâts d’acide et 10% de chances d’infliger +1d10 de dégâts d’acide supplémentaires
+  Corrosion intense : +1d6 de dégâts d’acide et 10% de chances d’infliger +1d10 de dégâts d’acide supplémentaires
   Venin : +2 points de dégâts du poison par seconde pendant 6 secondes (Degré de difficulté de Vigueur de 37)
-  Frappe assurée : l’arme est considérée comme ayant un enchantement de +5 pour toucher les créatures nécessitant des armes magiques pour être touchées.
+  Infaillible : l’arme est considérée comme ayant un enchantement de +5 pour toucher les créatures nécessitant des armes magiques pour être touchées.
   Maladie : inflige 4 points de dégâts de Constitution pendant 4 heures (Degré de Difficulté de Vigueur de 37)
 Poids : 4,08 kg (9 lb)
 Compétence : Arme exotique, épée bâtarde
@@ -4934,7 +4934,7 @@ Bonus d’attaque : +3
 Enchantement : +3
 Type de dégâts : Tranchants
 Spécial :
-  Flammes : +2d6 points de dégâts de feu
+  Feu : +2d6 points de dégâts de feu
   Conflagration : chaque coup au but a 20% de chances de lancer automatiquement une boule de feu (10d6 de dégâts, jet de Réflexes avec un DD de 35 pour la moitié) sur la cible
 Poids : 4,08 kg (9 lb)
 Compétence : Arme exotique, épée bâtarde
@@ -4949,8 +4949,8 @@ Bonus d’attaque : +3
 Enchantement : +3
 Type de dégâts : Tranchants
 Spécial :
-  Givre : +1d6 points de dégâts de froid
-  Flammes : +1d6 points de dégâts de feu
+  Froid : +1d6 points de dégâts de froid
+  Feu : +1d6 points de dégâts de feu
   Résistance : 5/- à la résistance au feu
   Résistance : 5/- à la résistance au froid
 Poids : 4,08 kg (9 lb)
@@ -5000,8 +5000,8 @@ Compétence : Arme exotique, épée bâtarde
 Type d’arme : À une main~
 //@10929	= ~Croc Vert~
 //@10930	= ~Si nous décidons de faire une version CdF de cet objet, nous devrions mettre sa description ici~
-@10931	= ~Fils Bâtard +2~
-@10932	= ~On prétend que Kresselack le Loup Noir, grand seigneur de guerre du Nord, aurait eu beaucoup d’enfants au cours de son long règne, et que l’un d’eux, un jeune homme maladif du nom de Thomas, se serait mis en quête de son père après la mort de sa mère, qui lui avait légué en héritage une épée de fer d’une grande laideur. Sur la lame était gravée l’inscription "Connais ta famille", et Thomas en fit sa devise. Encouragé par l’épée et la perte de sa mère, il résolut de retrouver Kresselack, sans que l’on sache s’il cherchait une nouvelle famille à laquelle appartenir ou s’il voulait se venger de l’abandon de sa mère.
+@10931	= ~Fils bâtard +2~
+@10932	= ~On prétend que Kresselack le Loup Noir, grand seigneur de guerre du Nord, aurait eu beaucoup d’enfants au cours de son long règne, et que l’un d’eux, un jeune homme maladif du nom de Thomas, se serait mis en quête de son père après la mort de sa mère, qui lui avait légué en héritage une épée de fer d’une grande laideur. Sur la lame était gravée l’inscription "Connoissez vostre famille", et Thomas en fit sa devise. Encouragé par l’épée et la perte de sa mère, il résolut de retrouver Kresselack, sans que l’on sache s’il cherchait une nouvelle famille à laquelle appartenir ou s’il voulait se venger de l’abandon de sa mère.
 
 Lorsqu’il trouva le Loup Noir, Kresselack repoussa le jeune homme, affirmant que Thomas, maladif et d’apparence chétive, n’avait aucun lien de sang avec lui, puis ordonna qu’il soit battu et laissé pour mort à l’ombre du Cairn de Kelvin. Après deux jours passés dans le froid glacial, Thomas fut secouru par une tribu de barbares Uthgardt fuyant l’armée de Kresselack. Soignant l’homme pour le remettre sur pied, les barbares adoptèrent Thomas dans leur tribu, et il devint finalement l’un de leurs plus grands chasseurs. Lorsqu’il mourut de froid des années plus tard, il laissa son épée à son plus jeune fils pour l’aider à trouver sa voie dans le monde.
 
@@ -5017,8 +5017,8 @@ Spécial :
 Poids : 1,36 kg (3 lb)
 Compétence : Arme exotique, épée bâtarde
 Type d’arme : À une main~
-@10933	= ~Connais ta Famille +3~
-@10934	= ~On prétend que Kresselack le Loup noir, grand seigneur de guerre du Nord, aurait eu beaucoup d’enfants au cours de son long règne, et que l’un d’eux, un jeune homme maladif du nom de Thomas, se serait mis en quête de son père après la mort de sa mère, qui lui avait légué en héritage une épée de fer d’une grande laideur. Sur la lame était gravée l’inscription "Connais ta famille", et Thomas en fit sa devise. Encouragé par l’épée et la perte de sa mère, il résolut de retrouver Kresselack, sans que l’on sache s’il cherchait une nouvelle famille à laquelle appartenir ou s’il voulait se venger de l’abandon de sa mère.
+@10933	= ~Connoissez vostre famille +3~
+@10934	= ~On prétend que Kresselack le Loup noir, grand seigneur de guerre du Nord, aurait eu beaucoup d’enfants au cours de son long règne, et que l’un d’eux, un jeune homme maladif du nom de Thomas, se serait mis en quête de son père après la mort de sa mère, qui lui avait légué en héritage une épée de fer d’une grande laideur. Sur la lame était gravée l’inscription "Connoissez vostre famille", et Thomas en fit sa devise. Encouragé par l’épée et la perte de sa mère, il résolut de retrouver Kresselack, sans que l’on sache s’il cherchait une nouvelle famille à laquelle appartenir ou s’il voulait se venger de l’abandon de sa mère.
 
 Lorsqu’il trouva le Loup Noir, Kresselack repoussa le jeune homme, affirmant que Thomas, maladif et d’apparence chétive, n’avait aucun lien de sang avec lui, puis ordonna qu’il soit battu et laissé pour mort à l’ombre du Cairn de Kelvin. Après deux jours passés dans le froid glacial, Thomas fut secouru par une tribu de barbares Uthgardt fuyant l’armée de Kresselack. Soignant l’homme pour le remettre sur pied, les barbares adoptèrent Thomas dans leur tribu, et il devint finalement l’un de leurs plus grands chasseurs. Lorsqu’il mourut de froid des années plus tard, il laissa son épée à son plus jeune fils pour l’aider à trouver sa voie dans le monde.
 
@@ -5190,8 +5190,8 @@ Dégâts : 1d6
 Enchantement : +5
 Type de dégâts : Tranchants
 Spécial :
-  Hémorragie : inflige 5 points de dégâts supplémentaires par round pendant 10 rounds (Degré de Difficulté de Vigueur de 28)
-  Coup certain (infaillible) : cette arme est considérée comme +5 pour les créatures qui requièrent une arme magique pour être touchées
+  Sanglante : inflige 5 points de dégâts supplémentaires par round pendant 10 rounds (Degré de Difficulté de Vigueur de 28)
+  Infaillible : cette arme est considérée comme +5 pour les créatures qui requièrent une arme magique pour être touchées
  Tranchant : +1d6 de dégâts tranchants
 Poids : 1,81 kg (4 lb)
 Compétence : Arme de guerre, grande épée
@@ -5207,7 +5207,7 @@ Enchantement : +5
 Type de dégâts : Tranchants
 Spécial :
   Vitesse Foudroyante : 2 attaques supplémentaires par round
-  Décharge : +2d6 de dégâts électriques
+  Foudre : +2d6 de dégâts électriques
 Poids : 1,81 kg (4 lb)
 Compétence : Arme de guerre, grande épée
 Type d’arme : À une main~
@@ -5220,9 +5220,9 @@ Dégâts : 1d6
 Enchantement : +5
 Type de dégâts : Tranchants
 Spécial :
-  Flammes : +3d6 de dégâts du feu
+  Feu : +3d6 de dégâts du feu
   Résistance à la magie : +10
-  Coup certain (infaillible) : cette arme est considérée comme +5 pour les créatures qui requièrent une arme magique pour être touchées
+  Infaillible : cette arme est considérée comme +5 pour les créatures qui requièrent une arme magique pour être touchées
 Poids : 1,81 kg (4 lb)
 Compétence : Arme de guerre, grande épée
 Type d’arme : À une main~
@@ -5267,7 +5267,7 @@ Spécial :
 Poids : 1,81 kg (4 lb)
 Compétence : Arme de guerre, grande épée
 Type d’arme : À une main~
-@10973    = ~Faucille d’Argent de Caernach +3~
+@10973    = ~Serpe d’Argent de Caernach +3~
 @10974    = ~L’archidruide Caernach était connu pour transporter un bon nombre d’objets enchantés, dont la plupart étaient fabriqués de ses propres mains. Les plus célèbres étaient ses bottes, "Souffle de vie", qui faisaient pousser des fleurs et de minuscules jeunes arbres sur la terre où Caernach marchait. Pourtant, les "possessions mineures" de l’archidruide n’étaient pas à dédaigner - prenez, par exemple, sa faucille en argent, conçue pour cueillir le gui sacré et les têtes des ennemis. Cette arme inhabituelle est en réalité un croisement entre une faucille et une épée, ressemblant davantage à un cimeterre qu’à toute autre chose. La poignée en chêne et la lame en argent sont gravées de tourbillons et de motifs décoratifs.
 
 PARAMÈTRES :
@@ -5284,9 +5284,9 @@ Compétence : Arme de guerre, grande épée
 Type d’arme : À une main~
 
 @10975	= ~Cimeterre des Âmes +5~
-@10976	= ~C'est en honneur d'Iyachtu Xvim que Madae fit forger cette arme, le fameux Cimeterre des Âmes. Une fois achevé, elle le plaça elle-même entre les mains de la statue d'Iyachtu Xvim, dans l'espoir qu'un jour le dieu se manifeste sous la forme d'un de ses avatars et utilise ce présent dans l'un de ses combats. Devenue l'arme de prédilection d'Iyachtu Xvim, le Cimeterre des Âmes a le pouvoir de littéralement absorber l'essence vitale de ses victimes. Sa large lame noire polie est taillée en dents de scie sur la partie opposée à la courbe, ce qui lui permet d'infliger des blessures atroces en taillant dans les chairs des malheureuses victimes.
+@10976	= ~C’est en honneur d’Iyachtu Xvim que Madae fit forger cette arme, le fameux Cimeterre des Âmes. Une fois achevé, elle le plaça elle-même entre les mains de la statue d’Iyachtu Xvim, dans l’espoir qu’un jour le dieu se manifeste sous la forme d’un de ses avatars et utilise ce présent dans l’un de ses combats. Devenue l’arme de prédilection d’Iyachtu Xvim, le Cimeterre des Âmes a le pouvoir de littéralement absorber l’essence vitale de ses victimes. Sa large lame noire polie est taillée en dents de scie sur la partie opposée à la courbe, ce qui lui permet d’infliger des blessures atroces en taillant dans les chairs des malheureuses victimes.
 
-La terrifiante apparence de cette redoutable lame ne fait que renforcer encore la prestance et l'impression de puissance qui émane d'Iyachtu Xvim. Même cette copie de la lame originale accorde un avantage prépondérant aux avatars du dieu s'ils avaient à combattre... Quant à savoir le bénéfice qu'en tirerait un mortel...
+La terrifiante apparence de cette redoutable lame ne fait que renforcer encore la prestance et l’impression de puissance qui émane d’Iyachtu Xvim. Même cette copie de la lame originale accorde un avantage prépondérant aux avatars du dieu s’ils avaient à combattre... Quant à savoir le bénéfice qu’en tirerait un mortel...
 
 PARAMÈTRES :
 
@@ -5295,7 +5295,7 @@ Bonus d’attaque : +5
 Enchantement : +5
 Type de dégâts : Tranchants
 Spécial :
-  Aiguisé : Augmente les chances d’infliger un coup critique
+  Acérée : Augmente les chances d’infliger un coup critique
   Dissipation de la magie : lance Dissipation de la magie sur la cible (Degré de Difficulté de Volonté de 20)
   Absorption d’énergie : -2 au bonus d’attaque/ -2 aux dégâts, -10 au maximum de PV (Degré de Difficulté de Vigueur de 30)
  Considérée comme une arme d’alignement mauvais
@@ -5316,7 +5316,7 @@ Bonus d’attaque : +10
 Enchantement : +10
 Type de dégâts : Tranchants
 Spécial :
-  Aiguisé : Augmente les chances d’infliger un coup critique
+  Acérée : Augmente les chances d’infliger un coup critique
   Dissipation de la magie : lance Dissipation de la magie sur la cible (Degré de Difficulté de Volonté de 30)
   Absorption d’énergie : -4 au bonus d’attaque/ -4 aux dégâts, -20 au maximum de PV (Degré de Difficulté de Vigueur de 45)
   Corrosion : +2d6 de dégâts d’acide par coup
@@ -5428,7 +5428,7 @@ Enchantement : +5
 Type de dégâts : Tranchants
 Spécial :
  Perfection : gagne un bonus d’attaque et de dégâts égal à la somme des bonus de Dextérité, Constitution, Intelligence, Sagesse et Charisme du porteur (jusqu’à un maximum de +20)
- Coup certain (infaillible) : cette arme est considérée comme +5 pour les créatures qui requièrent une arme magique pour être touchées
+ Infaillible : cette arme est considérée comme +5 pour les créatures qui requièrent une arme magique pour être touchées
 Poids : 5,44 kg (12 lb)
 Compétence : Arme de guerre, épée à deux mains
 Type d’arme : À deux mains~
@@ -5442,9 +5442,9 @@ Enchantement : +5
 Type de dégâts : Tranchants
 Spécial :
  Bonus de parade : +5
-  Givre : +2d6 de dégâts du froid
+  Froid : +2d6 de dégâts du froid
   Résistance : 30/- à la résistance au froid
-  Coup certain (infaillible) : cette arme est considérée comme +5 pour les créatures qui requièrent une arme magique pour être touchées
+  Infaillible : cette arme est considérée comme +5 pour les créatures qui requièrent une arme magique pour être touchées
 Poids : 5,44 kg (12 lb)
 Compétence : Arme de guerre, épée à deux mains
 Type d’arme : À deux mains
@@ -5506,7 +5506,7 @@ Bonus d’attaque : +2
 Enchantement : +2
 Type de dégâts : Tranchants
 Spécial
- Imprécation : bonus de +3 au jet d’attaque contre les humains, +2d6+3 points de dégâts contre les humains
+ Tueuse : bonus de +3 au jet d’attaque contre les humains, +2d6+3 points de dégâts contre les humains
 Poids : 5,44 kg (12 lb)
 Compétence : Arme de guerre, épée à deux mains
 Type d’arme : À deux mains~
@@ -5522,7 +5522,7 @@ Bonus d’attaque : +5
 Enchantement : +5
 Type de dégâts : Tranchants
 Spécial
- Imprécation : bonus de +3 au jet d’attaque contre les humains, +2d6+3 points de dégâts contre les humains
+ Tueuse : bonus de +3 au jet d’attaque contre les humains, +2d6+3 points de dégâts contre les humains
  Foudre intense : +1d6 points de dégâts (électricité) et 10% de chances d’infliger +1d10 points de dégâts supplémentaires (électricité)
 Poids : 5,44 kg (12 lb)
 Compétence : Arme de guerre, épée à deux mains
@@ -5573,7 +5573,7 @@ Bonus d’attaque : +1
 Enchantement : +5
 Type de dégâts : Contondants
 Spécial :
- Coup certain (infaillible) : cette arme est considérée comme +5 pour les créatures qui requièrent une arme magique pour être touchées
+ Infaillible : cette arme est considérée comme +5 pour les créatures qui requièrent une arme magique pour être touchées
  Sanglante : inflige 2 points de dégâts supplémentaires par round pendant 10 rounds (Degré de Difficulté de Vigueur de 18)
  Étourdissement : 25% de chances que la cible soit étourdie pour 1/2 round de combat (Degré de Difficulté de Vigueur de 18)
 Poids : 1,81 kg (4 lb)
@@ -5603,9 +5603,9 @@ Bonus d’attaque : +1
 Enchantement : +1
 Type de dégâts : Contondants
 Spécial :
-  Flammes : +1 dégât de feu
-  Givre : +1 dégât de froid
-  Décharge : +1 dégât d’électricité
+  Feu : +1 dégât de feu
+  Froid : +1 dégât de froid
+  Foudre : +1 dégât d’électricité
 Poids : 1,81 kg (4 lb)
 Compétence : Arme courante, bâton
 Type d’arme : À deux mains~
@@ -5790,7 +5790,7 @@ Spécial :
 Poids : 1,81 kg (4 lb)
 Compétence : Arme courante, bâton
 Type d’arme : À deux mains~
-@11081	= ~Bâton Magique de Delnar~
+@11081	= ~Bâton de Foudre de Delnar~
 @11082	= ~Delnar était un mage timide qui n’a jamais été un aventurier. Il a passé le plus clair de sa vie dans une étude tranquille, vivant avec sa mère, essayant d’apprendre l’art de fabriquer des objets magiques. Malheureusement, sa mère avait l’habitude de l’interrompre à des moments cruciaux au cours du processus d’enchantement, ce qui avait souvent des résultats désastreux. Le Bâton Magique de Delnar est notable pour l’absence d’interruptions lors de sa construction (et pourrait bien être le seul objet fabriqué par Delnar qui fonctionne comme prévu).
 
 PARAMÈTRES :
@@ -6009,7 +6009,7 @@ PARAMÈTRES :
 Dégâts : 1d8
 Type de dégâts : Perforants
 Spécial :
-  Décharge : +1d6 de dégâts électriques
+  Foudre : +1d6 de dégâts électriques
 Poids : 2,27 kg (5 lb)
 Compétence : Arme de guerre, arme d’hast
 Type d’arme : À deux mains~
@@ -6052,7 +6052,7 @@ Type d’arme : À deux mains~
 //@11123    = ~Lance +2~
 //@11124    = ~Vous pouvez conserver la description de l’objet, si vous n’avez pas besoin de la modifier.~
 @11125    = ~Empaleuse +3~
-@11126    = ~Empaleuse est une splendide lance dotée d’une pointe en adamantium de plus de 40 centimètres de long aux tranchants en dents de scie. Des deux côtés de la lame, qui s’orne de runes argentées, deux trous semblent mener au centre du manche en chêne poli, ce dernier étant creux et renforcé par des bandes de mithril sur toute sa longueur.
+@11126    = ~Empaleuse est une splendide lance dotée d’une pointe en adamantium de plus de 40 centimètres de long aux tranchants en dents de scie. Des deux côtés de la lame, qui s’orne de runes argentées, deux trous semblent mener au centre du manche en chêne poli, ce dernier étant creux et renforcé par des bandes de mithral sur toute sa longueur.
 
 Empaleuse est une arme redoutable. Elle augmente les chances de réussir un coup critique et peut empaler une créature, lui infligeant ainsi des dégâts considérables.
 
@@ -6062,14 +6062,14 @@ Dégâts : 1d8 +3
 Bonus d’attaque : +3
 Enchantement : +3
 Type de dégâts : Perforants
-Spécial :  
+Spécial :
   Pénétration : chances de coups critiques augmentées
   Empalement : la cible touchée doit réussir un jet de sauvegarde de Vigueur avec un DD de 25 sous peine d’être empalée et de subir 10 points de dégâts perforants supplémentaires.
 Poids : 2,72 kg (6 lb)
 Compétence : Arme de guerre, arme d’hast
 Type d’arme : À deux mains~
 @11127    = ~Empaleuse Sanguinaire +5~
-@11128    = ~Empaleuse Sanguinaire est une splendide lance dotée d’une pointe en adamantium de plus de 40 centimètres de long aux tranchants en dents de scie. Des deux côtés de la lame, qui s’orne de runes argentées, deux trous semblent mener au centre du manche en chêne poli, ce dernier étant creux et renforcé par des bandes de mithril sur toute sa longueur.
+@11128    = ~Empaleuse Sanguinaire est une splendide lance dotée d’une pointe en adamantium de plus de 40 centimètres de long aux tranchants en dents de scie. Des deux côtés de la lame, qui s’orne de runes argentées, deux trous semblent mener au centre du manche en chêne poli, ce dernier étant creux et renforcé par des bandes de mithral sur toute sa longueur.
 
 Empaleuse Sanguinaire est une arme redoutable. Elle augmente les chances de réussir un coup critique et peut empaler une créature, lui infligeant ainsi des dégâts considérables et absorbant son énergie vitale.
 
@@ -6079,7 +6079,7 @@ Dégâts : 1d8 + 5
 Bonus d’attaque : +5
 Enchantement : +5
 Type de dégâts : Perforants
-Spécial :  
+Spécial :
   Pénétration : chances de coups critiques augmentées
   Empalement : la cible touchée doit réussir un jet de sauvegarde de Vigueur avec un DD de 30 sous peine d’être empalée et de subir 10 points de dégâts perforants supplémentaires.
   Sanguinaire : lorsqu’elle empale une créature, la lance lui draine 5 points de vie, qui sont temporairement ajoutés à ceux de son porteur pendant 5 rounds.
@@ -6199,8 +6199,8 @@ Type de dégâts : Perforants
 Spécial :
   Bonus de bouclier : +5
   Résistance au feu : 35/-
-  Explosion de feu : +2d6 points de dégâts de feu et 10 % de chances d’infliger 2d10 points de dégâts de feu supplémentaires.
-  Coup assuré : l’arme est considérée comme une arme +5 pour toucher les créatures qui ne peuvent être blessées que par des armes magiques.
+  Feu intense : +2d6 points de dégâts de feu et 10 % de chances d’infliger 2d10 points de dégâts de feu supplémentaires.
+  Infaillible : l’arme est considérée comme une arme +5 pour toucher les créatures qui ne peuvent être blessées que par des armes magiques.
 Poids : 6,35 kg (14 lb)
 Compétence : Arme de guerre, arme d’hast
 Type d’arme : À deux mains~
@@ -6246,7 +6246,7 @@ Bonus d’attaque : +1
 Enchantement : +1
 Type de dégâts : Perforants
 Spécial :
- Flammes : 25% de chances d’infliger +2d6 de dégâts du feu
+ Feu : 25% de chances d’infliger +2d6 de dégâts du feu
 Poids : 6,35 kg (14 lb)
 Compétence : Arme de guerre, arme d’hast
 Type d’arme : À deux mains~
@@ -6438,7 +6438,7 @@ Spécial :
 Poids : 3,18 kg (7 lb)
 Compétence : Arme de guerre, hache
 Type d’arme : arme à une main~
-@11217	= ~Hachette de Vitesse Suprême +5~
+@11217	= ~Hachette de Rapidité Suprême +5~
 @11218	= ~La hachette n’est en fait qu’une version plus petite de la hache d’armes. Sa tête plus petite et plus légère et son manche plus court garantissent au porteur une vitesse et une précision mortelles. Bien qu’elle puisse faire office d’arme principale, sa taille la rend idéale pour s’en servir en tant qu’arme secondaire ou pour se battre de la mauvaise main.
 
 PARAMÈTRES :
@@ -6448,7 +6448,7 @@ Bonus d’attaque : +5
 Enchantement : +5
 Type de dégâts : Tranchants
 Spécial :
-  Vitesse : +3 attaques par round de combat
+  Rapidité : +3 attaques par round de combat
 Poids : 0,45 kg (1 lb)
 Compétence : Arme de guerre, hache
 Type d’arme : À une main~
@@ -6507,7 +6507,7 @@ Enchantement : +5
 Type de dégâts : Tranchants
 Spécial :
  Tranchant : +1d6 de dégâts tranchants
- Aiguisé : Augmente les chances d’infliger un coup critique
+ Acérée : Augmente les chances d’infliger un coup critique
 Poids : 3,18 kg (7 lb)
 Compétence : Arme de guerre, hache
 Type d’arme : À une main~
@@ -6633,7 +6633,7 @@ Type de dégâts : Tranchants
 Spécial :
  Maudite : Seule une Délivrance des malédictions permet de lâcher cet objet
  Jets de sauvegarde de Volonté : +5 de bonus
- Vitesse : +1 attaque supplémentaire par round de combat
+ Rapidité : +1 attaque supplémentaire par round de combat
  Drain d’âme : chaque coup au but donne à la cible une pénalité de -3 aux jets de sauvegarde de Volonté et donne au porteur un bonus de +3 aux jets de sauvegarde de Volonté pendant 10 rounds.
  Folie : 50% de chances que le porteur ou la cible devienne fou pendant 5 rounds (25% de chances que les deux deviennent fous) (Degré de Difficulté de Volonté de 32). Lorsqu’elle est folle, une créature devient berserk au combat, ses points de vie sont cachés, elle subit une pénalité de -5 à la classe d’armure et une vulnérabilité de 5/+ aux dégâts physiques.
 Poids : 3,18 kg (7 lb)
@@ -6653,7 +6653,7 @@ Dégâts : 2d6 + 3
 Enchantement : +3
 Type de dégâts : électriques
 Spécial :
-  Retour : revient vers l’envoyeur
+  Boomerang : revient vers l’envoyeur
   Éclair : inflige des dégâts électriques à tous les objets sur la trajectoire de l’éclair
   Inflige des dégâts électriques supplémentaires liés à la Force, aux compétences et à tout autre bonus de dégâts qu’une hache de lancer obtiendrait.
   DD de Réflexes de 20 pour la moitié des dégâts ; le DD est augmenté du bonus de Dextérité du lanceur.
@@ -6668,10 +6668,10 @@ Type de dégâts : Tranchants
 Poids : 1,81 kg (4 lb)
 Compétence : Arme de guerre, hache
 Type d’arme : À une main~
-@11259	= ~Déplace-tempête +5~
-@11260	= ~Magmar Forgefer, le célèbre forgeron nain, créa cette hache. On raconte qu’il aurait passé sa vie à étudier les techniques de forge les plus complexes pour la fabriquer. Pendant trente jours et trente nuits, Magmar s’enferma dans son atelier, la mélodie du marteau sur l’enclume et le grondement assourdissant du fourneau pour seule compagnie. Au trentième jour, Magmar termina Déplace-tempête, puis s’écroula, mort d’épuisement. On raconte qu’au cours de ses funérailles, bien qu’organisées avec le plus grand respect par ses pairs, on pouvait entendre des rires étouffés derrière les messes basses. Il semblerait que la dernière œuvre de Magmar ne soit pas le chef-d’œuvre que tout le monde attendait. Elle était en fait assez banale et ressemblait davantage au travail d’un débutant qu’à celui d’un maître forgeron.
+@11259	= ~Souffle-Tempête +5~
+@11260	= ~Magmar Forgefer, le célèbre forgeron nain, créa cette hache. On raconte qu’il aurait passé sa vie à étudier les techniques de forge les plus complexes pour la fabriquer. Pendant trente jours et trente nuits, Magmar s’enferma dans son atelier, la mélodie du marteau sur l’enclume et le grondement assourdissant du fourneau pour seule compagnie. Au trentième jour, Magmar termina Souffle-Tempête, puis s’écroula, mort d’épuisement. On raconte qu’au cours de ses funérailles, bien qu’organisées avec le plus grand respect par ses pairs, on pouvait entendre des rires étouffés derrière les messes basses. Il semblerait que la dernière œuvre de Magmar ne soit pas le chef-d’œuvre que tout le monde attendait. Elle était en fait assez banale et ressemblait davantage au travail d’un débutant qu’à celui d’un maître forgeron.
 
-Cette arme fut longtemps oubliée sur les murs du Clan Forgefer jusqu’au jour funeste où une horde de gobelins envahit la région. Dans les derniers instants de la bataille, un nain blessé s’empara de Déplace-tempête et la lança sur les rangs ennemis. À sa grande surprise, la hache se transforma en une boule d’énergie pure et massacra de nombreux gobelins avec une précision diabolique avant de revenir dans sa main, laissant derrière elle un tas de cadavres calcinés. Ce conte de légende aurait dû traverser les siècles, mais, malheureusement, aucun survivant ne put le raconter ; le destin voulut en effet que le Clan Forgefer disparaisse ce jour-là…
+Cette arme fut longtemps oubliée sur les murs du Clan Forgefer jusqu’au jour funeste où une horde de gobelins envahit la région. Dans les derniers instants de la bataille, un nain blessé s’empara de Souffle-Tempête et la lança sur les rangs ennemis. À sa grande surprise, la hache se transforma en une boule d’énergie pure et massacra de nombreux gobelins avec une précision diabolique avant de revenir dans sa main, laissant derrière elle un tas de cadavres calcinés. Ce conte de légende aurait dû traverser les siècles, mais, malheureusement, aucun survivant ne put le raconter ; le destin voulut en effet que le Clan Forgefer disparaisse ce jour-là…
 
 PARAMÈTRES :
 
@@ -6681,7 +6681,7 @@ Dégâts : 3d6+5
 Enchantement : +5
 Type de dégâts : électriques
 Spécial :
-  Retour : revient vers l’envoyeur
+  Boomerang : revient vers l’envoyeur
   Boules de foudre : inflige des dégâts électriques à tous les ennemis dans un rayon de 2,44 m (8 pieds)
   Inflige des dégâts électriques supplémentaires liés à la Force, aux compétences et à tout autre bonus de dégâts qu’une hache de lancer obtiendrait.
   DD de Réflexes de 30 pour la moitié des dégâts ; le DD est augmenté du bonus de Dextérité du lanceur.
@@ -6711,7 +6711,7 @@ Type de dégâts (à distance) : projectile (perforants)
 Spécial :
   Tranchants : 50 % de chances d’infliger +1d6 points de dégâts tranchants
   Protection magique : immunité au sort de Silence
-  Retour : revient vers l’envoyeur
+  Boomerang : revient vers l’envoyeur
 Poids : 0,45 kg (1 lb)
 Compétence : Arme de guerre, hache
 Type d’arme : À une main~
@@ -6730,7 +6730,7 @@ Type de dégâts (à distance) : projectile (perforants)
 Spécial :
   Tranchants : +2d6 points de dégâts tranchants
   Protection magique : immunité au sort de Silence
-  Retour : revient vers l’envoyeur
+  Boomerang : revient vers l’envoyeur
 Poids : 0,45 kg (1 lb)
 Compétence : Arme de guerre, hache
 Type d’arme : À une main~
@@ -6789,7 +6789,7 @@ Enchantement : +4
 Type de dégâts : corps à corps (contondants)
 Type de dégâts :  projectile (contondants)
 Spécial :
-  Retour : revient vers l’envoyeur
+  Boomerang : revient vers l’envoyeur
 Poids : 1,36 kg (3 lb)
 Compétence : Arme de guerre, hache
 Type d’arme : À une main~
@@ -6887,12 +6887,12 @@ Dégâts : 1d8  +1
 Bonus d’attaque : +1
 Enchantement : +1
 Spécial :
-  Imprécation : +2 au jet d’attaque contre les yuan-ti et hommes-lézards, +2d6+2 points de dégâts contre les yuan-ti et hommes-lézards.
+  Tueuse : +2 au jet d’attaque contre les yuan-ti et hommes-lézards, +2d6+2 points de dégâts contre les yuan-ti et hommes-lézards.
 Type de dégâts : Tranchants
 Poids : 3,18 kg (7 lb)
 Compétence : Arme de guerre, hache
 Type d’arme : À une main~
-@11291	= ~Brise-écailles puissant +5~ //Sans le mod "Meilleurs Ennemis Raciaux" installé
+@11291	= ~Grand Brise-Écailles +5~ //Sans le mod "Meilleurs Ennemis Raciaux" installé
 //@11292	= ~Vous pouvez conserver la description de l’objet, si vous n’avez pas besoin de la modifier.~
 //@11293	= ~Brise-écailles puissant~ //Avec le mod "Meilleurs Ennemis Raciaux" installé
 @11294	= ~Cette hache d’armes à la lame d’une exceptionnelle finesse n’a rien perdu de son tranchant, même si elle est légèrement ébréchée. Elle fut forgée voici plusieurs millénaires afin de lutter contre les hordes de yuan-ti qui cherchaient à devenir maîtres du monde. Son style est très différent des haches naines ou barbares. Durant sa longue histoire, elle a tué des centaines de yuan-ti entre les mains de valeureux guerriers. Quand les yuan-ti purent enfin l’arracher à leurs adversaires humains, ils se saisirent aussitôt de l’opportunité.
@@ -6903,7 +6903,7 @@ Dégâts : 1d8  +5
 Bonus d’attaque : +5
 Enchantement : +5
 Spécial :
- Imprécation : +2 au jet d’attaque contre les yuan-ti et hommes-lézards, +2d6+2 points de dégâts contre les yuan-ti et hommes-lézards.
+ Tueuse : +2 au jet d’attaque contre les yuan-ti et hommes-lézards, +2d6+2 points de dégâts contre les yuan-ti et hommes-lézards.
 Type de dégâts : Tranchants
 Poids : 3,18 kg (7 lb)
 Compétence : Arme de guerre, hache
@@ -6911,7 +6911,7 @@ Type d’arme : À une main~
 
 //@11295	= ~Grande hache~
 //@11296	= ~Vous pouvez conserver la description de l’objet, si vous n’avez pas besoin de la modifier.~
-@11297	= ~Grande Hache Sacrée de Radiance +5~
+@11297	= ~Grande hache sainte de Radiance +5~
 @11298	= ~Cette puissante arme se compose d’une hampe d’environ 1,5 m de long, surmontée d’une lourde lame. La hache peut être à double ou simple tranchant. C’est une arme peu maniable, mais un guerrier expérimenté peut s’en servir pour porter des coups dévastateurs. Des runes naines ont été gravées sur l’énorme lame pour en augmenter les performances.
 
 PARAMÈTRES :
@@ -6922,7 +6922,7 @@ Enchantement : +5
 Type de dégâts : Tranchants
 Spécial :
  Effet constant : Le porteur est sous l’effet du sort Aura sacrée.
- Sacré : +4d6 de dégâts contre les créatures maléfiques. Considérée comme une arme d’alignement bon.
+ Sainte : +4d6 de dégâts contre les créatures maléfiques. Considérée comme une arme d’alignement bon.
 Poids : 9,07 kg (20 lb)
 Compétence : Arme de guerre, hache
 Type d’arme : À deux mains
@@ -6938,7 +6938,7 @@ Bonus d’attaque : +5
 Enchantement : +5
 Type de dégâts : Tranchants
 Spécial :
-  Givre : +2d6 de dégâts du froid
+  Froid : +2d6 de dégâts du froid
   Congélation : 15 % de chances que la cible soit gelée (jet de Vigueur avec un DD de 40). Même en cas de réussite du jet de sauvegarde, la cible subit tout de même 50 points de dégâts du froid. Les créatures utilisant le froid sont immunisées contre cet effet.
 Poids : 9,07 kg (20 lb)
 Compétence : Arme de guerre, hache
@@ -7028,7 +7028,7 @@ Compétence : Arme de guerre, hache
 Type d’arme : À deux mains~
 //@11321	= ~Grande hache de maître~
 //@11322	= ~Vous pouvez conserver la description de l’objet, si vous n’avez pas besoin de la modifier.~
-@11323	= ~Grande hache des Explosions Élémentaires +2~
+@11323	= ~Grande hache des Éléments Intenses +2~
 @11324	= ~Cette puissante arme se compose d’une hampe d’environ 1,5 m de long, surmontée d’une lourde lame. La hache peut être à double ou simple tranchant. C’est une arme peu maniable, mais un guerrier expérimenté peut s’en servir pour porter des coups dévastateurs. Des runes naines ont été gravées sur l’énorme lame pour en augmenter les performances.
 
 PARAMÈTRES :
@@ -7039,7 +7039,7 @@ Enchantement : +5
 Type de dégâts : Tranchants
 Spécial :
   Feu intense : +1d6 de dégâts du feu et 10 % de chances d’infliger 1d10 de dégâts supplémentaires du feu
-  Givre : +1d6 de dégâts du froid et 10 % de chances d’infliger 1d10 de dégâts du froid supplémentaires
+  Froid intense : +1d6 de dégâts du froid et 10 % de chances d’infliger 1d10 de dégâts du froid supplémentaires
   Foudre intense : +1d6 de dégâts électriques et 10 % de chances d’infliger 1d10 de dégâts électriques supplémentaires
   Infaillible : cette arme est considérée comme +5 pour les créatures qui requièrent une arme magique pour être touchées
 Poids : 9,07 kg (20 lb)
@@ -7063,7 +7063,7 @@ Type d’arme : À deux mains
 Force requise de 18~
 
 @11327	= ~Dévoreuse +3~
-@11328	= ~La Dévoreuse est une arme à la conception fabuleuse. Sa lame à double tranchant est fondue dans l’acier le plus pur et son tranchant est en mithril. Son manche en chêne évidé est renforcé d’acier au centre et de nombreuses runes naines en or y sont tracées. Cette arme est légère, rapide et mortelle.
+@11328	= ~La Dévoreuse est une arme à la conception fabuleuse. Sa lame à double tranchant est fondue dans l’acier le plus pur et son tranchant est en mithral. Son manche en chêne évidé est renforcé d’acier au centre et de nombreuses runes naines en or y sont tracées. Cette arme est légère, rapide et mortelle.
 
 Deux enchantements spéciaux ont également été jetés sur la Dévoreuse. Chaque coup réussi a des chances de lancer les sorts Terreur et Lenteur sur la cible, qui vous tourne alors le dos et s’enfuit lentement. Cela laisse alors au porteur la possibilité de lancer des attaques dévastatrices dans le dos de son adversaire, d’où le nom de cette arme.
 
@@ -7083,7 +7083,7 @@ Poids : 1,36 kg (3 lb)
 Compétence : Arme de guerre, hache
 Type d’arme : À deux mains~
 @11329	= ~Fuite du Couard +5~
-@11330	= ~Fuite du Couard est une arme à la conception fabuleuse. Sa lame à double tranchant est fondue dans l’acier le plus pur et son tranchant est en mithril. Son manche en chêne évidé est renforcé d’acier au centre et de nombreuses runes naines en or y sont tracées. Cette arme est légère, rapide et mortelle.
+@11330	= ~Fuite du Couard est une arme à la conception fabuleuse. Sa lame à double tranchant est fondue dans l’acier le plus pur et son tranchant est en mithral. Son manche en chêne évidé est renforcé d’acier au centre et de nombreuses runes naines en or y sont tracées. Cette arme est légère, rapide et mortelle.
 
 Deux enchantements spéciaux ont également été jetés sur Fuite du Couard. Chaque coup réussi a des chances de lancer les sorts Terreur et Lenteur sur la cible, qui vous tourne alors le dos et s’enfuit lentement. Cela laisse alors au porteur la possibilité de lancer des attaques dévastatrices dans le dos de son adversaire, d’où le nom de cette arme.
 
@@ -7099,7 +7099,7 @@ Spécial :
   Rapidité : aucun délai avant d’attaquer
   Sort : 50% de chances pour que la cible soit frappée de Terreur (DD de Volonté de 23)
   Sort : 50% de chances pour que la cible soit frappée de Lenteur (DD de Vigueur de 23)
-  Aiguisé : Augmente les chances d’infliger un coup critique
+  Acérée : Augmente les chances d’infliger un coup critique
 Poids : 1,36 kg (3 lb)
 Compétence : Arme de guerre, hache
 Type d’arme : arme à deux mains~
@@ -7119,7 +7119,7 @@ Bonus d’attaque : -10
 Enchantement : +1
 Type de dégâts : Tranchants
 Spécial :
-  Retour : revient vers la main de son propriétaire après avoir été lancée.
+  Boomerang : revient vers la main de son propriétaire après avoir été lancée.
   Considérée comme une arme en fer froid.
 Poids : 4,54 kg (10 lb)
 Compétence : Arme de guerre, hache
@@ -7141,7 +7141,7 @@ Bonus d’attaque : -10
 Enchantement : +3
 Type de dégâts : Tranchants
 Spécial :
-  Retour : revient vers l’envoyeur
+  Boomerang : revient vers l’envoyeur
   Considérée comme une arme en fer froid.
 Poids : 4,54 kg (10 lb)
 Compétence : Arme de guerre, hache
@@ -7157,7 +7157,7 @@ PARAMÈTRES :
 Dégâts : 1d12 +3
 Bonus d’attaque : +3
 Enchantement : +3
- Coup certain (infaillible) : Augmente les chances de réussir un coup critique
+ Acérée : Augmente les chances de réussir un coup critique
  Chaotique : +2d6 de dégâts contre les créatures loyales. Considérée comme une arme d’alignement chaotique.
 Type de dégâts : Tranchants
 Poids : 9,07 kg (20 lb)
@@ -7267,7 +7267,7 @@ Bonus d’attaque : +5
 Enchantement : +5
 Type de dégâts : Contondants
 Spécial :
-  Loyal : +4d6 de dégâts contre les créatures chaotiques. Considérée comme une arme d’alignement loyal.
+  Loyale : +4d6 de dégâts contre les créatures chaotiques. Considérée comme une arme d’alignement loyal.
   Sort : lance Injonction suprême (au niveau 30) 3/jour
 Poids : 1,36 kg (3 lb)
 Compétence : Arme courante, masse
@@ -7395,7 +7395,7 @@ Bonus d’attaque : +5 contre les trolls
 Enchantement : +1
 Type de dégâts : Contondants
 Spécial :
-  Flammes : +1d4 de dégâts du feu
+  Feu : +1d4 de dégâts du feu
   Corrosion : +1d4 de dégâts d’acide
 Compétence : Arme courante, masse
 Type d’arme : À une main~
@@ -7450,7 +7450,7 @@ Bonus d’attaque : +2
 Enchantement : +2
 Type de dégâts : Contondants
 Spécial :
-  Explosion: +2d6 de dégâts de feu et 10% de chances d’infliger 1d10 supplémentaires de dégâts de feu
+  Feu intense: +2d6 de dégâts de feu et 10% de chances d’infliger 1d10 supplémentaires de dégâts de feu
   Combustion : 50% de chances de lancer Sang brûlant de Beltyn sur la cible touchée
 Poids : 2,27 kg (5 lb)
 Compétence : Arme courante, masse
@@ -7465,7 +7465,7 @@ Bonus d’attaque : +5 contre les trolls
 Enchantement : +1
 Type de dégâts : Contondants
 Spécial :
-  Flammes : +1d4 de dégâts du feu
+  Feu : +1d4 de dégâts du feu
   Corrosion : +1d4 de dégâts d’acide
 Compétence : Arme courante, masse
 Type d’arme : À une main~
@@ -7520,7 +7520,7 @@ Bonus d’attaque : +2
 Enchantement : +2
 Type de dégâts : Contondants
 Spécial :
-  Explosion: +2d6 de dégâts de feu et 10% de chances d’infliger 1d10 supplémentaires de dégâts de feu
+  Feu intense: +2d6 de dégâts de feu et 10% de chances d’infliger 1d10 supplémentaires de dégâts de feu
   Combustion : 50% de chances de lancer le sort Sang brûlant de Beltyn sur la cible
 Poids : 2,27 kg (5 lb)
 Compétence : Arme courante, masse
@@ -7537,7 +7537,7 @@ Bonus d’attaque : +3
 Enchantement : +3
 Type de dégâts : Contondants
 Spécial :
-  Vitesse : Une attaque supplémentaire par round
+  Rapidité : Une attaque supplémentaire par round
   Sort : 15 % de chances de lancer le sort Émotion : Terreur sur la cible pendant 5 rounds (DD de Volonté de 19)
   Sort : 5 % de chances de lancer le sort Confusion sur la cible pendant 9 rounds (DD de Volonté de 19)
 Poids : 1,36 kg (3 lb)
@@ -7555,7 +7555,7 @@ Bonus d’attaque : +5
 Enchantement : +5
 Type de dégâts : Contondants
 Spécial :
-  Vitesse : Deux attaques supplémentaires par round
+  Rapidité : Deux attaques supplémentaires par round
   Sort : 20 % de chances de lancer le sort Émotion : Terreur sur la cible pendant 5 rounds (DD de Volonté de 26)
   Sort : 10 % de chances de lancer le sort Confusion sur la cible pendant 9 rounds (DD de Volonté de 26)
 Poids : 1,36 kg (3 lb)
@@ -7610,7 +7610,7 @@ Enchantement : +5
 Type de dégâts : Contondants
 Spécial :
   Dissipation majeure : lance Dissipation de la magie sur la cible (DD de Volonté de 38)
-  Coup certain (infaillible) : cette arme est considérée comme +5 pour les créatures qui requièrent une arme magique pour être touchées
+  Infaillible : cette arme est considérée comme +5 pour les créatures qui requièrent une arme magique pour être touchées
 Poids : 5,44 kg (12 lb)
 Compétence : Arme courante, masse
 Type d’arme : À une main~
@@ -7626,7 +7626,7 @@ Type de dégâts : Contondants
 Spécial :
   Considérée comme une arme d’alignement bon
   Sort : 33 % de chances de lancer une variante de Châtiment sacré sur la cible à chaque coup réussi (créatures maléfiques uniquement ; 6d6 de dégâts magiques et cécité pendant un round, jet de Réflexes avec un DD de 30 pour la moitié des dégâts et pour annuler la cécité)
-  Coup certain (infaillible) : cette arme est considérée comme +5 pour les créatures qui requièrent une arme magique pour être touchées
+  Infaillible : cette arme est considérée comme +5 pour les créatures qui requièrent une arme magique pour être touchées
 Poids : 5,44 kg (12 lb)
 Compétence : Arme courante, masse
 Type d’arme : À une main~
@@ -7643,7 +7643,7 @@ Spécial :
   Considérée comme une arme d’alignement bon
   Incinération des morts-vivants : +2d6 points de dégâts de feu contre les morts-vivants
   Destruction : tous les morts-vivants et extérieurs touchés par cette arme doivent réussir un jet de Vigueur (DD de 17) sous peine d’être détruits.
-  Coup certain (infaillible) : Cette arme est considérée comme +5 pour ce qui est des créatures qui requièrent une arme magique pour être touchées.
+  Infaillible : Cette arme est considérée comme +5 pour ce qui est des créatures qui requièrent une arme magique pour être touchées.
 Poids : 5,44 kg (12 lb)
 Compétence : Arme courante, masse
 Type d’arme : À une main~
@@ -7695,7 +7695,7 @@ Type d’arme : À une main~
 @11435	= ~Main de Fer d’Ohanion +3~
 //@11436	= ~Vous pouvez conserver la description de l’objet, si vous n’avez pas besoin de la modifier.~
 //@11437	= ~Bénédiction de la Vestale de la Lune~
-@11438	= ~Bénédiction de la Vestale de la Lune ressemble à une masse d’armes normale, mais elle inflige de terribles dégâts aux morts-vivants. On ne sait pas grand-chose de l’origine de cette arme, sinon qu’elle aurait été créée par une prêtresse de Séluné, déesse de la lune. Les membres du culte réfutent toutefois cette théorie, en faisant remarquer qu’ils sont impuissants face aux morts-vivants et qu’aucun d’eux ne pourrait donc fabriquer une telle arme, mais certains érudits expliquent que c’est justement pour cette raison que la masse a été créée, afin d’offrir aux prêtres de Séluné le moyen de vaincre des créatures contre lesquelles ils sont généralement sans défense. Mais cette théorie oublie d’expliquer comment la masse aurait pu être créée.
+@11438	= ~Bénédiction de la Dame de la Lune ressemble à une masse d’armes normale, mais elle inflige de terribles dégâts aux morts-vivants. On ne sait pas grand-chose de l’origine de cette arme, sinon qu’elle aurait été créée par une prêtresse de Séluné, déesse de la lune. Les membres du culte réfutent toutefois cette théorie, en faisant remarquer qu’ils sont impuissants face aux morts-vivants et qu’aucun d’eux ne pourrait donc fabriquer une telle arme, mais certains érudits expliquent que c’est justement pour cette raison que la masse a été créée, afin d’offrir aux prêtres de Séluné le moyen de vaincre des créatures contre lesquelles ils sont généralement sans défense. Mais cette théorie oublie d’expliquer comment la masse aurait pu être créée.
 
 PARAMÈTRES :
 
@@ -7754,7 +7754,7 @@ Type d’arme : À une main~
 //@11458	= ~Vous pouvez conserver la description de l’objet, si vous n’avez pas besoin de la modifier.~
 //@11459	= ~Morgenstern +2~
 //@11460	= ~Vous pouvez conserver la description de l’objet, si vous n’avez pas besoin de la modifier.~
-@11461	= ~Étoile étourdissante de Vitesse +4~
+@11461	= ~Étoile étourdissante de Rapidité +4~
 @11462	= ~La morgenstern est faite d’un manche en bois surmonté d’une tête en métal couverte de pointes et mesure en général 1,20 m de long.  . Cette arme-ci se termine par une tête en or enchanté, pour améliorer ses performances et être plus dur que l’or habituel.
 
 PARAMÈTRES :
@@ -7764,7 +7764,7 @@ Bonus d’attaque : +4
 Enchantement : +4
 Type de dégâts : Contondants
 Spécial :
-  Vitesse : 2 attaques supplémentaires par round de combat
+  Rapidité : 2 attaques supplémentaires par round de combat
   Étourdissement : 25% de chances pour que la cible soit étourdie pour 1/2 round (DD de Vigueur de 30)
 Poids : 3,63 kg (8 lb)
 Compétence : Arme courante, masse
@@ -7854,12 +7854,12 @@ Bonus d’attaque : +1
 Enchantement : +1
 Type de dégâts : Contondants
 Spécial :
-  Sacrée : +2d6 de dégâts contre les créatures maléfiques. Considérée comme une arme d’alignement bon.
+  Sainte : +2d6 de dégâts contre les créatures maléfiques. Considérée comme une arme d’alignement bon.
 Poids : 3,63 kg (8 lb)
 Compétence : Arme courante, masse
 Type d’arme : À une main~
 @11479	= ~Gloire du Matin +2~
-@11480	= ~Gloire du Matin est une arme de très belle facture. Sa tête en mithril se hérisse de pointes en acier dorées à bout arrondi, tandis que son manche, taillé dans le chêne, a été renforcé par une barre d’acier glissée en son centre. Enfin, son pommeau s’orne d’un sceau représentant le soleil levant.
+@11480	= ~Gloire du Matin est une arme de très belle facture. Sa tête en mithral se hérisse de pointes en acier dorées à bout arrondi, tandis que son manche, taillé dans le chêne, a été renforcé par une barre d’acier glissée en son centre. Enfin, son pommeau s’orne d’un sceau représentant le soleil levant.
 
 Cette arme appartenait autrefois à un prêtre de Lathandre, dieu du renouveau et des naissances. Elle est connue pour ses pouvoirs de guérison. L’arme peut lancer le sort Restauration trois fois par jour ou Soins intensifs une fois par jour.
 
@@ -7878,7 +7878,7 @@ Poids : 3,63 kg (8 lb)
 Compétence : Arme courante, masse
 Type d’arme : À une main~
 @11481	= ~Cadeau de Lathandre +5~
-@11482	= ~Le Cadeau de Lathandre est une arme de très belle facture. Sa tête en mithril se hérisse de pointes en acier dorées et au bout arrondi, tandis que son manche, taillé dans le chêne, a été renforcé par une barre d’acier glissée en son centre. Enfin, son pommeau s’orne d’un sceau représentant le soleil levant.
+@11482	= ~Le Cadeau de Lathandre est une arme de très belle facture. Sa tête en mithral se hérisse de pointes en acier dorées et au bout arrondi, tandis que son manche, taillé dans le chêne, a été renforcé par une barre d’acier glissée en son centre. Enfin, son pommeau s’orne d’un sceau représentant le soleil levant.
 
 Cette arme appartenait autrefois à un prêtre de Lathandre, dieu du renouveau et des naissances. Elle est connue pour ses pouvoirs de guérison. L’arme peut lancer le sort Guérison suprême trois fois par jour ou Bouclier suprême de Lathandre une fois par jour.
 
@@ -8078,7 +8078,7 @@ Enchantement : +5
 Type de dégâts : Contondants
 Spécial :
   Faiblesse contondante : chaque coup réduit la résistance aux dégâts contondants de la cible de 3 pendant 3 rounds (cumulable, sans jet de sauvegarde)
-  Coup certain (infaillible) : cette arme est considérée comme +5 pour les créatures qui requièrent une arme magique pour être touchées.
+  Infaillible : cette arme est considérée comme +5 pour les créatures qui requièrent une arme magique pour être touchées.
 Poids : 2,27 kg (5 lb)
 Compétence : Arme de guerre, fléau
 Type d’arme : À une main~
@@ -8458,11 +8458,11 @@ Bonus d’attaque : +3
 Enchantement : +3
 Type de dégâts : Contondants
 Spécial 1 :
-  Corrosion : +1d6 de dégâts d’acide et 30% de chances d’infliger 1d10 de dégâts supplémentaires d’acide
+  Corrosion intense : +1d6 de dégâts d’acide et 30% de chances d’infliger 1d10 de dégâts supplémentaires d’acide
 Spécial 2 :
   Feu intense : +1d6 de dégâts du feu et 20% de chances d’infliger 2d10 de dégâts supplémentaires de feu
 Spécial 3 :
-  Froid glacial : +1d6 de dégâts du froid et 10% de chances d’infliger 3d10 de dégâts supplémentaires de froid
+  Froid intense : +1d6 de dégâts du froid et 10% de chances d’infliger 3d10 de dégâts supplémentaires de froid
 Poids : 3,18 kg (7 lb)
 Compétence : Arme de guerre, marteau
 Type d’arme : À une main~
@@ -8490,18 +8490,18 @@ Enchantement : +5
 Type de dégâts : Contondants
 Spécial 1 :
   Impact : augmente les chances de réussir un coup critique
-  Corrosion : +1d6 de dégâts d’acide et 60% de chances d’infliger 2d10 supplémentaires d’acide
+  Corrosion intense : +1d6 de dégâts d’acide et 60% de chances d’infliger 2d10 supplémentaires d’acide
 Spécial 2 :
   Impact : augmente les chances de réussir un coup critique
   Feu intense : +1d6 de dégâts du feu et 40% de chances d’infliger 4d10 supplémentaires du feu
 Spécial 3 :
   Impact : augmente les chances de réussir un coup critique
-  Froid glacial : +1d6 de dégâts du froid et 20% de chances d’infliger 6d10 supplémentaires du froid
+  Froid intense : +1d6 de dégâts du froid et 20% de chances d’infliger 6d10 supplémentaires du froid
 Poids : 3,18 kg (7 lb)
 Compétence : Arme de guerre, marteau
 Type d’arme : À une main~
 @11587	= ~Appel des Tempêtes +3~
-@11588	= ~La tête de ce lourd marteau est en adamantium et son manche en chêne est doté d’une épaisse poignée en cuir traité. Une pointe en mithril a également été fixée au manche, à l’endroit où celui-ci rejoint la tête. Le marteau luit d’un éclat bleu.
+@11588	= ~La tête de ce lourd marteau est en adamantium et son manche en chêne est doté d’une épaisse poignée en cuir traité. Une pointe en mithral a également été fixée au manche, à l’endroit où celui-ci rejoint la tête. Le marteau luit d’un éclat bleu.
 
 Comme son nom l’indique, Appel des Tempêtes peut faire appel au pouvoir de l’orage, ce qui permet à son possesseur de lancer des décharges électriques et des éclairs. Cette arme est l’une des nombreuses créations de Braegar, le célèbre forgeron Nain de Profondorn.
 
@@ -8518,7 +8518,7 @@ Poids : 3,18 kg (7 lb)
 Compétence : Arme de guerre, marteau
 Type d’arme : À une main~
 @11589	= ~Marteau de Foudre +5~
-@11590	= ~La tête de ce lourd marteau est en adamantium et son manche en chêne est doté d’une épaisse poignée en cuir traité. Une pointe en mithril a également été fixée au manche, à l’endroit où celui-ci rejoint la tête. Le marteau luit d’un éclat bleu.
+@11590	= ~La tête de ce lourd marteau est en adamantium et son manche en chêne est doté d’une épaisse poignée en cuir traité. Une pointe en mithral a également été fixée au manche, à l’endroit où celui-ci rejoint la tête. Le marteau luit d’un éclat bleu.
 
 Comme son nom l’indique, le Marteau de Foudre peut faire appel au pouvoir de l’orage. C’est l’une des nombreuses armes que l’on doit à Braegar, le célèbre forgeron nain de Profondorn.
 
@@ -8625,7 +8625,7 @@ Poids : 3,18 kg (7 lb)
 Compétence : Arme de guerre, marteau
 Type d’arme : À une main~
 //@11603	= ~Brutal Impact~
-@11604	= ~Lorsqu’il a atteint le rang de tyrannar (grand prêtre) de la Légion de la Chimère, Brutai Mar a automatiquement reçu le terrible marteau de guerre Brutal Impact en guise de récompense.
+@11604	= ~Lorsqu’il a atteint le rang de tyrannar (grand prêtre) de la Légion de la Chimère, Brutai Mar a automatiquement reçu le terrible marteau de guerre Impact Brutal en guise de récompense.
 
 Le manche finement ciselé de cette arme montre plusieurs représentations de Iyachtu Xvim repoussant une horde de paladins. Sa tête en mithral est plus large que celle de la plupart des autres marteaux de guerre, et pourtant son poids reste le même. Comme toutes les armes enchantées à l’aide des sorts propres au clergé de Xvim, sa tête de métal noire semble absorber la lumière.
 
@@ -8639,13 +8639,13 @@ Enchantement : +3
 Type de dégâts : Contondants
 Spécial :
  Impact : augmente les chances de réussir un coup critique
- Corrosion : +1d6 points de dégâts d’acide à chaque coup, avec 10 % de chances d’infliger 2d10 points de dégâts d’acide supplémentaires
+ Corrosion intense : +1d6 points de dégâts d’acide à chaque coup, avec 10 % de chances d’infliger 2d10 points de dégâts d’acide supplémentaires
  Force : bonus de +3
 Poids : 3,18 kg (7 lb)
 Compétence : Arme de guerre, marteau
 Type d’arme : À une main~
 //@11605	= ~Brutal Impact de Xvim~
-@11606	= ~Lorsqu’il a atteint le rang de tyrannar (grand prêtre) de la Légion de la Chimère, Brutai Mar a automatiquement reçu le terrible marteau de guerre Brutal Impact de Xvim en guise de récompense.
+@11606	= ~Lorsqu’il a atteint le rang de tyrannar (grand prêtre) de la Légion de la Chimère, Brutai Mar a automatiquement reçu le terrible marteau de guerre Impact Brutal de Xvim en guise de récompense.
 
 Le manche finement ciselé de cette arme montre plusieurs représentations de Iyachtu Xvim repoussant une horde de paladins. Sa tête en mithral est plus large que celle de la plupart des autres marteaux de guerre, et pourtant son poids reste le même. Comme toutes les armes enchantées à l’aide des sorts propres au clergé de Xvim, sa tête de métal noire semble absorber la lumière.
 
@@ -8659,7 +8659,7 @@ Enchantement : +5
 Type de dégâts : Contondants
 Spécial :
   Impact : augmente les chances de réussir un coup critique
-  Corrosion : +2d6 points de dégâts d’acide à chaque coup, avec 10 % de chances d’infliger 4d10 points de dégâts d’acide supplémentaires
+  Corrosion intense : +2d6 points de dégâts d’acide à chaque coup, avec 10 % de chances d’infliger 4d10 points de dégâts d’acide supplémentaires
  Force : bonus de +5
 Poids : 3,18 kg (7 lb)
 Compétence : Arme de guerre, marteau
@@ -8707,7 +8707,7 @@ PARAMÈTRES :
 Dégâts : 1d4
 Type de dégâts : Projectile (perforant)
 Spécial :
-  Hémorragie : inflige 1 point de dégâts supplémentaire par round pendant 10 rounds (jet de vigueur avec un DD de 22 pour annuler).
+  Sanglante : inflige 1 point de dégâts supplémentaire par round pendant 10 rounds (jet de vigueur avec un DD de 22 pour annuler).
 Poids : 0
 Compétence : Arme courante, projectile
 Type d’arme : À une main~
@@ -8721,7 +8721,7 @@ Bonus d’attaque : +5
 Enchantement : +5
 Type de dégâts : Projectile (perforants)
 Spécial :
-  Vitesse : 4 attaques supplémentaires par round de combat. Ces attaques peuvent ignorer le plafond de cinq attaques par round.
+  Rapidité : 4 attaques supplémentaires par round de combat. Ces attaques peuvent ignorer le plafond de cinq attaques par round.
 Poids : 0
 Compétence : Arme courante, projectile
 Type d’arme : À une main~
@@ -8736,8 +8736,8 @@ Enchantement : +1
 Type de dégâts : Projectile (perforants)
 Spécial :
   Aucun bonus de Force aux dégâts (pas de bonus de Dextérité aux dégâts pour les halfelins pieds-légers non plus)
-  Vitesse : nombre d’attaques par round doublé, pouvant ignorer la limite de cinq attaques par round
-  Retour : revient à son utilisateur
+  Rapidité : nombre d’attaques par round doublé, pouvant ignorer la limite de cinq attaques par round
+  Boomerang : revient à son utilisateur
 Poids : 0
 Compétence : Arme courante, projectile
 Type d’arme : À une main~
@@ -8750,7 +8750,7 @@ Dégâts : 1d4
 Type de dégâts : Projectile (perforants)
 Spécial :
   Venin : +2 points de dégâts du poison par seconde pendant 6 secondes (DD de Vigueur de 18)
-  Retour : revient à son utilisateur
+  Boomerang : revient à son utilisateur
 Poids : 0
 Compétence : Arme courante, projectile
 Type d’arme : À une main~
@@ -8764,7 +8764,7 @@ Bonus d’attaque : +1
 Enchantement : +1
 Type de dégâts : Projectile (perforants)
 Spécial :
-  Flammes : +1d6 de dégâts du feu
+  Feu : +1d6 de dégâts du feu
 Poids : 0
 Compétence : Arme courante, projectile
 Type d’arme : À une main~
@@ -8777,11 +8777,11 @@ Dégâts : 1d4
 Type de dégâts : Projectile (perforants)
 Spécial :
  Froid : +1d4 de dégâts du froid
- Retour : revient à son utilisateur
+ Boomerang : revient à son utilisateur
 Poids : 0
 Compétence : Arme courante, projectile
 Type d’arme : À une main~
-@11645	= ~Dard électrique~
+@11645	= ~Dard de Foudre~
 @11646	= ~Le dard est une flèche de petite taille qui se lance à la main. Des lignes de puissance ont été tracées avec soins sur celui-ci.
 
 PARAMÈTRES :
@@ -8789,7 +8789,7 @@ PARAMÈTRES :
 Dégâts : 1d4
 Type de dégâts : Projectile (perforants)
 Spécial :
-  Décharge : 25% de chances d’infliger +2d6 de dégâts électriques
+  Foudre : 25% de chances d’infliger +2d6 de dégâts électriques
 Poids : 0
 Compétence : Arme courante, projectile
 Type d’arme : À une main~
@@ -8822,7 +8822,7 @@ Compétence : Arme courante, projectile
 Type d’arme : À une main~
 @11661	= ~Dard de verre +1~
 //@11662	= ~Vous pouvez conserver la description de l’objet, si vous n’avez pas besoin de la modifier.~
-@11663	= ~Dards de Folie +1~
+@11663	= ~Dard d’Engouement +1~
 @11664	= ~Le dard est une flèche de petite taille qui se lance à la main. De fines runes argentées ont été gravées sur celui-ci pour en améliorer les performances.
 
 PARAMÈTRES :
@@ -8836,7 +8836,7 @@ Spécial :
 Poids : 0
 Compétence : Arme courante, projectile
 Type d’arme : À une main~
-@11665	= ~Dard de Flammes +5~
+@11665	= ~Dard de Feu +5~
 //@11666	= ~Vous pouvez conserver la description de l’objet, si vous n’avez pas besoin de la modifier.~
 @11667	= ~Dard acéré +5~
 @11668	= ~Le dard est une flèche de petite taille qui se lance à la main. Des lignes de puissance ont été tracées avec soins sur celui-ci.
@@ -8915,7 +8915,7 @@ Type de dégâts : Projectile (perforants)
 Spécial :
   Dissipation : 50 % de chances de lancer Dissipation de la magie sur la cible (jet de Volonté de DD 18 pour résister).
   Cécité : le porteur a 10 % de chances de perdre la vue (jet de Vigueur de DD 10 pour résister).
-  Retour : le dard revient dans la main de son propriétaire.
+  Boomerang : le dard revient dans la main de son propriétaire.
 Poids : 0,45 kg (1 lb)
 Compétence : Arme courante, projectile
 Type d’arme : À une main~
@@ -8933,7 +8933,7 @@ Type de dégâts : Projectile (perforants)
 Spécial :
   Dissipation de la magie : dissipe la magie sur la cible (Volonté, DD 27, annule).
   Cécité : 20 % de chances d’aveugler la cible (Vigueur, DD 20, annule) et 10 % de chances d’aveugler le porteur (Vigueur, DD 10, annule).
-  Retour : revient à son utilisateur
+  Boomerang : revient à son utilisateur
 Poids : 0,45 kg (1 lb)
 Compétence : Arme courante, projectile
 Type d’arme : À une main~
@@ -9103,7 +9103,7 @@ Spécial :
 Poids : 0,45 kg (1 lb)
 Compétence : Arme de guerre, arc
 Type d’arme : À deux mains~
-@11721	= ~Tueur de lapins +2~
+@11721	= ~Percelièvres +2~
 @11722	= ~Herrian Petitertre, célèbre chasseur halfelin, était connu pour sa faculté à abattre un très grand nombre de lapins en une même journée. On lui demanda souvent de faire la preuve de ses capacités en s’attaquant à un gibier plus dangereux, mais il persistait à ne chasser que les lapins. Finalement, un noble chasseur elfe, Shidan Imraith, le défia en 1197 CV. Quand Herrian l’emporta, le fier elfe entra dans une telle rage qu’il ordonna à ses hommes de tuer le halfelin. Shidan fut jugé pour cet acte barbare et sa famille sombra dans la disgrâce, mais jamais l’arc d’Herrian ne fut retrouvé.
 
 PARAMÈTRES :
@@ -9111,12 +9111,12 @@ PARAMÈTRES :
 Dégâts : +2 (projectile)
 Bonus d’attaque : +2
 Spécial :
-  Vitesse : 2 attaques supplémentaires par round
+  Rapidité : 2 attaques supplémentaires par round
   Spécial : portée réduite par rapport aux autres arcs
 Poids : 0,45 kg (1 lb)
 Compétence : Arme de guerre, arc
 Type d’arme : À deux mains~
-@11723	= ~Tueur de lapins furieux +3~
+@11723	= ~Transpercelièvres +3~
 @11724	= ~Herrian Petitertre, célèbre chasseur halfelin, était connu pour sa faculté à abattre un très grand nombre de lapins en une même journée. On lui demanda souvent de faire la preuve de ses capacités en s’attaquant à un gibier plus dangereux, mais il persistait à ne chasser que les lapins. Finalement, un noble chasseur elfe, Shidan Imraith, le défia en 1197 CV. Quand Herrian l’emporta, le fier elfe entra dans une telle rage qu’il ordonna à ses hommes de tuer le halfelin. Shidan fut jugé pour cet acte barbare et sa famille sombra dans la disgrâce, mais jamais l’arc d’Herrian ne fut retrouvé.
 
 PARAMÈTRES :
@@ -9124,7 +9124,7 @@ PARAMÈTRES :
 Dégâts : +3 (projectile)
 Bonus d’attaque : +3
 Spécial :
-  Vitesse : 3 attaques supplémentaires par round
+  Rapidité : 3 attaques supplémentaires par round
   Spécial : portée réduite par rapport aux autres arcs
 Poids : 0,45 kg (1 lb)
 Compétence : Arme de guerre, arc
@@ -9305,7 +9305,7 @@ PARAMÈTRES :
 Dégâts : +2 (projectile)
 Bonus d’attaque : +1
 Spécial :
- Décharge : les flèches tirées par cet arc infligent +1d4 de dégâts d’électricité.
+ Foudre : les flèches tirées par cet arc infligent +1d4 de dégâts d’électricité.
 Poids : 1,36 kg (3 lb)
 Compétence : Arme de guerre, arc
 Type d’arme : À deux mains~
@@ -9346,7 +9346,7 @@ Poids : 1,36 kg (3 lb)
 Compétence : Arme de guerre, arc
 Type d’arme : À deux mains~
 
-@11763	= ~Vol de Sophia +2~
+@11763	= ~Fuite de Sophia +2~
 @11764	= ~Cet arc long est devenu légendaire dans les citadelles agitées de la Côte des Épées, et les mythes qui l’entourent sont le sujet de maintes conversations dans les tavernes de la côte balayée par les vents. S’il faut en croire l’histoire qui revient le plus souvent, l’arc tire son nom du rôle crucial qu’il a joué dans l’évasion d’une jeune femme prénommée Sophia, qui devait épouser le fils du duc Hugh Gladegrin (fils que l’on dit très laid et auquel on attribue un insupportable caractère, comme de bien entendu). De son côté, Sophia était persuadée qu’elle était destinée à se marier à l’un des archers du duc, un jeune homme blond et séduisant qui parcourait les environs pour occire d’une seule flèche les monstres qui faisaient régner la terreur. Selon la légende, un des mages transmutateurs de la cour aurait eu pitié de la jeune femme et lancé un sort transformant Sophia en flèche pour une heure. Cela fait, le mage s’arrangea pour que la jeune femme soit tirée depuis les remparts du château jusqu’à un navire attendant au large de la côte, qui pourrait l’emmener vers la liberté.
 
 L’histoire devient plus difficile à reconstituer à partir de ce point, de nombreuses versions disant que Sophia n’aurait jamais réussi à rejoindre le bateau et qu’elle aurait péri noyée après être redevenue humaine à quelques encablures de ce dernier. D’autres racontent que la flèche se serait plantée dans la coque du navire et que Sophia aurait péri étouffée en retrouvant forme humaine. Enfin, certains affirment qu’elles n’auraient jamais été tirée en direction du bateau et qu’elle aurait repris sa forme naturelle, nue, dans le carquois de l’archer. À ce point, cette version dégénère souvent en raison des allusions salaces qui ne manquent jamais de fuser de toutes parts.
@@ -9557,9 +9557,9 @@ Dextérité minimale de 18 requise~
 
 L’Arc de Mithral fut créé à l’apogée de l’alliance entre les Nains et les Elfes du Nord et fut l’un des nombreux objets magiques que les alliés d’alors avaient fabriqué en commun avant la chute de la Main Tranchée et de Profondorn. Sa précision était sans pareille et les Nains le présentèrent comme un gage d’entente cordiale entre les deux communautés. La corde de l’arc aurait même été bénie par l’archimage Elfe Larrel en personne et sa portée semblait illimitée. Il fut longtemps entreposé dans les couloirs de la Main Tranchée comme symbole de l’alliance entre les deux peuples et des bienfaits que celle-ci pouvait apporter.
 
-Mais son cousin, l’Arc d’Or, fut découvert entre les mains d’une horde d’orques qui ravageait les forêts du nord de la Main Tranchée ; les Elfes en prirent ombrage et accusèrent les Nains de vendre leurs reliques communes au plus offrant. Les Nains, furieux, s’emparèrent de l’Arc de Mithril et retournèrent en Profondorn, rompant toute relation avec leurs anciens alliés.
+Mais son cousin, l’Arc d’Or, fut découvert entre les mains d’une horde d’orques qui ravageait les forêts du nord de la Main Tranchée ; les Elfes en prirent ombrage et accusèrent les Nains de vendre leurs reliques communes au plus offrant. Les Nains, furieux, s’emparèrent de l’Arc de Mithral et retournèrent en Profondorn, rompant toute relation avec leurs anciens alliés.
 
-La légende raconte que la corde de l’arc se brisa à l’annonce de la rupture entre les peuples et que l’arme, désormais inutilisable, ait été entreposée dans le Bas Profondorn, observant silencieusement les Nains s’enfoncer toujours plus profondément dans leurs cavernes alors que les hordes de gobelins semaient terreur et destruction dans le Nord. Mais la Horde Noire ne put jamais s’en emparer, malgré ses fréquentes incursions dans Profondorn, et l’Arc de Mithril resta des années parmi les cadavres des Nains, toujours agrippés à leurs armes.
+La légende raconte que la corde de l’arc se brisa à l’annonce de la rupture entre les peuples et que l’arme, désormais inutilisable, ait été entreposée dans le Bas Profondorn, observant silencieusement les Nains s’enfoncer toujours plus profondément dans leurs cavernes alors que les hordes de gobelins semaient terreur et destruction dans le Nord. Mais la Horde Noire ne put jamais s’en emparer, malgré ses fréquentes incursions dans Profondorn, et l’Arc de Mithral resta des années parmi les cadavres des Nains, toujours agrippés à leurs armes.
 
 Personne ne sait vraiment comment il est parvenu jusqu’ici, mais la chose la plus étonnante est encore que sa corde a été restaurée et que l’arc semble pressé d’en découdre. Peut-être y a-t-il encore un espoir pour les elfes et les nains déchus… ou du moins l’occasion de reprendre leurs terres natales, jadis si fières, aux hordes de sang-mêlé qui les menacent.
 
@@ -9772,7 +9772,7 @@ PARAMÈTRES :
 Dégâts : +4 (projectile)
 Bonus d’attaque : +10
 Spécial :
- Vitesse : +1 attaque par round de combat
+ Rapidité : +1 attaque par round de combat
  Les carreaux tirés de cette arbalète confèrent à la cible un malus de -15 aux jets de Réflexes pendant 3 rounds (cumulable, sans jet de sauvegarde)
 Poids : 2,27 kg (5 lb)
 Compétence : Arme courante, arbalète
@@ -10036,7 +10036,7 @@ PARAMÈTRES :
 Dégâts : +4 (projectile)
 Bonus d’attaque : +1
 Spécial :
-  Vitesse : 2 attaques par round de combat
+  Rapidité : 2 attaques par round de combat
 Poids : 8,16 kg (18 lb)
 Compétence : Arme courante, arbalète
 Type d’arme : À deux mains~
@@ -10050,7 +10050,7 @@ PARAMÈTRES :
 Dégâts : +6 (projectile)
 Bonus d’attaque : +2
 Spécial :
-  Vitesse : 3 attaques par round de combat
+  Rapidité : 3 attaques par round de combat
 Poids : 8,16 kg (18 lb)
 Compétence : Arme courante, arbalète
 Type d’arme : À deux mains~
@@ -10064,7 +10064,7 @@ PARAMÈTRES :
 Dégâts : +4 (projectile)
 Bonus d’attaque : +1
 Spécial :
-   Vitesse : 3 attaques par round de combat
+   Rapidité : 3 attaques par round de combat
 Poids : 9,07 kg (20 lb)
 Compétence : Arme courante, arbalète
 Type d’arme : À deux mains~
@@ -10078,7 +10078,7 @@ PARAMÈTRES :
 Dégâts : +6 (projectile)
 Bonus d’attaque : +2
 Spécial :
-  Vitesse : 4 attaques par round de combat
+  Rapidité : 4 attaques par round de combat
 Poids : 9,07 kg (20 lb)
 Compétence : Arme courante, arbalète
 Type d’arme : À deux mains~
@@ -10257,7 +10257,7 @@ Type de dégâts : Projectile (perforants)
 Spécial :
   Corrosion : +1d6 points de dégâts d’acide.
 Poids : 0
-Lanceur : arc~
+Arme utilisée : arc~
 @11935	= ~Flèches mordantes +1~
 @11936	= ~La flèche mordante a été conçue pour faire de l’arc une arme encore plus mortelle. La pointe de cette flèche est imprégnée d’un poison mortel qui contamine le système sanguin de la cible et entraîne une lente agonie.
 
@@ -10270,7 +10270,7 @@ Type de dégâts : Projectile (perforants)
 Spécial :
   Venin : +2 points de dégâts de poison par seconde pendant 6 secondes (DD de Vigueur de 16 + deux fois le bonus de Dextérité de l’archer)
 Poids : 0
-Lanceur : arc~
+Arme utilisée : arc~
 //@11937	= ~Flèches de Dissipation de la Magie~
 @11938	= ~La flèche de dissipation de la magie dissipe, comme son nom l’indique, tous les enchantements magiques qui affectent la cible.
 
@@ -10303,9 +10303,9 @@ Bonus d’attaque : +1
 Enchantement : +1
 Type de dégâts : Projectile (perforants)
 Spécial :
-  Givre : +1d6 points de dégâts de froid.
+  Froid : +1d6 points de dégâts de froid.
 Poids : 0
-Lanceur : arc~
+Arme utilisée : arc~
 @11943	= ~Flèches perforantes +3~
 @11944	= ~La flèche perforante est plus longue et plus fine que les autres et a été enchantée pour perforer les armures et transpercer le cœur de l’ennemi. Elle inflige des dégâts perforants plutôt que des dégâts de projectiles.
 
@@ -10364,7 +10364,7 @@ Bonus d’attaque : +1
 Enchantement : +1
 Type de dégâts : Projectile (perforants)
 Spécial :
- Acérées : augmente les chances d’infliger un coup critique
+ Acérée : augmente les chances d’infliger un coup critique
 Poids : 0
 Arme utilisée : arc~
 //@11953	= ~Flèches étourdissantes +1~
@@ -10411,9 +10411,9 @@ PARAMÈTRES :
 Dégâts : 1d6
 Type de dégâts : Projectile (perforant)
 Spécial :
-  Hémorragie : inflige 1 point de dégâts supplémentaire par round pendant 10 rounds (jet de Vigueur pour annuler) (DD de Vigueur de 22).
+  Sanglante : inflige 1 point de dégâts supplémentaire par round pendant 10 rounds (jet de Vigueur pour annuler) (DD de Vigueur de 22).
 Poids : 0
-Lanceur : arc~
+Arme utilisée : arc~
 //@11971	= ~Flèches chercheuses~
 //@11972	= ~Vous pouvez conserver la description de l’objet, si vous n’avez pas besoin de la modifier.~
 @11973	= ~Flèches d’Alicorne +3~
@@ -10439,9 +10439,9 @@ Bonus d’attaque : +1
 Enchantement : +1
 Type de dégâts : Projectile (perforants)
 Spécial :
-  Décharge : +1d6 points de dégâts d’électricité.
+  Foudre : +1d6 points de dégâts d’électricité.
 Poids : 0
-Lanceur : arc~
+Arme utilisée : arc~
 
 //@11977	= ~Carreau~
 //@11978	= ~Vous pouvez conserver la description de l’objet, si vous n’avez pas besoin de la modifier.~
@@ -10461,9 +10461,9 @@ Bonus d’attaque : +1
 Enchantement : +1
 Type de dégâts : Projectile (perforants)
 Spécial :
-  Décharge : +1d6 points de dégâts d’électricité.
+  Foudre : +1d6 points de dégâts d’électricité.
 Poids : 0
-Lanceur : Arbalète~
+Arme utilisée : Arbalète~
 @11987	= ~Carreau de Silence +1~
 @11988	= ~Les érudits en magie reconnaissent assez facilement ces carreaux d’arbalète, en raison de leur fonction et des couleurs de leur décoration. La tristement célèbre "Bande de la Clef" était un groupe de combattants occultes méconnus, dont le seul but était de ne pas laisser de textes magiques maléfiques tomber entre les mains de personnes mal intentionnées. Leur bande délaissait l’arc au profit de l’arbalète, qu’ils pouvaient armer à l’avance et donc utiliser sans délai. Le chef de cette bande, un homme mince et moustachu du nom de Heglyf, commanda une grande quantité de ces carreaux à des prêtres de Déneïr.
 
@@ -10489,7 +10489,7 @@ Type de dégâts : Projectile (perforants)
 Spécial :
   Étourdissement Quasi Certain : La cible est étourdie pendant 1/2 round de combat (DD de Vigueur de 40)
 Poids : 0
-Lanceur : Arbalète~
+Arme utilisée : Arbalète~
 //@11991	= ~Carreaux de Givre +1~
 @11992	= ~Les carreaux sont les munitions utilisées par l’arbalète, et ce quelle que soit sa taille. Ces carreaux sont enchantés de façon à améliorer leur précision en vol, comme s’ils étaient guidés par magie vers leur cible.
 
@@ -10500,9 +10500,9 @@ Bonus d’attaque : +1
 Enchantement : +1
 Type de dégâts : Projectile (perforants)
 Spécial :
-  Givre : +1d6 points de dégâts de froid.
+  Froid : +1d6 points de dégâts de froid.
 Poids : 0
-Lanceur : Arbalète~
+Arme utilisée : Arbalète~
 //@11993	= ~Carreaux de Flammes +1~
 @11994	= ~Les carreaux sont les munitions utilisées par l’arbalète, et ce quelle que soit sa taille. Ces carreaux sont enchantés de façon à améliorer leur précision en vol, comme s’ils étaient guidés par magie vers leur cible.
 
@@ -10513,9 +10513,9 @@ Bonus d’attaque : +1
 Enchantement : +1
 Type de dégâts : Projectile (perforants)
 Spécial :
-  Flammes : +1d6 points de dégâts de feu.
+  Feu : +1d6 points de dégâts de feu.
 Poids : 0
-Lanceur : Arbalète~
+Arme utilisée : Arbalète~
 //@11995	= ~Carreaux corrosifs +1~
 @11996	= ~Les carreaux sont les munitions utilisées par l’arbalète, et ce quelle que soit sa taille. Ces carreaux sont enchantés de façon à améliorer leur précision en vol, comme s’ils étaient guidés par magie vers leur cible.
 
@@ -10528,7 +10528,7 @@ Type de dégâts : Projectile (perforants)
 Spécial :
   Corrosion : +1d6 points de dégâts d’acide.
 Poids : 0
-Lanceur : Arbalète~
+Arme utilisée : Arbalète~
 //@11997	= ~Carreau +5~
 //@11998	= ~Vous pouvez conserver la description de l’objet, si vous n’avez pas besoin de la modifier.~
 //@11999	= ~Carreau +4~
@@ -10565,7 +10565,7 @@ Enchantement : +1
 Type de dégâts : Projectile (contondants)
 Spécial :
   Boomerang : revient à son utilisateur
-  Flammes : +1d6 de dégâts du feu
+  Feu : +1d6 de dégâts du feu
 Poids : 0
 Arme utilisée : fronde~
 @12013	= ~Billes de Renvoi des Morts-vivants +1~
@@ -10580,7 +10580,7 @@ Type de dégâts : Projectile (contondants)
 Spécial :
   Renvoi des morts-vivants : lorsqu’il touche une créature morte-vivante, ce projectile la force à subir un Renvoi des morts-vivants, comme si le lanceur venait de tenter de la repousser.
 Poids : 0
-Lanceur : Fronde~
+Arme utilisée : Fronde~
 @12015	= ~Billes étourdissantes +1~
 @12016	= ~Cette bille a été imprégnée d’énergie magique, ce qui la rend un peu plus équilibrée et légère.
 
@@ -10594,7 +10594,7 @@ Spécial :
   Étourdissement : 50% de chances que la cible soit étourdie pour 1/2 round de combat (DD de Vigueur de 15)
 Poids : 0
 Arme utilisée : fronde~
-@12017	= ~Billes d’Explosion Corrosive +1~
+@12017	= ~Billes de Corrosion Intense +1~
 @12018	= ~Cette bille a été imprégnée d’énergie magique, ce qui la rend un peu plus équilibrée et légère.
 
 PARAMÈTRES :
@@ -10604,9 +10604,9 @@ Bonus d’attaque : +1
 Enchantement : +1
 Type de dégâts : Projectile (contondants)
 Spécial :
-  Corrosion : +1d6 de dégâts d’acide et 30% de chances d’infliger 1d10 de dégâts d’acide supplémentaires
+  Corrosion intense : +1d6 de dégâts d’acide et 30% de chances d’infliger 1d10 de dégâts d’acide supplémentaires
 Poids : 0
-Lanceur : Fronde~
+Arme utilisée : Fronde~
 @12019	= ~Billes d’Impact +2~
 @12020	= ~Cette bille a été imprégnée d’énergie magique, ce qui la rend un peu plus équilibrée et légère.
 
@@ -10634,7 +10634,7 @@ Type de dégâts : Projectile (contondants)
 Spécial :
   Bannissement : bannit les créatures invoquées en cas de coup au but (DD de Volonté de 26)
 Poids : 0
-Lanceur : fronde~
+Arme utilisée : fronde~
 ///@12025	= ~Billes étincelantes +1~
 //@12026	= ~Vous pouvez conserver la description de l’objet, si vous n’avez pas besoin de la modifier.~
 //@12027	= ~Billes de Givre +1~
@@ -11434,7 +11434,7 @@ Poids : 3,63 kg (8 lb)~
 PARAMÈTRES :
 
 Spécial :
-  Simultanément : Regain d’assurance, Émotion : Espoir, Émotion : Rage 3/jour
+  Simultanément : Regain d’assurance, Émotion : Espoir, Émotion : rage 3/jour
 Poids : 0,91 kg (2 lb)~
 //@12217	= ~Livre d’Exaltation Glorieuse~
 //@12218	= ~Vous pouvez conserver la description de l’objet, si vous n’avez pas besoin de la modifier.~
@@ -11586,7 +11586,7 @@ PARAMÈTRES :
 
 Absorption d’énergie : draine trois niveaux de la cible (DD de Vigueur de 26)
 Poids : 0,45 kg (1 lb)~
-@12255	= ~Baguette de Rapidité Mineure~
+@12255	= ~Baguette mineure de Rapidité~
 @12256	= ~Les baguettes mesurent en général 40 à 50 cm. Faites d’ivoire, d’os ou de bois, elles sont fragiles. Leurs extrémités sont souvent renforcées par du métal, du cristal ou de la pierre. En général, elles sont conservées dans des étuis de bois précieux.
 
 Les baguettes disposent d’un nombre de charges et chaque utilisation en consomme une ou plusieurs (selon la baguette). Lorsqu’une baguette utilise sa dernière charge, elle se consume et devient inutilisable.
@@ -11733,7 +11733,7 @@ PARAMÈTRES :
 Permet d’accorder les effets du sort Sanctuaire à une créature pendant 5 rounds.
 Portée : 30 m (100 pieds)
 Poids : 0,45 kg (1 lb)~
-@12291	= ~Baguette de Résistance à la Magie Mineure~
+@12291	= ~Baguette mineure de Résistance à la Magie~
 @12292	= ~Les baguettes mesurent en général 40 à 50 cm. Faites d’ivoire, d’os ou de bois, elles sont fragiles. Leurs extrémités sont souvent renforcées par du métal, du cristal ou de la pierre. En général, elles sont conservées dans des étuis de bois précieux.
 
 Les baguettes disposent d’un nombre de charges et chaque utilisation en consomme une ou plusieurs (selon la baguette). Lorsqu’une baguette utilise sa dernière charge, elle se consume et devient inutilisable.
@@ -11851,7 +11851,7 @@ Dégâts : 1d4
 Bonus d’attaque : +5
 Type de dégâts : Projectile (perforant)
 Poids : 0
-Lanceur : arc~
+Arme utilisée : arc~
 //@12323	= ~Livre de Feuilles~
 @12324	= ~La couverture de cet épais tome est faite d’écorce et ses pages de feuilles pressées. Vous vous demandez comment ce livre tient en un seul morceau car vous ne voyez ni colle, ni reliure.
 
@@ -11905,9 +11905,9 @@ Dégâts : 1d10
 Enchantement : +2
 Type de dégâts : Perforants
 Spécial :
-  Impie : +2d6 points de dégâts contre les créatures bonnes. Considérée comme une arme d’alignement mauvais.
+  Maudite : +2d6 points de dégâts contre les créatures bonnes. Considérée comme une arme d’alignement mauvais.
   Chaotique : +2d6 points de dégâts contre les créatures loyales. Considérée comme une arme d’alignement chaotique.
-  Imprécation : Bonus d’attaque de +2 contre les Elfes et +2d6+2 de dégâts contre les Elfes
+  Tueuse : Bonus d’attaque de +2 contre les Elfes et +2d6+2 de dégâts contre les Elfes
   Vampirique : 1d4 PV sont drainés de la cible et s’ajoutent à ceux du porteur (jet de vigueur pour annuler)
 Poids : 6,35 kg (14 lb)
 Compétence : Arme de guerre, arme d’hast
@@ -11970,7 +11970,7 @@ Spécial :
 Poids : 1,81 kg (4 lb)
 Compétence : Arme de guerre, hache
 Type d’arme : À une main~
-@12427	= ~Carreau d’énergie pure +2~
+@12427	= ~Carreau de Lumière +2~
 @12428	= ~Les carreaux sont les munitions utilisées par l’arbalète, quelle que soit sa taille. Ces carreaux sont enchantés de façon à améliorer leur précision, comme s’ils étaient guidés par magie vers leur cible.
 
 PARAMÈTRES :
@@ -11980,7 +11980,7 @@ Bonus d’attaque : +2
 Enchantement : +2
 Type de dégâts : Projectile (perforants)
 Spécial :
- Énergie pure : ne tient pas compte des bonus d’armure ou de bouclier
+ De lumière : ne tient pas compte des bonus d’armure ou de bouclier
 Poids : 0
 Arme utilisée : arbalète~
 @12429	= ~Bottes de Grande Rapidité~
@@ -12027,7 +12027,7 @@ PARAMÈTRES :
 
 Bonus d’attaque : +3
 Dégâts : +5 de bonus
-Vitesse : 1 attaque supplémentaire par round avec n’importe quelle arme.
+Rapidité : 1 attaque supplémentaire par round avec n’importe quelle arme.
 Poids : 0,91 kg (2 lb)~
 @12441	= ~Arbalète lourde de Carreaux sans fin +10~
 @12442	= ~Une arbalète est un arc monté sur un châssis de bois ou de métal, ce dernier étant appelé un arbrier. L’arc est généralement fait de frêne ou d’if. L’arbalète utilise des carreaux et non des flèches. Une faible lueur bleutée semble émaner de l’affût.
@@ -12049,7 +12049,7 @@ PARAMÈTRES :
 Armure intermédiaire
 Bonus à la CA : +8
 Bonus max de Dextérité : +2
-Malus de jet d’armure : -5
+Pénalité d’armure : -5
 Échec des sorts profanes : 30 %
 Poids : 11,34 kg (25 lb)~
 @12445	= ~Clibanion +3~
@@ -12060,7 +12060,7 @@ PARAMÈTRES :
 Armure lourde
 Bonus à la CA : +9
 Bonus max de Dextérité : +0
-Malus de jet d’armure : -7
+Pénalité d’armure : -7
 Échec des sorts profanes : 40 %
 Poids : 14,52 kg (32 lb)~
 @12447	= ~Cotte de mailles d’Invulnérabilité +3~
@@ -12071,7 +12071,7 @@ PARAMÈTRES :
 Armure intermédiaire
 Bonus à la CA : +8
 Bonus max de Dextérité : +2
-Malus de jet d’armure : -5
+Pénalité d’armure : -5
 Échec des sorts profanes : 30 %
 Spécial :
   Effet constant : le porteur est sous l’effet du sort Globe d’invulnérabilité partielle.
@@ -12084,7 +12084,7 @@ PARAMÈTRES :
 Armure lourde
 Bonus à la CA : +11
 Bonus max de Dextérité : +0
-Malus de jet d’armure : -7
+Pénalité d’armure : -7
 Échec des sorts profanes : 40 %
 Spécial :
   Constitution : bonus de +4
@@ -12097,7 +12097,7 @@ PARAMÈTRES :
 Armure lourde
 Bonus à la CA : +13
 Bonus max de Dextérité : +0
-Malus de jet d’armure : -7
+Pénalité d’armure : -7
 Échec des sorts profanes : 40%
 Spécial :
   Immunité au Poison
@@ -12113,7 +12113,7 @@ PARAMÈTRES :
 Armure intermédiaire
 Bonus à la CA : +9
 Bonus max de Dextérité : +2
-Malus de jet d’armure : -5
+Pénalité d’armure : -5
 Échec des sorts profanes : 30 %
 Spécial :
   Effet constant : le porteur est sous l’effet du sort Globe d’invulnérabilité renforcée.
@@ -12126,7 +12126,7 @@ PARAMÈTRES :
 Armure intermédiaire
 Bonus à la CA : +10
 Bonus max de Dextérité : +2
-Malus de jet d’armure : -5
+Pénalité d’armure : -5
 Échec des sorts profanes : 30 %
 Spécial :
   Représailles : chaque fois que le porteur est touché par une attaque au corps à corps, il porte automatiquement une attaque au corps à corps supplémentaire contre un ennemi à proximité.
@@ -12179,7 +12179,7 @@ Enchantement : +3
 Type de dégâts : Projectile (froid)
 Type de dégâts : corps à corps (froid)
 Spécial :
-  Retour : revient à son utilisateur
+  Boomerang : revient à son utilisateur
   Lorsqu’elle est lancée, elle prend la forme d’un Couteau de glace, n’infligeant aucun dégât physique mais infligeant 5d4 dégâts de froid. Si elle touche, les créatures dans un rayon de 1,5 mètre (5 pieds) autour de la cible subissent 5d4 dégâts de froid (jet de Réflexes pour la moitié).
 Poids : 0
 Compétence : Arme courante, petite lame
@@ -12208,7 +12208,7 @@ Bonus d’attaque : +5
 Enchantement : +5
 Type de dégâts : Feu
 Spécial :
- Vitesse : quatre attaques supplémentaires par round
+ Rapidité : quatre attaques supplémentaires par round
 Poids : 0
 Compétence : Arme courante, projectile
 Type d’arme : À une main~
@@ -12223,7 +12223,7 @@ Enchantement : +5
 Type de dégâts (corps à corps) : contondants
 Type de dégâts (à distance) : projectile (contondants)
 Spécial :
-  Retour : revient vers l’envoyeur
+  Boomerang : revient vers l’envoyeur
 Poids : 0,91 kg (2 lb)
 Compétence : Arme de guerre, marteau
 Type d’arme : À une main~
@@ -12250,7 +12250,7 @@ PARAMÈTRES :
 Armure légère
 Bonus à la CA : +9
 Bonus max de Dextérité : +6
-Malus de jet d’armure : -0
+Pénalité d’armure : -0
 Échec des sorts profanes : 10 %
 Résistance :
   30/- à la résistance à l’acide
@@ -12263,7 +12263,7 @@ PARAMÈTRES :
 Armure légère
 Bonus à la CA : +12
 Bonus max de Dextérité : +6
-Malus de jet d’armure : -0
+Pénalité d’armure : -0
 Échec des sorts profanes : 10%
 Résistance :
   50/- à la résistance à l’acide
@@ -12276,10 +12276,10 @@ PARAMÈTRES :
 Armure intermédiaire
 Bonus à la CA : +7
 Bonus max de Dextérité : +4
-Malus de jet d’armure : -3
+Pénalité d’armure : -3
 Échec des sorts profanes : 20%
 Spécial :
-  Effet constant : le porteur subit des effets similaires au sort Émotion : Rage (+2 à l’attaque, +4 aux dégâts, +2 aux jets de Volonté, malus de -2 à la classe d’armure).
+  Effet constant : le porteur subit des effets similaires au sort Émotion : rage (+2 à l’attaque, +4 aux dégâts, +2 aux jets de Volonté, malus de -2 à la classe d’armure).
 Poids : 4,54 kg (10 lb)~
 @12485	= ~Armure de peau de Grande Vitalité +5~
 @12486	= ~L’armure de peau se compose de plusieurs couches de cuir. Elle est assez simple à fabriquer et protège bien du froid, même si elle est rigide et entrave un peu les mouvements. Elle est principalement utilisée par les guerriers et les chasseurs des tribus barbares du Nord.
@@ -12289,7 +12289,7 @@ PARAMÈTRES :
 Armure intermédiaire
 Bonus à la CA : +9
 Bonus max de Dextérité : +4
-Malus de jet d’armure : -3
+Pénalité d’armure : -3
 Échec des sorts profanes : 20 %
 Spécial :
   Constitution : bonus de +8
@@ -12302,7 +12302,7 @@ PARAMÈTRES :
 Armure légère
 Bonus à la CA : +5
 Bonus max de Dextérité : +6
-Malus de jet d’armure : -0
+Pénalité d’armure : -0
 Échec des sorts profanes : 10%
 Spécial :
  Bonus à la CA générique : +3
@@ -12316,12 +12316,12 @@ PARAMÈTRES :
 Armure légère
 Bonus à la CA : +6
 Bonus max de Dextérité : +6
-Malus de jet d’armure : -0
+Pénalité d’armure : -0
 Échec des sorts profanes : 10%
 Spécial :
   Lorsque le porteur subit des dégâts, il a 50% de chances de devenir invisible pendant 7 rounds.
 Poids : 1,36 kg (3 lb)~
-@12491	= ~Armure de cuir clouté de Rapidité +5~
+@12491	= ~Armure de cuir cloutée de Rapidité +5~
 @12492	= ~L’armure de cuir cloutée a peu de points communs avec sa cousine, l’armure de cuir. Alors que cette dernière se compose de cuir durci, l’armure cloutée est faite de cuir souple percé de centaines de rivets métalliques. Ils sont si proches qu’ils constituent une carapace de métal flexible qui peut ainsi détourner les attaques de taille. En fait, le cuir ne sert à rien d’autre que maintenir les rivets en place. Cette armure de cuir bénéficie d’enchantements qui en améliorent la résistance.
 
 PARAMÈTRES :
@@ -12329,12 +12329,12 @@ PARAMÈTRES :
 Armure légère
 Bonus à la CA : +8
 Bonus max de Dextérité : +5
-Malus de jet d’armure : -1
+Pénalité d’armure : -1
 Échec des sorts profanes : 15%
 Spécial :
  Vitesse de déplacement doublée
 Poids : 1,81 kg (4 lb)~
-@12493	= ~Armure de cuir clouté de Vitesse Illimitée +6~
+@12493	= ~Armure de cuir cloutée de Rapidité Illimitée +6~
 @12494	= ~L’armure de cuir cloutée a peu de points communs avec sa cousine, l’armure de cuir. Alors que cette dernière se compose de cuir durci, l’armure cloutée est faite de cuir souple percé de centaines de rivets métalliques. Ils sont si proches qu’ils constituent une carapace de métal flexible qui peut ainsi détourner les attaques de taille. En fait, le cuir ne sert à rien d’autre que maintenir les rivets en place. Cette armure de cuir bénéficie d’enchantements qui en améliorent la résistance.
 
 PARAMÈTRES :
@@ -12342,10 +12342,10 @@ PARAMÈTRES :
 Armure légère
 Bonus à la CA : +9
 Bonus max de Dextérité : +5
-Malus de jet d’armure : -1
+Pénalité d’armure : -1
 Échec des sorts profanes : 15 %
 Spécial :
-  Vitesse : 1 attaque supplémentaire par round
+  Rapidité : 1 attaque supplémentaire par round
 Poids : 1,81 kg (4 lb)~
 @12495	= ~Armure de cuir d’Évitement Épique +6~
 @12496	= ~Au premier abord, vous avez l’impression qu’il ne s’agit que d’une armure de cuir ordinaire, mais, lorsque vous effectuez une inspection plus approfondie, certains signes vous font pensez qu’elle est enchantée. Les rivets servant à assembler les différentes pièces brillent comme s’ils avaient été polis. Le cuir est souple et doux au toucher, mais il devient rigide dès qu’un coup puissant est porté à l’armure. De plus, vous ne percevez pas les grincements et autres bruits habituels de ce genre d’armure lorsque vous la portez.
@@ -12355,12 +12355,12 @@ PARAMÈTRES :
 Armure légère
 Bonus à la CA : +8
 Bonus max de Dextérité : +6
-Malus de jet d’armure : -0
+Pénalité d’armure : -0
 Échec des sorts profanes : 10 %
 Spécial :
  Évitement épique : Le porteur a 50% de chances d’esquiver automatiquement tout dégât non lié au poison. Si ce dégât provient d’une attaque d’arme, tous les effets à l’impact de cette attaque sont également évités.
 Poids : 0,91 kg (2 lb)~
-@12497	= ~Harnois héroïque +1~
+@12497	= ~Harnois plain héroïque +1~
 @12498	= ~Le harnois plain est la plus belle, mais aussi la plus efficace des armures qu’un guerrier puisse acheter. Les plaques de métal sont parfaitement disposées pour dévier les coups et les flèches et le harnois est généralement richement ornementé pour une apparence encore plus impressionnante. Les enchantements lancés sur ce harnois en font une armure parfaite pour les guerriers.
 
 PARAMÈTRES :
@@ -12368,7 +12368,7 @@ PARAMÈTRES :
 Armure lourde
 Bonus à la CA : +9
 Bonus max de Dextérité : +1
-Malus de jet d’armure : -6
+Pénalité d’armure : -6
 Échec des sorts profanes : 35 %
 Spécial :
   Lorsque ses points de vie sont inférieurs à 50 %, le porteur bénéficie d’Héroïsme, comme s’il possédait le don.
@@ -12381,7 +12381,7 @@ PARAMÈTRES :
 Armure lourde
 Bonus à la CA : +11
 Bonus max de Dextérité : +0
-Malus de jet d’armure : -7
+Pénalité d’armure : -7
 Échec des sorts profanes : 40 %
 Spécial :
   Bonus à la CA générique : +5
@@ -12395,7 +12395,7 @@ PARAMÈTRES :
 Armure lourde
 Bonus à la CA : +10
 Bonus max de Dextérité : +0
-Malus de jet d’armure : -7
+Pénalité d’armure : -7
 Échec des sorts profanes : 40 %
 Spécial :
   Effet constant : le porteur est sous l’effet du sort Force divine.
@@ -12408,7 +12408,7 @@ PARAMÈTRES :
 Armure lourde
 Bonus à la CA : +13
 Bonus max de Dextérité : +1
-Malus de jet d’armure : -6
+Pénalité d’armure : -6
 Échec des sorts profanes : 35 %
 Poids : 13,61 kg (30 lb)~
 
@@ -12420,7 +12420,7 @@ PARAMÈTRES :
 Armure lourde
 Bonus à la CA : +14
 Bonus max de Dextérité : +1
-Malus de jet d’armure : -6
+Pénalité d’armure : -6
 Échec des sorts profanes : 35 %
 Spécial :
  Réduction de dégâts 15/+3
@@ -12433,7 +12433,7 @@ PARAMÈTRES :
 Armure lourde
 Bonus à la CA : +18
 Bonus max de Dextérité : +1
-Malus de jet d’armure : -6
+Pénalité d’armure : -6
 Échec des sorts profanes : 35 %
 Poids : 6,80 kg (15 lb)~
 @12509	= ~Anneau de Protection +6~
@@ -12510,7 +12510,7 @@ PARAMÈTRES :
 Bonus de bouclier : +5
 Spécial :
  Sort : lance Carapace divine (qui dure 12 rounds) 1/jour
-Malus de jet d’armure : -2
+Pénalité d’armure : -2
 Échec des sorts profanes : 15%
 Poids : 2,72 kg (6 lb)~
 @12529	= ~Pavois de Résistance +5~
@@ -12526,7 +12526,7 @@ Spécial :
   Résistance : 10/- à la résistance à l’acide
   Résistance : 10/- à la résistance aux dégâts magiques
   Malus d’attaque : -2
-Malus de jet d’armure : -10
+Pénalité d’armure : -10
 Échec des sorts profanes : 50%
 Poids : 6,80 kg (15 lb)~
 @12531	= ~Pavois de Résistance à la Magie +5~
@@ -12538,10 +12538,10 @@ Bonus de bouclier : +9
 Spécial :
   Résistance à la magie : passe à 24
   Malus d’attaque : -2
-Malus de jet d’armure : -10
+Pénalité d’armure : -10
 Échec des sorts profanes : 50%
 Poids : 11,34 kg (25 lb)~
-@12533	= ~Grand bouclier de Santé +5~
+@12533	= ~Écu de Santé +5~
 @12534	= ~L’écu se porte comme la rondache. En raison de son poids, la main qui le porte ne peut être employée à autre chose. Généralement fait d’acier et d’un diamètre de 80 à 110 cm, il peut adopter toutes formes : rond, carré ou encore en ailes de dragon. L’écu médiéval typique est un triangle dont un des sommets est dirigé vers le bas. Ce bouclier porte des runes qui luisent faiblement dans l’obscurité.
 
 PARAMÈTRES :
@@ -12549,7 +12549,7 @@ PARAMÈTRES :
 Bonus de bouclier : +7
 Spécial :
  Bonus aux PV : +50 au maximum de PV
-Malus de jet d’armure : -2
+Pénalité d’armure : -2
 Échec des sorts profanes : 15 %
 Poids : 2,72 kg (6 lb)~
 @12535	= ~Porte-chance +5~
@@ -12560,10 +12560,10 @@ PARAMÈTRES :
 Bonus de bouclier : +6
 Spécial :
   Chance : +2
-Malus de jet d’armure : -1
+Pénalité d’armure : -1
 Échec des sorts profanes : 5 %
 Poids : 0,45 kg (1 lb)~
-@12537	= ~Bouclier de Rapidité +5~
+@12537	= ~Rondache de Rapidité +5~
 @12538	= ~La rondache est en général ronde. Elle se porte fixée sur l’avant-bras. Son poids réduit par rapport à celui de l’écu permet au porteur de gagner en maniabilité sans trop perdre au niveau de la protection. Ce bouclier porte des runes qui luisent faiblement dans l’obscurité.
 
 PARAMÈTRES :
@@ -12572,7 +12572,7 @@ Bonus de bouclier : +6
 Bonus à la CA : +1 contre les projectiles
 Spécial :
   Effet constant : le porteur est sous l’effet du sort Rapidité.
-Malus de jet d’armure : -1
+Pénalité d’armure : -1
 Échec des sorts profanes : 5 %
 Poids : 1,36 kg (3 lb)~
 @12539	= ~Bouclier d’Égide +6~
@@ -12583,7 +12583,7 @@ PARAMÈTRES :
 Bonus de bouclier : +8
 Spécial :
  Sort : peut lancer Égide une fois par jour
-Malus de jet d’armure : -2
+Pénalité d’armure : -2
 Échec des sorts profanes : 15 %
 Poids : 2,72 kg (6 lb)~
 @12541	= ~Pavois de Résistance +6~
@@ -12604,10 +12604,10 @@ Spécial :
   Résistance : 5/- à la résistance aux dégâts magiques
   Résistance : 5/- à la résistance aux poisons
   Malus d’attaque : -2
-Malus de jet d’armure : -10
+Pénalité d’armure : -10
 Échec des sorts profanes : 50 %
 Poids : 4,54 kg (10 lb)~
-@12543	= ~Grand bouclier du Soleil +6~
+@12543	= ~Écu du Soleil +6~
 @12544	= ~L’écu se porte comme la rondache. En raison de son poids, la main qui le porte ne peut être employée à autre chose. Généralement fait d’acier et d’un diamètre de 80 à 110 cm, il peut adopter toutes formes : rond, carré ou encore en ailes de dragon. L’écu médiéval typique est un triangle dont un des sommets est dirigé vers le bas. Ce bouclier porte des runes qui luisent faiblement dans l’obscurité.
 
 PARAMÈTRES :
@@ -12615,7 +12615,7 @@ PARAMÈTRES :
 Bonus de bouclier : +8
 Spécial :
  Chaque fois qu’une créature touche le porteur de ce bouclier, le bouclier lance Soleil ardent sur cette créature.
-Malus de jet d’armure : -2
+Pénalité d’armure : -2
 Échec des sorts profanes : 15 %
 Poids : 1,81 kg (4 lb)
 Sagesse minimale de 18 requise
@@ -12648,7 +12648,7 @@ Enchantement : +6
 Type de dégâts : Tranchants
 Spécial :
   Mise à mort : avec chaque coup au but, la cible doit réussir un jet de sauvegarde de Vigueur (DD 20 + bonus de Dextérité du porteur), sous peine de mourir sur-le-champ.
-  Aiguisé : Augmente les chances d’infliger un coup critique
+  Acérée : Augmente les chances d’infliger un coup critique
 Poids : 0,45 kg (1 lb)
 Compétence : Arme exotique, épée bâtarde
 Type d’arme : À une main~
@@ -12679,7 +12679,7 @@ Type de dégâts : Projectile (perforant)
 Spécial :
   Corrosion : +1d4 de dégâts d’acide et +2d4 de dégâts d’acide supplémentaires au cours des 2 rounds suivants.
 Poids : 0
-Lanceur : arc~
+Arme utilisée : arc~
 @12555	= ~Flèches puissantes +3~
 @12556	= ~Ces flèches ont été enchantées au cours de leur confection. Elles sont légèrement plus droites que leurs congénères normales et semblent devenir vivantes alors qu’elles quittent votre arc pour filer vers leur cible avec une précision diabolique.
 
@@ -12692,7 +12692,7 @@ Type de dégâts : Projectile (perforant)
 Spécial :
  Bénéficie du bonus de Force aux dégâts
 Poids : 0
-Lanceur : arc~
+Arme utilisée : arc~
 @12557	= ~Flèches éternelles +5~
 @12558	= ~Ces flèches ont été enchantées au cours de leur confection. Elles sont légèrement plus droites que leurs congénères normales et semblent devenir vivantes alors qu’elles quittent votre arc pour filer vers leur cible avec une précision diabolique.
 
@@ -12705,7 +12705,7 @@ Type de dégâts : Projectile (perforant)
 Spécial :
   Boomerang : La flèche revient vers l’archer.
 Poids : 0
-Lanceur : arc~
+Arme utilisée : arc~
 @12559	= ~Flèches détonantes~
 @12560	= ~Ces flèches très rares explosent en boules de feu au moment de l’impact, infligeant également des dégâts aux créatures proches.
 
@@ -12718,7 +12718,7 @@ Type de dégâts : Feu
 Spécial :
   Explose à l’impact et inflige des dégâts à toutes les créatures dans un rayon de 6 mètres (20 pieds).
 Poids : 0
-Lanceur : Arc~
+Arme utilisée : Arc~
 @12561	= ~Flèches de force acérées boomerang +5~
 @12562	= ~Ces flèches ont été enchantées au cours de leur confection. Elles sont légèrement plus droites que leurs congénères normales et semblent devenir vivantes alors qu’elles quittent votre arc pour filer vers leur cible avec une précision diabolique.
 
@@ -12733,7 +12733,7 @@ Spécial :
   Acérée : augmente les chances d’infliger un coup critique
   Bénéficie du bonus de Force aux dégâts
 Poids : 0
-Lanceur : arc~
+Arme utilisée : arc~
 @12563	= ~Carreau d’Énergie négative +4~
 @12564	= ~Les carreaux sont les munitions utilisées par l’arbalète, quelle que soit sa taille. Ces carreaux sont enchantés de façon à améliorer leur précision, comme s’ils étaient guidés par magie vers leur cible.
 
@@ -12781,9 +12781,9 @@ Enchantement : +5
 Type de dégâts : Projectile (perforant)
 Spécial :
   Boomerang : le carreau revient vers l’utilisateur.
-  Acéré : chances de coups critiques augmentées
+  Acérée : chances de coups critiques augmentées
 Poids : 0
-Lanceur : Arbalète~
+Arme utilisée : Arbalète~
 @12571	= ~Bille vampirique majeure +3~
 @12572	= ~Cette bille a été imprégnée d’énergie magique, ce qui la rend plus équilibrée et plus légère.
 
@@ -12796,8 +12796,8 @@ Type de dégâts : Projectile (contondants)
 Spécial :
   Vampirique : 2d4 points de vie drainés de la cible et temporairement ajoutés à ceux du porteur (DD de Vigueur de 24)
 Poids : 0
-Lanceur : Fronde~
-@12573	= ~Bille de Retour d’Énergie Pure +5~
+Arme utilisée : Fronde~
+@12573	= ~Bille de Lumière boomerang +5~
 @12574	= ~Cette bille a été imprégnée d’énergie magique, ce qui la rend plus équilibrée et plus légère.
 
 PARAMÈTRES :
@@ -12807,10 +12807,10 @@ Bonus d’attaque : +5
 Enchantement : +5
 Type de dégâts : Projectile (contondants)
 Spécial :
-  Retour : revient à son utilisateur
-  Énergie pure : ne tient pas compte des bonus d’armure ou de bouclier
+  Boomerang : revient à son utilisateur
+  De lumière : ne tient pas compte des bonus d’armure ou de bouclier
 Poids : 0
-Lanceur : Fronde~
+Arme utilisée : Fronde~
 @12575	= ~Fléau des Âges +5~
 @12576	= ~Ce fléau traîne une longue histoire de destructions derrière lui, qui nous ramène à ses premiers propriétaires. Les rakshasas, ces esprits vengeurs toujours à la recherche de chair humaine, créèrent ce fléau pour en faire une arme s’adaptant à toutes les situations de combat. Ils le perdirent lors d’une chasse particulièrement violente, et durent avoir recours à la magie pour le retrouver. Ils découvrirent que l’arme était entre les mains d’un puissant guerrier humain et la bataille qui s’ensuivit fut mémorable. Depuis lors, ils s’en sont maintes fois servis comme appât, la "perdant" encore et encore. Les armes puissantes attirent les individus de la même trempe, et ces derniers donnent les plus belles des batailles.
 
@@ -12822,9 +12822,9 @@ Enchantement : +5
 Type de dégâts : Contondants
 Spécial :
  Effet constant : le porteur bénéficie en permanence de la Liberté de mouvement tant qu’il en est équipé.
- Flammes : +2 points de dégâts du feu
+ Feu : +2 points de dégâts du feu
  Froid : +2 points de dégâts du froid
- Décharge : +2 points de dégâts électriques
+ Foudre : +2 points de dégâts électriques
  Corrosion : +2 points de dégâts d’acide
  Poison : +2 points de dégâts de poison
 Poids : 2,27 kg (5 lb)
@@ -12881,9 +12881,9 @@ Dégâts : 1d6
 Type de dégâts : Contondants
 Spécial :
   Feu intense : +1d6 de dégâts du feu et 25 % de chances d’infliger 2d10 de dégâts supplémentaires du feu
-  Givre : +1d6 de dégâts du froid et 25 % de chances d’infliger 2d10 de dégâts du froid supplémentaires
+  Froid intense : +1d6 de dégâts du froid et 25 % de chances d’infliger 2d10 de dégâts du froid supplémentaires
   Foudre intense : +1d6 de dégâts électriques et 25 % de chances d’infliger 2d10 de dégâts électriques supplémentaires
-  Corrosion : +1d6 de dégâts d’acide et 25 % de chances d’infliger 2d10 de dégâts d’acide supplémentaires
+  Corrosion intense : +1d6 de dégâts d’acide et 25 % de chances d’infliger 2d10 de dégâts d’acide supplémentaires
 Poids : 1,81 kg (4 lb)
 Compétence : Arme courante, bâton
 Type d’arme : À deux mains~
@@ -12905,7 +12905,7 @@ Ce brouet enchanté transforme quiconque en boit en yuan-ti histakii pour une pér
 
 De plus, même après la fin de la transformation, la peau du buveur reste plus dure que la normale, ayant conservé une petite partie de la transmutation en écailles. Cela lui accorde un bonus permanent et non cumulable de classe d’armure de +1.
 Poids : 0,45 kg (1 lb)~
-@12589	= ~Armure de Cygne Noir +1~
+@12589	= ~Armure du Cygne Noir +1~
 @12590	= ~Cette armure a été conçue par le forgeron nain Karador et un enchanteur elfe nommé Elameth des Cinq Arbres. De nombreux objets ont été créés à l’époque de la coopération entre la Main de la Seldarine et Profondorn, et cette armure est l’un d’eux. D’une légèreté et d’une beauté exceptionnelles, elle fut à l’origine portée par une femme maréchal de la Main Tranchée, ce qui explique pourquoi les orques ne s’en emparèrent pas lorsqu’ils mirent les tours à sac. L’armure fut ensuite volée par Ilmadia.
 
 PARAMÈTRES :
@@ -12913,12 +12913,12 @@ PARAMÈTRES :
 Aucune compétence d’armure requise.
 Bonus à la CA : +8
 Bonus max de Dextérité : aucun
-Malus de jet d’armure : -0
+Pénalité d’armure : -0
 Échec des sorts profanes : 0%
 Spécial :
   Permet de lancer des sorts et de faire appel aux compétences de voleur sans pénalité d’armure.
 Poids : 4,08 kg (9 lb)~
-@12591	= ~Exquise Armure de Cygne Noir +3~
+@12591	= ~Exquise Armure du Cygne Noir +3~
 @12592	= ~Cette armure a été conçue par le forgeron nain Karador et un enchanteur elfe nommé Elameth des Cinq Arbres. De nombreux objets ont été créés à l’époque de la coopération entre la Main de la Seldarine et Profondorn, et cette armure est l’un d’eux. D’une légèreté et d’une beauté exceptionnelles, elle fut à l’origine portée par une femme maréchal de la Main Tranchée, ce qui explique pourquoi les orques ne s’en emparèrent pas lorsqu’ils mirent les tours à sac. L’armure fut ensuite volée par Ilmadia.
 
 PARAMÈTRES :
@@ -12926,7 +12926,7 @@ PARAMÈTRES :
 Aucune compétence d’armure requise.
 Bonus à la CA : +10
 Bonus max de Dextérité : aucun
-Malus de jet d’armure : -0
+Pénalité d’armure : -0
 Échec des sorts profanes : 0%
 Spécial :
   Charisme : +5
@@ -12961,13 +12961,13 @@ Spécial :
 Poids : 1,36 kg (3 lb)
 Compétence : Arme exotique, épée bâtarde
 Type d’arme : À une main~
-@12597	= ~Grand bouclier +3~
+@12597	= ~Écu +3~
 @12598	= ~L’écu se porte comme la rondache. En raison de son poids, la main qui le porte ne peut être employée à autre chose. Généralement fait d’acier et d’un diamètre de 80 à 110 cm, il peut adopter toutes formes : rond, carré ou encore en ailes de dragon. L’écu médiéval typique est un triangle dont un des sommets est dirigé vers le bas. Ce bouclier porte des runes qui luisent faiblement dans l’obscurité.
 
 PARAMÈTRES :
 
 Bonus de bouclier : +5
-Malus de jet d’armure : -2
+Pénalité d’armure : -2
 Échec des sorts profanes : 15%
 Poids : 4,08 kg (9 lb)~
 @12599	= ~Pavois +5~
@@ -12978,7 +12978,7 @@ PARAMÈTRES :
 Bonus de bouclier : +9
 Spécial :
   Malus d’attaque : -2
-Malus de jet d’armure : -10
+Pénalité d’armure : -10
 Échec des sorts profanes : 50%
 Poids : 4,54 kg (10 lb)~
 @12601	= ~Armure de la Mort +3~
@@ -12989,7 +12989,7 @@ PARAMÈTRES :
 Armure lourde
 Bonus à la CA : +9
 Bonus max de Dextérité : +0
-Malus de jet d’armure : -7
+Pénalité d’armure : -7
 Échec des sorts profanes : 40 %
 Spécial :
   Effet constant : le porteur est sous l’effet du sort Armure de la mort.
@@ -13044,7 +13044,7 @@ PARAMÈTRES :
 Armure intermédiaire
 Bonus à la CA : +9
 Bonus max de Dextérité : +4
-Malus de jet d’armure : -3
+Pénalité d’armure : -3
 Échec des sorts profanes : 20%
 Spécial :
   Résistance : 40/- à la résistance au feu
@@ -13074,7 +13074,7 @@ PARAMÈTRES :
 Armure lourde
 Bonus à la CA : +15
 Bonus max de Dextérité : +1
-Malus de jet d’armure : -6
+Pénalité d’armure : -6
 Échec des sorts profanes : 35%
 Spécial :
   Le porteur est immunisé contre les dégâts magiques.
@@ -13095,7 +13095,7 @@ Bonus d’attaque : +5
 Dégâts : +10 de bonus
 Lenteur : -1 attaque par round avec n’importe quelle arme.
 Poids : 0,91 kg (2 lb)~
-@12625 = ~Flèches d’Énergie Pure Acérées +5~
+@12625 = ~Flèches acérées de Lumière +5~
 @12626 = ~Ces flèches ont été enchantées au cours de leur confection. Ces flèches, légèrement plus droites que les flèches normales, semblent prendre vie lorsqu’elles quittent votre arc pour filer vers leur cible avec une précision diabolique.
 
 PARAMÈTRES :
@@ -13105,10 +13105,10 @@ Bonus d’attaque : +5
 Enchantement : +5
 Type de dégâts : Projectile (perforant)
 Spécial :
-  Acérées : chances de coups critiques augmentées
-  Énergie pure : ne tient pas compte des bonus d’armure ou de bouclier
+  Acérée : chances de coups critiques augmentées
+  De lumière : ne tient pas compte des bonus d’armure ou de bouclier
 Poids : 0
-Lanceur : arc~
+Arme utilisée : arc~
 @12627 = ~Flèches de Venin mortel +2~
 @12628 = ~La flèche mordante a été conçue pour faire de l’arc une arme encore plus mortelle. La pointe de cette flèche est imprégnée d’un poison mortel qui contamine le système sanguin de la cible et entraîne une lente agonie.
 
@@ -13121,7 +13121,7 @@ Type de dégâts : Projectile (perforants)
 Spécial :
  Venin : +4 points de dégâts du poison par seconde pendant 12 secondes (DD de Vigueur de 31).
 Poids : 0
-Lanceur : arc~
+Arme utilisée : arc~
 @12629 = ~Flèches d’acide de Xvim +5~
 @12630 = ~Cette flèche enduite d’acide transperce non seulement la chair de l’ennemi au moment de l’impact, mais augmente également la gravité de la blessure en rongeant les chairs autour.
 
@@ -13134,7 +13134,7 @@ Type de dégâts : Projectile (perforant)
 Spécial :
   Corrosion : +2d4 de dégâts d’acide et +4d4 de dégâts d’acide supplémentaires au cours des 2 rounds suivants.
 Poids : 0
-Lanceur : arc~
+Arme utilisée : arc~
 @12631 = ~Flèches de Bourreau +5~
 @12632 = ~Ces flèches ont été enchantées au cours de leur confection. Elles sont légèrement plus droites que leurs congénères normales et semblent devenir vivantes alors qu’elles quittent votre arc pour filer vers leur cible avec une précision diabolique.
 
@@ -13145,10 +13145,10 @@ Bonus d’attaque : +5
 Enchantement : +5
 Type de dégâts : Tranchants
 Spécial :
-  Acérées : chances de coups critiques augmentées
+  Acérée : chances de coups critiques augmentées
   Inflige 4 fois les dégâts lors d’un coup critique
 Poids : 0
-Lanceur : arc~
+Arme utilisée : arc~
 @12633 = ~Hache de lancer vorpale +5~
 @12634 = ~La hache de jet est également appelée hachette. Le poids de la lame acérée de cette hache est contrebalancé par l’ajout d’un barbillon pointu. La tête de la hache dispose parfois d’une pointe orientée vers le haut tandis que la courte poignée en a également une, mais orientée vers le bas. De puissantes runes ont été gravées sur la lame pour en améliorer les performances.
 
@@ -13176,7 +13176,7 @@ Type de dégâts : Projectile (perforants)
 Spécial :
   Ralentissement : la cible est frappée de Lenteur pendant 1 round en cas de coup au but (pas de jet de sauvegarde)
 Poids : 0
-Lanceur : Arbalète~
+Arme utilisée : Arbalète~
 @12637 = ~Carreaux de Scission Magique +5~
 @12638 = ~Les carreaux sont les munitions utilisées par l’arbalète, quelle que soit sa taille. Ces carreaux sont enchantés de façon à améliorer leur précision en vol, comme s’ils étaient guidés par magie vers leur cible.
 
@@ -13190,7 +13190,7 @@ Spécial :
  Force magique : +1d4+1 de dégâts magiques
  Scission : une fois tirés, ces carreaux se scindent en deux ; chacun d’eux inflige l’intégralité des dégâts.
 Poids : 0
-Lanceur : Arbalète~
+Arme utilisée : Arbalète~
 @12639 = ~Billes Fracassantes +5~
 @12640 = ~Cette bille a été imprégnée d’énergie magique, ce qui la rend plus équilibrée et plus légère.
 
@@ -13203,7 +13203,7 @@ Type de dégâts : Projectile (contondants)
 Spécial :
  Inflige 3 fois les dégâts lors d’un coup critique
 Poids : 0
-Lanceur : Fronde~
+Arme utilisée : Fronde~
 @12641 = ~Rochers +2~
 @12642 = ~En vol, ces projectiles se transforment en rochers tout en conservant la même vitesse qu’au moment du tir. Leur impact est donc dévastateur.
 
@@ -13217,7 +13217,7 @@ Spécial :
   Se transforme en rocher lorsqu’elle est lancée
   Impact : Augmente les chances d’infliger un coup critique
 Poids : 0
-Lanceur : Fronde~
+Arme utilisée : Fronde~
 @12643 = ~Dagues de jet de Malchance Terrible +5~
 @12644 = ~La dague de jet diffère du couteau par sa lame, qui est à la fois pointue et à double tranchant. Contrairement à la dague normale, celle-ci a une fusée plus courte et est équilibrée différemment. La lame de cette arme luit à cause des nombreuses runes qui ont été gravées dessus.
 
@@ -13233,10 +13233,10 @@ Spécial :
 Poids : 0
 Compétence : Arme courante, petite lame
 Type d’arme : À une main~
-@12645 = ~Marteau des Nains +3~
-@12646 = ~Ce marteau, à ne pas confondre avec le Marteau des Nains de fabrication elfique, ne peut être utilisé que par les nains. Entre les mains expertes d’un guerrier nain, ce marteau peut être lancé sur un adversaire. La magie du marteau le ramène ensuite dans la main de son possesseur. Le marteau inflige +7 points de dégâts supplémentaires contre les géants et les ogres, car les Nains vouent une haine toute particulière à ces créatures.
+@12645 = ~Marteau de lancer des Nains +3~
+@12646 = ~Ce marteau, à ne pas confondre avec le Lanceur de Nains de fabrication elfique, ne peut être utilisé que par les nains. Entre les mains expertes d’un guerrier nain, ce marteau peut être lancé sur un adversaire. La magie du marteau le ramène ensuite dans la main de son possesseur. Le marteau inflige +7 points de dégâts supplémentaires contre les géants et les ogres, car les Nains vouent une haine toute particulière à ces créatures.
 
-Contrairement aux armes anti-géants classiques qui visent les jambes pour les faire trébucher, ce Marteau des Nains a été conçu pour frapper à la tête. C’est pour cette raison que le marteau peut être lancé à plus longue distance qu’un marteau de jet normal.
+Contrairement aux armes anti-géants classiques qui visent les jambes pour les faire trébucher, ce Marteau de lancer des Nains a été conçu pour frapper à la tête. C’est pour cette raison que le marteau peut être lancé à plus longue distance qu’un marteau de jet normal.
 
 PARAMÈTRES :
 
@@ -13251,10 +13251,10 @@ Spécial :
 Poids : 0,91 kg (2 lb)
 Compétence : Arme de guerre, marteau
 Type d’arme : À une main~
-@12647 = ~Marteau des Nains +5~
-@12648 = ~Ce marteau, à ne pas confondre avec le Marteau des Nains de fabrication elfique, ne peut être utilisé que par les nains. Entre les mains expertes d’un guerrier nain, ce marteau peut être lancé sur un adversaire. La magie du marteau le ramène ensuite dans la main de son possesseur. Le marteau inflige +7 points de dégâts supplémentaires contre les géants et les ogres, car les Nains vouent une haine toute particulière à ces créatures.
+@12647 = ~Marteau de lancer des Nains +5~
+@12648 = ~Ce marteau, à ne pas confondre avec le Lanceur de Nains de fabrication elfique, ne peut être utilisé que par les nains. Entre les mains expertes d’un guerrier nain, ce marteau peut être lancé sur un adversaire. La magie du marteau le ramène ensuite dans la main de son possesseur. Le marteau inflige +7 points de dégâts supplémentaires contre les géants et les ogres, car les Nains vouent une haine toute particulière à ces créatures.
 
-Contrairement aux armes anti-géants classiques qui visent les jambes pour les faire trébucher, ce Marteau des Nains a été conçu pour frapper à la tête. C’est pour cette raison que le marteau peut être lancé à plus longue distance qu’un marteau de jet normal.
+Contrairement aux armes anti-géants classiques qui visent les jambes pour les faire trébucher, ce Marteau de lancer des Nains a été conçu pour frapper à la tête. C’est pour cette raison que le marteau peut être lancé à plus longue distance qu’un marteau de jet normal.
 
 PARAMÈTRES :
 
@@ -13422,7 +13422,7 @@ PARAMÈTRES :
 Dégâts : +5 (projectile)
 Bonus d’attaque : +12
 Spécial :
-  Vitesse : 5 attaques par round
+  Rapidité : 5 attaques par round
 Poids : 2,27 kg (5 lb)
 Compétence : Arme courante, arbalète
 Type d’arme : À deux mains~
@@ -13448,7 +13448,7 @@ PARAMÈTRES :
 Bonus de bouclier : +4
 Spécial :
   Le bonus de Dextérité du porteur est ajouté au bonus de bouclier de ce bouclier.
-Malus de jet d’armure : -1
+Pénalité d’armure : -1
 Échec des sorts profanes : 5 %
 Poids : 0,91 kg (2 lb)~
 @12687	= ~Bouclier de la Main +12~
@@ -13458,7 +13458,7 @@ PARAMÈTRES :
 
 Bonus de bouclier : +16
 Bonus à la CA : +1 contre les armes à projectiles
-Malus de jet d’armure : -1
+Pénalité d’armure : -1
 Échec des sorts profanes : 5 %
 Poids : 0,45 kg (1 lb)~
 @12689	= ~Bottes de Foulée~
@@ -13495,7 +13495,7 @@ PARAMÈTRES :
 Armure intermédiaire
 Bonus à la CA : +7
 Bonus max de Dextérité : +2
-Malus de jet d’armure : -5
+Pénalité d’armure : -5
 Échec des sorts profanes : 30%
 Spécial :
  Bonus de bouclier : +5
@@ -13508,7 +13508,7 @@ PARAMÈTRES :
 Armure intermédiaire
 Bonus à la CA : +10
 Bonus max de Dextérité : +2
-Malus de jet d’armure : -5
+Pénalité d’armure : -5
 Échec des sorts profanes : 30 %
 Spécial :
  Le porteur gagne une résistance aux dégâts physiques supplémentaire égale à son bonus de Constitution.
@@ -13522,7 +13522,7 @@ PARAMÈTRES :
 
 Intelligence : +8
 Poids : 0,45 kg (1 lb)~
-@12703 = ~Grand bouclier de Blocage parfait +5~
+@12703 = ~Écu de Blocage parfait +5~
 @12704 = ~L’écu se porte comme la rondache. En raison de son poids, la main qui le porte ne peut être employée à autre chose. Généralement fait d’acier et d’un diamètre de 80 à 110 cm, il peut adopter toutes formes : rond, carré ou encore en ailes de dragon. L’écu médiéval typique est un triangle dont un des sommets est dirigé vers le bas. Ce bouclier porte des runes qui luisent faiblement dans l’obscurité.
 
 PARAMÈTRES :
@@ -13530,7 +13530,7 @@ PARAMÈTRES :
 Bonus de bouclier : +7
 Spécial :
   Chaque seconde, il y a 20 % de chances que tout dégât infligé au personnage pendant cette seconde soit évité.
-Malus de jet d’armure : -2
+Pénalité d’armure : -2
 Échec des sorts profanes : 15 %
 Poids : 2,72 kg (6 lb)~
 @12705 = ~Gantelets d’Assassinat~
@@ -13547,7 +13547,7 @@ PARAMÈTRES :
 
 Si le porteur attaque une créature en étant en mode Furtif ou sous l’effet d’un sort d’invisibilité, il obtient +10 aux jets d’attaque et de dégâts pour le round suivant (y compris lors du premier coup).
 Poids : 0,45 kg (1 lb)~
-@12709 = ~Bottes de Vitesse Furtive~
+@12709 = ~Bottes de Rapidité Furtive~
 @12710 = ~Ces bottes permettent au porteur de se déplacer beaucoup plus rapidement, mais uniquement lorsqu’il se cache ou qu’il est invisible. Cette augmentation magique de la vitesse ne rendra pas les pas du porteur plus bruyants.
 
 PARAMÈTRES :
@@ -13616,7 +13616,7 @@ PARAMÈTRES :
 Armure légère
 Bonus à la CA : +8
 Bonus max de Dextérité : +5
-Malus de jet d’armure : -1
+Pénalité d’armure : -1
 Échec des sorts profanes : 15 %
 Spécial :
   Tant qu’il est totalement invisible ou en mode Furtif, le porteur gagne une résistance de 30/- à tous les dégâts.
@@ -13777,7 +13777,7 @@ PARAMÈTRES :
 
 Bonus de bouclier : +10
 Bonus à la CA : +1 contre les projectiles
-Malus de jet d’armure : -10
+Pénalité d’armure : -10
 Échec des sorts profanes : 50 %
 Poids : 3,18 kg (7 lb)~
 @12765 = ~Bâton de Siège~
@@ -13902,7 +13902,7 @@ PARAMÈTRES :
 Bonus de bouclier : +8
 Spécial :
   Les premiers dégâts physiques qui auraient dû toucher le personnage à chaque round sont renvoyés à la source. Si les dégâts provenaient d’une attaque, les effets à l’impact de l’attaque sont également renvoyés.
-Malus de jet d’armure : -2
+Pénalité d’armure : -2
 Échec des sorts profanes : 15 %
 Poids : 3,63 kg (8 lb)~
 @12791 = ~Bâton d’Élargissement~
@@ -13958,7 +13958,7 @@ Poids : 0,45 kg (1 lb)~
 PARAMÈTRES :
 
 Le porteur bénéficie d’une résistance de 50 % au froid et quiconque le touche au corps à corps subit 1d6+5 points de dégâts du feu. Ces effets ne se cumulent pas avec Bouclier de feu (rouge).~
-@12801 = ~Mante de la Tempête Prochaine~
+@12801 = ~Manteau de la Tempête Imminente~
 @12802 = ~Portée jadis par Lysan, une prêtresse aurilite, cette robe à l’apparence usée s’était mise en sommeil sur son ordre, afin de ne pas trahir son appartenance au culte d’Aurile. Dès qu’un flocon de neige la touche, elle se transforme en un manteau d’un blanc étincelant qui permet à son porteur de flotter au-dessus des congères et de traverser sans peine les rivières les plus tumultueuses. La plupart des marchands hésitent à acheter cet objet (ou l’achètent à bas prix) car ils le considèrent comme un objet sacré, susceptible d’attirer les adorateurs d’Aurile la Vierge des Glaces… ainsi que sa colère.
 
 Ces capes, créées pour le culte d’Aurile au moment de la Fête de la Tempête Prochaine (le début de l’hiver) sont enchantées pour résister aux flammes et entourent leur porteur d’une aura de froid pour mieux le protéger des agresseurs.
@@ -13966,7 +13966,7 @@ Ces capes, créées pour le culte d’Aurile au moment de la Fête de la Tempête Proc
 PARAMÈTRES :
 
 Le porteur bénéficie d’une résistance de 50% au feu et quiconque le touche au corps à corps subit 1d6 points de dégâts du froid. Ces effets ne se cumulent pas avec Bouclier de feu (bleu).~
-@12803	= ~Mante de la Tempête Prochaine~
+@12803	= ~Manteau de la Tempête Imminente~
 @12804	= ~Portée jadis par Lysan, une prêtresse aurilite, cette robe à l’apparence usée s’était mise en sommeil sur son ordre, afin de ne pas trahir son appartenance au culte d’Aurile. Dès qu’un flocon de neige la touche, elle se transforme en un manteau d’un blanc étincelant qui permet à son porteur de flotter au-dessus des congères et de traverser sans peine les rivières les plus tumultueuses. La plupart des marchands hésitent à acheter cet objet (ou l’achètent à bas prix) car ils le considèrent comme un objet sacré, susceptible d’attirer les adorateurs d’Aurile la Vierge des Glaces… ainsi que sa colère.
 
 Ces capes, créées pour le culte d’Aurile au moment de la Fête de la Tempête Prochaine (le début de l’hiver) sont enchantées pour résister aux flammes et entourent leur porteur d’une aura de froid pour mieux le protéger des agresseurs.
@@ -14096,7 +14096,7 @@ PARAMÈTRES :
 Armure intermédiaire
 Bonus à la CA : +5
 Bonus max de Dextérité : +4
-Malus de jet d’armure : -3
+Pénalité d’armure : -3
 Échec des sorts profanes : 20%
 Poids : 9,07 kg (20 lb)~
 @12835	= ~Ailes~
@@ -14195,7 +14195,7 @@ Immunité à la cécité et la confusion
 Sort : lance Vision lucide 1/jour
 Les sorts Rage de Malavon et Brouillard Corrosif de Malavon lancés par le porteur infligent le maximum de dégâts et ne blessent pas ses alliés
 Poids : 1,36 kg (3 lb)~
-@12853	= ~Bottes de Vitesse Parfaite~
+@12853	= ~Bottes de Rapidité Parfaite~
 @12854	= ~Ces bottes ont été améliorées magiquement pour permettre à leur porteur de se déplacer extrêmement vite, beaucoup plus rapidement que les bottes de rapidité standard. Ces bottes sont très prisées par les personnes dont la profession les oblige à parcourir de longues distances.
 
 PARAMÈTRES :
@@ -14231,22 +14231,22 @@ PARAMÈTRES :
 
 Lorsqu’il est équipé, le porteur est effectivement sourd, ce qui lui donne 20 % de chances d’échouer ses sorts, mais le rend également immunisé contre les sorts et capacités sonores tels que Cri et les lamentations des harpies.
 Poids : 0~
-@12863 = ~Grand bouclier +4~
+@12863 = ~Écu +4~
 @12864 = ~L’écu se porte comme la rondache. En raison de son poids, la main qui le porte ne peut être employée à autre chose. Généralement fait d’acier et d’un diamètre de 80 à 110 cm, il peut adopter toutes formes : rond, carré ou encore en ailes de dragon. L’écu médiéval typique est un triangle dont un des sommets est dirigé vers le bas. Ce bouclier porte des runes qui luisent faiblement dans l’obscurité.
 
 PARAMÈTRES :
 
 Bonus de bouclier : +6
-Malus de jet d’armure : -2
+Pénalité d’armure : -2
 Échec des sorts profanes : 15 %
 Poids : 3,18 kg (7 lb)~
-@12865 = ~Grand bouclier +5~
+@12865 = ~Écu +5~
 @12866 = ~L’écu se porte comme la rondache. En raison de son poids, la main qui le porte ne peut être employée à autre chose. Généralement fait d’acier et d’un diamètre de 80 à 110 cm, il peut adopter toutes formes : rond, carré ou encore en ailes de dragon. L’écu médiéval typique est un triangle dont un des sommets est dirigé vers le bas. Ce bouclier porte des runes qui luisent faiblement dans l’obscurité.
 
 PARAMÈTRES :
 
 Bonus de bouclier : +7
-Malus de jet d’armure : -2
+Pénalité d’armure : -2
 Échec des sorts profanes : 15 %
 Poids : 2,72 kg (6 lb)~
 @12867 = ~Pavois +3~
@@ -14257,7 +14257,7 @@ PARAMÈTRES :
 Bonus de bouclier : +7
 Spécial :
   Malus d’attaque : -2
-Malus de jet d’armure : -10
+Pénalité d’armure : -10
 Échec des sorts profanes : 50%
 Poids : 7,26 kg (16 lb)~
 @12869 = ~Pavois +4~
@@ -14268,7 +14268,7 @@ PARAMÈTRES :
 Bonus de bouclier : +8
 Spécial :
   Malus d’attaque : -2
-Malus de jet d’armure : -10
+Pénalité d’armure : -10
 Échec des sorts profanes : 50%
 Poids : 5,89 kg (13 lb)~
 @12871	= ~Gants de Flammes~
@@ -14279,7 +14279,7 @@ PARAMÈTRES :
 Le sort Mains brûlantes inflige 50 % de dégâts supplémentaires et a un DD de +4.
 Les attaques à mains nues du porteur infligent +1d4 points de dégâts de feu.
 Poids : 0,45 kg (1 lb)~
-@12873	= ~Fléau de Flammes +2~
+@12873	= ~Fléau de Feu +2~
 @12874	= ~Le fléau se compose d’une hampe de bois dur à l’extrémité de laquelle est attachée une barre métallique cloutée ou une boule, également cloutée, en métal. Entre ces deux éléments se trouve une charnière ou une chaîne. Cette arme a été améliorée par l’emploi de magie, pour créer un lien entre celle-ci et celui qui la manie.
 
 PARAMÈTRES :
@@ -14289,7 +14289,7 @@ Bonus d’attaque : +2
 Enchantement : +2
 Type de dégâts : Contondants
 Spécial :
-  Flammes : +1d6 de dégâts du feu
+  Feu : +1d6 de dégâts du feu
 Poids : 2,27 kg (5 lb)
 Compétence : Arme de guerre, fléau
 Type d’arme : À une main~
@@ -14365,7 +14365,7 @@ Spécial :
 Poids : 2,72 kg (6 lb)
 Compétence : Arme de guerre, arme d’hast
 Type d’arme : À deux mains~
-@12885	= ~Capuchon de voleur~
+@12885	= ~Capuchon de roublard~
 @12886	= ~Cette cagoule marron foncé est censée être portée sur la tête et sur les épaules comme une large capuche. Elle a été conçue par le roublard et illusionniste gnome Brein Châtaigne. Brein a utilisé la cagoule pour ses propres aventures pendant plusieurs années avant que son amour d’enfance ne le convainque de se ranger. Il a donné la cagoule à son neveu, Chirchet, qui à son tour a vendu l’objet contre une grande étendue de terres agricoles.
 
 PARAMÈTRES :
@@ -14374,7 +14374,7 @@ Bonus d’armure générique : +2
 Discrétion : +4
 Déplacement silencieux : +4
 Poids : 0,91 kg (2 lb)~
-@12887	= ~Capuchon de voleur~
+@12887	= ~Capuchon de roublard~
 @12888	= ~Cette cagoule marron foncé est censée être portée sur la tête et sur les épaules comme une large capuche. Elle a été conçue par le roublard et illusionniste gnome Brein Châtaigne. Brein a utilisé la cagoule pour ses propres aventures pendant plusieurs années avant que son amour d’enfance ne le convainque de se ranger. Il a donné la cagoule à son neveu, Chirchet, qui à son tour a vendu l’objet contre une grande étendue de terres agricoles.
 
 PARAMÈTRES :
@@ -14404,7 +14404,7 @@ PARAMÈTRES :
 Armure lourde
 Bonus à la CA : +8
 Bonus max de Dextérité : +1
-Malus de jet d’armure : -6
+Pénalité d’armure : -6
 Échec des sorts profanes : 35 %
 Poids : 30,84 kg (68 lb)~
 @12893	= ~Berceau de Mailikki~

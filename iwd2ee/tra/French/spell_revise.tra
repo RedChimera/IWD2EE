@@ -584,8 +584,8 @@ Zone d’effet : 1 créature
 Jet de sauvegarde : aucun
 
 Ce sort puise dans la force vitale de la cible pour former autour d’elle une barrière tangible. Cette armure ne pèse rien et ne gêne ni les mouvements ni les incantations. La cible bénéficie d’un bonus d’armure de +8 à la CA et d’un bonus de +3 aux jets de Vigueur. À l’expiration du sort, elle perd temporairement la part de son esprit qui formait l’armure et subit 3d6 points de dégâts.~
-@1098 = ~Émotion : Rage~
-@1099 = ~Émotion : Rage
+@1098 = ~Émotion : rage~
+@1099 = ~Émotion : rage
 (Enchantement)
 Niveau : Bar 2, Ens/Mag 3, Séluné 4
 Portée : portée de vue
@@ -594,7 +594,7 @@ Temps d’incantation : 4
 Zone d’effet : rayon de 3 mètres (10 pieds)
 Jet de sauvegarde : aucun
 
-Ce sort crée une émotion de rage dans la zone d’effet. Toutes les créatures affectées par le sort gagnent +2 en Force, +2 en Constitution, +1 aux jets de Volonté et un malus de -1 à la classe d’armure. Ces bonus et malus ne se cumulent pas avec la rage barbare, mais ils se cumulent avec d’autres bonus de Force et de Constitution. Émotion : Rage ne peut pas être active sur une créature en même temps qu’Émotion : Espoir.~
+Ce sort crée une émotion de rage dans la zone d’effet. Toutes les créatures affectées par le sort gagnent +2 en Force, +2 en Constitution, +1 aux jets de Volonté et un malus de -1 à la classe d’armure. Ces bonus et malus ne se cumulent pas avec la rage barbare, mais ils se cumulent avec d’autres bonus de Force et de Constitution. Émotion : rage ne peut pas être active sur une créature en même temps qu’Émotion : Espoir.~
 @1100 = ~Émotion : Terreur~
 @1101 = ~Émotion : Terreur
 (Enchantement)
@@ -616,7 +616,7 @@ Temps d’incantation : 4
 Zone d’effet : créatures vivantes dans un rayon de 4,5 mètres (15 pieds)
 Jet de sauvegarde : aucun
 
-Ce sort génère un grand espoir dans la zone indiquée. Toutes les créatures affectées bénéficient d’un regain de moral, qui se traduit par un bonus de +2 à leurs tests de compétence, jets d’attaque, de dégâts et de sauvegarde. Émotion : Espoir ne peut pas être active sur une créature en même temps qu’Émotion : Rage.~
+Ce sort génère un grand espoir dans la zone indiquée. Toutes les créatures affectées bénéficient d’un regain de moral, qui se traduit par un bonus de +2 à leurs tests de compétence, jets d’attaque, de dégâts et de sauvegarde. Émotion : Espoir ne peut pas être active sur une créature en même temps qu’Émotion : rage.~
 @1104	= ~Cri~
 @1105	= ~Cri
 (Évocation)
@@ -2459,7 +2459,7 @@ Type de dégâts : Projectile (perforant)
 Spécial :
   Flèches illimitées : Un nombre illimité de flèches peut être pris du carquois.
 Poids : 0
-Lanceur : Arc~
+Arme utilisée : Arc~
 @30014=~Carquois d’Abondance +2~
 @30015=~Ce carquois a été créé par le sort Carquois d’Abondance. Il contient une quantité illimitée de flèches +2.
 
@@ -2472,7 +2472,7 @@ Type de dégâts : Projectile (perforant)
 Spécial :
   Flèches illimitées : Un nombre illimité de flèches peut être pris du carquois.
 Poids : 0
-Lanceur : Arc~
+Arme utilisée : Arc~
 @30016=~Carquois d’Abondance +3~
 @30017=~Ce carquois a été créé par le sort Carquois d’Abondance. Il contient une quantité illimitée de flèches +3.
 
@@ -2485,7 +2485,7 @@ Type de dégâts : Projectile (perforant)
 Spécial :
   Flèches illimitées : Un nombre illimité de flèches peut être pris du carquois.
 Poids : 0
-Lanceur : Arc~
+Arme utilisée : Arc~
 @30018=~Carquois d’Abondance +4~
 @30019=~Ce carquois a été créé par le sort Carquois d’Abondance. Il contient une quantité illimitée de flèches +4.
 
@@ -2498,7 +2498,7 @@ Type de dégâts : Projectile (perforant)
 Spécial :
   Flèches illimitées : Un nombre illimité de flèches peut être pris du carquois.
 Poids : 0
-Lanceur : Arc~
+Arme utilisée : Arc~
 @30020=~Carquois d’Abondance +5~
 @30021=~Ce carquois a été créé par le sort Carquois d’Abondance. Il contient une quantité illimitée de flèches +5.
 
@@ -2511,7 +2511,7 @@ Type de dégâts : Projectile (perforant)
 Spécial :
   Flèches illimitées : Un nombre illimité de flèches peut être pris du carquois.
 Poids : 0
-Lanceur : Arc~
+Arme utilisée : Arc~
 @30022=~Carquois d’Abondance +6~
 @30023=~Ce carquois a été créé par le sort Carquois d’Abondance. Il contient une quantité illimitée de flèches +6.
 
@@ -2524,7 +2524,7 @@ Type de dégâts : Projectile (perforant)
 Spécial :
   Flèches illimitées : Un nombre illimité de flèches peut être pris du carquois.
 Poids : 0
-Lanceur : Arc~
+Arme utilisée : Arc~
 @30024=~Carquois d’Abondance +7~
 @30025=~Ce carquois a été créé par le sort Carquois d’Abondance. Il contient une quantité illimitée de flèches +7.
 
@@ -2537,7 +2537,7 @@ Type de dégâts : Projectile (perforant)
 Spécial :
   Flèches illimitées : Un nombre illimité de flèches peut être pris du carquois.
 Poids : 0
-Lanceur : Arc~
+Arme utilisée : Arc~
 @30026=~Carquois d’Abondance +8~
 @30027=~Ce carquois a été créé par le sort Carquois d’Abondance. Il contient une quantité illimitée de flèches +8.
 
@@ -2550,7 +2550,7 @@ Type de dégâts : Projectile (perforant)
 Spécial :
   Flèches illimitées : Un nombre illimité de flèches peut être pris du carquois.
 Poids : 0
-Lanceur : Arc~
+Arme utilisée : Arc~
 @30028=~Carquois d’Abondance +9~
 @30029=~Ce carquois a été créé par le sort Carquois d’Abondance. Il contient une quantité illimitée de flèches +9.
 
@@ -2563,7 +2563,7 @@ Type de dégâts : Projectile (perforant)
 Spécial :
   Flèches illimitées : Un nombre illimité de flèches peut être pris du carquois.
 Poids : 0
-Lanceur : Arc~
+Arme utilisée : Arc~
 @30030=~Carquois d’Abondance +10~
 @30031=~Ce carquois a été créé par le sort Carquois d’Abondance. Il contient une quantité illimitée de flèches +10.
 
@@ -2576,7 +2576,7 @@ Type de dégâts : Projectile (perforant)
 Spécial :
   Flèches illimitées : Un nombre illimité de flèches peut être pris du carquois.
 Poids : 0
-Lanceur : Arc~
+Arme utilisée : Arc~
 @30032=~Protégé par Manteau (Réduction de dégâts 15/+3)~
 @30033=~Protégé par Manteau (Réduction de dégâts 20/+4)~
 @30034=~Protégé par Manteau (Réduction de dégâts 25/+5)~
@@ -2824,7 +2824,7 @@ Cette capacité peut être utilisée comme une action libre.~
 @30235=~… Animation de zombi.~
 @30236=~… Clignotement.~
 @30237=~… Dissipation de la magie.~
-@30238=~… Émotion : Rage.~
+@30238=~… Émotion : rage.~
 @30239=~… Agrandissement de créature.~
 @30240=~… Boule de feu.~
 @30241=~… Vol.~
