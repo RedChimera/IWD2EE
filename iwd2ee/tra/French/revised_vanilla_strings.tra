@@ -2,4 +2,2036 @@
 // The TRA reference number of the strings should be equal to 100000 + the original strref number. So if you want to modify
 // string number 35473, write:
 // @135473=~~
-// and put the revised string in between the ~’s.
+// and put the revised string in between the ~'s. Then add STRING_SET 35473 @135473 to revised_vanilla_strings.tph.
+@100028 = ~Les moines ne peuvent pas utiliser d'arme avec leur main non directrice.~
+@100036 = ~MOINE :
+
+Les moines sont des guerriers en quête de perfection, tant spirituelle que corporelle. Particulièrement polyvalents, ils excellent notamment dans le combat à mains nues. Ils ne peuvent pas lancer de sorts, mais sont dotés de pouvoirs magiques qui leurs sont propres. Ces pouvoirs leur viennent du ki, cette énergie subtile qu'ils canalisent intérieurement et qui leur permet de réaliser des actes prodigieux. Ainsi, un moine peut assommer un adversaire de ses seules mains.
+
+AVERTISSEMENT : les moines multiclassés dans une classe autre que moine ou que la classe de prédilection de leur ordre ne pourront plus progresser dans la classe des moines.
+
+REMARQUE : les moines multiclassés utilisent UNIQUEMENT leurs niveaux de moine pour déterminer leur bonus de base à l'attaque et le nombre d'attaques lors d'un combat à mains nues.
+
+Points de vie par niveau : 1-8
+
+Avantages :
+* Le bonus de base à l'attaque d'un moine permet à celui-ci de lancer plus rapidement des attaques supplémentaires en combat à mains nues.
+* Plus un moine progresse dans les niveaux, plus ses poings infligent de dégâts :
+Niveau 1-3 : 1-6
+Niveau 4-7 : 1-8
+Niveau 8-11 : 1-10
+Niveau 12-15 : 1-12
+Niveau 16-20 : 1-20
+Niveau 21-25 : 1-20 + 1-6
+Niveau 26-30 : 1-20 + 1-10
+* La classe d'armure naturelle d'un moine commence à 10 et augmente d'un point au niveau 5, puis d'un point supplémentaire tous les 5 niveaux.
+* Lorsqu'un moine ne porte pas d'armure, il peut ajouter son bonus de Sagesse à sa CA, comme pour son bonus de Dextérité.
+* Attaques étourdissantes : ces attaques obligent la victime du moine à choisir entre le jet de sauvegarde ou l'étourdissement au round suivant. Cette aptitude spéciale altère automatiquement l'attaque du moine, sans qu'aucune visée ne soit nécessaire. Un moine peut porter une attaque étourdissante par jour et par niveau.
+* Esquive totale : un moine peut éviter les dégâts des sorts à zone d'effet. Pour ce faire, il doit réussir un jet de Réflexes contre un sort à zone d'effet autorisant la réduction des dégâts par jet de Réflexes.
+* Niveau 2 : Parade de projectiles. Le moine acquiert le don de Parade de projectiles, gagnant ainsi un point de bonus divers contre les armes à projectiles.
+* Niveau 3 : Sérénité. Le moine gagne 2 points de bonus aux jets de sauvegarde contre les sorts et les effets de l'école d'Enchantement. Sa vitesse de déplacement sans armure augmente.
+* Niveau 5 : Pureté physique. Le moine maîtrise son système immunitaire. Il est immunisé contre toutes les maladies.
+* Niveau 6 : sa vitesse de déplacement sans armure augmente.
+* Niveau 7 : Plénitude physique. Le moine peut guérir jusqu'à 2 fois son niveau actuel de points de vie, une fois par jour.
+* Niveau 9 : Esquive surnaturelle. Le moine acquiert le don d'Esquive surnaturelle, habituellement réservé aux roublards.
+* Niveau 10 : Ki. Les attaques à mains nues du moine causent plus de dégâts avec le ki. Cette attaque à mains nues peut aussi infliger des dégâts aux créatures bénéficiant d'une réduction de dégâts (comme les nécrophages). L'effet de l'attaque sera alors similaire à un coup porté par une arme avec 1 point de bonus d'altération. Le ki évolue lorsque le moine acquiert de l'expérience : il augmente de 2 points au 13ème niveau, de 3 points au 16ème niveau et de 4 points au 21ème niveau. La vitesse de déplacement sans armure du moine augmente.
+* Niveau 11 : Corps de diamant. Le moine maîtrise parfaitement son propre métabolisme, au point d'être immunisé contre tous les poisons.
+* Niveau 12 : La vitesse de déplacement sans armure du moine augmente.
+* Niveau 13 : Ame de diamant. Le moine acquiert la Résistance à la Magie. Ce don équivaut à son niveau +10. Pour lancer un sort efficace sur le moine, il faut jeter au moins l'équivalent de sa Résistance à la Magie sur 1d20 + niveau du lanceur de sort.
+* Niveau 15 : Paume vibratoire. Cette redoutable attaque permet au moine de provoquer des vibrations parfois fatales dans le corps d'une créature ennemie. Elle peut être utilisée une fois par jour, mais n'a aucun effet sur les créatures artificielles et de vase, les plantes, les élémentaires ou les morts-vivants. Le moine doit être d'un niveau supérieur à celui de la cible (ou d'un nombre de niveaux supérieur au chiffre des dés de vie de la cible). Si le moine touche la cible, celle-ci ne pourra survivre qu'en réussissant un jet de Vigueur (DD 10 + niveau du moine/2 + modificateur de sagesse). La vitesse de déplacement sans armure du moine augmente.
+* Niveau 18 : la vitesse de déplacement sans armure du moine augmente.
+* Niveau 19 : Désertion de l'âme. Le moine peut supporter un état éthéré pendant 2 rounds, et ce autant de fois par jour que son niveau divisé par 2.
+* Niveau 20 : Perfection de l'être. Le corps du moine dispose de compétences quasi surnaturelles qui en font une créature magique. Il est alors traité davantage comme une créature extra-planaire que comme un humanoïde. Par exemple, les charmes-personnes ne l'affectent plus. En outre, le moine bénéficie d'une réduction des dégâts de 20/+1. Cela signifie qu'il évite (par régénération instantanée) les 20 premiers points de dégâts infligés par toute attaque, sauf si elle est portée par une arme dotée d'un bonus d'altération de +1 (ou plus), par un sort ou par une forme d'énergie (feu, froid, etc.) De par son statut de créature extra-planaire, le moine de niveau 20 est sujet aux sorts qui repoussent les créatures enchantées (comme la Protection contre la Loi).
+
+Désavantages :
+* Perd beaucoup de bonus s'il porte une armure et/ou utilise des armes.~
+@100054 = ~Bâton de l'Éclair multiple~
+@100055 = ~Bâton de l'Éclair multiple~
+@100465 = ~Ces anneaux d'argent et d'ébène étaient portés par les suivants d'un mage charismatique nommé Aramite du Vent du Nord. Il y a de cela plusieurs centaines d'années, Aramite avait établi un culte qui révérait les adorateurs de l'antique Néthéril. Désireux de recréer la culture néthérisse, Aramite et ses suivants s'embarquèrent dans une campagne de fouilles de d'excavations de ruines dans tout Féérune. Aramite parvint à retrouver de nombreux écrits néthérisses et autres artefacts, depuis longtemps considérés comme perdus à jamais. La rumeur dit que la reine-liche néthérisse Larloch mit un point final aux recherches d'Aramite et de ses adeptes. Ces anneaux sont les seuls signes encore tangibles de la réalité de leur confrérie.
+
+PARAMETRES :
+
+Bonus de parade : +3
+Résistance : 2/- en résistance aux dégâts magiques
+Poids : 0,5~
+@100516 = ~Maxiel de Lunargent~
+@100624 = ~Cette lettre a été écrite sur du parchemin d'une main forte et vive. Le texte, concis et direct, est le suivant :
+
+Targos : Trois navires ou moins, peut-être quelques dizaines d'archers et de soldats à pied. Deux prêtres au pavillon du temple, avec les recrues arrivées de Luskan. Le contrôle des voies navigables par les gobelins semble avoir coupé la route à davantage d'assistance. Je n'ai pas entendu nouvelle de l'arrivée prévue de renforts autre part dans la ville. Nos amis de Luskan devraient s'occuper du devin de Targos.
+
+Bremen : La cité devrait bientôt tomber. Targos est dans l'incapacité de faire traverser la baie à ses navires à cause de nos alliés tourmentés. Si l'on en croit les soldats blessés arrivés de Bremen, ils ne pourront pas tenir. Vous devriez pouvoir détacher des contingents du nord sans craindre d'attaques de ce côté.
+
+Bryn Shander : Les terres étant occupées par nos armées et le Gué de Shaengarne tenu, la capitale ne peut plus approvisionner efficacement les villes périphériques. La tactique de harcèlement employée par les gobelours contre les caravanes reliant les Dix-Cités a rendu pratiquement impossible toute assistance entre elles. Bois Isolé a envoyé presque tous ses hommes valides au sud vers Bryn Shander au lieu de les dépêcher vers Targos. Il en est allé de même au Havre du Levant. Les deux villes sont mûres pour être prises si nous décidons d'élargir notre emprise sur la région. Peut-être trois à quatre cents hommes nous attendent-ils à Bryn Shander, aux côtés d'une poignée de volontaires du Clan Marteau-de-Guerre. La plupart sont des miliciens, peu d'entre eux des mercenaires expérimentés. Il n'est nul besoin de nous soucier de Lunargent et des autres communautés de l'est. Seuls deux volontaires sont arrivés, et ils ne sont déjà plus de la partie.~
+@100733 = ~Main non directrice~
+@100777 = ~Élémentaire de l'Eau~
+@100782 = ~Élémentaire du Feu~
+@100783 = ~Élémentaire de l'Eau~
+@100784 = ~Élémentaire de la Terre~
+@101310 = ~Impossible d’utiliser une arme avec la main non directrice lorsque le personnage est équipé d’une arme à distance.~
+@101311 = ~Impossible d’utiliser une arme avec la main non directrice lorsque le personnage est équipé d’une arme à projectiles.~
+@101312 = ~Impossible d’équiper le personnage d’une arme à distance lorsqu'il utilise une arme dans la main non directrice.~
+@101313 = ~Impossible d’équiper le personnage d’une arme à projectiles lorsqu'il utilise une arme dans la main non directrice.~
+@101314 = ~Impossible d’équiper le personnage d’une arme à distance dans sa main non directrice.~
+@101903 = ~Dans ce cas, allez-y ! Vous croyez que j'ai tout le temps de Féérune à perdre dans ce froid ?~
+@101930 = ~Ces solides caisses de bois ont l'air d'être remplies de fourrures et de peaux provenant de Bois Isolé.~
+@102118 = ~Masse du Châtiment sacré~
+@102119 = ~La masse est la descendante directe du gourdin : on y a simplement rajouté une tête métallique. Pour cette arme, la tête est métallique et émet une lueur bleutée. Le manche est de chêne verni.
+
+PARAMETRES :
+
+Dégâts : 1d8
+Type de dégâts : contondants
+Enchantement : +5
+Spécial :
+ Sort : 33% de chances que la cible soit frappée du Châtiment sacré.
+ Infaillibile : cette arme est considérée comme +5 pour les créatures qui requièrent une arme magique pour être touchées
+ Sainte : +2d6 de dégâts contre les créatures maléfiques
+Poids : 6
+Compétence : arme courante, masse
+Type d'arme : à une main~
+@102552 = ~Un bout de bois épais, étroit à la base et plus large au sommet, fait une massue des plus honorables. Cette arme est l'une des premières jamais créée pour la guerre, depuis que l'humanité a découvert l'usage des outils. C’est une arme très répandue et facile d’utilisation.
+
+PARAMETRES :
+
+Dégâts : 1d6
+Type de dégâts : contondants
+Enchantement : +5
+Spécial :
+ Feu intense : +1d6 de dégâts du feu et 10% de chances d'infliger 1d10 supplémentaires du feu
+ Résistance : 5 de résistance aux dégâts magiques
+ Infaillible : cette arme est considérée comme +5 pour les créatures qui requièrent une arme magique pour être touchées
+Poids : 1,5
+Compétence : arme courante, masse
+Type d'arme : à une main~
+@102647 = ~Convocation d’ombre~
+@102692 = ~Comme la plupart des armes de ce type, ce marteau de guerre est entièrement fait d'acier. La tête se trouve au bout d'une hampe de près de 50 cm. Des propriétés magiques lui ont été conférées pour améliorer ses performances en combat.
+
+PARAMETRES :
+
+Dégâts : 1d8
+Type de dégâts : contondants
+Spécial :
+ Corrosion : +1d6 de dégâts d'acide et 10% de chances d'infliger 1d10 de dégâts d'acide supplémentaires
+ Résistance : 2 de résistance aux dégâts magiques
+Poids : 4
+Compétence : arme de guerre, marteau
+Type d'arme : à une main~
+@102831 = ~Élémentaire de l'Air~
+@102832 = ~Élémentaire de l'Air~
+@102845 = ~Élémentaire de l'Air mineur~
+@102847 = ~Élémentaire de l'Air mineur~
+@102848 = ~Élémentaire de l'Air noble~
+@102849 = ~Élémentaire de l'Air noble~
+@102850 = ~Élémentaire de la Terre mineur~
+@102851 = ~Élémentaire de la Terre mineur~
+@102853 = ~Élémentaire de la Terre noble~
+@102856 = ~Élémentaire de la Terre noble~
+@102867 = ~Élémentaire de la Terre~
+@102871 = ~Élémentaire de la Terre~
+@102873 = ~Élémentaire du Feu~
+@102874 = ~Élémentaire du Feu~
+@102878 = ~Élémentaire du Feu mineur~
+@102879 = ~Élémentaire du Feu mineur~
+@102948 = ~Arme des plus simples, le bâton n'est autre qu'un bout de bois d'une longueur variant entre 2 et 3 m. Les meilleurs bâtons sont faits en chêne et voient leurs extrémités renforcées par des pièces de métal. Celui-ci est particulier car il bénéficie de multiples sortilèges.
+
+PARAMETRES :
+
+Dégâts : 1d6 +1
+Bonus d'attaque : +1
+Enchantement : +1
+Type de dégâts : contondants
+Spécial :
+ Intelligence : +1
+ Résistance : 1 de résistance aux dégâts magiques
+Poids : 2
+Compétence : arme courante, bâton
+Type d'arme : à deux mains~
+@102970 = ~Rapidité de golem~
+@103099 = ~Les prêtres de Lathandre créèrent cette arme pour combattre les hordes de morts-vivants créées par les adorateurs de Myrkul dans tout Féérune. Cette arme gigantesque a changé de mains à de nombreuses reprises. Différentes régions de Féérune en eurent en effet besoin à différentes périodes. Au cours de sa longue histoire, cette épée ébréchée tomba entre les mains d'un soldat de Zhentilar qui n'avait évidemment aucune envie de la rendre à l'église de Lathandre. Ce soldat, dont le nom est jusqu'ici resté inconnu, utilisa cette arme pour se protéger des prêtres de Baine et des mages de Zhentarim, jusqu'à ce qu'il soit tué par une triade de mages. Ces derniers revendirent l'épée au plus offrant, un mois après sa mort.
+
+PARAMETRES :
+
+Dégâts : 1d10 +1, +3 contre les squelettes
+Bonus d'attaque : +1, +3 contre les squelettes
+Type de dégâts : tranchants
+Poids : 7
+Facteur de vitesse : 9
+Compétence : espadon
+Type d'arme : à deux mains~
+@103100 = ~Cette hache d'arme à l'apparence trop banale a une histoire très courte, mais tout aussi étrange. D'après les philosophes de la magie, Tueuse de Foi fut enchantée par la non-croyance de son propriétaire, le guerrier Erion le Sceptique. Les personnes qui, comme Erion, niaient l'existence de la magie divine et des dieux étaient assez rares dans Féérune. Il s'était fait une réputation en essayant de démontrer que les prêtres n'étaient que des charlatans et que la magie divine n'était rien de plus qu'une autre forme de magie classique. Les sages pensent que sa farouche opposition à toutes les personnes de foi a insufflé des pouvoirs magiques à cette arme. Les prêtres de Séluné de Port-Ponant confisquèrent la hache lorsqu'il tuèrent Erion en état de légitime défense. On prétend que les ossements d'Erion se trouvaient parmi les os des non-croyants utilisés pour construire la Forteresse d'Ossements de Myrkul.
+
+PARAMETRES :
+
+Dégâts : 1d8 +2
+Bonus d'attaque : +2
+Type de dégâts : tranchants
+Spécial : 5% de chances de lancer le sort Dissipation de la magie à chaque coup réussi
+Bonus à la résistance : +5% de résistance à la magie
+Poids : 2,5
+Facteur de vitesse : 5
+Compétence : hache
+Type d'arme : à une main~
+@103122 = ~Bâton de Résistance à la Magie Majeure +5~
+@103123 = ~Arme des plus simples, le bâton n'est autre qu'un bout de bois d'une longueur variant entre 2 et 3 m. Les meilleurs bâtons sont faits en chêne et voient leurs extrémités renforcées par des pièces de métal. Celui-ci est particulier car il bénéficie de multiples sortilèges.
+
+PARAMETRES :
+
+Dégâts : 1d6 +5
+Bonus d'attaque : +5
+Enchantement : +5
+Type de dégâts : contondants
+Spécial :
+ Résistance : 3/- de résistance aux dégâts magiques
+ Venin : +2 points de dégâts du poison par seconde pendant 6 secondes (Jet de vigueur pour annuler)
+Poids : 2
+Compétence : arme courante, bâton
+Type d'arme : à deux mains~
+@103302 = ~Chaîne de prévoyances - Renvoi des sorts~
+@103340 = ~Les représentants d'Umberlie la Reine Garce recevaient ce bouclier pour l'exhiber à la cour d'Ishtishia lorsqu'ils se rendaient dans le plan élémentaire de l'Eau. Il protégea ses porteurs à de nombreuses reprises. Les émissaires de la Reine de la Mer n'abusaient jamais des pouvoirs du bouclier, mais il suffit d'un seul prêtre malveillant pour causer la perte de l'objet. D'après la légende, Herren d'Umberlie se servit du sanctuaire du bouclier pour attaquer et éliminer plusieurs élémentaires avant qu'Ishtishia, le dieu de l'eau, ne l'envoie dans le plan para-élémentaire de la glace où il mourut de froid. On pense qu'à partir de ce moment, le bouclier flotta dans les plans, pour ne réapparaître que très récemment dans Féérune.
+
+PARAMETRES :
+
+Bonus de bouclier : +3
+Spécial : les élémentaires de l'Eau ignorent le porteur durant les combats
+Poids : 2~
+@103346 = ~Les techniques de divination ne vous permettent pas d'apprendre grand-chose sur cet objet. Vous découvrez seulement qu'il appartenait à une femme surnommée la Cavalière Rouge, adorant Tempus et combattant en son nom. Un culte est voué à cette Cavalière Rouge en plusieurs endroits de Féérune. Le peu d'informations circulant au sujet de cette religion font apparaître la Cavalière Rouge comme une divinité, représentant la stratégie et les tactiques du combat. Cette foi repose entièrement sur quelques groupes d'adorateurs de Tempus qui préfèrent la Cavalière Rouge pour son attachement à l'ordre et l'organisation militaire. La réalisation et la décoration de ce bouclier sont des plus simples. Le seul motif représenté est une tête de cheval, gravée au dos du bouclier.
+
+PARAMETRES :
+
+Bonus de bouclier : +4
+Poids : 2~
+@103351 = ~Anathème~
+@103352 = ~Anathème (Enchantement)
+Niveau : Prê 1, Talos 1
+Portée : portée de vue
+Durée : 1 minute par niveau
+Temps d'incantation : 1 round
+Zone d'effet : 1 créature
+Jet de sauvegarde : Volonté, annule
+
+Ce sort rend la victime malchanceuse. Pendant toute la durée de l’enchantement, elle subit une pénalité de -2 à tous ses jets de dés, ce qui inclut jets d’attaque et de sauvegarde.~
+@103801 = ~Fronde de Résistance à la Magie~
+@103802 = ~Les frondes existent depuis des temps presque immémoriaux. Elles se composent d'une corde de cuir ou de tissu et d'une bourse pour contenir le projectile. Cependant, celle-ci bénéficie d'un charme léger. On tient la fronde par l’extrémité des deux lanières et on la fait tourner au-dessus de sa tête pour donner de la puissance. Il suffit alors de relâcher une des lanières pour projeter la bille.
+
+PARAMETRES :
+
+Spécial :
+ Résistance : 1 de résistance aux dégâts magiques
+Poids : 0
+Compétence : arme courante, projectile
+Type d'arme : à une main~
+@103856 = ~[BRANWEN 1] Par le souffle glacé d'Aurile ! C'est bien bon de voir de nouveaux visages et d'être de nouveau libre.
+~ [BRANW01]
+@103865 = ~[BRANWEN 10] Au diable les glaçons d'Aurile ! Je m'ENNUIE !
+~ [BRANW10]
+@103874 = ~[BRANWEN 24] Puisse Aurile poser son baiser paralysant sur l'ennemi.~ [BRANW24]
+@103925 = ~Châtiment sacré~
+@103963 = ~Châtiment sacré (Nécromancie) [Bien]
+Niveau : Ilmater 4, Lathandre 4
+Portée : portée de vue
+Durée : instantanée
+Temps d'incantation : 3
+Zone d'effet : 7 m de rayon
+Jet de sauvegarde : Réflexes, 1/2 dégâts
+
+Ce sort invoque de l’énergie du Plan de la Brillance et ouvre un conduit entre celui-ci et les cibles.  Toutes les créatures d’alignement mauvais comprises dans la zone d’effet subissent 1d8 points de dégâts tous les deux niveau du personnage, jusqu’à un maximum de 5d8 (total réduit de moitié en cas de jet de Réflexes réussi).  De plus, toute créature ratant son jet de Réflexes est aveuglée pour 1 round.~
+@104346 = ~Ténèbres maudites~
+@104350 = ~Ténèbres maudites
+(Evocation) [Mal]
+Niveau : Prê 4, Mask 5
+Portée : moyenne
+Durée : instantanée
+Temps d'incantation : 3
+Zone d'effet : 7 m de rayon
+Jet de sauvegarde : Vigueur, partiel
+
+Ce sort fait appel à l'énergie du Plan négatif, qu'il projette sur les cibles. Toute créature d'alignement bon dans la zone d'effet subit 1d8 de dégâts par deux niveaux du lanceur (maximum de 5d8) puis est indisposée pendant 1d4 rounds, où elle subit un malus de -2 à ses jets d'attaque, de dégâts et de sauvegarde. Un jet de Vigueur réussi réduit les dégâts de moitié et annule l'effet qui en découle. Les créatures neutres ne subissent que la moitié des dégâts et ne sont pas affectées par le malaise.~
+@104362 = ~Mimétisme~
+@104378 = ~La Corne Joyeuse appartenait autrefois à Prophia Cuivrefeu, une barde demi-elfe. Elle emportait ce petit instrument partout avec elle. Bien que la Corne Joyeuse ne soit pas un objet très puissant, peu d'objets magiques ont visité autant de régions de Féérune. Prophia l'aurait en effet emporté avec elle dans plusieurs plans élémentaires, dont Champs-élysés et Baator, et depuis l'Epine Dorsale du Monde jusqu'aux lointaines contrés de Wa. Il a diverti des pachas à Calimshan, apaisé la colère des tueurs saints à Zakhara et mis du baume au cœur des marins de la Mer des Etoiles Déchues. On perdit toute trace de la Corne Joyeuse lorsque Prophia la laissa accidentellement tomber dans le désert d'Anauroch.
+
+PARAMETRES :
+
+Cet instrument lance le sort Bénédiction, centré sur l'utilisateur
+Ne fonctionne qu'une fois par jour.
+
+Poids : 0,5~
+@104639 = ~Cette appellation regroupe les épées à double tranchant, les épées de guerre ou encore les épées militaires. Souvent, la lame d'une épée longue ne possède qu'un seul tranchant. Il n'en existe pas de modèle bien défini, sa conception et sa longueur variant d'une culture à une autre, et parfois au sein d'une même culture, selon l'époque. Une des caractéristiques les plus communes d'une épée longue est sa taille, pouvant aller jusqu'à un mètre ou un mètre vingt, auquel cas pratiquement toute sa longueur est constituée par sa lame. Dans ce dernier cas, la lame atteint près de 100 cm de la longueur totale de l'arme. La plupart ont tout de même un double tranchant et une pointe acérée, Cette dernière est cependant peu utile, l'épée longue étant avant tout destinée aux coups de taille et non d'estoc.
+
+PARAMETRES :
+
+Dégâts : 1d8 +1
+Bonus d'attaque : +1
+Enchantement : +1
+Type de dégâts : tranchants
+Spécial :
+ Résistance : 1 de résistance aux dégâts magiques
+Poids : 2
+Compétence : arme de guerre, grande épée
+Type d'arme : à une main~
+@104643 = ~Convocation d'ombres~
+@105053 = ~Le cimeterre est un proche parent du sabre, une épée incurvée avec une protection pour la main. La lame est bien plus incurvée et se prolonge par une pointe. Le cimeterre a des origines plutôt obscures, mais il est assez populaire dans les régions méridionales des Royaumes Oubliés.
+
+PARAMETRES :
+
+Dégâts : 1d6
+Enchantement : +5
+Type de dégâts : tranchants
+Spécial :
+ Flammes : +3d6 de dégâts du feu
+ Résistance : 1 de résistance aux dégâts magiques
+ Infaillible : cette arme est considérée comme +5 pour les créatures qui requièrent une arme magique pour être touchées
+Poids : 2
+Compétence : arme de guerre, grande épée
+Type d'arme : à une main~
+@105064 = ~Vous avez offert une peau de loup arctique à Jari en guise de cadeau de fiançailles.~
+@105126 = ~Élémentaire de l'Eau mineur~
+@105127 = ~Élémentaire de l'Eau mineur~
+@105168 = ~La hachette n'est en fait qu'une version plus petite de la hache d'armes, sSa tête plus légère et son manche plus court permettent de la manier avec une vitesse et une précision mortelles. Bien qu'elle puisse faire office d'arme principale, sa taille la rend idéale pour s'en servir en tant qu'arme secondaire ou se battre de la main non directrice.~
+@105179 = ~La hachette n'est en fait qu'une version plus petite de la hache d'armes, sSa tête plus légère, son manche plus court permettent de la manier avec une vitesse et une précision mortelles. Bien qu'elle puisse faire office d'arme principale, sa taille la rend idéale pour s'en servir en tant qu'arme secondaire ou se battre de la main non directrice.
+
+PARAMETRES :
+
+Dégâts : 1d6
+Bonus d'attaque : +1
+Type de dégâts : tranchants
+Poids : 2,5
+Compétence : arme de guerre, hache
+Type d'arme : à une main~
+@105199 = ~La hachette n'est qu'une version plus petite de la hache d'armes Sa tête plus légère et son manche plus court permettent de la manier avec une vitesse et une précision mortelles. Bien qu'elle puisse faire office d'arme principale, sa taille la rend idéale pour s'en servir en tant qu'arme secondaire ou pour se battre de la main non directrice.
+
+PARAMETRES :
+
+Dégâts : 1d6
+Bonus d'attaque : +1
+Enchantement : +5
+Type de dégâts : tranchants
+Spécial :
+ Infaillible : cette arme est considérée comme +5 pour les créatures qui requièrent une arme magique pour être touchées
+Poids : 2,5
+Compétence : arme de guerre, hache
+Type d'arme : à une main~
+@105254 = ~Les frondes existent depuis des temps presque immémoriaux. Elles se composent d'une corde de cuir ou de tissu et d'une bourse pour contenir le projectile. Cependant, celle-ci bénéficie d'un charme léger. On tient la fronde par l’extrémité des deux lanières et on la fait tourner au-dessus de sa tête pour donner de la puissance. Il suffit alors de relâcher une des lanières pour projeter la bille.
+
+PARAMETRES :
+
+Dégâts : +1 (projectile)
+Bonus d'attaque : +1
+Spécial :
+ Résistance : 1 de résistance aux dégâts magiques
+Poids : 0
+Compétence : arme courante, projectile
+Type d'arme : à une main~
+@105394 = ~DROW :
+
+Les Drows sont les Elfes noirs, cousins souterrains des Elfes de la lune. Leur peau sombre et leurs cheveux clairs sont le symbole de leur allégeance à Lolth, la Reine Araignée. Ils sont gouvernés par les impitoyables prêtresses de Lolth et leurs maisons nobles. Les Elfes noirs sont réputés pour leur arrogance, leur cruauté et leur penchant pour la guerre civile.
+
+Classe de prédilection : Magicien (pour les hommes) ou prêtresse (pour les femmes).
+
+Avantages :
+* +2 Dextérité.
+* +2 Intelligence.
+* +2 Charisme.
+* Bonus racial de +2 aux jets contre la magie des enchantements.
+* Bonus racial de +2 aux jets de Volonté contre les sorts et les pouvoirs magiques.
+* +2 aux jets de Fouille.
+* Résistance à la magie de 11 + niveau du personnage.
+* Immunité à la magie du sommeil.
+* Compétent avec les grandes épées et les arcs (mais pas les arbalètes).
+* Sort Lueur féerique 3 fois par jour.
+* Vision dans le noir.
+
+Désavantages :
+* -2 Constitution.
+* Cécité à la lumière : 1 point de pénalité de circonstances pour tous les jets d'attaque et de compétence lancés en pleine lumière.
+* Ajustement de niveau +2 : un Drow est légèrement plus puissant que les autres races de Féérune et gagne des niveaux à un rythme plus lent (environ -2 niveaux).~
+@105416 = ~NAIN GRIS :
+
+Egalement connus sous le nom de Duergars, les Nains gris des Royaumes Oubliés vivent dans des souterrains plus profonds encore que ceux de leurs cousins les Nains d'écu et les Nains dorés. Les Duergars ont peu de points communs avec les autres races de Nains et pratiquent l'esclavage dans leurs monstrueuses cités souterraines. Souvent cupides et avides de pouvoir, les Nains gris sont réputés pour leur fourberie et leur efficacité au combat. Leur peau et leurs cheveux sont presque toujours gris.
+
+Classe de prédilection : Guerrier
+
+Avantages :
+* +2 Constitution.
+* Connaissance de la pierre : bonus racial de +2 aux jets de Fouille sur les maçonneries spéciales (murs coulissants, portes secrètes, pièges et construction nouvelle).
+* Bonus racial de +2 aux jets de sauvegarde contre le poison.
+* Bonus racial de +2 aux jets de sauvegarde contre les sorts et les pouvoirs magiques.
+* Bonus racial de +4 aux jets de Déplacement silencieux. Les Nains gris excellent dans l'art du déplacement furtif.
+* Bonus d'esquive de +4 contre les géants.
+* Immunité à la paralysie (mais vulnérabilité aux attaques étourdissantes inchangée).
+* Sort Invisibilité 1 fois par jour.
+* Vision dans le noir.
+
+Désavantages :
+* -4 Charisme.
+* Sensibilité à la lumière : les Duergars subissent une pénalité de circonstances de 2 points à tous les jets d'attaque et de sauvegarde en pleine lumière.
+* Ajustement de niveau +2 : les Duergars sont légèrement plus puissants que les autres races de Féérune et gagnent des niveaux à un rythme plus lent (environ -2 niveaux).~
+@105662 = ~GNOME DES PROFONDEURS :
+
+Egalement connus sous le nom de Svirfnebelins, les Gnomes des profondeurs sont une race secrète et mystérieuse. Ils vivent dans les plus profondes cavernes de l'Ombre-Terre et redoutent constamment d'être réduits en esclavage ou condamnés à la destruction par les Drows, les flagelleurs mentaux ou les Duergars. Les Gnomes des profondeurs sont réputés pour leur maîtrise de la pierre et des gemmes. Leur peau est foncée ou grise, et leurs cheveux sont gris ou blancs.
+
+Classe de prédilection : Illusionniste
+
+Avantages :
+* +2 Dextérité.
+* +2 Sagesse.
+* Résistance à la Magie de 11 + niveau du personnage.
+* Bonus d'esquive de +4 contre toutes les créatures.
+* Sort Image miroir 1 fois par jour.
+* Sort Invisibilité 1 fois par jour.
+* Sort Flou 1 fois par jour.
+* Antidétection. Les Gnomes des profondeurs sont difficiles à détecter par des sorts de divination ou les objets de scrutation comme les boules de cristal.
+* Bonus racial de +2 à tous les jets de sauvegarde.
+* Bonus racial de +1 à tous les jets d'attaque contre les Kobolds, les Gobelins, les Hobgobelins et les gobelours.
+* Connaissance de la pierre : +2 bonus racial aux jets de Fouille.
+* Bonus racial de +2 aux jets de Discrétion, +4 dans les zones souterraines obscures.
+* Vision dans le noir.
+
+Désavantages :
+* -2 Force.
+* -4 Charisme.
+Ajustement de niveau +3 : un Svirfnebelin est légèrement plus puissant que les autres races de Féérune et gagne des niveaux à un rythme plus lent (environ - 3 niveaux).~
+@105739 = ~Décharge mentale~
+@105740 = ~Effet d'élémentaire de l'Air~
+@105754 = ~Les frondes existent depuis des temps presque immémoriaux. Elles se composent d'une corde de cuir ou de tissu et d'une bourse pour contenir le projectile. Cependant, celle-ci bénéficie d'un charme léger. On tient la fronde par l’extrémité des deux lanières et on la fait tourner au-dessus de sa tête pour donner de la puissance. Il suffit alors de relâcher une des lanières pour projeter la bille.
+
+PARAMETRES :
+
+Dégâts : +5 (projectile)
+Bonus d'attaque : +5
+Spécial :
+ Résistance : 3/- en résistance aux dégâts magiques
+Poids : 0
+Compétence : arme courante, projectile
+Type d'arme : à une main~
+@105768 = ~Un anneau est une simple bande de métal précieux utilisé en joaillerie. Certains d'entre eux se voient devenir les réceptacles de puissants sortilèges. Ils sont alors très recherchés, tout spécialement par les aventuriers. Pour une raison inconnue, cet anneau irradie une faible chaleur.
+
+PARAMETRES :
+
+Résistance à la magie : 1/- en résistance aux dégâts magiques
+Poids : 0~
+@105777 = ~Anneau de Résistance à la Magie~
+@105778 = ~Un anneau est une simple bande de métal précieux utilisé en joaillerie. Certains d'entre eux se voient devenir les réceptacles de puissants sortilèges. Ils sont alors très recherchés, tout spécialement par les aventuriers. Pour une raison inconnue, cet anneau irradie une faible chaleur.
+
+PARAMETRES :
+
+Spécial : 2/- en résistance aux dégâts magiques
+Poids : 0~
+@105811 = ~Anneau de Résistance à la Magie Majeure~
+@105812 = ~Un anneau est une simple bande de métal précieux utilisé en joaillerie. Certains d'entre eux se voient devenir les réceptacles de puissants sortilèges. Ils sont alors très recherchés, tout spécialement par les aventuriers. Pour une raison inconnue, cet anneau irradie une faible chaleur.
+
+PARAMETRES :
+
+Résistance à la magie : 3/- en résistance aux dégâts magiques
+Poids : 0~
+@106522 = ~État gazeux~
+@106676 = ~Cette armure est constituée d'anneaux de métal imbriqués les uns dans les autres. On la porte sur une tunique matelassée pour réduire les frottements et amortir l'impact des coups. Une faible lueur bleutée semble émaner de l’armure.
+
+PARAMETRES :
+
+Armure intermédiaire
+Bonus à la CA : +7
+Bonus max de Dextérité : +2
+Malus de jet d'armure : -4
+Echec des sorts profanes : 30%
+Poids : 17,5~
+@106800 = ~Gants de Maladresse~
+@106834 = ~Anneau de Gaucherie~
+@107154 = ~Manuel de Vitalité~
+@107155 = ~Manuel de Remise en Forme~
+@107156 = ~Manuel de Coordination Physique~
+@107157 = ~Traité de Perspicacité~
+@107162 = ~Le commerçant de Nashkel est prêt à nous donner beaucoup d'or pour une peau de loup arctique.~
+@107360 = ~Il existe sept anneaux comme celui-ci. Le Seigneur Sennel en offrit un à chacune des personnes chargées de garder son trésor. Ils leur permettaient de traverser le bouclier paralysant protégeant la salle du trésor. Malheureusement pour Sennel, la tentation fut trop grande pour les gardes qui s’enfuirent avec son trésor.
+
+PARAMETRES :
+
+Spécial : Le porteur est immunisé contre tout ce qui peut affecter sa mobilité, les sorts comme le reste. Il reste toutefois réceptif aux effets de Rapidité.
+Poids : 0~
+@107517 = ~Convocation d’ombre~
+@107518 = ~Convocation d’ombre (Nécromancie)
+Niveau : Bar 5, Ens/Mag 5
+Portée : portée de vue
+Durée : 1 round + 1 round/niveau
+Temps d'incantation : 5
+Zone d'effet : spéciale
+Jet de sauvegarde : aucun
+
+Ce sort invoque une Ombre, qui obéit aux ordres de son maître et combat pour lui jusqu’au terme du sort.  Plus le niveau du mage est élevé, plus l'ombre est puissante.~
+@107519 = ~Contrat intermédiaire : élémentaire du Feu~
+@107532 = ~Contrat intermédiaire : élémentaire de la Terre~
+@107541 = ~Éclair multiple~
+@107558 = ~Mot de pouvoir : Silence~
+@107602 = ~Cette épaisse lame fut forgée loin sous la surface de Féérune. Propriété de Savant Dabant, elle fut toutefois rarement utilisée, Dabant préférant les pièges magiques et les séances de torture pour tromper son ennui. Il fut tué par un groupe de crochorreurs qui s'empara de l'arme et la conserva avec tous ses autres trésors. Ce n'est que trente ans plus tard que des flagelleurs mentaux de passage nettoyèrent leur campement et la récupérèrent. Le marchand Nym offrit plusieurs gnomes des profondeurs en échange de l'arme, qui fut par la suite vendue à Malavon.
+
+PARAMETRES :
+
+Dégâts : 1d4+3
+Bonus d'attaque : +3
+Spécial : 5% de chances que la cible subisse les effets d'un Linceul de flammes
+Type de dégâts : perforants
+Poids : 0,5
+Facteur de vitesse : 1
+Compétence : Dague
+Type d'arme : à une main~
+@107605 = ~Cette armure fut forgée à partir d'un matériau céleste par un collège de forgerons nains et elfes du temps de la Coopération, un grand prêtre de Moradin et un autre de Labelas Enoreth s'occupant de l'enchanter. L'armure ne fut malheureusement jamais portée par aucun nain ni aucun elfe ; la Main de la Seldarine et le Profondorn se brouillèrent et les nains cachèrent la cotte de mailles au plus profond d'un coffre pour que les elfes ne puissent y avoir accès.
+
+PARAMETRES :
+
+Armure intermédiaire
+Bonus à la CA : +8
+Bonus max de Dextérité : +2
+Malus de jet d'armure : -4
+Echec des sorts profanes : 30%
+Spécial :
+ +10 points de vie
+ Le porteur régénère d'un PV par tour
+Poids : 20~
+@107722 = ~Nous avons rencontré Beodaewn et ses "compagnons" dans le camp d'une caravane, dans les collines. Ils se faisaient passer pour d'inoffensifs voyageurs, mais voyant que nous n'étions pas dupes, il s'est révélé sous son véritable jour. C'était un loup-garou. Il prétendait que les gens venaient de tout Féérune pour recevoir son "don" de lycanthropie. Cela explique certainement son étrange troupe de fidèles.~
+@107734 = ~Bonjour mes amis, je suis Beodaewn. J'ai parcouru presque tout Féérune et j'ai décidé de m'abriter ici un moment. Je finance mes voyages avec des biens que j'achète. Souhaitez-vous les examiner ?~
+@107778 = ~Mot de pouvoir : Silence~
+@107779 = ~Mot de pouvoir : Silence (Transmutation)
+Niveau : Bar 5, Ens/Mag 6, Oghma 5, Baine 6
+Portée : portée de vue
+Durée : 2 rounds
+Temps d'incantation : 1
+Zone d'effet : 1 créature
+Jet de sauvegarde : aucun
+
+Ce sort permet d’invoquer l’un des mots de pouvoir. La créature prise pour cible se retrouve dans l’incapacité de prononcer le moindre son.  Aucun jet de sauvegarde n'est permis.~
+@107808 = ~Transformation de Tenser (Transmutation)
+Niveau : Ens/Mag 6
+Portée : lanceur
+Durée : 1 round par niveau
+Temps d'incantation : 6
+Zone d'effet : lanceur
+Jet de sauvegarde : aucun
+
+Le lanceur devient une redoutable machine de combat : plus fort, plus rapide et plus compétent. D'ailleurs, il en dédaigne les sorts et ne pense plus qu'aux combats. Le lanceur gagne 1d6 pv temporaires par niveau, un bonus de +4 à la CA, +2d4 en Force et en Dextérité, +1 de bonus de base à l'attaque par deux niveaux et un bonus de +5 aux jets de Vigueur. Il attaque ses adversaires à l'aide d'armes de mêlée ou à distance, pouvant même recourir au combat à mains nues si c'est sa seule option.~
+@107939 = ~Bâton de Thaumaturge~
+@107953 = ~Que vos matins soient doux tout comme vos soirées, mes amis. Je suis Maxiel de Lunargent. Contituez-vous les renforts ?~
+@108061 = ~Cape d’Elfe~
+@108065 = ~Pétrification (Transmutation)
+Niveau : Ens/Mag 6
+Portée : portée de vue
+Durée : permanente
+Temps d'incantation : 6
+Zone d'effet : 1 créature
+Jet de sauvegarde : Vigueur, annule
+
+Ce sort transforme une créature en pierre.  Un jet de Vigueur réussi permet de résister au sort.  L’effet de ce sort peut être inversé par Transmutation de la pierre en chair.~
+@108092 = ~Anneau de Contrôle des Éléments (Air)~
+@108095 = ~Anneau de Contrôle des Éléments (Terre)~
+@108096 = ~Anneau de Contrôle des Éléments (Feu)~
+@108113 = ~Bâton de Thaumaturge~
+@108121 = ~Bâton de Surpuissance~
+@108489 = ~Anathème~
+@108772 = ~Loup sanguinaire~
+@108774 = ~Loup arctique~
+@108775 = ~Loup arctique~
+@109169 = ~Les bûches de cette charrette portent les marques des marchands de Bois Isolé et de Bremen. Vous remarquez que des planches semblant provenir d'une maison se trouvent au milieu des bûches.~
+@109180 = ~Regain d’assurance~
+@109360 = ~Charognard rampant~
+@109361 = ~Charognard rampant~
+@109369 = ~Araignée de phase~
+@109370 = ~Araignée de phase~
+@109380 = ~Main non directrice déjà utilisée.~
+@109462 = ~Détection des pièges~
+@109550 = ~HUMAIN :
+
+Les humains sont la race prédominante de Féérune. Ils règnent sur la majeure partie des empires et contrées des Royaumes Oubliés. Ils sont connus pour leur sociabilité et leur tolérance que seuls les Halfelins sont à même d’égaler.
+
+Classe de prédilection : Toutes
+
+Avantages :
+* 1 don supplémentaire au 1er niveau.
+* 2 points de compétence supplémentaires au 1er niveau.
+* 1 point de compétence supplémentaire à chaque niveau suivant.~
+@109552 = ~ELFE DE LA LUNE :
+
+Les Elfes de la lune sont généralement plus minces que les humains. Leurs traits sont plus fins et délicats, et leur voix est douce et mélodieuse. Ils sont souvent considérés comme des êtres frivoles et distants. Ils s’intéressent à la découverte de la nature, à la danse et aux promenades. Les Elfes de la lune ont un humour fin, à l’image de leurs chansons et de leurs poèmes. Ils sont les plus nombreux des Elfes dans Féérune. Nombre d’entre eux nourrissent une haine avouée pour leurs cousins souterrains, les Drows.
+
+Classe de prédilection : Magicien
+
+Avantages :
+* +2 Dextérité.
+* Bonus racial de +2 aux jets contre la magie des enchantements.
+* Bonus racial de +2 aux jets de Fouille.
+* Immunité à la magie du sommeil.
+* Compétent avec les épées longues et les arcs (mais pas les arbalètes).
+
+Désavantages :
+* -2 Constitution.~
+@109560 = ~DRUIDE :
+
+Le druide sert la cause de la nature et de la neutralité ; il vit en osmose avec sa communauté. Il utilise ses pouvoirs spéciaux pour se protéger et préserver l’équilibre du monde.
+
+REMARQUE : la sagesse est la caractéristique qui détermine chez les druides le niveau de magie maximal, le DD des jets de sauvegarde contre les sorts et le nombre de sorts supplémentaires.
+
+Points de vie par niveau : 1-8
+
+Avantages :
+* Compétent avec toutes les armes courantes sauf l'arbalète, les armes de guerre sauf les grandes épées et les armes d'hast, les armures légères et moyennes et les boucliers.
+* Les druides peuvent lancer de puissants sorts offensifs et de soins.
+* Niveau 5 : Forme animale, Ours. Le druide peut se transformer en ours. La transformation soigne des points de vie et elle n'est possible qu'une fois par jour.
+* Niveau 6 : le druide peut prendre une forme animale 2 fois par jour.
+* Niveau 7 : Forme animale, Loup arctique. Le druide peut se transformer en loup arctique. Ce loup résiste au froid, se déplace vite et attaque en mordant. La transformation soigne des points de vie et elle n'est possible que 3 fois par jour.
+* Niveau 9 : Forme animale, Ours polaire. Le druide peut se transformer en ours polaire. Cet ours dispose d'une puissante attaque avec ses griffes. La transformation soigne des points de vie.
+* Niveau 9 : Immunité au poison. Le druide est immunisé contre toutes les formes de poison.
+* Niveau 10 : le druide peut prendre une forme animale 4 fois par jour
+* Niveau 12 : Forme animale, Ours sanguinaire. Le druide peut se transformer en ours sanguinaire. Ses coups de griffes sont plus puissants que l'ours polaire. La transformation soigne des points de vie.
+* Niveau 14 : Forme animale, Panthère sanguinaire. Le druide peut se transformer en panthère sanguinaire. La transformation soigne des points de vie et elle est possible 5 fois par jour.
+* Niveau 15 : Eternelle jeunesse. Le druide est immunisé contre les effets de la fatigue.
+* Niveau 16 : Forme élémentaire, Élémentaire du Feu. Le druide peut se transformer en élémentaire du Feu. Il est très résistant au feu et peut brûler ses adversaires. La transformation soigne des points de vie.
+* Niveau 18 : Forme élémentaire, Élémentaire de la Terre. Le druide peut se transformer en élémentaire de la Terre. Ses poings sont puissants en attaque. La transformation soigne des points de vie et elle est possible 6 fois par jour.
+* Niveau 20 : Forme élémentaire, Élémentaire de l’Eau. Le druide peut se transformer en élémentaire de l’Eau. Ses poings sont puissants en attaque. La transformation soigne des points de vie.
+* Niveau 22 : Forme élémentaire, Élémentaire de l’Air. Le druide peut se transformer en élémentaire de l’Air, qui dispose d'attaques puissantes. La transformation soigne des points de vie et elle est possible 7 fois par jour.
+* Niveau 26 : le druide peut changer de forme 8 fois par jour.
+* Niveau 30 : le druide peut changer de forme 9 fois par jour.
+
+Désavantages :
+* Les druides n'ont pas accès à de puissants sorts défensifs.
+* Au combat, les druides sont moins puissants que les guerriers, les rôdeurs, les paladins ou les barbares.~
+@109932 = ~C'est une longue histoire... Elle parle des barbares Uthgardt et raconte comment Valas hérita du surnom de Corbeau Noir. Elle évoque ses voyages et ses aventures dans Féérune et comment il rassembla des étudiants avant de revenir construire ce monastère. Cela vous intéresse toujours ?~
+@110017 = ~Anathème~
+@110022 = ~Cercle de guérison~
+@110037 = ~Cette puissante robe de magicien offre une protection certaine contre tous les types d'attaques physiques tout en augmentant la résistance magique de son porteur et en lui accordant des bonus aux jets de sauvegarde. Elle ne peut toutefois être portée que par des magiciens d'alignement bon.
+
+PARAMETRES :
+
+Bonus de parade : +5
+Résistance : 1/- en résistance aux dégâts magiques
+Jet de sauvegarde : bonus de +1
+Poids : 3~
+@110063 = ~Cette puissante robe de magicien offre une protection certaine contre tous les types d'attaques physiques tout en augmentant la résistance magique de son porteur et en lui accordant des bonus aux jets de sauvegarde. Elle ne peut être portée que par un magicien d'alignement neutre.
+
+PARAMETRES :
+
+Bonus de parade : +5
+Résistance : 1/- en résistance aux dégâts magiques
+Jet de sauvegarde : bonus de +1
+Poids : 3~
+@110064 = ~Cette puissante robe de magicien offre une protection certaine contre tous les types d'attaques physiques tout en augmentant la résistance magique de son porteur et en lui accordant des bonus aux jets de sauvegarde. Elle ne peut être portée que par un magicien d'alignement mauvais.
+
+PARAMETRES :
+
+Bonus de parade : +5
+Résistance à la magie : 1/- en résistance aux dégâts magiques
+Jet de sauvegarde : bonus de +1
+Poids : 3~
+@110146 = ~Le hurlement terrifiant du loup arctique vous réveille en sursaut. Vous êtes encore à reprendre vos esprits lorsque les loups se jettent sur vous.~
+@110305 = ~Parchemin de Transmutation de la pierre en chair~
+@110306 = ~Parchemin de Transmutation de la pierre en chair~
+@110312 = ~Traqueur invisible~
+@110313 = ~Traqueur invisible~
+@110333 = ~Rapidité améliorée~
+@110417 = ~Contrôle des morts-vivants~
+@110735 = ~Je vous demande de me pardonner, Aruma, et de vous pardonner à vous-même. Mes propos contre Ormis étaient mensongers, mais mon amour pour vous a toujours été sincère. Je vous en prie, quittez ce monastère, quittez Féérune et accompagnez-moi à Sigil pour prendre un nouveau départ...~
+@110851 = ~Renvoi des sorts mineur (Abjuration)
+Niveau : 5
+Portée : toucher
+Durée : 3 rounds par niveau
+Temps d'incantation : 5
+Zone d'effet : lanceur
+Jet de sauvegarde : aucun
+
+Ce sort est similaire à celui du 7e niveau, Renvoi des sorts, et fait rebondir les sorts vers leur lanceur. Il affecte un total de 4 niveaux de sort. Il renvoie les sorts issus de parchemins ou de capacités similaires, mais n'inclut pas les sorts suivants : sorts à zone d'effet non centrée sur la cible ou sorts de zone stationnaires comme Brume mortelle. Tant que le sort est centré sur la cible, il est renvoyé. Ce sort affecte 4 niveaux de sorts, mais, tant qu'il reste au moins 1 niveau à renvoyer, il fonctionne. Par exemple, s'il ne reste qu'un niveau à renvoyer et qu'un sort de 3e niveau est lancé sur la cible, ce dernier est renvoyé. Impossible de savoir comment ce sort se comportera avec Dissipation de la magie.~
+@110872 = ~Renvoi des sorts (Abjuration)
+Niveau : 7
+Portée : toucher
+Durée : 3 rounds par niveau
+Temps d'incantation : 7
+Zone d'effet : lanceur
+Jet de sauvegarde : aucun
+
+Ce puissant sort fait rebondir les sorts lancés sur la cible, en direction de leur propre incantateur. Un total de 9 niveaux de sorts est affecté, par exemple, 3 sorts de niveau 3 ou 1 du 4e et 1 du 5e, etc.. Il renvoie les sorts issus de parchemins ou de capacités similaires, mais n'inclut pas les sorts suivants : sorts à zone d'effet non centrée sur la cible ou sorts de zone stationnaires comme Brume mortelle. Tant que le sort est centré sur la cible, il est renvoyé. Tant qu'il reste au moins un niveau de sort à renvoyer, le sort est renvoyé. Par exemple, s'il ne reste qu'un niveau à renvoyer et qu'un sort de 3e niveau est lancé sur la cible, ce dernier est renvoyé. Impossible de savoir comment ce sort se comportera avec Dissipation de la magie.~
+@111845 = ~Cette armure en métal gris sombre a été forgée par les maîtres artisans duergars. Des runes finement tracées à sa surface permettent de dévier les sorts ainsi que les souffles et l'armure pèse moitié moins qu'un harnois normal.
+
+PARAMETRES :
+
+Armure lourde
+Bonus à la CA : +7
+Bonus de Dextérité maxi : +0
+Malus de jet d'armure : -6
+Echec des sorts profanes : 40%
+Spécial :
+ Résistance : 2/- résistance aux dégâts magiques
+ Légère
+Poids : 10~
+@111851 = ~Dague Venimeuse~
+@111985 = ~Détection des pièges~
+@112032 = ~Imposition des mains~
+@112075 = ~Couleurs dansantes~
+@112078 = ~Verrou du mage~
+@112083 = ~Regain d’assurance~
+@112096 = ~Vision lucide~
+@112105 = ~Lame de feu~
+@112106 = ~Baie nourricière~
+@112127 = ~Capacité d’imposition des mains~
+@112144 = ~État gazeux (Transmutation)
+Niveau : 3
+Portée : 0
+Durée : 2 rounds par niveau
+Temps d'incantation : 1
+Zone d'effet : lanceur
+Jet de sauvegarde : aucun
+
+Le lanceur et son équipement deviennent éthérés. Il ne peut plus être touché que par des attaques magiques, incluant les armes +1 ou mieux, ou par des créatures pouvant toucher ceux qui ne peuvent l'être que pas les armes magiques.  Le lanceur bénéficie également de 25% de résistance magique.  Cependant, il ne peut lancer de sorts.~
+@112191 = ~Couleurs dansantes
+(Illusion)
+Niveau : Bar 1, Ens/Mag 1
+Portée : lanceur
+Durée : instantanée
+Temps d'incantation : 1
+Zone d'effet : cône de 7 m de long x 7 m de large x 1,50 m d’épaisseur
+Jet de sauvegarde : Volonté, annule
+
+Ce sort fait apparaître un éventail de couleurs vives au bout des doigts du magicien. Le sort affecte chaque créature dans la zone d'effet en fonction de ses Dés de Vie :
+
+Jusqu'à 2 : inconscience pendant 5 rounds
+3 ou 4 : aveuglement pendant 3 rounds
+5 ou plus : étourdissement pendant 1 round
+
+Les créatures aveuglées ne sont pas affectées par les couleurs dansantes~
+@112204 = ~Regain d’assurance (Abjuration)
+Niveau : Prê 1
+Portée : proximité
+Durée : 10 minutes
+Temps d'incantation : 1
+Zone d'effet : 10 m de rayon
+Jet de sauvegarde : aucun
+
+Ce sort donne du courage à tous les alliés du personnage se trouvant dans la zone d’effet, ce qui annule les effet de la terreur magique et augmente leur moral autant que faire se peut. Les sujets sont par la suite immunisés contre la terreur jusqu'au terme de la durée indiquée.~
+@112314 = ~Immobilisation d’animal (Enchantement)
+Niveau : Dru 2, Rôd 2
+Portée : portée de vue
+Durée : 1 round par niveau
+Temps d'incantation : 5
+Zone d'effet : 7 m de rayon
+Jet de sauvegarde : Volonté, annule
+
+Ce sort permet de figer les animaux sur place.  Il affecte uniquement les animaux de taille normale ou géante.  Les monstres tels que wivernes, manticores et autres charognards rampants ne sont pas considérés comme des animaux.  L’effet est centré sur un point déterminé par le prêtre et 1-4 animaux situés à moins de 6 mètres sont affectés.  Ceux qui réussissent leur jet de sauvegarde échappent au sort.  Le cas échéant, le sort n’empêche pas leur condition de se détériorer (blessures, maladie, poison).~
+@112327 = ~Baie nourricière
+(Transmutation)
+Niveau : Dru 1
+Portée : lanceur
+Durée : 1 jour/niveau
+Temps d'incantation : 1 round
+Zone d'effet : 4 grappes
+Jet de sauvegarde : aucun
+
+Ce sort crée 4 grappes de baies nourricières que le personnage peut transporter ou donner à un allié. Chacune d’elles soigne 1-4 points de vie quand on les mange. Les baies ne se conservent qu’un jour par niveau du lanceur, il est donc préférable de ne pas les conserver trop longtemps.~
+@112904 = ~Regain d’assurance~
+@112912 = ~Lame de feu~
+@112919 = ~Arme spirituelle~
+@112937 = ~Convocation d'alliés naturels II~
+@112941 = ~Vision lucide~
+@112943 = ~Graisse~
+@112947 = ~Couleurs dansantes~
+@112951 = ~Verrouillage~
+@112957 = ~Décharge électrique~
+@112959 = ~Contact glacial~
+@112965 = ~Brume de dissimulation~
+@112974 = ~Nuage nauséabond~
+@112977 = ~Verrou du mage~
+@112983 = ~Flèches enflammées~
+@112994 = ~Baiser du vampire~
+@113008 = ~Brume mortelle~
+@113016 = ~Couleurs dansantes~
+@113034 = ~Brume de dissimulation~
+@113168 = ~Histoire de la Dernière Marche des Géants :
+
+Dans la partie orientale de Shaar, au-delà de la Grande Faille, vivaient autrefois les titans. Cet empire naquit à l'aube des temps à Féérune. Pleins d'arrogance, ses seigneurs voulurent défier les dieux. En punition, les puissances frappèrent du sort de fascination le monarque régnant et jetèrent le sort de dévotion sur ses fidèles. Elles firent ensuite tomber une étoile sur le pays. L'impact de la chute créa une immense vallée, qu'on appela plus tard la Mer des Etoiles Déchues. La boule de feu, prenant lentement de la vitesse, roula à travers la nation des titans en direction du sud.
+
+Incapable de contenir sa curiosité, le roi titan courut après la sphère qui rebondissait et ses disciples dévoués suivirent respectueusement ses traces. La météorite continua de rouler jusqu'à la Grande-Mer et disparut dans les profondeurs. Le monarque plongea dans la mer et, à l'instar d'un lemming, la race entière des titans l'imita, disparaissant à jamais.
+
+Regrettant la destruction qu'elles avaient provoquées, les puissances promirent de maîtriser leur curiosité afin d'éviter de tels désastres à l'avenir. Elles ont tenu parole à ce jour, interdisant la poursuite intempestive d'idées nouvelles et la véritable coopération entre les races intelligentes de Toril.
+
+Poids : 1~
+@113175 = ~Histoire du Nord : la Puissance des Hommes :
+
+Le long de la côte, dans ce qui fut jadis la communauté elfique d'Illefarn, l'humanité retrouva une certaine puissance. Des marchands du Sud, des membres de tribus du Nord et des marins des îles occidentales avaient créé un village autour d'un comptoir commercial sur le port d'Eauprofonde, initialement connu sous le nom de Fort de Nimoar en hommage au chef Uthgardt qui, avec l'aide de sa tribu, s'empara du village délabré et le fortifia. Nimoar et ses successeurs, surnommés "Seigneurs de la Guerre", entraînèrent les hommes d'Eauprofonde (connue sous ce nom par les capitaines de navires) dans une bataille contre les trolls qui s'acheva sur une défaite. A l'apogée d'une dernière bataille, les trolls ouvrirent une brèche dans la vieille palissade et tout semblait perdu, mais la magie d'Ahghairon de Lunargent fit tourner la chance en faveur de Nimoar, provoquant l'anéantissement et la dispersion des trolls.
+
+Ahghairon, héritier des biens et du savoir de Nethéril, resta à Eauprofonde. Dans sa 112ème année, il sauva de nouveau la cité ; cette fois, il dut la protéger contre elle-même. C'est pourquoi il créa les Seigneurs d'Eauprofonde. La cité devint la plus florissante des villes du Nord, peut-être de tout Féérune. La civilisation, dont Eauprofonde était le pivot, pénétra prudemment les régions reculées. Illuskan (aujourd'hui Luskan) fut reprise aux orques. Eauforte, Llorkh, Triboire, Longueselle, Sécombre et d'autres villes furent fondées par des pionniers d'Eauprofonde, avec l'appui financier de familles de marchands aquafondiens.
+
+Bien que la dernière invasion d'orques date de plusieurs siècles, les conflits se poursuivent. Les barbares harcèlent les marchands, les voyageurs et les villes, les mers sont infestées de pirates nordistes et les guerres ont ravagé le pays au cours des dernières années. Luskan, devenue une cruelle cité marchande célèbre pour son soutien aux pirates, déclara un jour la guerre au royaume insulaire de Ruathym, après un acte de piratage commis contre l'un de ses rares navires marchands. La guerre sévit pendant presque un an, et Ruathym perdit progressivement du terrain. Lorsqu'il sembla évident que Luskan remporterait cette guerre navale et débarquerait sur l'île, l'Alliance des Seigneurs entra dans la mêlée. Elle menaça d'attaquer Luskan si les escarmouches ne cessaient pas immédiatement. Incapable de lutter efficacement sur deux fronts à la fois, Luskan renonça à ses projets d'invasion.
+
+Les rapports entre Luskan et Ruathym sont encore très tendus et il n'est pas rare que leurs navires tirent des coups de canon lorsqu'ils croisent à quelques encâblures. Le gouvernement de Ruathym a récemment dépêché des aventuriers dans les montagnes du royaume insulaire pour rechercher les mercenaires qui tuent marchands, fermiers et bûcherons. Ruathym pense que Luskan n'a pas complètement quitté l'île, essayant de gagner par la subversion et le terrorisme ce qui n'a pu être obtenu par les armes.
+
+Dans l'extrême Nord, les Dix-Cités furent reconstruites après avoir été pratiquement anéanties par les forces monstrueuses d'Akar Kessel. Avec le concours des barbares de la toundra vivant à proximité, ils rebâtirent leurs cités, replantèrent les frondaisons éparses et remontèrent avant tout le moral de leurs citoyens. Un jeune négociant passant dans la région avec 17 cargaisons de bois de chêne rare affirma qu'il était impossible de distinguer les barbares des autres citoyens : "Ils vivent en communauté !" s'étonna-t-il.
+
+Poids : 1~
+@114023 = ~Sous l'effet de Rapidité~
+@114118 = ~Déblocage~
+@114133 = ~Identification
+~
+@114222 = ~Germes de feu~
+@114224 = ~Germes de feu~
+@114253 = ~Germes de feu~
+@114254 = ~Germes de feu (Invocation)
+Niveau : Dru 6
+Portée : lanceur
+Durée : 10 rounds
+Temps d'incantation : 1 round
+Zone d'effet : spéciale
+Jet de sauvegarde : Réflexes, 1/2 dégâts
+
+Cette incantation crée des projectiles qui apparaissent dans l’inventaire du personnage (2 au niveau 10, 3 au niveau 15, etc.).  Lancées, ces semences explosent pour 5d8 de dégâts dans un rayon de 1,5 m.  Un jet de Réflexes réussi permet de réduire de moitié ces dégâts.~
+@114292 = ~Identification~
+@114452 = ~Pendant toutes les années durant lesquelles mon oncle a piloté son vaisseau, je ne saurais honnêtement dire s'il a atterri plus souvent qu'il ne s'est écrasé, mais même lui ne pouvait imaginer les difficultés qui l'attendaient dans la Passe Occidentale de l'Epine Dorsale du Monde. Une fois les aventuriers à bord, le vol vers Targos fut accompagné par le bruissement du vol des grives qui étaient venues se percher sur les toits de la ville endommagée. Pendant tout le survol de la toundra, le pilote et ses passagers ne virent que des cadavres balayés par le vent d'hiver. C'était comme un message, un présage.
+
+Les plaines s'arrondirent en collines, le vent devint tempête. Mon oncle avait déjà vu des tempêtes se lever en un instant, mais celle qui balaya l'Epine Dorsale du Monde fit l'effet d'un coup de poing d'un dieu en colère. Il parvint à échapper à ce qu'il considère aujourd'hui comme la pire tempête de sa vie et demanda aux aventuriers de se mettre à l'abri. Lorsque le regard de mon oncle put passer outre le tourbillon de neige qui balayait le pont, il vit un mur de glace qui barrait le défilé de la Passe Occidentale. D'étranges hommes aux gestes magiques étaient perchés au sommet de la barrière de glace, leurs robes d'un blanc immaculé couvrant à peine leur peau couverte de givre. Mon oncle eut le souffle coupé lorsqu'il entendit le ballon se crever et se déchirer. Il n'en parla plus pendant des années, mais il me confia que ce qui l'avait effrayé le plus ce jour-là, avant que le vaisseau ne s'écrase dans les montagnes, c'était le silence. Lorsque le vaisseau tomba, les hommes s'immobilisèrent sur le mur de glace, et la tempête se calma en un instant. Il n'y eut plus un bruit, plus le moindre mouvement, seulement la chute qui les précipitait inévitablement vers Féérune.~ [NARR002]
+@114667 = ~Sous l'effet de Rapidité~
+@114722 = ~Les potions sont généralement contenues dans des fioles, flasques et autres flacons de céramique, de cristal ou de verre. Ces récipients contiennent généralement une dose complète de potion pour une personne.
+
+PARAMETRES :
+
+Permanent : 1/- résistance aux dégâts magiques
+Poids : 0,5~
+@114745 = ~Les potions sont généralement contenues dans des fioles, flasques et autres flacons de céramique, de cristal ou de verre. Ces récipients contiennent généralement une dose complète de potion pour une personne.
+
+PARAMETRES :
+
+Permanent : 2/- résistance aux dégâts magiques
+Poids : 0,5~
+@114802 = ~Les potions sont généralement contenues dans des fioles, flasques et autres flacons de céramique, de cristal ou de verre. Ces récipients contiennent généralement une dose complète de potion pour une personne.
+
+PARAMETRES :
+
+Permanent : +1 en Intelligence
+Permanent : 1/- résistance aux dégâts magiques
+Poids : 0,5~
+@114961 = ~Mort rampante~
+@114963 = ~Mort rampante~
+@114996 = ~Si les gobelins attaquent et que la catapulte se brise, ils auront le champ libre. Si tous les nains de Féérune travaillaient aussi bêtement que vous, votre race aurait déjà disparu.~
+@115479 = ~Ca devrait s'arranger sous peu. L'or semble tomber du ciel dans certains coins de Féérune, en ce moment… Et ça doit être la même chose à Targos.~
+@115581 = ~Résistance à la magie~
+@115821 = ~Bol de contrôle des élémentaires de l'Eau~
+@115940 = ~charognard rampant~
+@115966 = ~Charognard rampant~
+@115988 = ~Charognard rampant
+Le charognard rampant est un charognard qui vit dans les zones souterraines et se nourrit principalement de cadavres en décomposition. Lorsque ce type de nourriture se fait rare, il se met à attaquer et à tuer des créatures vivantes.
+Ce ver ressemble à un croisement entre un vers gris géant et un céphalopode. Comme tant d'autres monstres hybrides, le charognard rampant peut très bien être le résultat d'une expérience génétique d'un magicien dément et maléfique.
+La tête de ce monstre est recouverte d'une peau résistante mais, le reste de son corps n'est pas très bien protégé. Ce monstre dégage une odeur fétide et rance qui signale généralement sa présence.
+~
+@116538 = ~La dague diffère du couteau par sa lame, qui est à la fois plus longue, plus pointue et à double tranchant.
+
+PARAMETRES :
+
+Dégâts : 1d4
+Type de dégâts : perforants
+Spécial :
+ Résistance : 1/- de résistance aux dégâts magiques
+Poids : 0,5
+Compétence : arme courante, petite lame
+Type d'arme : à une main~
+@116540 = ~La dague diffère du couteau par sa lame, qui est à la fois plus longue, plus pointue et à double tranchant.
+
+PARAMETRES :
+
+Dégâts : 1d4
+Type de dégâts : perforants
+Spécial :
+ Résistance : 1/- de résistance aux dégâts magiques
+ Feu : 50% de chances d'infliger +1d6 de dégâts du feu
+Poids : 0,5
+Compétence : arme courante, petite lame
+Type d'arme : à une main~
+@116761 = ~Arc court de Résistance à la Magie +1~
+@116762 = ~Les arcs courts sont, historiquement, les premiers à avoir été créés, même s'ils ne furent jamais appelés ainsi. Il s'agit plus d'une appellation par défaut qui s'applique à tout ce qui n'est pas un arc long. Les arcs courts mesurent en général 1,2 m de haut. Au fil des ans, de multiples expérimentations ont été faites pour augmenter leur portée. On essaya d'utiliser une plus longue hampe ou d'augmenter la flexibilité de la corde sans toucher à sa longueur. C'est ainsi que l'arc long fut créé.
+
+PARAMETRES :
+
+Dégâts : +1 (projectile)
+Bonus d'attaque : +1
+Spécial :
+ Résistance : 1 de résistance aux dégâts magiques
+Poids : 1
+Compétence : arme de guerre, arc
+Type d'arme : à deux mains~
+@116768 = ~Les arcs courts sont, historiquement, les premiers à avoir été créés, même s'ils ne furent jamais appelés ainsi. Il s'agit plus d'une appellation par défaut qui s'applique à tout ce qui n'est pas un arc long. Les arcs courts mesurent en général 1,2 m de haut. Au fil des ans, de multiples expérimentations ont été faites pour augmenter leur portée. On essaya d'utiliser une plus longue hampe ou d'augmenter la flexibilité de la corde sans toucher à sa longueur. C'est ainsi que l'arc long fut créé.
+
+PARAMETRES :
+
+Spécial :
+ Résistance : 3 de résistance aux dégâts magiques
+Poids : 1
+Compétence : arme de guerre, arc
+Type d'arme : à deux mains~
+@116772 = ~Arc long de Résistance à la Magie~
+@116783 = ~Cet instrument porte également le nom de “Violon de Tallow”, mais les musiciens prononcent très rarement ce surnom. Ils pensent d’ailleurs que le nom de Nikolai Tallow porte malheur. Nikolai, fils d’un fabricant de chandelles, était né dans le Vaste, près de Haut-Haspur. Il fut en contact avec des cultures très différentes, sa région étant traversée par de nombreuses routes commerciales. Parmi les voyageurs qu’il rencontra se trouvait un musicien Elfe du nom de Relev Minceruisseau. Celui-ci lui enseigna l’art de jouer du violon pendant plusieurs années, alors qu’il se trouvait dans cette région. Il savait que Nikolai était un enfant particulièrement doué, avec des doigts d’une rapidité incroyable, un esprit très vif, et se passionnant pour tout ce qui l’entourait. Il s’aperçut également que Nikolai était d’une fierté et d’une arrogance démesurées. Malgré ces défauts, il lui enseigna tout ce qu’il savait.
+
+Lorsque Relev fut tué par un groupe d’orques, Nikolai commença à se produire seul dans tout le Vaste. Il voyageait beaucoup mais revenait toujours vers les pics isolés de la montagne où il avait vu le jour. Il devint célèbre dans tout le Vaste, dans la Mer de Lune et en Sembie pour son talent incroyable et ses spectacles passionnés. Tremble Ghon, un voleur de Calonte, finit par entendre parler de ce jeune virtuose. Lorsqu'il traversa le Col du Sang Elfique avec ses hommes, ils s’arrêtèrent dans l’auberge de l’Elfe en Armure et demandèrent à Nikolai qui dînait avec son père de jouer pour eux.
+
+Nikolai refusa de jouer pour Tremble et ses hommes, qu’il traite de rats puants et tenta de partir la tête haute. Tremble affirma alors qu’il refusait de jouer uniquement parce qu’on le jetterait hors de l’auberge pour la médiocrité de son interprétation. Blessé dans sa fierté, Nikolai répondit qu’il était un violoniste tellement doué qu’il pourrait réveiller les morts. Prenant cette réponse pour un défi, Tremble enfonça son poignard droit dans le coeur du père de Nikolai et plusieurs villageois subirent le même sort lorsqu’ils tentèrent d’intervenir.
+
+Se tenant au-dessus du corps sans vie du père de Nikolai, il lança alors : "Qu’attend-tu maintenant petit violoniste ?" Sans dire un mot, Nikolai prit son violon et son archet et commença à jouer une mélodie qu’aucun habitant de Haut-Haspur n’avait jamais entendue… Et que plus personne n’entendrait jamais dans Féérune, d’ailleurs. Nikolai joua avec fièvre et passion. L’assistance fit plus tard remarquer qu’il ressemblait à un fou, jouant d’une manière qu’ils pensaient impossible. A l’apogée de cette oeuvre frénétique, Tremble et ses hommes virent les âmes quitter les corps étendus à terre pour se ruer sur leurs assassins. Les bandits connurent une fin atroce et moururent glacés par les ombres de leurs victimes. Nikolai continua à jouer et traversa en dansant les rues et les prairies de la région avant de disparaître avec sa musique dans une vallée lointaine, entouré d’un mystérieux brouillard et de tous les hommes, femmes, enfants et animaux enterrés dans la région.
+
+La légende dit que lorsque les nuits sont brumeuses, le fantôme de Nikolai Tallow revient sur sa terre natale et joue d’un violon fantomatique, suivi par une foule de morts dansant derrière lui sous la lumière de la lune.
+
+PARAMETRES :
+
+Convoque 1d4 Ombres pour attaquer la cible, une fois par jour
+
+Poids : 1,5~
+@116785 = ~L'arc long est très similaire à l'arc court, mais sa longueur est à peu près égale à la hauteur de son archer, c'est-à-dire environ 2 m. Il présente deux avantages par rapport à l’arc court : une plus grande portée et donc une plus grande précision. Celui-ci a été enchanté, ce qui lui confère une aura de perfection.
+
+PARAMETRES :
+
+Bonus d'attaque : +1
+Spécial :
+ Résistance : 3/- de résistance aux dégâts magiques
+Poids : 1,5
+Compétence : arme de guerre, arc
+Type d'arme : à deux mains~
+@116798 = ~Baie nourricière~
+@116804 = ~Arc long composite de Résistance à la Magie~
+@116805 = ~Les arcs composites sont des arcs longs ou courts dont les hampes sont constituées de plusieurs types de matériaux. Cela leur confère une plus grande flexibilité et donc une plus grande portée. Ils constituent l'évolution logique de l'arc long.
+
+PARAMETRES :
+
+Dégâts : +2 (projectile)
+Bonus d'attaque : +1
+Spécial :
+ Résistance : 3/- de résistance aux dégâts magiques
+Poids : 4,5
+Compétence : arme de guerre, arc
+Type d'arme : à deux mains~
+@116810 = ~Arbalète légère de Résistance à la Magie +1~
+@116811 = ~Une arbalète n'est autre qu'un arc monté horizontalement sur un affût de bois ou de métal. L'arc est généralement fait de frêne ou d'if. L'arbalète utilise des carreaux et non des flèches.
+
+PARAMETRES :
+
+Dégâts : +1 (projectile)
+Bonus d'attaque : +3
+Spécial :
+ Résistance : 1/- de résistance aux dégâts magiques
+Poids : 3
+Compétence : arme courante, arbalète
+Type d'arme : à deux mains~
+@116906 = ~Grand loup arctique~
+@116907 = ~Grand loup arctique~
+@116948 = ~Assassin imaginaire~
+@116970 = ~Brume mentale~
+@117262 = ~Ce bol magique est investi d'un immense pouvoir, car il confère à son utilisateur un certain contrôle sur les élémentaires de l'Eau. A l'instar de toute force élémentaire, ce contrôle peut être mis au service du bien comme du mal, et de la loi comme du chaos. Il convient de bien peser le pour et le contre avant que de traiter avec de telles créatures.
+~
+@117349 = ~Baguette de Couleurs dansantes~
+@117350 = ~Les baguettes mesurent en général 40 à 50 cm. Faites d'ivoire, d'os ou de bois, elles sont fragiles. Leurs extrémités sont souvent renforcées par du métal, du cristal ou de la pierre. En général, elles sont conservées dans des étuis de bois précieux.
+
+Les baguettes disposent d'un nombre de charges et chaque utilisation en consomme une ou plusieurs (selon la baguette). Lorsqu'une baguette utilise sa dernière charge, elle se consume et devient inutilisable.
+
+PARAMETRES :
+
+Lance Couleurs dansantes
+Poids : 0,5~
+@117386 = ~Ces baies bleues ont été créées par le sort Baie nourricière. On récupère 5 points de vie chaque fois qu'on en mange une poignée.~
+@117622 = ~Pemby Satinuage était une enchanteresse demi-elfe de réputation assez joyeuse et aux moeurs assez faciles. Durant son passage dans Féérune, elle créa un certain nombre de baguettes et de bâtons. Pemby gardait ce bâton pour se protéger des éventuels agresseurs. Lorsqu'elle fut tuée en 1103 CV par un amant jaloux, elle laissa cette baguette à l'un de ses nombreux prétendants, le voleur Tamlock d'Eauprofonde. Ce dernier vengea Pemby quelques années plus tard en éliminant son assassin durant un duel, à l'aide d'une épée empoisonnée.
+
+PARAMETRES :
+
+Lance Projectile magique sur la cible choisie par l'utilisateur.~
+@117696 = ~Armure de cuir de Résistance à la Magie Mineure~
+@117697 = ~L'armure de cuir, contrairement aux idées reçues, n'est pas souple. Son cuir est différent de celui utilisé pour les bottes ou les robes. En effet, ce dernier n'offrirait pas plus de protection que des habits normaux. Cette armure de cuir bénéficie d'enchantements qui en améliorent la résistance.
+
+PARAMETRES :
+
+Armure légère
+Bonus à la CA : +2
+Bonus max de Dextérité : +6
+Malus de jet d'armure : -0
+Echec des sorts profanes : 10%
+Spécial :
+ Résistance : 2/- de résistance aux dégâts magiques
+Poids : 5~
+@117757 = ~Méphite aérien~
+@117758 = ~Méphite aérien~
+@117847 = ~Pavois de Résistance à la Magie~
+@117848 = ~Cet énorme bouclier est presque aussi grand que son porteur. Il s'agit plus ou moins d'un mur portatif servant à se protéger. Suivant la distance à la quelle vous le tenez, il peut vous protéger de toutes les attaques. Le pavois ne protège toutefois pas des sorts. Un lanceur de sorts peut vous en toucher en visant votre bouclier. Celui-ci porte des runes qui luisent faiblement dans l'obscurité.
+
+PARAMETRES :
+
+Bonus de bouclier : +2
+Bonus à la CA : +1 contre les armes à projectiles
+Spécial :
+ Résistance : 1 de résistance aux dégâts magiques
+Malus de jet d'armure : -9
+Echec des sorts profanes : 50%
+Poids : 12,5~
+@117882 = ~Pavois de Résistance à la Magie +1~
+@117883 = ~Cet énorme bouclier est presque aussi grand que son porteur. Il s'agit plus ou moins d'un mur portatif servant à se protéger. Selon la distance à la quelle vous le tenez, il peut vous protéger de toutes les attaques. Le pavois ne protège toutefois pas des sorts. Un lanceur de sorts peut vous en toucher en visant votre bouclier. Celui-ci porte des runes qui luisent faiblement dans l'obscurité.
+
+PARAMETRES :
+
+Bonus de bouclier : +3
+Bonus à la CA : +1 contre les armes à projectiles
+Spécial :
+ Résistance : 2 de résistance aux dégâts magiques
+Malus de jet d'armure : -9
+Echec des sorts profanes : 50%
+Poids : 12,5~
+@118053 = ~Des gens sont venus me trouver de tout Féérune pour recevoir le don de lycanthropie… D’autres pourtant le condamnent, comme une malédiction.~
+@118149 = ~Méphite enflammé~
+@118151 = ~Méphite enflammé~
+@118154 = ~Méphite gelé~
+@118155 = ~Méphite gelé~
+@118360 = ~Boules de foudre~
+@118361 = ~Boules de foudre (Evocation)
+Niveau : Ens/Mag 5, Talos 5
+Portée : lanceur
+Durée : 1 round par niveau
+Temps d'incantation : 5
+Zone d'effet : lanceur
+Jet de sauvegarde : aucun
+
+Ce sort fait apparaître de petites sphères d'électricité que le personnage peut lancer au rythme de 5 par round.  S'il réussit une attaque de contact à distance, la boule éclate et inflige 2d6 points de dégâts électriques à toutes les créatures comprises dans 1,50 m de rayon.  Si le lanceur de sorts rate la cible, la sphère se dissipe sans exploser.  Le sort permet de faire apparaître 1 boule par niveau, jusqu'à un maximum de 8.~
+@118362 = ~Boules de foudre~
+@118363 = ~Boules de foudre~
+@118875 = ~Créées grâce au sort Germes de feu, ces graines à l'apparence inoffensive sont imprégnées de pouvoirs explosifs.
+
+PARAMETRES :
+
+Lorsqu'elles sont lancées, toutes les créatures se trouvant à moins de 1,5 mètres du point d'impact reçoivent 5d8 points de dégâts, avec un jet de sauvegarde pour n'en recevoir que la moitié.~
+@118906 = ~Même si je marche dans les flammes des Neuf Enfers, je ne tremblerai ni ne faillirai, car je SAIS que les terres de Féérune seront balayées par le souffle glacé de Sa majesté et que je serai délivrée. Aurile, je m'offre à Toi pour être l'instrument de Ta vengeance et de Ta fureur.~ [LYSA030]
+@119224 = ~Résistance à la magie~
+@119341 = ~Cette potion a été découverte par des savants derros travaillant à l'élaboration d'un onguent magique. Quand on s'en enduit le corps, l'huile annule tous les effets magiques, ce qui inclut malédictions, prévoyances et autres quêtes.~
+@119396 = ~Souhait limité~
+@119425 = ~Il vient toujours un temps, même en début de carrière, où il faut trouver l'inspiration, et vous avez compris que votre fibre artistique ne pourrait que périr étouffée si vous cherchiez à la développer dans les régions civilisées de Féérune. Vous avez entendu trop de versions des mêmes ballades, à tel point que vous en venez à croire que vos collègues bardes ont sombré dans la stagnation à force de se copier mutuellement. Vous vous sentez incapable de les écouter chanter près de l'âtre d'une auberge, ou de prendre part à ces concours que proposent les tavernes bondées du sud. Vous, ce qu'il vous faut, ce sont de nouveaux sujets de chansons, des compositeurs et des artistes inconnus du public. Peut-être le fait de voyager dans les régions sauvages chassera-t-il les brumes qui encombrent votre esprit. Et qui sait si vous ne connaîtrez pas vous-mêmes des aventures dignes d'être chantées ! Le Nord vous attend et, avec lui, la promesse d'une vie nouvelle.~
+@119537 = ~Vous avez libéré Ginafae des prévoyances tissées par son frère Malavon.~
+@120962 = ~Attention, Féérune, voici venir le type le plus dingo qui soit !~
+@120963 = ~Métamorphose provoquée~
+@121363 = ~Maxiel de Lunargent~
+@121398 = ~Cyclone~
+@121434 = ~Contact avec les plans~
+@121441 = ~Repli expéditif~
+@121472 = ~Cyclone
+(Evocation)
+Niveau : Dru 8, Talos 6
+Portée : portée de vue
+Durée : 10 rounds
+Temps d'incantation : 9
+Zone d'effet : spéciale
+Jet de sauvegarde : Réflexes, partiel
+
+Ce sort génère un petit cyclone à proximité du personnage, qui peut l’envoyer n’importe où dans son champ de vision. Le lanceur est immunisé contre son sort, ainsi que les élémentaires et autres créatures de très grande taille. Si une créature est prise dans le cyclone, elle subit 2d8 points de dégâts contondants et doit réussir une jet de Réflexes sous peine d'être étourdie pendant 2 rounds. Les créatures à 2 DV ou moins sont automatiquement tuées par ce sort. Le cyclone touche un maximum de 8 créatures avant de disparaître.~
+@121476 = ~Bouclier suprême de Lathandre (Invocation) [Bien]
+Niveau : Prê 7
+Portée : toucher
+Durée : 3 rounds
+Temps d'incantation : 1 round
+Zone d'effet : 1 créature
+Jet de sauvegarde : aucun
+
+Ce sort confère une résistance à la magie de +40 et aux dégâts de 30, pour toute la durée du sort.~
+@121578 = ~En parlant à Sherincal, nous avons découvert que cette Légion de la Chimère est une armée de monstres bannis de Féérune.~
+@121600 = ~Cette arme était utilisée par Kadan Ibn-Kadur, un parieur zakharien bien connu. Elle l'aurait aidé à remporter plusieurs paris stupides qu'il aurait normalement dû perdre. Kadan perdit toutefois son arme lorsqu'il croisa le chemin de Nido Ochita Inazuma dans l'ouest de Féérune. Inazuma était le fils d'un chevalier du Cormyr et d'une noble de Kara-Tur. Il affirmait que sa mère avait été frappée deux fois par la foudre durant sa grossesse : la première fois lorsqu'elle avait appris qu'elle était enceinte, la seconde quelques minutes avant d'accoucher. D'après la légende, la Pièce Fatidique que Tymora et Beshaba utilisent pour déterminer si le nouveau-né sera heureux ou malheureux durant sa vie serait tombée sur la tranche pour Inazuma. Les sages pensent donc que de ce fait, Inazuma ne pourrait connaître ni le bonheur, ni le malheur. Lorsqu'il rencontra Kadan et son cimeterre, ce dernier paria avec lui son arme et sa vie.
+
+PARAMETRES :
+
+Dégâts : 1d8 +2
+Bonus d'attaque : +2
+Spécial : l'utilisateur est toujours sous l'effet de la Chance. Lance le sort Chance 1/jour
+Type de dégâts : tranchants
+Poids : 2
+Compétence : grande épée
+Facteur de vitesse : 4
+Type d'arme : à une main~
+@121610 = ~Ogien, le grand héros barbare, portait cette armure durant ces nombreuses conquêtes légendaires. Il était considéré comme un géant parmi les hommes. Il était en effet plus grand et plus robuste que les autres barbares. Certains barbares racontent qu'il se battait à mains nues contre des loups pour se divertir. Il était hanté par une prophétie selon laquelle il serait tué par "des pattes blanches". Il fut tué par des ours polaires alors qu'il explorait la toundra du Val de Bise et on l'enterra avec son armure. Malgré ses grands pouvoirs, cette armure semble assez banale.
+
+PARAMETRES :
+
+Armure intermédiaire
+Bonus à la CA : +8
+Bonus max de Dextérité : +3
+Malus de jet d'armure : -3
+Echec des sorts profanes : 25%
+Spécial : le porteur peut lancer le sort Rage animale 3/jour
+Poids : 12,5~
+@121623 = ~Cette paire de bottes très robustes appartenait à l'explorateur de Thentia, Bordeyl Longpas, surnommé le "Marteleur". Bordeyl était connu dans toute la Mer de Lune pour ses concours de randonnée. Il indiquait une destination dans les limites de Féérune avec un groupe d'aventuriers et les participants devaient ensuite s'y rendre par le chemin le plus court. Bordeyl gagna plus de la moitié de ces randonnées. On lui prêtait la réputation d'avoir le pied très lourd, ce qui lui valut le surnom de "Marteleur". Bordeyl mourut lors d'un éboulement et son corps fut enterré au milieu des arbres. Plusieurs années après sa mort, la rumeur selon laquelle ses bottes étaient enchantées pour que ses pas résonnent à son approche commença à circuler. Cette rumeur prit des proportions incroyables et finit par prétendre que les bottes de Bordeyl pouvaient faire s'effondrer les maisons. Dix ans après sa mort, des voleurs vinrent s'emparer de ses bottes, qui avaient alors acquis la capacité que tant de personnes leur attribuaient.
+
+PARAMETRES :
+
+Lancent le sort Tremblement de terre 1/jour.
+Poids : 2~
+@121923 = ~Faites en sorte que tout Féérune craigne la Fille du Gel.~
+@122020 = ~Les bâtons de contrecoup sont fabriqués par les Elfes dorés de Drelagara sur l'Eternelle-Rencontre. Ces bâtons sont doués de vie et attaquent d'eux même les adversaires du porteur. Les artisans Elfes vendent rarement ces bâtons à d'autres races, mais on trouve parfois ces armes de corps à corps très puissantes dans Féérune. Ces bâtons contiennent toutefois un nombre limité de charges qui s'épuisent à chaque coup porté et l'arme disparaît lorsqu'il n'en reste aucune.
+
+PARAMETRES :
+
+Dégâts : 1d6 +9
+Type de dégâts : contondants
+Poids : 2
+Facteur de vitesse : 1
+Compétence : armes contondantes~
+@122474 = ~Qu… QUOI ? Pauvres imbéciles ! Tristes bouffons… CRETINS ! Vous n’avez pas idée de ce que représente la Viciscamera. Tout ceci n’avait jamais été accompli à Féérune ! REPARTEZ EN RASHEMENIE !~
+@122553 = ~Méphite gelé~
+@122554 = ~Méphite gelé~
+@122577 = ~On pense que des créatures féeriques ont participé à la création de cette magnifique épée. D'après la légende, elle aurait été forgée dans les profondeurs glacées de Myrloch, le grand lac situé au centre de Gwyneth dans les Sélénae. On dit qu'elle est très ancienne et elle ne semble pas provenir de Féérune. Le seul propriétaire connu de cette arme est un barde demi-elfe du nom de Daen Brosshiver. On dit qu'après avoir trouvé cette épée par hasard, il aurait été pris d'une créativité exceptionnelle et d'une grande sensibilité pour tout ce qui l'entourait. Il voyagea pendant près de quarante ans et créa certaines des mélodies les plus envoûtantes de Féérune. On pense qu'il aurait été gagné par la mélancolie à force de voir la misère et l'oppression durant ses voyages; et que les fées des îles Sélénae l'auraient accueilli au coeur de Myrloch.
+
+PARAMETRES :
+
+Dégâts : 1d8 +3
+Bonus d'attaque : +3
+Enchantement : +3
+Type de dégâts : tranchants
+spécial
+ Connaissances (mystères) : bonus de +20
+Poids : 2
+Compétence : arme de guerre, grande épée
+Type d'arme : à une main~
+@123201 = ~Boules de foudre~
+@123794 = ~Prévoyance - Image miroir~
+@123971 = ~En parlant à Sherincal, nous avons appris que cette Légion de la Chimère est une organisation formée par les monstres bannis de Féérune.~
+@123995 = ~Nous sommes une armée grandissante de bannis dont Féérune devra bientôt reconnaître l'existence. VOUS devriez combattre à nos côtés et non contre nous... Mais vous devez maintenant payer pour le sang que vous avez versé.~ [SHERI006]
+@123999 = ~Nous sommes une nation de bannis et de sang-mêlé dont votre race a peur, elle qui nous juge et nous bannit dans des fosses à esclaves, des donjons et des cimetières. Un nouveau monde s'éveille et Féérune n'aura bientôt pas d'autre choix que de reconnaître notre existence.~ [SHERI007]
+@124243 = ~Repli expéditif (Altération)
+Niveau : 1
+Portée : lanceur
+Durée : 3 rounds
+Temps d'incantation : 1
+Zone d'effet : lanceur
+Jet de sauvegarde : aucun
+
+Ce sort double la vitesse de déplacement, juste assez longtemps pour pouvoir s'échapper. Les autres sorts de modification de la vitesse de déplacement, comme Rapidité ou Lenteur, n'affectent pas le lanceur quand ce sort fait effet.~
+@124317 = ~Nombre de ces boucliers sont disséminés dans les temples de Waukyne un peu partout dans Féérune, l'église en ayant établi un véritable commerce. Le bouclier ne conserve ses attributs magiques que si sa devanture reste en l'état ; son propriétaire ne doit donc en aucun cas le recouvrir ou le repeindre. C'est ainsi que des dizaines d'aventuriers arpentent les royaumes, le symbole de Waukyne au bras.
+
+PARAMETRES :
+
+Bonus de bouclier : +3
+Bonus au jet de sauvegarde : +2
+Résistance magique : 10%
+Poids : 2~
+@124318 = ~Epp le Téméraire, magicien de son état, forgea cette lame pour son fidèle compagnon Farl Vertmarais. Farl était un rôdeur expérimenté qui avait décidé de débarrasser le nord de Féérune de tous les trolls qui y résidaient. Les deux compères connaissaient un certain succès dans leur entreprise de repousser les trolls vers le sud jusqu'au jour où Farl fut pris dans une embuscade dressée par un groupe de chamans trolls. Epp arriva trop tard pour aider son ami ; il vengea sa mort mais ne put récupérer que son épée des marais qui avaient englouti le corps de Farl.
+
+PARAMETRES :
+
+Dégâts : 2D4+1, +4 contre les Trolls
+Bonus d'attaque : +1, +4 contre les Trolls
+Type de dégâts : Tranchants (1D4) et feu (1D4)
+Poids : 4
+Facteur de vitesse : 6
+Compétence : espadon
+Type d'arme : à une main~
+@124736 = ~Mise à mort~
+@124781 = ~Fièrement arboré par de nombreux paladins du nord et du centre de Féérune, ce bouclier émaillé rouge et blanc est consacré à la trinité de Torm, Tyr et Ilmater. Les paladins le trouvèrent particulièrement efficace dans leur lutte contre les mort-vivants, d'autant qu'ils occupent souvent les premières lignes lors des affrontements, au contraire des prêtres qui restent en retrait : ce bouclier leur permet en effet de créer une zone de magie sainte autour d'eux avant de se jeter dans la mêlée. Kardod de Tyr l'utilisait encore récemment, avant d'être submergé par des dizaines de nécrophages. L'adversaire qui le vainquit, un nécromancien du nom de Shanin, vendit le bouclier à un prêtre de Myrkul.
+
+PARAMETRES :
+
+Bonus de bouclier : +3
+Spécial : Défense contre les mort-vivants 1/jour
+Poids : 1,5~
+@124798 = ~Conçus par un puissant invocateur, les Bracelets de Destruction sont un outil dangereux entre les mains du magicien assez fort (et assez fou) pour les utiliser. Quantité d'exemplaires de ces bracelets existent dans Féérune, mais le nombre de leurs propriétaires diminue régulièrement... Le créateur de ces bracelets de bronze n'a pas laissé de trace dans l'histoire.
+
+PARAMETRES :
+
+Permet au porteur de lancer Cri et Grand cri 1/jour. A chaque utilisation du sort Grand cri, il y a 10% de chances que les bracelets explosent, infligeant 4-40 points de dégâts au porteur.
+Poids : 1
+Force requise : 14~
+@124896 = ~Immunité contre le venin (immunité contre le poison)~
+@125206 = ~CAVALIER : le terme "cavalier" est davantage représentatif d’un état d’esprit que d’une profession. Le cavalier est un guerrier intrépide qui n’hésite pas à affronter de monstrueuses créatures. Il inspire d'ailleurs ceux qui ont la chance d’admirer ses prouesses. Le cavalier est toujours en première ligne, privilégiant les armes de corps à corps aux armes destinées au combat à distance.
+
+Avantages :
+* +3 bonus d’attaque et dégâts contre les créatures démoniaques et draconiques.
+* Sort Regain d’assurance 1 fois par jour et par niveau.
+* Immunité au poison.
+* 3e niveau : Contrôle des émotions : sort Courage 1 fois par jour.
+
+Désavantages :
+* Ne peut utiliser aucune arme à projectiles, hallebarde ou lance.
+* Ne peut utiliser d’armure moins épaisse que le clibanion (armure feuilletée).~
+@125208 = ~DEVOT : ascètes et fidèles serviteurs de leur foi, les dévots sont les pires ennemis des prêtres mauvais. Ils ne cachent pas leur profond dégoût des religions étrangères et sont connus pour leur promptitude à en renvoyer les émissaires.
+
+Avantages :
+* +4 bonus d’attaque et dégâts contre les prêtres et les druides.
+* 1 sort supplémentaire par niveau de sort que le dévot est capable de lancer.
+* 1 Châtiment sacré supplémentaire par jour tous les 4 niveaux.
+
+Désavantages :
+* Ne peut pas utiliser l'imposition des mains.
+* Ne peut pas utiliser la guérison des maladies.~
+@125238 = ~La souffrance est l'âme de Féérune. Au revoir.~
+@125329 = ~Châtiment sacré~
+@125330 = ~Parole sacrée~
+@125362 = ~Ténèbres maudites~
+@125366 = ~Cyclone~
+@125576 = ~Bannissement~
+@125623 = ~Vision lucide (Divination)
+Niveau : 5
+Sphère : Divination
+Portée : contact
+Durée : 1 round/niveau
+Temps d'incantation : 8
+Zone d'effet : créature touchée
+Jet de sauvegarde : aucun
+who knows what this spells does~
+@125750 = ~Mort rampante~
+@125762 = ~Parole sacrée~
+@125764 = ~Parole sacrée (Invocation) [Bien]
+Niveau : Prê 7, Ilmater 7
+Portée : lanceur
+Durée : spéciale
+Temps d'incantation : 1
+Zone d'effet : 10 m de rayon
+Jet de sauvegarde : aucun
+
+Ce sort transforme le prêtre en canal entre son dieu et le Plan matériel, ce qui lui permet de projeter une violente décharge d'énergie affectant toutes les créatures d'alignement bon comprises dans la zone d'effet.  L’effet varie en fonction du niveau de la cible :
+
+  Moins de 4 : mort
+  4-7 : étourdie pendant 10 rounds
+  8 à 11 : perte de 7 points de Force pendant 5 rounds, étourdissement pendant 1 round.
+  12 et + : étourdissement pendant 1 round
+
+Ce sort n’autorise aucun jet de sauvegarde et ses effets durent jusqu’au terme de la durée indiquée.  Il ne peut être lancé que par des personnages bons.~
+@125939 = ~Éclair multiple~
+@125940 = ~Éclair multiple (Evocation)
+Niveau : Ens/Mag 6, Talos 6
+Portée : portée de vue
+Durée : instantanée
+Temps d'incantation : 5
+Zone d'effet : spéciale
+Jet de sauvegarde : Réflexes, 1/2 dégâts
+
+Ce sort libère une violente décharge électrique. Mais, contrairement à Eclair, une fois la cible touchée, la décharge rebondit et frappe le plus proche ennemi. Elle recommence encore et encore, perdant un peu d’énergie à chaque fois, jusqu’à ce qu’elle soit épuisée. L’éclair d’origine inflige 1d6 points de dégâts par niveau du mage, jusqu’à un maximum de 20d6. Par la suite, chaque rebond ôte 1d6 points aux dégâts. Toute créature touchée peut voir ses dégâts réduits de moitié en cas de jet de Réflexes réussi.~
+@125942 = ~Prévoyance~
+@125943 = ~Prévoyance (Invocation/évocation)
+Niveau : 6
+Portée : champ de vision
+Durée : 1 jour/niveau
+Temps d'incantation : 1 tour
+Zone d'effet : spéciale
+Jet de sauvegarde : aucun
+don't really know what this does but we will, oh yeah. =)~
+@125944 = ~Projection d'image~
+@125945 = ~Projection d'image (Illusion/fantasme)
+Niveau : 7
+Portée : 0
+Durée : 3 rounds/niveau
+Temps d'incantation : 1
+Zone d'effet : le jeteur de sorts
+Jet de sauvegarde : aucun
+duration uncertain as of yet as are effects~
+@126057 = ~Nous avons rencontré Roga Thulc, l'assistant du contremaître des ouvriers. L'une de ses ouvrière, Vylu Prehv, a disparu. Apparemment, elle s'amuse à faire des farces avec l'aide d'élémentaires de la Terre avec lesquels elle prétend avoir des liens de parenté.~
+@126328 = ~Chaîne de prévoyances
+Chaîne de prévoyances (Invocation/évocation)
+
+((FRENCH||26330))
+Niveau : 9
+Portée : 0
+Durée : spéciale
+Temps d'incantation : 1 tour
+Zone d'effet : le jeteur de sorts
+Jet de sauvegarde : aucun
+who knows what this will do eventually~
+@126330 = ~Chaîne de prévoyances (Nécromancie)
+Niveau : 9
+Portée : 0
+Durée : spéciale
+Temps d'incantation : 1 tour
+Zone d'effet : lanceur
+Jet de sauvegarde : aucun
+La description de ce sort n'est pas définitive.~
+@126332 = ~Arrêt du temps~
+@126334 = ~Arrêt du temps (Altération)
+Niveau : 9
+Portée : 0
+Durée : spéciale
+Temps d'incantation : 9
+Zone d'effet : spéciale
+Jet de sauvegarde : aucun
+who knows what this will do eventually~
+@126745 = ~Notre histoire se déroule dans le nord de Féérune, et plus précisément dans la région connue sous le nom de val de Bise. Une terre aride et gelée, séparée du reste du monde par un mur de sommets acérés : l'Épine Dorsale du Monde.~
+@126783 = ~Résistance à la magie~
+@126784 = ~Résistance à la magie
+(Transmutation)
+Niveau : Prê 5, Pal 5
+Portée : Toucher
+Durée : 1 minute/niveau
+Temps d'incantation : 1 round
+Zone d'effet : 1 créature
+Jet de sauvegarde : Aucun
+
+Ce sort confère au bénéficiaire une résistance à la magie de 12+1 par niveau du lanceur. L’effet persiste pendant la durée du sort, sauf s'il est dissipé. Ce sort remplace tous les sorts de résistance dont la créature bénéficie déjà et peut donc réduire la résistance à la magie du bénéficiaire. Un magicien ne peut lancer ce sort que sur les membres de son groupe ou ses alliés.~
+@126810 = ~tourmenté par le souvenir de ses erreurs... et attendant le jour où il reviendrait sur Féérune pour se venger.~
+@126916 = ~Le grand tertre~
+@126917 = ~Le grand tertre~
+@126988 = ~Que vos matins soient doux et vos soirées agréables, mes amis. Je suis Maxiel de Lunargent. Vous êtes les renforts ?~
+@127142 = ~Cette grande brache de bois noueux provient du mythique grand chêne de Kuldahar, une ville située au sud-est de Targos. Le grand chêne est supposé être un présent du Dieu de la Nature, Silvanus ; son sommet semble toucher le ciel et une vague de chaleur baigne les alentours du grand arbre, protégeant les habitants de la ville des rigueurs du climat. Cet arbre est le symbole de l'harmonie entre la civilisation et la nature et il est vénéré par tous les druides de Féérune.
+
+Au cours de l'Année de l'Ame Froide, vers 1281 CV, la ville de Kuldahar fut assiégée par une armée démoniaque descendue des hauteurs de l'Epine Dorsale du Monde ; le grand arbre fut malmené par des vents violents et de fréquentes tempêtes et le cercle de chaleur dont il est l'origine se retrouva fortement diminué, certaines de ses branches les plus hautes s'étant brisées. Ces branches furent alors rassemblées par les habitants une fois Kuldahar sauvée et conservées dans les demeures comme symbole de la résistance de la ville face aux épreuves et à l'adversité. Certaines de ces branches furent même retrouvées dans les Dix-Cités où elles dispensent toujours leur chaleur et les enchantements du grand chêne, devenant par là-même de puissantes armes.
+
+PARAMETRES :
+
+Dégâts : 1d6 +1
+Bonus d'attaque : +1
+Enchantement : +1
+Type de dégâts : contondants
+Spécial :
+ Résistance : 2/- en résistance au froid
+Poids : 1,5
+Compétence : arme courante, masse
+Type d'arme : à une main~
+@127174 = ~La saga de la Lame Céleste est une des légendes les plus racontées par les scaldes du Nord. Elle glorifie la persévérance et la grandeur de l'âme barbare.
+
+La Tribu de l'Ours fut parmi les premières à subir l'assaut des légions déferlantes d'Arakon l'archimage. Les barbares luttèrent vaillamment mais furent rapidement submergés par les innombrables forces d'Arakon. Hreidgar, l'un des plus anciens chasseurs et guerriers de la tribu, perdit connaissance au cours de la bataille et ne reprit conscience qu'au milieu d'un champ de carnage. Sa femme et ses enfants avaient disparu et sans un mot, Hreidgar ramassa son épée et se mit à la poursuite des hordes d'Arakon, déterminé à récupérer les siens et à venger ses compagnons tombés au champ d'honneur.
+
+Hreidgar fut l'un des premiers à mettre son épée au service de Jerrod le chaman lorsqu'il unifia les tribus barbares pour stopper la progression d'Arakon et participa à toutes les batailles, même pendant les jours noirs où Arakon fit déverser ses armées infernales sur Jerrod et ses alliés. A chaque combat, Hreidgar et son épée ne faisaient qu'un, hurlant tel le vent en repoussant ses innombrables ennemis... jusqu'à ce qu'ils tombent. Malheureusement, Hreidgar ne trouva nulle trace de sa femme et de ses enfants lorsque Arakon fut finalement vaincu.
+
+Hreidgar poursuivit néanmoins sa quête et ses voyages l'auraient mené aux grandes falaises du Glacier Reghed au cours de la Saison des Pluies de Lances, puis à la Mer des Glaces Mouvantes où il s'embarqua avec la Tribu de la Grande Baleine et combattit les esclavagistes venus du sud, jusqu'à sa destination finale, la petite bourgade du Bout d'Enholm, où il mit une fois de plus son épée au service des défenseurs contre les hordes de Kresselack le Loup Noir. On raconte que Hreidgar combattit si vaillamment que Kresselack abandonna le champ de bataille en honneur de ce fier guerrier... mais pas avant de lui avoir asséné le coup fatal qui allait mettre un terme à sa vie aventureuse.
+
+Malgré ses nombreuses blessures, Hreidgar partit alors vers le nord, voyageant sur plusieurs lieues avant de tomber à genoux. Dans un dernier sursaut, le vieux guerrier planta sa lame dans la glace et prononça alors ce qui serait sa propre oraison funèbre. "Que les cieux se déchirent", proclama-t-il, "car mon voyage ici s'achève !"
+
+Les habitants du Bout d'Enholm retrouvèrent son corps le lendemain, mais ne purent jamais remettre la main sur sa fameuse lame. On raconte que l'épée voyage désormais dans les cieux, montrant leur chemin à ceux qui ont un long voyage devant eux... et les menant jusqu'à leur destination finale.
+
+PARAMETRES :
+
+Dégâts : 2d6 + 1
+Bonus d'attaque : +1
+Enchantement : +1
+Type de dégâts : tranchants
+Spécial :
+ Sort : Anathème une fois
+Poids : 6
+Compétence : arme de guerre, espadon
+Type d'arme : à deux mains~
+@127377 = ~Tous les érudits de Féérune connaissent l'histoire de l'ascencion de Baine, Bhaal et Myrkul, respectivement dieux de la haine et des querelles, du meurtre et de la mort. La plupart des théologiens ignorent en revanche tout du sort du malheureux dieu qui dut céder sa place au trio infernal avant leur rencontre avec Jergal. Tout ce que l'on sait, c'est qu'une infime partie de l'essence du dieu mort se retrouva dans le Plan Astral où elle se fondit en une minuscule île. C'est un enchanteur du nom de Merdros qui en prit possession plusieurs siècles après les événements ; ses serviteurs duergars l'utilisèrent pour créer une arme destinée au plus puissant allié du magicien. Les propriétaires successifs de cette lame prétendirent tous pouvoir ressentir les dernières pensées du dieu disparu lorsqu'ils la tenaient en main.
+
+PARAMETRES :
+
+Dégâts : 2D4 +4, +5 contre le bien
+Bonus d'attaque : +4, +6 contre le bien
+Spécial :
+ Emotion : Terreur 3/jour
+ Symbole de douleur 1/jour
+Poids : 2
+Facteur de vitesse : 2
+Compétence : grande épée
+Type d'arme : à une main~
+@127538 = ~Ce morceau d'arête difficilement reconnaissable sert de porte-bonheur à Targos depuis près de 20 ans. L'histoire de cet objet commence avec le jeune Ned de Bois Isolé. Au cours de l'une de ses sorties de pêche, sa barque se retourna près de la rive du Maer Duaidon. Il réussit néanmoins à conserver sa prise du jour, une truite "incroyablement énorme", même s'il fut pourchassé par un ours affamé dès qu'il mit pied sur la plage. L'ours parvint néanmoins à emporter avec lui la plus grosse partie du poisson, ne laissant à ce pauvre Ned que la tête. Ned rentra vers Targos à pied et conserva la tête de la truite comme preuve de sa mésaventure. Avec le temps, Ned attribua à la truite la chance qu'il eut dans sa carrière de pêcheur. Le brigand Marg la Tremblotte "gagna" le porte-bonheur de Ned au cours d'une partie de cartes "honnête". Amer, Ned se résigna, ne voulant pas se confronter au malfrat. Ce dernier vendit le fétiche un peu plus tard, pour acheter des provisions avant son départ hâtif de Targos. L'acheteur la conserva quelques mois avant de l'offrir à un de ses amis des quais. Depuis ce temps, le "Porte-bonheur de la Truite" a été vendu, donné ou prêté à près d'une douzaine de personnes à Targos et même, une fois, à un habitant de Bremen.
+
+PARAMETRES :
+
+Chance : +2
+Bonus au jet de sauvegarde : +2 à tous les jets de sauvegarde
+Poids : 0~
+@127575 = ~Cette grande branche de bois noueux provient du mythique grand chêne de Kuldahar, loin au sud-est de Targos. Le grand chêne est supposé être un présent du dieu de la Nature, Silvanus ; son sommet semble toucher le ciel et une vague de chaleur baigne les alentours du grand arbre, protégeant les habitants de la ville des rigueurs du climat. Cet arbre est le symbole de l'harmonie entre la civilisation et la nature et il est vénéré par tous les druides de Féérune.
+
+Au cours de l'Année de l'Ame Froide, vers 1281 CV, la ville de Kuldahar fut assiégée par une armée démoniaque descendue des hauteurs de l'Epine Dorsale du Monde ; le grand arbre fut malmené par des vents violents et de fréquentes tempêtes, le cercle de chaleur rayonnant autour de lui se retrouva fortement diminué, certaines de ses branches les plus hautes s'étant brisées. Ces branches furent alors rassemblées par les habitants une fois Kuldahar sauvée, puis conservées dans les demeures comme symbole de la résistance de la ville face aux épreuves et à l'adversité. Certaines de ces branches furent même retrouvées dans les Dix-Cités où elles dispensent toujours leur chaleur et les enchantements du grand chêne, devenant ainsi de puissantes armes.
+
+PARAMETRES :
+
+Dégâts : 1d6 +4
+Bonus d'attaque : +4
+Enchantement : +4
+Type de dégâts : contondants
+Spécial :
+ Résistance : 5/- résistance au froid
+ Résistance : 1/- résistance aux dégâts perforants
+ Résistance : 2/- résistance aux dégâts contondants
+Poids : 1,5
+Compétence : arme courante, masse
+Type d'arme : à une main~
+@127606 = ~Ce lourd fléau est composé d'un manche de fer et de trois tubes de métal creux reliés par une épaisse chaîne de fer. Les têtes s'entrechoquent sans cesse lorsque cette arme est tenue en main, comme si un souffle de vent pernicieux les empêchait de rester au repos. Ce bruit devient assourdissant au combat, au point de pénaliser fortement tous les adversaires touchés par le fléau.
+
+Cette arme est le dernier vestige du Galop de Cédric le Lent, un petit camp frontalier situé dans la Passe Méridionale de l'Epine Dorsale du Monde. Ce campement aurait été dévasté par une tribu d'orques au cours du grand hiver de 1170 CV, les restes du camp et de ses habitants ayant été ensevelis sous les montagnes de neige qui sont tombées cette année-là. Le premier voyageur à braver la Passe au printemps suivant ne put accéder qu'au clocher de ce qui fut le campement ; il trouva cet étrange fléau sur le sol gelé et ensanglanté du dernier étage de la tour, entouré de dizaines de cadavres d'orques, pétrifiés dans les postures les plus insolites.
+
+D'après les légendes, le Carillon Noir était le symbole du devoir pour le Garde-Cloches du campement : sonner l'alarme lorsqu'un ennemi était en vue et défendre la passe, au prix de sa vie si nécessaire. On croit savoir que le premier Garde-Cloches du Galop de Cédric le Lent est le créateur du Carillon Noir, un fléau enchanté qui sonnait pour avertir les habitants du danger lorsque son porteur se ruait contre ses ennemis.
+
+PARAMETRES :
+
+Dégâts : 1d8 +5
+Bonus d'attaque : +5
+Enchantement : +5
+Type de dégâts : contondants
+Spécial :
+ 50% de chances d'assourdir la cible (jet de Vigueur réussi annule)
+ Protection magique : Immunité aux sorts Silence et Mot de pouvoir : Silence
+Poids : 2,5
+Compétence : arme de guerre, fléau
+Type d'arme : à une main~
+@127617 = ~La saga de la Lame Céleste est une des légendes les plus racontées chez les scaldes du Nord. Elle glorifie la persévérance et la grandeur de l'âme barbare.
+
+La Tribu de l'Ours fut parmi les premières à subir l'assaut des légions déferlantes d'Arakon l'archimage. Les barbares luttèrent vaillamment mais furent rapidement submergés par les innombrables forces d'Arakon. Hreidgar, l'un des plus anciens chasseurs et guerriers de la tribu, perdit connaissance au cours de la bataille et ne reprit conscience qu'au milieu d'un champ de carnage. Sa femme et ses enfants avaient disparu. Sans un mot, Hreidgar ramassa son épée et se mit à la poursuite des hordes d'Arakon, déterminé à récupérer les siens et à venger ses compagnons tombés au champ d'honneur.
+
+Hreidgar fut l'un des premiers à mettre son épée au service de Jerrod le chaman lorsqu'il unifia les tribus barbares pour stopper la progression d'Arakon et participa à toutes les batailles, même pendant les jours noirs où Arakon fit déverser ses armées infernales sur Jerrod et ses alliés. A chaque combat, Hreidgar et son épée ne faisaient qu'un, hurlant tel le vent en repoussant ses innombrables ennemis... jusqu'à ce qu'ils tombent. Malheureusement, Hreidgar ne trouva nulle trace de sa femme et de ses enfants lorsqu'Arakon fut finalement vaincu.
+
+Hreidgar poursuivit néanmoins sa quête et ses voyages l'auraient mené aux grandes falaises du glacier de Reghed au cours de la Saison des Pluies de Lances, puis sur la Mer des Glaces Mouvantes où il s'embarqua avec la Tribu de la Grande Baleine et combattit les esclavagistes venus du sud, jusqu'à sa destination finale, la petite bourgade de la Pointe d'Enholm, où il mit une fois de plus son épée au service des défenseurs contre les hordes de Kresselack le Loup Noir. On raconte qu'Hreidgar combattit si vaillamment que Kresselack abandonna le champ de bataille en honneur de ce fier guerrier... mais pas avant de lui avoir asséné le coup fatal qui allait mettre un terme à sa vie aventureuse.
+
+Malgré ses nombreuses blessures, Hreidgar partit alors vers le nord, parcourant plusieurs lieues avant de tomber à terre. Dans un dernier sursaut, le vieux guerrier planta sa lame dans la glace et prononça alors ce qui serait sa propre oraison funèbre. "Que les cieux se déchirent", proclama-t-il, "car mon voyage ici s'achève !"
+
+Les habitants de la Pointe d'Enholm retrouvèrent son corps le lendemain, mais ne purent jamais mettre la main sur sa fameuse lame. On raconte que l'épée voyage désormais dans les cieux, montrant leur chemin à ceux qui ont un long voyage devant eux... et les guidant jusqu'à leur destination finale.
+
+PARAMETRES :
+
+Dégâts : 2d6 +5
+Bonus d'attaque : +5
+Enchantement : +5
+Type de dégâts : tranchants
+Spécial :
+ La cible est sous l'effet du sort Anathème si elle est touchée
+ Protection magique : le porteur est immunisé aux sorts Exécution, Mise à mal et Doigt de mort
+Poids : 6
+Compétence : arme de guerre, espadon
+Type d'arme : à deux mains~
+@128380 = ~Venin de wiverne~
+@128381 = ~Venin de wiverne~
+@128389 = ~On confond souvent le Coeur de l’Hiver avec la légendaire gemme Coeur de Pierre, un puissant artefact de divination, servant de coeur à la communauté du grand chêne de Kulmbach. Le Coeur de l’Hiver n’est pas un objet, mais une expression utilisée par les tribus Uthgard du Nord pour parler d’un guerrier ou d’une créature qui n’a plus qu’une seule chose dans la vie : la vengeance ou la haine. Cette expression est fréquemment utilisée pour parler de Wylfdene, le seigneur barbare qui prit la tête des tribus pour mener une campagne contre les Dix-Cités, durant l’année de l’Ame Froide (1281 CV). D’après la légende, Wylfdene déclarait être la réincarnation du shaman Jerrod. Ce dernier s’était sacrifié au cours de l’ultime bataille contre l’archimage Arakon, des centaines d’années plus tôt, et était devenu l’un des plus grands héros barbares. Affirmant que son corps était habité par l’esprit de Jerrod, Wylfdene rallia les tribus du Nord pour reprendre aux méridionaux des Dix-Cités les territoires qu’il les accusait d’avoir envahis. Il établit un grand camp de guerre dans la Descente de Bremen, un étroit canyon dans l’ombre du Cairn de Kelvin et livra plusieurs batailles éclair contre les Nains et les habitants des villes de la région avant qu’un petit groupe d’aventuriers n’arrive dans la ville de Bois Isolé pour négocier une paix entre les Dix-Cités et les barbares. Les négociations furent vaines, mais ils réussirent à vaincre Wylfdene et à sauver les Dix-Cités. De nombreuses personnes pensent que, sans l’intervention de ces aventuriers, les Dix-Cités ne seraient plus que ruines aujourd’hui.
+
+Personnes ne sait ce que sont devenus ces aventuriers. Ils ont été vus pour la dernière fois à l’auberge du Gibet Siffleur à Bois Isolé, où ils discutaient avec un voyageur Halfelin qui prétendait connaître l’emplacement d’un grand trésor. Peu de temps après, le Halfelin et les aventuriers disparurent et l'on n’entendit plus jamais parler d’eux.
+
+Poids : 0,5~
+@128395 = ~Sans la montée au pouvoir du roi barbare Wylfdene et les terribles évènements survenus il y a trente ans lors de sa campagne contre les Dix-Cités, la vile de Bois Isolé serait probablement tombé dans l’oubli dans une grande partie du Nord. A cheval entre les plages rocailleuses de Maer Dualdon et les forêts alpines de Bois Isolé, dont elle tire son nom, la ville de Bois Isolé a l’honneur peu enviable d’être l'habitat le plus au nord de Féérune. La ville est située à l’ombre du Cairn de Kelvin. Ce pic montagneux solitaire sert de barrière et abrite la ville et la forêt contre les vents violents qui soufflent depuis le glacier Reghed. Bien qu’étant abritée, la ville ne bénéficie pas pour autant d’un climat tempéré. Le sol est couvert de neige toute l’année et la nuit la température descend en dessous de zéro.
+
+Bois Isolé est l’une des Dix-Cités les plus récentes. Il n’y a que quelques années que le conseil lui a reconnu le statut de dixième cité. Il y a huit ans, on ne trouvait aucun village civilisé au nord de Termalaine et les camps de bûcherons tout comme les trappeurs isolés abondaient dans la région autour de Bois Isolé. Lorsque l’auberge du Gibet Siffleur fut créée, quelques personnes commencèrent toutefois à s’installer de manière permanente à Bois Isolé et une petite ville se développa lentement autour de l’auberge.
+
+Le commerce à Bois Isolé est bien évidement centré sur l’exploitation de la forêt. Il s’agit de la seule forêt respectable de tout Val de Bise (d’où l’origine du nom Bois Isolé) et tout le bois de charpente et les autres produits dérivés des Dix-Cités qui ne sont pas importés du sud proviennent de Bois Isolé. La grande majorité du bois est malheureusement importée du sud, ce qui explique pourquoi Bois Isolé reste une communauté si isolée.
+
+En raison de sa position, Bois Isolé est exposée aux attaques des tribus barbares vivant dans les plaines gelées qui entourent les Dix-Cités. Ce fut la première ville attaquée par le roi barbare Wylfdene et les tribus unifiées de l’Ours, de l’Elan, et de la Grande Baleine lorsqu’ils menèrent une campagne pour chasser les habitants des régions du nord. Lorsque Wylfdene fut vaincu par un groupe d’aventuriers de Kuldahar, les tribus partirent en déroute et les habitants de Bois Isolé reprirent leurs petites habitudes peu de temps après.
+
+L’auberge du Gibet Siffleur existe encore de nos jours et les voyageurs qui y passent la nuit ont pris l’habitude de graver leur nom sur l’arbre qui se trouve à l’extérieur.
+
+Poids : 0,5~
+@128398 = ~Les Dix-Cités : Bois Isolé~
+@128399 = ~On confond souvent le Coeur de l’Hiver avec la légendaire gemme Coeur de Pierre, un puissant artefact de scrutation, qui sert de coeur à la communauté du grand chêne de Kuldahar. Le Coeur de l’Hiver n’est pas un objet, mais une expression utilisée par les tribus Uthgard du Nord pour parler d’un guerrier ou d’une créature qui n’a plus qu’une seule chose dans la vie : la vengeance ou la haine. Cette expression est fréquemment utilisée pour parler de Wylfdene, le seigneur barbare, qui prit la tête des tribus barbares pour mener campagne contre les Dix-Cités, durant l’année de l’Ame Froide (1281 CV). D’après la légende, Wylfdene déclarait être la réincarnation du shaman Jerrod. Ce dernier s’était sacrifié au cours de l’ultime bataille contre l’archimage Arakon des centaines d’années plus tôt et était devenu l’un des plus grands héros barbares. Affirmant que son corps était habité par l’esprit de Jerrod, Wylfdene rallia les tribus du Nord pour reprendre aux méridionaux des Dix-Cités les territoires qu’il les accusait d’avoir envahis. Il établit un grand camp de guerre dans la Descente de Bremen, un étroit canyon dans l’ombre du Cairn de Kelvin et livra plusieurs batailles éclair contre les Nains et les habitants des villes de la région avant qu’un petit groupe d’aventuriers n’arrive dans la ville de Bois Isolé pour négocier une paix entre les Dix-Cités et les barbares. Les négociations furent vaines, mais ils réussirent à vaincre Wylfdene et à sauver les Dix-Cités. De nombreuses personnes pensent que sans l’intervention de ces aventuriers, les Dix-Cités ne seraient plus que ruines aujourd’hui.
+
+Personne ne sait ce que sont devenus ces aventuriers. Ils ont été vus pour la dernière fois à l’auberge du Gibet Siffleur à Bois Isolé, où ils discutaient avec un voyageur halfelin qui prétendait connaître l’emplacement d’un grand trésor. Peu de temps après, le halfelin et les aventuriers disparurent et on n’entendit plus jamais parler d’eux.
+
+Après avoir lu le dernier chapitre de ce livre, vous remarquer que la première lettre de chaque chapitre forme en fait un sort de convocation. En récitant un passage du livre, le lecteur peut lancer la malédiction du Coeur de l’Hiver sur ses ennemis et ainsi les aveugler ou même les geler sur place.
+
+PARAMETRES :
+
+Sort : lance le sort Sphère glaciale d’Otiluke 3/jour
+Sort : Lance le sort Mot de Pouvoir “Cécité” 3/jour
+Poids : 0,5~
+@128401 = ~Les plus grandes légendes peuvent naître du plus modeste des commencements, ce qui est le cas pour le petit groupe d’aventuriers qui commença son périple dans la petite ville de pêcheurs du Havre du Levant, il y a trente ans, en l’an 1281 du calendrier des Vaux. Ces aventuriers venus du sud, en quête d’aventure, se rencontrèrent dans la taverne du Berceau de l’Hiver. Ils furent les premiers à se joindre à l’expédition de Hrothgar pour enquêter sur les problèmes que semblait connaître la ville de Kuldahar, où se trouvait un chêne majestueux de plusieurs dizaines de mètres, apportant une chaleur bienfaitrice à la petite ville qu'il abritait sous ses branches.
+La malchance accablait cependant tout Val de Bise et l’expédition de Hrothgar tomba dans une embuscade dans le défilé de Kuldahar, balayé par le vent ... et ils furent les seuls à en ressortir vivants. Le petit groupe élimina tous les voleurs gobelins qui se trouvaient dans le défilé et découvrit en arrivant finalement à Kuldahar, que le Grand Chêne était menacé par un démon inconnu venant de l’intérieur même de la montagne. Ils réalisèrent alors que s’ils ne faisaient rien pour l’arrêter, la ville serait détruite et que tout le nord connaîtrait ensuite le même sort.
+Ce groupe de courageux aventuriers traqua le démon depuis les cryptes de la Vallée des Ombres, jusqu’aux nombreuses ruines du Nord, en passant par la forteresse en ruine de la Main Tranchée et les cavernes remplies de lave de l’Oeil du Dragon. De nombreux passages de leur périple ont été oubliés, mais personne ne doute que leurs efforts ont permis de sauver Kuldahar et les Dix-Cités et de nos jours encore, on conte leurs exploits à Kuldahar et Havre du Levant. Le corps de Hrothgar a été enterré dans un petit vallon près de la ville de Kuldahar, en mémoire du désintéressement dont il a fait preuve en venant à l’aide de ses voisins alors que Havre du Levant connaissait ses propres problèmes.
+On attribut à ces aventuriers d’autres actes héroïques, comme la découverte de l’emplacement de la tombe de Kresselack, le Loup Noir, l’un des généraux les plus méprisés du Nord. Ils ont également découvert de nombreux monastères, dont celui de la Main Tranchée, ainsi que d’autres ruines dont on pensait que le temps et la neige les avaient fait disparaître pour toujours.
+
+Après avoir lu le dernier chapitre de ce livre, vous remarquer que la première lettre de chaque chapitre forme en fait un sort de convocation. En récitant un passage du livre, le lecteur convoque les vents hurlants de Val de Bise pour qu’ils viennent à son aide.
+
+PARAMETRES :
+
+Sort : lance le sort Cyclone 3/jour
+Sort : lance le sort Contrat intermédiaire : élémentaire de l’Air 3/jour
+Poids : 0,5~
+@128407 = ~On parle généralement de la région de Val de Bise, comme de la région au nord de l’Epine Dorsale du monde n'étant pas (encore) recouverte par le Glacier Reghed. La région de Val de Bise doit son nom aux violents orages qui s’abattent sur cette partie de Féérune. Ils déploient tant de force et de violence qu’ils peuvent raser des bâtiments et emportent tout se qui n’est pas attaché. Outre le climat, les yétis qui rôdent dans la toundra rendent cette région encore plus inhospitalière. De même que les grands géants du givre, les vers polaires et les loups arctiques qui abondent dans la région. On dit fréquemment qu’aucun homme sain d’esprit ne voyage dans Val de bise, car ce n’est pas un endroit pour les gens civilisés. Au fil des ans, la région a pourtant attiré de nombreux explorateurs, roublards cupides et âmes intrépides désirant commencer une nouvelle vie loin des royaumes méridionaux de Féérune, ainsi que certains des aventuriers les plus célèbres de tout les Royaumes. Il ne serait pas inexact non plus de dire qu’elle a attiré de nombreuses personnes fuyant les lois trop "contraignantes" du sud. Au cours des dernières années, les problèmes qu’ont connu les Dix-Cités de Havre du levant et Bois Isolé ont également attiré un certain nombre de chasseurs de trésors, de sages et d’historiens qui cherchent tous à tirer parti de l’histoire et des conflits passés de la région. Nombre d’entre eux ne survivent pas assez longtemps pour retrouver leur maison et les chasseurs de trésors mal préparés feraient mieux de se tenir à l’écart de Val de Bise.
+
+Les Dix-Cités représentent les seuls signes de civilisation de Val de Bise. Il s’agit de foyers de peuplement frontaliers, regroupés autour des trois lacs de la région : le lac Maer Dualdon, le lac Dinneshere et le lac Eaux Ecarlates. Les eaux de ces lacs abritent une espèce rare de truites, qui prospère dans les eaux glaciales et représente la principale activité des Cités : la pêche. Ces truites se distinguent par leur tête de la taille d’un poing et leurs arêtes sont si rares et d’un blanc si pur, que leur prix rivalise avec celui de l’ivoire des Jungles de Chult. Les artisans qui gravent les têtes de ces truites pour en faire des sculptures ou des oeuvres d’art sont très respectés à Val de Bise. Leurs oeuvres sont d’ailleurs très demandées, même à la Porte de Baldur.
+
+Si les Dix-Cités ont un coeur, il s’agit de la ville fortifiée de Bryn Shander (la seule cité avec Targos à être fortifiée), qui représente la destination de la plupart des voyageurs de Val de Bise. Du moins ceux qui ne sont pas intéressés par le commerce de la pêche. Une piste étroite, appelée la Route du Levant mène de Bryn Shander jusqu’aux rives du lac Dinneshere. Les villes de Caer-Dineval et Caer-Konig se trouvent sur la rive ouest et celle de Havre du Levant au Sud. Parmi ces trois villes, Havre du Levant est celle qui a gagné la plus grande notoriété au cours des dernières années, principalement à cause du rôle qu’elle a joué dans le conflit qui a frappé la région l’année de l’Ame Froide (1281 CV) et l’a isolée de ses soeurs.
+
+Le lac des Eaux Ecarlates, le plus petit des trois lacs de la région, se trouve au sud du lac Dinneshere. Il tient son nom de la bataille qui s’est déroulée sur la toundra où s’élèvent désormais les villes de Belle Prairie et de Brèche de Dougan. Au nord-ouest se trouve Maer Dualdon, le plus grand des trois lacs de la région, sur les rives duquel se dressent les quatre dernières cités de Val de Bise : Termalaine, Targos, Bremen et Bois Isolé. La cité de Termalaine, avec ses arbres verdoyant en pleine ville et ses remparts protégeant les maisons du vent, est réputée comme la plus belle des quatre. La cité de Bremen se trouve à l’embouchure de la rivière qui emporte les eaux de Maer Dualdon jusqu’au fleuve Shaengarne. Il n’est donc pas surprenant d’y voir passer un flot ininterrompu de barbares, de marchands et de colporteurs. Au sud de Bremen se dresse la cité fortifiée de Targos, connue pour son port, très impressionnant pour la région, et la Garde permanente de Targos, l’une des plus puissantes forces armées de la région. La communauté de bûcherons de Bois Isolé est la dernière et la plus septentrionales des Dix-Cités et elle est bien sûr surtout connue pour son industrie forestière. Tout comme Havre du Levant, la cité de Bois Isolé a connu sa part de problèmes au cours des trente dernières années. Elle fut d’ailleurs considérée comme perdue lorsque les barbares entamèrent leur campagne contre les Dix-Cités sous la direction du seigneur barbare Wylfdene, l’année de l’Ame Froide. Bois Isolé résista à cette menace et prospéra même, se mettant à exporter du bois dans toute la région.
+
+Le dernier signe de civilisation de la région est le grand pic du Cairn de Kelvin, qui se trouve à mi-chemin entre le lac Dinneshere et Maer Dualdon. D’après la légende de Uthgart, le Cairn de Kelvin tient son nom du géant du givre, Kelvin Duarol, terrassé par le dieu Tempus. On dit que Tempus aurait ensuite empilé des rochers provenant des plaines sur son ennemi d’une part pour marquer sa victoire et d’autre part pour mettre en garde tous ceux qui auraient la mauvaise idée de contrarier le dieu de la guerre. De nombreux sites sacrés dédiés à Tempus comme celui-ci sont disséminés dans tout Val de Bise. C’est pourquoi de nombreux prêtres et temples de Tempus sont installés dans le nord.
+
+Poids : 0,5~
+@129150 = ~Le Livre des Exploits Valeureux est empli de légendes glorifiant le courage, de récits galants et autres contes de la même veine. Les pages et les mots du livre sont empreints de magie, de sorte que celui qui les lit à voix haute inspire ses compagnons. Le livre peut être utilisé trois fois par jour pour dissiper les craintes et renforcer la détermination des esprits.
+
+PARAMETRES :
+
+Spécial :
+ Regain d’assurance 3/jour
+Poids : 1~
+@129151 = ~Le Livre de Maître des Exploits Valeureux est empli de légendes glorifiant le courage, de récits galants et autres contes de la même veine. Les pages et les mots du livre sont empreints de magie, de sorte que celui qui les lit à voix haute inspire ses compagnons. Le livre peut être utilisé trois fois par jour pour dissiper les craintes et renforcer la détermination des esprits.
+
+PARAMETRES :
+
+Spécial :
+ Simultanément : Regain d’assurance, Emotion : Courage et Armure de la foi 3/jour
+Poids : 1~
+@129164 = ~Le Livre de Maître des Suppliants est un épais volume dont les pages en vélin ornées d'enluminures contiennent de nombreuses prières et autres incantations. On peut le lire à voix haute une fois par jour pour bénir le lecteur et ses alliés et dans le même temps faire s'abattre la juste fureur du Plan de la Lumière sur ses ennemis.
+
+PARAMETRES :
+
+Spécial :
+ Sort : Simultanément, Prière et Châtiment sacré 1/jour
+Poids : 1~
+@129288 = ~Il y a des milliers d'années, quand le Grand Chêne n'était encore qu'une graine divine, ce plateau était couvert d'arbres et de végétation et grouillait d'animaux. C'était un poste avancé des yuan-ti, des créatures au corps de serpent venues de l'âge sombre de l'histoire de Féérune.~ [ISEL004]
+@129331 = ~Mais à leur grande déception, ils constatèrent qu'ils étaient encore moins à leur place parmi les démons baatezus que dans notre monde. Ils étaient constamment traités comme des pions et souvent manipulés par leur père. Les jumeaux finirent par quitter les Neuf Enfers pour revenir à Féérune.~ [ISEL033]
+@129388 = ~Notre but est d'unifier tous les sang-mêlé et les monstres de Féérune qui ont été dépossédés de leurs biens... et d'asservir ceux qui nous résisteront.~ [MADAE008]
+@129505 = ~Un grand mystère entoure cette armure de cuir, personne n'étant à même d'en connaître l'origine. On sait simplement qu'elle est faite de cuir d'abishaï mais il est impossible d'être plus précis, l'armure étant teintée d'un noir profond. Il en émane également un très léger fumet de vinaigre...
+
+L'Armure en peau d'abishaï rend son porteur quasiment insensible aux coups portés par des armes non magiques.
+
+PARAMETRES :
+
+Armure intermédiaire
+Bonus à la CA : +3
+Bonus max de Dextérité : +4
+Malus de jet d'armure : -2
+Echec des sorts profanes : 20%
+Spécial :
+ Réduction de dégâts : 5/+1
+Poids : 7,5~
+@129510 = ~Tamjan Baker de Padhiver aurait pu faire un excellent magicien, si l'on en croit ses anciens maîtres. Malheureusement pour lui, la boulangerie de son père connaissait un franc succès et il était fréquemment obligé de venir lui prêter main forte. Cela lui permettait pourtant de mettre son talent en pratique, puisqu'il en profitait pour préserver par magie la fraîcheur des produits que son père expédiait à Luskan ou Lunargent. Toutefois, Tamjan avait horreur de cela, car il était devenu la cible privilégiée de toutes les moqueries de ses congénères. Tamjan décida donc d'engager un groupe de bandits qui avait pour mission de les attaquer, lui et son père, lors d'un de leurs voyages vers Luskan. Le jeune magicien pensait que cela calmerait les ardeurs expansionnistes de son père, qui se voyait déjà à la tête de toutes les boulangeries du Grand Nord. Quoi qu'il en soit, les bandits prirent leur mission trop à coeur et quelques semaines plus tard, on ne retrouva plus de Tamjan que ses bracelets magiques.
+
+Ces bracelets sont faits de pin et de cuir renforcé par des pièces d'acier. Seul le mince fil de métal qui les parcourt peut éventuellement faire office d'ornement.
+
+PARAMETRES :
+
+Bonus de parade : +1
+Poids : 0,5~
+@129511 = ~Tamjan Baker de Padhiver aurait pu faire un excellent magicien, si l'on en croit ses anciens maîtres. Malheureusement pour lui, la boulangerie de son père connaissait un franc succès et il était fréquemment obligé de venir lui prêter main forte. Cela lui permettait pourtant de mettre son talent en pratique, puisqu'il en profitait pour préserver par magie la fraîcheur des produits que son père expédiait à Luskan ou Lunargent. Toutefois, Tamjan avait horreur de cela, car il était devenu la cible privilégiée de toutes les moqueries de ses congénères. Tamjan décida donc d'engager un groupe de bandits qui avait pour mission de les attaquer, lui et son père, lors d'un de leurs voyages vers Luskan. Le jeune magicien pensait que cela calmerait les ardeurs expansionnistes de son père, qui se voyait déjà à la tête de toutes les boulangeries du Grand Nord. Quoi qu'il en soit, les bandits prirent leur mission trop à coeur et quelques semaines plus tard, on ne retrouva plus de Tamjan que ses bracelets magiques.
+
+Ces bracelets sont faits de pin et de cuir renforcé par des pièces d'acier. Seul le mince fil de métal qui les parcourt peut éventuellement faire office d'ornement.
+
+PARAMETRES :
+
+Bonus de parade : +5
+Poids : 0,5~
+@129520 = ~Le célèbre roublard halfelin Berywel Racinorme portait cette cape au cours de sa plus mémorable série de rapines dans les Contrées du Mitan de l'Ouest. Après douze années passées dans les geôles de Berdusk, Berywel décida de trouver un moyen d'échapper aux prêtres de Helm qui faisaient la loi dans cette ville. Un ami gnome, Chester la Toupie, lui fabriqua donc cette cape verte et marron en échange d'une caisse de vin du temple d'Ilmater. Grâce à elle, Berywel put s'échapper de Berdusk au moins dix fois, malgré la poursuite acharnée des prêtres de Helm. Berywel se retira des affaires à la Porte de Baldur et céda sa précieuse cape à l'un de ses amis.
+
+PARAMETRES :
+
+Protection magique : Immunité aux sorts Injonction, Imprécation, Immobilisation de personne, Anathème et Injonction suprême
+Poids : 2~
+@129522 = ~Portée par les magiciens et les érudits de Féérune, cette toque très reconnaissable existe en une grande variété de couleurs, généralement associées aux différentes académies ou aux emblèmes des écoles de magie. Cette toque était la propriété du fameux Vedri de Lunargent, dont l'esquif chavira dans le Maer Duaidon alors qu'il avait décidé de faire le tour du Val de Bise. Les pêcheurs qui retrouvèrent son corps vendirent la toque pour se rembourser des frais de rapatriement du corps vers la famille.
+
+Cette toque est d'une légère nuance pourpre, symbole de l'école d'illusion.
+
+PARAMETRES :
+
+Intelligence : +1
+Poids : 0,5~
+@129526 = ~Portée par les magiciens et les érudits de Féérune, cette toque très reconnaissable existe en une grande variété de couleurs, généralement associées aux différentes académies ou encore aux emblèmes des écoles de magie. Cette toque était la propriété du fameux Vedri de Lunargent, dont l'esquif chavira dans le Maer Duaidon alors qu'il avait décidé de faire le tour du Val de Bise. Les pêcheurs qui retrouvèrent son corps vendirent la toque pour se rembourser des frais de rapatriement du corps vers la famille.
+
+Cette toque est d'une légère nuance pourpre, symbole de l'école d'illusion.
+
+PARAMETRES :
+
+Intelligence : +3
+Connaissances (mystères) +2
+Poids : 0,5~
+@129527 = ~Ces anneaux d'argent et d'ébène étaient portés par les suivants d'un mage charismatique nommé Aramite du Vent du Nord. Il y a de cela plusieurs siècles, Aramite avait établi un culte qui révérait les adorateurs de l'antique Néthéril. Désireux de recréer la culture néthérisse, Aramite et ses suivants s'embarquèrent dans une campagne de fouilles et d'excavations de ruines dans tout Féérune. Aramite parvint à retrouver de nombreux écrits néthérisses et autres artefacts que l'on croyait perdus à jamais. La rumeur dit que la reine-liche néthérisse Larloch mit un point final aux recherches d'Aramite et de ses adeptes. Ces anneaux sont les seuls signes encore tangibles de la réalité de leur confrérie.
+
+PARAMETRES :
+
+Bonus de parade : +1
+Poids : 0,5~
+@129736 = ~Prévoyance - Peau de pierre~
+@129749 = ~A l'origine, Mandeuse d'esprits fut forgée pour être offerte en cadeau à un général Nain. Cette hache possédait alors la faculté de soigner les blessures et de ramener à la vie les soldats tombés au champ d'honneur. Malheureusement, elle tomba aux mains des Drows lors d'une escarmouche dans l'Ombre-Terre.
+
+Nul ne sait quels sorts les Elfes noirs utilisèrent pour corrompre les enchantements de la hache, mais ce qui est sûr, c'est que ceux-ci n'ont plus rien à voir avec ses pouvoirs d'origine. Aujourd'hui, Mandeuse d'esprits peut infliger des blessures magiques 3 fois par jour et invoquer les esprits des morts 1 fois par jour.
+
+PARAMETRES :
+
+Dégâts : 1d8 +5
+Jet d'attaque : bonus de +5
+Type de dégâts : tranchants
+Spécial :
+ Sort : Blessure critique (3/jour)
+ Sort : Convocation d'ombre (1/jour)
+Poids : 1,5
+Facteur de vitesse : 5
+Compétence : hache
+Type d'arme : à une main~
+@130066 = ~Personne ne sait d'où vient cette dague de parade magique, mais elle est devenue célèbre entre les mains du célèbre corsaire Sulo de Luskan, qui s'était autoproclamé "baron" des mers. Quand il décida de s'emparer des bijoux de la famille Leberm sur un petit navire évoluant au large de Port Llast, ses hommes et lui se retrouvèrent face à un groupe d'aventuriers expérimentés déguisés en gardes. L'un d'eux se battait comme un diable, utilisant son épée et sa dague avec une redoutable efficacité. Ce héros, dont l'histoire n'a pas retenu le nom, tua la majeure partie des hommes de Sulo et trancha la main gauche de ce dernier. Le "baron" aurait lui aussi péri si, par un caprice du destin, une flèche de baliste tirée au hasard n'avait transpercé l'aventurier qui s'apprêtait à l'achever, le projetant en mer et ne laissant derrière lui que cette belle dague de parade tourbillonnant sur le pont.
+
+Sulo se fit fixer la dague à son moignon, en lieu et place d'un crochet. Quand il fut tué neuf ans plus tard, la dague fut enterrée à ses côtés, de même qu'une grande quantité d'or et de pierres précieuses. Mais bien que sa tombe fut supposée secrète, elle fut rapidement pillée et la dague reprit bien vite du service.
+
+PARAMETRES :
+
+Dégâts : 1d4 +1
+Bonus d'attaque : malus de -1
+Enchantement : +1
+Type de dégâts : perforants
+Spécial :
+ Bonus de parade : +3
+ Jet de sauvegarde : +1
+ Résistance : 5/- de résistance aux dégâts magiques
+Poids : 0,5
+Compétence : arme courante, petite lame
+Type d'arme : à une main~
+@130602 = ~Targos ? Oui, enfin j'voulais dire Havre du Levant. Une des Dix-Cités, quoi ! C'était p'têt bien Bois Isolé... Ils avaient pas besoin d'aide, eux aussi ? Ah j'ai la mémoire qui flanche, vous savez... J'ai l'crâne qui se ramollit.~
+@130942 = ~Prévoyance - Immunité contre les sorts~
+@131246 = ~Prévoyance permet de déclencher automatiquement certains sorts en choisissant vous-même les conditions.~
+@131408 = ~Il est indéniable que les genesi de l’Air sont d’excellents combattants, comme tous les autres genesi, d’ailleurs. Il n’est donc pas étonnant que les armures qu’ils se confectionnent possèdent une partie de leurs pouvoirs innés.
+
+Une armure de tempête de genesi de l’Air protège aussi bien que n’importe quelle armure du même type, tout en immunisant son porteur contre les sorts de l’Air et en augmentant sa Dextérité.
+
+Un combattant portant une telle armure est aisément reconnaissable, car le harnois luit d’un éclat bleu clair et s’orne de centaines de petits tourbillons gravés sur toute sa surface.
+
+PARAMETRES :
+
+Armure lourde
+Bonus à la CA : +11
+Bonus de dextérité maxi : +1
+Malus de jet d'armure : -5
+Echec des sorts profanes : 35%
+Spécial :
+ Protection magique : immunité aux sorts Nuage pestilentiel, Brume acide, Brume mortelle, Suffocation, Nuage de pestilence et Cyclone
+ Dextérité : +2
+Poids : 35~
+@131559 = ~Oursin noir est un bouclier fabriqué par les duergars. Son nom vient de son apparence, qui n’est pas sans rappeler celle des oursins à sang noir des mers de l'Ombre-Terre. Forgé dans le fer noir et partiellement rouillé, il présente un grand nombre de pointes, elles aussi attaquées par la corrosion, sur sa face extérieure.
+
+Chaque fois que le porteur du bouclier est touché au corps à corps, son adversaire risque de se piquer sur l’une des pointes et de succomber au poison du bouclier.
+
+PARAMETRES :
+
+Bonus de bouclier : +1
+Bonus à la CA : +1 contre les armes à projectiles
+Spécial :
+ Vengeance : 25% de chances que l’attaquant subisse les effets du sort Empoisonnement en cas de coup au but (corps à corps uniquement)
+Malus de jet d'armure : 0
+Echec des sorts profanes : 15%
+Poids : 3~
+@131560 = ~Oursin Noir à Pointes est un bouclier fabriqué par les duergars. Son nom vient de son apparence, qui n’est pas sans rappeler celle des oursins à sang noir des mers de l'Ombre-Terre. Forgé dans le fer noir et partiellement rouillé, il présente un grand nombre de pointes, elles aussi attaquées par la corrosion, sur sa face extérieure.
+
+Chaque fois que le porteur du bouclier est touché au corps à corps, son adversaire risque de se piquer sur l’une des pointes et de succomber au poison du bouclier.
+
+PARAMETRES :
+
+Bonus de bouclier : +3
+Bonus à la CA : +1 contre les armes à projectiles
+Spécial :
+  Vengeance : 50% de chances que l’attaquant subisse les effets du sort Empoisonnement en cas de coup au but (corps à corps uniquement)
+Malus de jet d'armure : 0
+Echec des sorts profanes : 5%
+Poids : 3~
+@131562 = ~Myo-Myo était une célèbre chasseuse de fantômes de T'u Lung, à Kara-Tur ; son métier consistait à tuer ou à bannir tous les démons ou esprits malfaisants qu’on lui demandait d’éliminer. Son gong est en fait un bouclier rond et noir, à la circonférence ornée de motifs géométriques et enchanté par les moines du Monastère des Sept Pierres. Une fois par jour, quand le porteur du bouclier frappe celui-ci à l’aide de son arme, l’onde de choc résultante se transforme en vague d’énergie infligeant d’importants dégâts aux créatures malfaisantes.
+
+PARAMETRES :
+
+Bonus de bouclier : +2
+Spécial :
+ Sort : lance Châtiment sacré (1/jour)
+Malus de jet d'armure : 0
+Echec des sorts profanes : 15%
+Poids : 7,5~
+@131563 = ~Myo-Myo était une célèbre chasseuse de fantômes de T'u Lung, à Kara-Tur ; son métier consistait à tuer ou à bannir tous les démons ou esprits malfaisants qu’on lui demandait d’éliminer. Son gong est en fait un bouclier rond et noir, à la circonférence ornée de motifs géométriques et enchanté par les moines du Monastère des Sept Pierres. Une fois par jour, quand le porteur du bouclier frappe celui-ci à l’aide de son arme, l’onde de choc résultante se transforme en vague d’énergie infligeant d’importants dégâts aux créatures malfaisantes.
+
+PARAMETRES :
+
+Bonus de bouclier : +3
+Spécial :
+ Sort : lance Châtiment sacré (1/jour)
+Malus de jet d'armure : -1
+Echec des sorts profanes : 15%
+Poids : 7,5~
+@131568 = ~L'archidruide Caernach ne se déplaçait jamais sans ses nombreux objets magiques, qu'il avait pour la plupart fabriqués de ses propres mains. Ses bottes, qui faisaient pousser fleurs et arbustes sur son passage, restent sans aucun doute ses plus impressionnants objets, mais d'autres étaient également très puissants, comme sa serpe en argent, qui lui servait tout autant à cueillir du gui qu'à trancher la tête de ses ennemis. En fait, cette arme inhabituelle est à mi-chemin entre une serpe classique et une épée, sa longue lame courbe faisant davantage penser à celle d'un cimeterre. Son manche en chêne et sa lame en argent s'ornent de motifs naturels. Une fois par jour, la serpe permet de tracer un petit cercle dans le sol, et il suffit ensuite de gratter la terre à l'endroit désigné pour voir apparaître une poignée de baies aux vertus curatives.
+
+PARAMETRES :
+
+Dégâts : 1d6 +1
+Bonus d'attaque : +1
+Enchantement : +1
+Type de dégâts : tranchants
+Spécial :
+ Sort : lance Baie nourricière (1/jour)
+Poids : 2
+Compétence : arme de guerre, grande épée
+Type d'arme : à une main~
+@131575 = ~L'archidruide Caernach ne se déplaçait jamais sans ses nombreux objets magiques, qu'il avait pour la plupart fabriqués de ses propres mains. Ses bottes, qui faisaient pousser fleurs et arbustes sur son passage, restent sans aucun doute ses plus impressionnants objets, mais d'autres étaient également très puissants, comme sa serpe en argent, qui lui servait tout autant à cueillir du gui qu'à trancher la tête de ses ennemis. En fait, cette arme inhabituelle est à mi-chemin entre une serpe classique et une épée, sa longue lame courbe faisant davantage penser à celle d'un cimeterre. Son manche en chêne et sa lame en argent s'ornent de motifs naturels. Une fois par jour, la serpe permet de tracer un petit cercle dans le sol, et il suffit ensuite de gratter la terre à l'endroit désigné pour voir apparaître une poignée de baies aux vertus curatives.
+
+PARAMETRES :
+
+Dégâts : 1d6 +3
+Bonus d'attaque : +3
+Enchantement : +3
+Type de dégâts : tranchants
+Spécial :
+ Sort : lance Baie nourricière (1/jour)
+Poids : 2
+Compétence : arme de guerre, grande épée
+Type d'arme : à une main~
+@131597 = ~Cette étrange arme d’hast ressemble à un croisement entre une hallebarde et une pique.
+
+On la doit à une erreur commise lors d’une commande d’arme effectuée par Lodur le Brave (également surnommé le Téméraire ou le Sot), prêtre puissant mais guère intelligent. Ce dernier avait entendu des rumeurs évoquant un marteau à long manche, qui aurait appartenu à un héros appelé Lucerne, à moins que ce nom ne soit celui de l’endroit où l’arme avait été créée. Quoi qu’il en soit, ce marteau était lié à un pays, un roi ou un dieu appelé Souisse, ou quelque chose d’approchant.
+
+Lodur demanda également que l’arme soit bénie, afin qu’elle puisse faire exploser les morts-vivants au moindre contact.
+
+La réputation d’homme coléreux qui accompagnait le prêtre et les nombreux sacs d’or qu’il avait avec lui convainquirent le forgeron nain qu’il avait contacté d’accepter la commande. Renvoyant Lodur chez lui, l’artisan lui promit l’arme dans un délai de deux mois. Il consulta aussitôt le gardien du savoir, ce qui lui permit d’apprendre qu’une telle arme existait bel et bien, et qu’elle était arrivée de Sigil, apportée par un individu habitué à se déplacer entre les plans. Le forgeron recopia fidèlement les schémas dont il disposait, ajoutant quelques runes magiques au manche de l’arme afin d’obtenir les pouvoirs requis par Lodur.
+
+Quand ce dernier vint chercher son fabuleux marteau, il se retrouva en présence d’une arme perforante, que sa religion lui interdisait d’utiliser. Fou de rage, il protesta tant et plus, avant de s’en aller sans un regard en arrière, laissant là tout son argent et son "marteau de Lucerne" qui n’avait en fait rien d’un marteau.
+
+PARAMETRES :
+
+Dégâts : 1d10 +3
+Bonus d'attaque : +3
+Enchantement : +3
+Type de dégâts : perforants
+Spécial :
+  Disruption : tous les morts-vivants et extérieurs touchés doivent réussir un jet de vigueur sous peine d’être détruits
+ Sort : 25% de chances de lancer Châtiment sacré sur la cible à chaque coup au but
+Poids : 7,5
+Compétence : arme de guerre, arme d'hast
+Type d'arme : à deux mains~
+@132055 = ~Des gens sont venus me trouver de tout Féérune pour recevoir le don de la lycanthropie… D’autres pourtant le condamnent, comme une malédiction.~
+@132303 = ~Je suis venu vous enseigner la parole d'un vrai dieu, serpent... et débarrasser Féérune de vos croyances pourrissantes.~ ~Je suis venue vous enseigner la parole d'un vrai dieu, serpent... et débarrasser Féérune de vos croyances pourrissantes.~
+@132635 = ~Cette armure est constituée d'anneaux de métal imbriqués les uns dans les autres. On la porte sur une tunique matelassée pour réduire les frottements et amortir l'impact des coups.
+
+PARAMETRES :
+
+Armure intermédiaire
+Bonus à la CA : +5
+Bonus max de Dextérité : +2
+Malus de jet d'armure : -5
+Echec des sorts profanes : 30%
+Poids : 20~
+@132638 = ~L’armure de peau se compose de plusieurs couches de cuir. Elle est assez simple à fabriquer et protège bien du froid, même si elle est rigide et entrave un peu les mouvements. Elle est principalement utilisée par les guerriers et les chasseurs des tribus barbares du Nord.
+
+PARAMETRES :
+
+Armure intermédiaire
+Bonus à la CA : +3
+Bonus max de Dextérité : +4
+Malus de jet d'armure : -3
+Echec des sorts profanes : 20%
+Poids : 12,5~
+@132665 = ~Etes-vous sûr de vouloir dissiper cette prévoyance ?~
+@132771 = ~Main non directrice utilisée.~
+@132876 = ~Il vous est impossible d'avoir plusieurs prévoyances similaires.~
+@133190 = ~Ce petit bouclier en métal poli est utilisé par les combattants du Nord depuis de longues décennies. Des générations durant, on l'a offert en guise de récompense aux valeureux soldats de Padhiver. Malheureusement, la malchance semble s'attacher à ce bouclier. En effet, la plupart de ses porteurs semblaient penser qu'il les protégerait contre n'importe quel adversaire, mais ses enchantements n'étaient pas assez puissants pour cela, et c'est ainsi qu'il a acquis son nom actuel.
+
+PARAMETRES :
+
+Bonus de bouclier : +2
+Bonus à la CA : +1 contre les projectiles
+Spécial :
+ Dextérité : +2
+ Résistance : 2/- de résistance aux dégâts magiques
+Malus de jet d'armure : -0
+Echec des sorts profanes : 5%
+Poids : 3~
+@133271 = ~Black Donald était un ascète doté d’un sens de l’humour très particulier. Bien qu’il ne fût pas véritablement mauvais, il n’avait que peu d’estime pour le genre humain. Lorsque sa compagnie d’aventuriers, la Compagnie du dragon geignard, lui demanda de supprimer un ennemi, il s’y attela donc sans poser la moindre question. En plus de sa robustesse et de son tempérament calme, Donald était connu pour la méticulosité avec laquelle il s’occupait des armes et des armures. Sa grande hache était en toutes occasions affilée et éclatante. Lorsqu’il s’engageait dans la bataille, sa lame étincelante faisait gicler du sang cramoisi dans toutes les directions. Tim Rootfield, l’ami Halfelin de Donald, prétendit un jour que cette hache était si aiguisée qu’elle pourrait plonger la moitié des femmes de Féérune dans le veuvage. Black Donald sourit au Halfelin et déclara que sa hache pouvait tuer les maris et leurs femmes, dans la même foulée.
+
+PARAMETRES :
+
+Dégâts : 1d12 + 1
+Bonus d'attaque : +1
+Enchantement : +1
+Spécial :
+ Coup certain (infaillible) : Augmente les chances de réussir un coup critique
+Type de dégâts : tranchants
+Poids : 10
+Compétence : Arme de guerre, hache
+Type d'arme : à deux mains~
+@133272 = ~Black Donald était un ascète doté d’un sens de l’humour très particulier. Bien qu’il ne fût pas véritablement mauvais, il n’avait que peu d’estime pour le genre humain. Lorsque sa compagnie d’aventuriers, la Winnowing Drake Company, lui demanda de supprimer un ennemi, il s’y attela donc sans poser la moindre question. En plus de sa robustesse et de son tempérament calme, Donald était connu pour la méticulosité avec laquelle il s’occupait des armes et des armures. Sa grande hache était en toutes occasions affilée et éclatante. Lorsqu’il s’engageait dans la bataille, sa lame étincelante faisait gicler du sang cramoisi dans toutes les directions. Tim Rootfield, l’ami halfelin de Donald, prétendit un jour que cette hache était si aiguisée qu’elle pourrait plonger la moitié des femmes de Féérune dans le veuvage. Black Donald sourit au Halfelin et déclara que sa hache pouvait tuer les maris et leurs femmes, dans la même foulée.
+
+PARAMETRES :
+
+Dégâts : 1d12 +3
+Bonus d'attaque : +3
+Enchantement : +3
+ Coup certain (infaillible) : Augmente les chances de réussir un coup critique
+ Chaotique : +2d6 de dégâts contre les créatures loyales
+Type de dégâts : tranchants
+Poids : 10
+Compétence : Arme de guerre, hache
+Type d'arme : à deux mains~
+@133275 = ~Cette armure d'acier terni fut forgée par les maîtres artisans duergars. Les runes tracées à sa surface protègent autant des sorts que des coups, et elle pèse deux fois moins lourd qu'un harnois normal.
+
+PARAMETRES :
+
+Armure lourde
+Bonus à la CA : +8
+Bonus max de dextérité : +0
+Malus de jet d'armure : -6
+Echec des sorts profanes : 40%
+Spécial :
+ Résistance : 5/- résistance aux dégâts magiques
+ Poids léger
+Poids : 10~
+@133972 = ~Cette arme est particulièrement impressionnante. Sa lame a été forgée dans un or aux reflets roux au tranchant d'argent. Sa garde est de platine finement poli, tandis que son manche entouré de fil d'or est en adamantium noir. Quand on la tire du fourreau, elle diffuse toutes les couleurs de l'arc-en-ciel.
+
+Elle a été considérée à la fois comme une malédiction et une bénédiction par la plupart de ses utilisateurs. En effet, elle est particulièrement précise contre les créatures loyales, à qui elle inflige de terrifiants dégâts, et elle a souvent suffi à inverser le cours d'un combat. Malheureusement, son porteur perd toute faculté de raisonnement et ne peut que charger au combat tel un berserker dès qu'il la prend en main. De plus, elle est maudite et il est impossible de la reposer lorsque l'on a commencé à s'en servir.
+
+On ignore quelle est l'histoire d'Ennemie de l'Ordre. Elle a fait son apparition au cours de nombreuses batailles au fil des siècles, pour aussitôt retomber dans l'oubli.
+
+PARAMETRES :
+
+Dégâts : 1d10 +5
+Bonus d'attaque : +5
+Enchantement : +5
+Type de dégâts : tranchants
+Spécial :
+ Maudite : après s'en être équipé, on ne peut s'en débarrasser qu'à l'aide de Délivrance des malédictions
+ Berserker : le possesseur peut devenir berserk en plein combat
+ Chaotique : +2d6 points de dégâts contre les créatures loyales
+ Protection magique : immunité aux sorts Sommeil, Mot de pouvoir endormant, Immobilisation de personne, Manteau de terreur et Charme funeste
+Poids : 4
+Compétence : arme exotique, épée bâtarde
+Type d'arme : à deux mains~
+@133975 = ~Mage timide, Delnar n'était pas du genre à rechercher l'aventure. Il passa la majeure partie de son existence au côté de sa mère, à essayer d'apprendre comment fabriquer des objets magiques. Malheureusement, sa mère avait tendance à l'interrompre au plus mauvais moment, et ses tentatives d'enchantement s'achevaient fréquemment de manière désastreuse. Fait extrêmement rare, son Sceptre de Foudre a pu être fabriqué sans la moindre interruption ! C'est sans doute l'un de ses rares objets qui fonctionnent comme prévu.
+
+PARAMETRES :
+
+Dégâts : 1d8 +5
+Bonus d'attaque : +5
+Enchantement : +5
+Type de dégâts : contondants
+Spécial :
+ Sort : lance Boules de foudre (2/jour)
+Poids : 2
+Compétence : armes courantes, bâton
+Type d'arme : à deux mains~
+@133977 = ~La tête de ce lourd marteau est en adamantium, tandis que son manche en chêne est doté d'une épaisse poignée en cuir traité. Une pointe en mithril a également été fixée au manche, à l'endroit où celui-ci rejoint la tête. Le marteau luit d'un éclat bleu.
+
+Le Marteau de Foudre peut faire appel au pouvoir de l'orage. C'est l'une des nombreuses armes que l'on doit à Braegar, le célèbre forgeron nain de Profondorn.
+
+PARAMETRES :
+
+Dégâts : 1d8 +5
+Bonus d'attaque : +5
+Enchantement : +5
+Type de dégâts : contondants
+Spécial :
+ Sort : lance Anneau électrique de Gédèle (2/jour)
+ Sort : lance Éclair multiple (1/jour)
+Poids : 3,5
+Compétence : arme de guerre, marteau
+Type d'arme : à une main~
+@134003 = ~Le loup arctique répond par un profond bâillement à vos efforts de communication. Un léger nuage de givre se forme à la commissure de sa mâchoire.~
+@134458 = ~Les yuan-ti ne savaient peut-être pas ce qu'ils avaient en leur possession dans les profondeurs de l'Oeil du Dragon, et pourtant il suffit de prendre ce médaillon en main et de fermer les yeux pour qu'il révèle sa longue et sanglante histoire à son nouveau possesseur.
+
+Cette pierre ébréchée était autrefois sertie dans le pommeau de Cera Sumat, épée de justice maniée par le duc Kholsa Ehld alors que celui-ci traquait les Disciples Perdus et les obligeait à répondre de leurs crimes dans le Royaume des Larmes. La chronique de sa quête est inscrite sur la pierre, qui raconte la façon dont chacun des six Disciples Perdus passa de vie à trépas :
+
+Ehld retrouva Inhein-Qui-Fut-Prise alors que cette dernière dormait dans les entrailles de la terre de la Bataille des Ossements, et lui intima l'ordre de le suivre jusqu'au Royaume des Larmes pour y être jugée. Elle partit d'un grand rire et maudit le vieil homme en lançant ses sorts de feu et de mort. Dans le même temps, elle s'entoura de puissants sortilèges et de lames tourbillonnantes, défiant son adversaire de venir la chercher, mais celui-ci se contenta de baisser la tête et d'avancer sous la protection de son épée. Folle de rage, Inhein prit tous les risques en appelant les défunts de la Bataille des Ossements, mais les morts-vivants ne purent percer le bouclier spirituel entourant le duc. Furieux de s'être vus assigner cette tâche impossible, ils se retournèrent contre celle qui avait troublé leur repos et la déchiquetèrent. Ehld récupéra ce qui pouvait l'être dans une boîte en métal, qu'il porta au sommet de la plus haute colline au point du jour. Là, il laissa le soleil brûler les restes d'Inhein jusqu'à ce qu'ils ne soient plus que cendres.
+
+Khree Brisé, l'un des rares moines à avoir survécu à un affrontement contre le Corbeau Noir, même si ses deux jambes et sa mâchoire avaient été fracturées, ne fut pas difficile à retrouver. Il avait rassemblé une bande d'esclaves dans les villages avoisinants afin de bâtir un temple à la gloire de Baine. C'était un maître du combat à mains nues et ses réflexes étaient tels qu'il pouvait éviter la plupart des sorts et projectiles, comme les nombreux mages et archers qui avaient péri sous ses coups auraient pu le confirmer. Son organisme ne faisait qu'un avec les éléments, et ni le feu, le froid ou la foudre ne pouvaient l'atteindre. Et même s'il n'était pas invulnérable aux coups, ses os étaient aussi résistants que la terre, à tel point que seules les plus terribles attaques pouvaient espérer les briser. Ehld le savait et quand il retrouva le moine sanguinaire, il l'attaqua sans avoir prononcé un mot. Le duc eut fort à faire pour éviter les assauts de son adversaire, mais il réussit à faire en sorte que les coups de Khree fassent s'effondrer le temple de Baine, et le moine se retrouva écrasé dans les gravats. Dans son dernier souffle, il maudit Ehld, lui jurant qu'il reviendrait d'entre les morts pour se venger de lui.
+
+Tête de la Mort de Kaervas était le seigneur d'un empire souterrain de roche et de lave, sa peau enchantée était si épaisse qu'aucune arme mortelle ne pouvait espérer la percer. Ehld dut parcourir de nombreuses lieues sous la surface de Féérune avant de pouvoir demander audience auprès du roi de la roche noire. Amusé par le défi lancé par ce vieil humain, Kaervas accepta de l'affronter, mais il comprit bien vite qu'armé de son épée de justice, le duc était de taille à le vaincre. En effet, bien que ne parvenant pas à toucher son adversaire, Ehld para patiemment tous les coups de ce dernier jusqu'à ce qu'il parvienne à retourner la hache du roi Nain contre lui. Kaervas périt le crâne défoncé par sa propre arme. Les duergars permirent à l'humain qui avait tué leur roi de repartir, après quoi ils scellèrent le corps de leur monarque dans la salle du trône où il avait perdu la vie.
+
+Atalaclys le Perdu parcourait les sables millénaires d'Anarouch, dans l'espoir d'y découvrir des sorts oubliés qui lui permettraient de vaincre la maladie incurable qui le tuait à petit feu. Ehld suivit sa trace jusqu'à le rejoindre au beau milieu d'une ville fantôme. Ils s'affrontèrent plusieurs jours durant, sans témoin, jusqu'à ce que les cordes vocales d'Atalaclys se brisent au quatrième jour, incapables de prononcer un sort de plus. Ehld abandonna sa dépouille dans le désert, où elle nourrit les insectes d'Anarouch.
+
+Jaiger des Saisons Crochues était l'un des quatre fils d'un Uthgardt qui les avaient bénis en leur offrant la maîtrise de l'un des éléments. Jaiger avait été lié au plan de l'Air, et son pouvoir était tel qu'il pouvait demander au vent de bander son arc, mais aussi de détourner les sorts et les projectiles qui le visaient. Il servait comme mercenaire dans un royaume du sud, son arc tirant si vite qu'il faisait pleuvoir un véritable déluge de flèches sur ses ennemis partout où il se rendait. Ehld retrouva le barbare édenté dans une maison close, à moitié ivre et cherchant la bagarre. Jaiger était trop aviné pour voir qui était le vieillard qui se tenait devant lui et, quand il comprit enfin qu'Ehld était là pour l'emmener devant ses juges, il tenta de bander son arc, pour s'apercevoir qu'il était bien difficile de se servir d'une arme de trait au contact. Il transperça le duc de nombreuses flèches, mais elles n'avaient pas suffisamment de puissance pour le tuer et Ehld l'acheva d'un coup d'épée qui trancha à la fois l'arc et la gorge du barbare.
+
+Veddion Kairne, le Seigneur Bossu, était le dernier des six, et le plus dangereux. On prétendait qu'il était né d'une union entre un géant des tempêtes et une démone, et qu'il combinait la puissance physique de son père et la ruse sanguinaire de sa mère. Ni le feu ni la foudre ne pouvaient l'atteindre, et l'on prétendait qu'il se baignait dans le froid et l'acide comme s'il s'agissait de la plus pure des eaux. Les deux sangs différents qui couraient dans ses veines lui conféraient une incroyable résistance à la magie, tout en l'empêchant d'y faire lui-même appel. Mais il n'était pas du genre à attendre tranquillement la mort, aussi se mit-il lui aussi en quête d'Ehld quand il apprit que ce dernier le cherchait. Il le retrouva sur l'Epine Dorsale du Monde, défiant le vieux paladin de démontrer sa culpabilité dans les crimes perpétrés dans le Royaume des Larmes. La discussion se poursuivit plusieurs jours, jusqu'à ce qu'une question-piège du duc force Kairne à reconnaître sa culpabilité. Le Seigneur Bossu éclata alors de rire et jeta des rochers sur son adversaire, l'ensevelissant sous une montagne de roc. Cela fait, il brandit son immense marteau afin d'écraser le tout. Mais les pierres se dérobèrent sous ses pieds, l'emportant dans une avalanche qui lui broya les os. Ehld, qui s'était protégé en se servant de son épée comme d'un levier, n'avait eu qu'à laisser la pesanteur remporter son ultime victoire. Sa mission enfin accomplie, il put rentrer chez lui.
+
+De retour au Royaume des Larmes, il décrocha la gemme ornant le pommeau de son épée et l'offrit à sa reine, afin que cette dernière n'oublie jamais que le Mal est toujours présent de par le monde, mais que l'on peut en triompher pour peu que l'on serve la justice et que l'on reste fidèle à ses principes.
+
+Si ce médaillon est apporté un jour là où l'épée d'Ehld est enterrée, la lame jaillira du sol pour reprendre son combat contre les forces du Mal.
+
+Poids : 0~
+@134660 = ~La Corne Joyeuse fut autrefois la propriété de Prophia Cuivrefeu, la célèbre barde demi-elfe qui avait pour habitude de ne jamais se séparer de ce petit instrument. Malgré ses faibles capacités magiques, la Corne Joyeuse fait sans doute partie des objets qui ont le plus voyagé dans toute l'histoire de Féérune. Prophia l'aurait ainsi emportée dans les plans élémentaires, d'Elysium à Baator et de l'Epine Dorsale du Monde aux rivages éloingés de Wa. Elle a diverti les pachas de Calimshan, adouci les humeurs des tueurs saints de Zakhara et donné du baume au coeur de nombreux marins de la Mer des Etoiles Déchues. La Corne Joyeuse disparut le jour où Prophia la perdit au milieu du désert d'Anauroch.
+
+PARAMETRES :
+
+L'instrument lance un sort de Prière centré sur le personnage qui en joue.
+Utilisable une fois par jour.
+
+Poids : 0,5~
+@134667 = ~Le Baiser d'Aurile fut créé par un barde un peu dérangé du nom d'Owain Piper. Né à Lunargent, Piper vénérait Aurile, comme tous ses compatriotes de cette région balayée par la neige et le vent. Il voyagea toutefois jusqu'à la Mer de Lune où il fit la connaissance d'un magicien, Pelham de la Lande. Owain et Pelham devinrent bons amis et se cotoyèrent plusieurs années, au cours desquelles Pelham enchanta la Berceuse d'Owain en échange de quelques pièces d'or. Owain employa rarement son instrument au combat, préférant l'utiliser lorsqu'il apercevait des oies migratrices sur un lac. Il soufflait alors dans le cor afin que les oies le prennent pour une de leurs cousines migrant vers le sud pour l'hiver. Lorsqu'elles prenaient leur envol, Owain soufflait à nouveau dans son instrument pour les geler sur place et les abandonner à une mort certaine.
+
+PARAMETRES :
+
+Lorsqu'on l'utilise, cet instrument lance simultanément les sorts Cône de froid et Barrière élémentaire
+
+Poids : 1~
+@134668 = ~Cet instrument porte également le nom de “Violon de Tallow”, mais les musiciens prononcent très rarement ce surnom. Ils pensent d’ailleurs que le nom de Nikolai Tallow porte malheur. Nikolai, fils d’un fabricant de chandelles, était né dans le Vaste, près de Haut-Haspur. Il fut en contact avec des cultures très différentes, sa région étant traversée par de nombreuses routes commerciales. Parmi les voyageurs qu’il rencontra se trouvait un musicien Elfe du nom de Relev Minceruisseau. Celui-ci lui enseigna l’art de jouer du violon pendant plusieurs années, alors qu’il se trouvait dans cette région. Il savait que Nikolai était un enfant particulièrement doué, avec des doigts d’une rapidité incroyable, un esprit très vif, et se passionnant pour tout ce qui l’entourait. Il s’aperçut également que Nikolai était d’une fierté et d’une arrogance démesurées. Malgré ces défauts, il lui enseigna tout ce qu’il savait.
+
+Lorsque Relev fut tué par un groupe d’orques, Nikolai commença à se produire seul dans tout le Vaste. Il voyageait beaucoup mais revenait toujours vers les pics isolés de la montagne où il avait vu le jour. Il devint célèbre dans tout le Vaste, dans la Mer de Lune et en Sembie pour son talent incroyable et ses spectacles passionnés. Tremble Ghon, un voleur de Calonte, finit par entendre parler de ce jeune virtuose. Lorsqu'il traversa le Col du Sang Elfique avec ses hommes, ils s’arrêtèrent dans l’auberge de l’Elfe en Armure et demandèrent à Nikolai qui dînait avec son père de jouer pour eux.
+
+Nikolai refusa de jouer pour Tremble et ses hommes, qu’il traite de rats puants et tenta de partir la tête haute. Tremble affirma alors qu’il refusait de jouer uniquement parce qu’on le jetterait hors de l’auberge pour la médiocrité de son interprétation. Blessé dans sa fierté, Nikolai répondit qu’il était un violoniste tellement doué qu’il pourrait réveiller les morts. Prenant cette réponse pour un défi, Tremble enfonça son poignard droit dans le coeur du père de Nikolai et plusieurs villageois subirent le même sort lorsqu’ils tentèrent d’intervenir.
+
+Se tenant au-dessus du corps sans vie du père de Nikolai, il lança alors : "Qu’attend-tu maintenant petit violoniste ?" Sans dire un mot, Nikolai prit son violon et son archet et commença à jouer une mélodie qu’aucun habitant de Haut-Haspur n’avait jamais entendue… Et que plus personne n’entendrait jamais dans Féérune, d’ailleurs. Nikolai joua avec fièvre et passion. L’assistance fit plus tard remarquer qu’il ressemblait à un fou, jouant d’une manière qu’ils pensaient impossible. A l’apogée de cette oeuvre frénétique, Tremble et ses hommes virent les âmes quitter les corps étendus à terre pour se ruer sur leurs assassins. Les bandits connurent une fin atroce et moururent glacés par les ombres de leurs victimes. Nikolai continua à jouer et traversa en dansant les rues et les prairies de la région avant de disparaître avec sa musique dans une vallée lointaine, entouré d’un mystérieux brouillard et de tous les hommes, femmes, enfants et animaux enterrés dans la région.
+
+La légende dit que lorsque les nuits sont brumeuses, le fantôme de Nikolai Tallow revient sur sa terre natale et joue d’un violon fantomatique, suivi par une foule de morts dansant derrière lui sous la lumière de la lune.
+
+PARAMETRES :
+
+Destruction d'âme 1/jour
+
+Poids : 1,5~
+@134792 = ~Les enseignements de Kamjin-Doh de Kara-Tur stipulent qu'un véritable maître d'armes ne compte pas sur le cuir, la maille ou les plaques d'une armure pour survivre, mais uniquement sur sa propre capacité à ne jamais être touché... ce qui implique qu'il doit maîtriser les mouvements de son adversaire comme les siens. Seule une concentration extrême permet d'appliquer un tel principe au beau milieu d'un combat, et tel est exactement la fonction de ces brassards.
+
+Ces Bandeaux de Concentration étaient à l'origine utilisés pour l'entraînement des recrues de Kamjin-Doh et ils irradient une faible lueur lorsqu'ils sont effleurés par la lumière du crépuscule. Celui qui les porte ressent un grand calme intérieur et voit ses sens exacerbés au point qu'il est capable de "lire" les mouvements de son adversaire. Et si jamais le porteur de ces brassards venait à être touché, ils atténuent la douleur (appelée aussi "distraction" par les maîtres du Kamjin-Doh) au point de la rendre quasiment inexistante.
+
+De nombreux exemplaires de cet objet furent disséminés dans Féérune à la chute de Kamjin-Doh, alors dirigé par le Maître des Lames. Ce même Maître en aurait lui-même possédé un, bien qu'on ait fort peu d'informations à ce sujet.
+
+PARAMETRES :
+
+Spécial :
+ Réduction de dégâts : 5/+1
+Poids : 0,5~
+@134796 = ~Rares sont ceux qui ont entendu un jour parler du Cercle de Glace, un mouvement clandestin s'opposant à la Tour de l'Arcane... pas plus que des anneaux que portaient les membres de cette même organisation.
+
+Le Cercle de Glace était financé par un marchand d'Eauprofonde dont le nom a été effacé des livres d'histoire par la Tour de l'Arcane. Il semblerait que ce marchand gardait rancune contre la Tour de l'Arcane suite à un différend au cours duquel il dut abandonner ses biens à Luskan, ainsi qu'une bonne partie de ses marchandises. Il dépêcha alors une poignée de sorciers d'Eauprofonde pour lui procurer des anneaux magiques et recruter un groupe de tueurs de mages, dont la mission consistait à anéantir la Tour de l'Arcane. Les vingt tueurs et le marchand devaient ensuite se retrouver à Luskan.
+
+Ironie du sort, c'est le marchand lui-même qui provoqua la chute de son "mouvement" en ne portant pas l'anneau magique qu'il avait fait forger pour chaque membre de son groupe. Il était en effet à peine arrivé à Luskan que des télépathes purent lire dans ses pensées ; tous les membres de son organisation secrète furent ainsi identifiés et bien sûr soigneusement éliminés... Leurs anneaux ne les protégèrent pas longtemps contre les hordes de monstres des magiciens et la pluie de flèches mortelles. Il semblerait qu'un seul de ces tueurs de mages, Martek, soit parvenu à leur échapper... et qu'il reste aujourd'hui encore totalement introuvable...
+
+Quoi qu'il en soit, le Cercle de Glace disparut aussi vite qu'il était né et le pauvre marchand vécut un enfer auprès de la Tour de l'Arcane jusqu'à son dernier souffle... Il semblerait que ses restes aient d'ailleurs participé à la conception du bras gauche d'un golem de chair du nom de Bok.
+
+Ces bandeaux de Froidarmure sont manifestement faits de cristal de glace très froid au toucher et ne peuvent être portés par un magicien qui en ignore la fonction première.
+
+Si vous comptez dans vos rangs un tueur ou une tueuse de mages, ces anneaux pourront peut-être enfin remplir l'usage auquel ils étaient destinés... sans que de stupides marchands ne viennent gâcher vos efforts.
+
+PARAMETRES :
+
+Spécial :
+ Résistance : 4/- résistance aux dégâts magiques
+Poids : 0~
+@134798 = ~De nombreux anneaux furent forgés pour aider les tueurs de mages du Cercle de Glace à combattre les membres de la Tour de l'Arcane.
+
+L'organisation et la fabrication des anneaux étaient financées par un marchand d'Eauprofonde dont le nom a été effacé des livres d'histoire par la Tour de l'Arcane. Il semblerait que ce marchand gardait rancune contre la Tour de l'Arcane suite à un différend au cours duquel il dut abandonner ses biens à Luskan, ainsi qu'une bonne partie de ses marchandises. Il dépêcha alors une poignée de sorciers d'Eauprofonde pour lui procurer des anneaux magiques et recruter un groupe de tueurs de mages, dont la mission consistait à anéantir la Tour de l'Arcane. Les vingt tueurs et le marchand devaient ensuite se retrouver à Luskan.
+
+L'un des tueurs de mages, un dénommé Martek, craignait à juste titre la puissance de la Tour de l'Arcane et préféra donc faire forger un anneau bien plus puissant par un de ses amis Nains. Les premiers membres du Cercle de Glace tombèrent rapidement sous les coups de la Tour de l'Arcane, qui avait depuis longtemps découvert le fin mot de l'histoire... Seul Martek parvint à leur échapper en fuyant vers le sud, protégé par son anneau spécial. Il retourna auprès de son ami Nain et lui rendit son anneau, que celui-ci vendit à un marchand en route pour Bryn Shander.
+
+Cet anneau de Froidarmure d'acier diffère des autres anneaux du Cercle de Glace par sa fine tige d'acier déroulée sous la couche de glace... un peu comme Martek, en quelque sorte.
+
+PARAMETRES :
+
+Spécial :
+ Résistance : 5/- de résistance aux dégâts magiques
+ Sort : Globe d'invulnérabilité (6e niveau de magicien) une fois par jour
+Poids : 0~
+@134854 = ~Elle a manifestement tenté de vous tuer avec son Bâton de Surpuissance, mais elle s'est retrouvée dans le royaume éthéré. Le Sanctuaire Intérieur est désormais achevé et vous pouvez l'utiliser pour la rejoindre... Mais elle y est partie directement et elle est donc perdue à jamais.~
+@135513 = ~Cette hache a été conçue par Magmar Forgefer, le célèbre forgeron Nain, qui aurait passé sa vie à étudier les diverses techniques de forge en vue de la fabriquer. Pendant trente jours et trente nuits, Magmar s'enferma dans son échoppe avec le tintement du marteau sur l'enclume et le souffle de la forge pour seule compagnie. Toutefois, à l'aube du dernier jour, Magmar eu le temps d'achever Souffle-Tempête avant de succomber d'épuisement. On dit toutefois que le jour de ses funérailles, qui eurent lieu en grande pompe, on entendit autant de sanglots que de rires étouffés, et d'aucuns prétendent que son "oeuvre" valait à peine que l'on s'y intéresse, n'importe quel forgeron débutant étant capable du même travail.
+
+Cette hache fut donc conservée pendant de longues années dans le clan Forgefer jusqu'au jour funeste d'une invasion de gobelins. Alors que la cause naine semblait entendue, un Nain blessé, poussé dans ses derniers retranchements, s'empara de Souffle-Tempête et la jeta de toutes ses forces vers l'envahisseur. A sa grande surprise, Souffle-Tempête se transforma en un boule de pure énergie et balaya les rangs gobelins avec une précision démoniaque avant de revenir entre les mains du Nain médusé, resté seul au milieu du carnage. Ce conte de légende aurait dû traverser les siècles, mais aucun survivant de cette sanglante épopée ne put rapporter les faits ; le destin voulait en effet que le Clan Forgefer disparaisse ce jour-là...
+
+
+PARAMETRES :
+
+Lancer :
+
+Dégâts : 2d6
+Type de dégâts : électriques
+Enchantement : +5
+Spécial :
+ Boomerang : revient à l'envoyeur
+ Boules de foudre : inflige des dégâts électriques à tous les objets dans un rayon de 1m550
+
+Corps à corps :
+
+Dégâts : 1d6 +5
+Bonus d'attaque : +5
+Type de dégâts : tranchants
+Poids : 2
+Compétence : arme de guerre, hache
+Type d'arme : à une main~
+@135988 = ~Le niveau du Maer Duaidon montera. Des villes comme Targos et Bois Isolé seront complètement inondées... Mais ce n'est qu'une hypothèse. Qui sait quelle est la véritable fonction de ce barrage ?~
+@136153 = ~AMBIDEXTRIE :
+
+Le personnage peut utiliser ses deux mains.
+
+Conditions : Dex 15+.
+
+Avantage : le personnage ne subit aucune pénalité lorsqu'il utilise sa main non directrice. Il n'est ni droitier, ni gaucher.
+
+Normal : tout personnage ne disposant pas de ce don subit une pénalité de -4 avec sa main non directrice lors d'une attaque à deux armes.~
+@136290 = ~BLESSURE PROFONDE :
+
+Le personnage est un spécialiste des attaques sournoises et peut infliger des blessures profondes.
+
+Conditions : au moins 1 niveau de roublard, bonus de base à l'attaque au moins égal à +4.
+
+Avantage : permet au roublard de sacrifier 1d6 points de dégâts d'attaque sournoise pour infliger une blessure qui saigne et inflige des dégâts pendant plusieurs rounds.~
+@136548 = ~COMBAT DELOYAL :
+
+Le personnage connaît les zones à toucher afin d'aveugler ou d'handicaper ses ennemis.
+
+Conditions : Dex 13+, bonus de base à l'attaque au moins égal à +2
+
+Avantage : sur un coup critique, le personnage inflige soit Cécité (50% de chances) soit Lenteur (50% de chances) pour 5 rounds, sauf si la cible réussit un jet de Vigueur. Les morts-vivants, les golems et les élémentaires sont immunisés contre ces effets.~
+@137282 = ~FORESTIER :
+
+Les grandes forêts de Féérune s'étendent sur des centaines de kilomètres au Nord des Royaumes. Le personnage connaît tous leurs secrets.
+
+Avantage : +2 en Sens de la nature.~
+@137284 = ~INQUISITION :
+
+Votre personnage est un redoutable adversaire des fidèles des dieux ennemis.
+
+Conditions : capacité à lancer des sorts de magie divine, bonus de base à l'attaque supérieur ou égal à +4
+
+Avantage : le personnage bénéficie d'un bonus de +1 de toucher et de dégâts contre les prêtres et les druides.~
+@137289 = ~FIBRE COMMERCIALE :
+
+La richesse de Féérune provient en partie de l'habileté de ses marchands. La famille du personnage est connue pour son sens des affaires et elle sait négocier les biens et les services au meilleur prix.
+
+Conditions : Humain, Gnome des profondeurs ou Nain gris (duergar)
+
+Avantage : le personnage bénéficie de 5% de rabais sur ses prix d'achat et d'une augmentation de 5% de ses prix de vente.~
+@137609 = ~Les métamorphes sont des créatures qui peuvent changer naturellement leur forme d'origine en une ou plusieurs autres formes. Les métamorphes les plus communs sont les lycanthropes (rats-garous, loups-garous, ours-garous et autres) que l'on trouve un peu partout dans Féérune. Les plus dangereux, toutefois, sont les dopplegangers qui sont capables de prendre la forme de presque n'importe quelle créature humanoïde.~
+@137686 = ~École renforcée, Enchantement~
+@137687 = ~ÉCOLE RENFORCÉE, ENCHANTEMENT :
+
+Les sorts enseignés dans cette école sont plus puissants que les sorts normaux.
+
+Avantage : +2 au degré de difficulté pour tous les jets de sauvegarde contre les sorts de cette école de magie.
+
+Spécial : le personnage peut acquérir ce don une deuxième fois dans Icewind Dale II, afin d’obtenir le don École supérieure, qui confère un bonus de +4.~
+@137688 = ~ÉCOLE RENFORCÉE, EVOCATION :
+
+Les sorts enseignés dans cette école sont plus puissants que les sorts normaux.
+
+Avantage : +2 au degré de difficulté pour tous les jets de sauvegarde contre les sorts de cette école de magie.
+
+Spécial : le personnage peut acquérir ce don une deuxième fois dans Icewind Dale II, afin d’obtenir le don École supérieure, qui confère un bonus de +4.~
+@137689 = ~ÉCOLE RENFORCÉE, NECROMANCIE :
+
+Les sorts enseignés dans cette école sont plus puissants que les sorts normaux.
+
+Avantage : +2 au degré de difficulté pour tous les jets de sauvegarde contre les sorts de cette école de magie.
+
+Spécial : le personnage peut acquérir ce don une deuxième fois dans Icewind Dale II, afin d’obtenir le don École supérieure, qui confère un bonus de +4.~
+@137690 = ~ÉCOLE RENFORCÉE, TRANSMUTATION :
+
+Les sorts enseignés dans cette école sont plus puissants que les sorts normaux.
+
+Avantage : +2 au degré de difficulté pour tous les jets de sauvegarde contre les sorts de cette école de magie.
+
+Spécial : le personnage peut acquérir ce don une deuxième fois dans Icewind Dale II, afin d’obtenir le don École supérieure, qui confère un bonus de +4.~
+@137691 = ~École renforcée, Evocation~
+@137692 = ~École renforcée, Nécromancie~
+@137693 = ~École renforcée, Transmutation~
+@138120 = ~ASTRE D'ARGENT DE SELUNE :
+
+Aussi connue sous le nom de Dame de la Lune, Séluné est apparentée à la lune d'argent qui tourne autour de Féérune. Elle est la déesse de la lune et des voyageurs. Ses prêtres et prêtresses, les "astres d'argent", parcourent le monde pour venir en aide aux oppressés et explorer des contrées sauvages. Ils sont connus pour leur ouverture d'esprit, leur tolérance et leur haine avouée de la bigoterie.
+
+Avantages :
+
+* Liberté de Séluné 1 fois par jour (liberté de déplacement pendant 1 round par niveau).
+* Bouclier lunaire 1 fois par jour (+3 au bonus de résistance à la magie pour un nombre de rounds équivalent au niveau).~
+@138123 = ~AUMONIER DE GUERRE DE TEMPUS :
+
+Tempus, le Seigneur des Batailles, est vénéré par les guerriers de Féérune. Ses fidèles, les aumôniers de guerre de Tempus, vont partout où la guerre sévit. Ils luttent avec bravoure et leurs exploits sont source d'inspiration pour leurs comparses. Les aumôniers de guerre de Tempus sont connus pour leur bravoure et leur opiniâtreté.
+
+Avantages :
+
+* Gagne automatiquement les dons Maniement des armes de guerre, Hache et Arme de prédilection, Hache.
+* Force de Tempus 1 fois par jour (+6 Force pendant un nombre de rounds équivalent au niveau).~
+@138126 = ~SEIGNEUR DES TEMPETES DE TALOS :
+
+Talos le Destructeur est le dieu des tempêtes et de la destruction. Ennemi juré des rôdeurs et des druides, Talos se sert de ses émissaires, les seigneurs des tempêtes, pour répandre le Mal. Les seigneurs des tempêtes terrorisent les communautés agricoles de Féérune, menaçant de mort ceux qui refuseraient de se soumettre au Destructeur. Ils sont connus pour la terreur qu'ils inspirent et pour leur nature téméraire.
+
+Avantages :
+
+* 5/- Résistance électrique.
+* Coup destructeur 1 fois par jour (+2 de toucher et de dégâts personnels pendant un nombre de rounds équivalent au niveau).~
+@138565 = ~Aura sacrée (Abjuration)
+Niveau : Prê 8, Ilmater 8
+Portée : 3 m
+Durée : 1 round par niveau
+Temps d'incantation : 6
+Zone d'effet : tous les alliés dans un rayon de 7 m
+Jet de sauvegarde : aucun
+
+Tous les sujets sont entourés d’une aura radieuse qui les protège contre les attaques et la magie, tout en aveuglant les créatures maléfiques qui s’en prennent à eux.  Ce sort a quatre effets distincts :
+Les sujets bénéficient d’un bonus de parade de +4 à la CA et d’un bonus de résistance, également de +4, à tous les jets de sauvegarde.
+Ils acquièrent une résistance magique de +25.
+Ils sont protégés contre les sorts de type charme ou domination.
+Toutes les créatures d'alignement mauvais qui frappent (au contact) ceux protégés par une Aura sacrée doivent réussir un jet de Vigueur pour ne pas être aveuglées pendant 3 rounds.~
+@138568 = ~Aura sacrée~
+@138577 = ~Vous êtes une sorte d'élémentaire de l'Air, lié à cet endroit. Pourquoi ?~
+@139001 = ~Votre présence sur Féérune n'est plus nécessaire, Egenia... vous devez désormais reposer en paix.~
+@139280 = ~Esquive instinctive (bonus de Dex à la CA)~
+@139309 = ~Esquive instinctive (ne peut être pris en tenaille)~
+@139409 = ~PALADIN DE MYSTRA :
+
+Les paladins de Mystra s'assurent que les pouvoirs de la Déesse des Mystères ne sont pas utilisés à des fins maléfiques. Ils traquent les lanceurs de sorts malveillants dans tout Féérune. Leur but est de protéger la civilisation et les mages inoffensifs des conséquences d'une mauvaise utilisation de la magie.
+
+Caractéristique d'ordre spéciale : peut être multiclassé comme mage sans perdre la possibilité d'évoluer dans la classe des paladins.
+
+AVERTISSEMENT : les paladins multiclassés dans une classe autre que paladin ou que la classe de prédilection de leur ordre ne pourront plus progresser dans la classe des paladins.~
+@139568 = ~Bonus de base à l'attaque~
+@139673 = ~Jet de Résistance à la magie (Résistance à la magie :) %d vs. (d20 + niveau personnage + mod. résistance à la magie) = %d + %d + %d.~
+@139696 = ~Changement du bonus de base à l'attaque~
+@139728 = ~Élémentaire de l’Air noble~
+@139796 = ~Élémentaire de l’Air TG~
+@139797 = ~Élémentaire de l’Air TG~
+@139798 = ~Attaque d'Élémentaire de l'Air~
+@140225 = ~Les guerriers de haut niveau peuvent utiliser Expertise du combat pour produire un effet dévastateur. Leur bonus de base à l'attaque est suffisamment important pour compenser la pénalité de toucher.~
+@140231 = ~Bien utilisés, les dons École renforcée et École supérieure rendent les sorts d'un lanceur très difficiles à contrer.~
+@140232 = ~Les sorts qui retardent ou divisent les rangs ennemis peuvent être très utiles. Utilisez les sorts Sommeil, Couleurs dansantes ou Enchevêtrement si vous êtes face à de grands groupes de créatures de faible puissance.~
+@140853 = ~Lorsque le vaisseau tomba, les mages s'immobilisèrent sur le mur de glace et la tempête se calma en un instant. Il n'y eut plus un bruit, plus le moindre mouvement, seulement la chute qui les précipitait inévitablement vers Féérune.~
+@141317 = ~Bois Isolé~
