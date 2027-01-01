@@ -1,11 +1,11 @@
 //TRA num 1-100
-@1    = ~IWD2EE Mod Compatibility Patch (Install AFTER all mods and only if you have a mod other than IWD2EE installed)~
-@2    = ~Mass patches; this could take some time...~
-@98   = ~IWD2EE is not currently installed.~
-@99   = ~The Widescreen Mod is not compatible with IWD2EE and will crash the game if installed with IWD2EE. Please uninstall it. IWD2EE already allows you to increase the game's resolution; you do not need the Widescreen Mod.~
-@100  = ~IWD2EE was not uninstalled properly; the files from the previous installation are still in the override folder.
-Installing IWD2EE again without removing those files would corrupt various files.
-To install IWD2EE, do these steps in this order:
-1. Uninstall all your other mods.
-2. After you do that, look in the folder called "override" and delete everything from that folder.
-3. Install your mods again, including IWD2EE.~
+@1    = ~Correctif de compatibilite d'IWD2EE (a installer en dernier, uniquement si vous utilisez aussi d'autres mods)~
+@2    = ~Application des correctifs en serie. Cette operation peut prendre un moment...~
+@98   = ~IWD2EE n'est pas installe.~
+@99   = ~Le Widescreen Mod n'est pas compatible avec IWD2EE et fera planter le jeu s'il est aussi installe. Veuillez le desinstaller. IWD2EE vous permet deja d'augmenter la resolution du jeu ; vous n'avez pas besoin du Widescreen Mod.~
+@100  = ~IWD2EE n'a pas ete desinstalle correctement ; les fichiers de l'installation precedente sont toujours dans le dossier override.
+Installer IWD2EE une nouvelle fois sans supprimer ces fichiers pourrait corrompre divers fichiers.
+Pour installer IWD2EE, procedez comme suit :
+1. Desinstallez tous vos autres mods.
+2. Ensuite, allez dans le dossier "override" et supprimez tout ce qu'il contient.
+3. Reinstallez vos mods, y compris IWD2EE.~

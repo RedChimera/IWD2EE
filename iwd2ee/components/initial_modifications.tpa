@@ -75,7 +75,8 @@ COPY ~%mod_folder%/tra/%LANGUAGE%/gender.tra~ ~%mod_folder%/tra/%LANGUAGE%/gende
 	IF_EXISTS
 	BUT_ONLY_IF_IT_CHANGES
 
-ACTION_IF (is_french) BEGIN
+ACTION_IF (is_french) AND (~%LANGUAGE%~ STRING_EQUAL_CASE ~French~) BEGIN
+	INCLUDE ~%mod_folder%/tra/French/revised_vanilla_strings.tph~
 	STRING_SET 36161 @57000
 	STRING_SET 37657 @57001
 	STRING_SET 37665 @57002

@@ -1,33 +1,33 @@
 @4700 	= ~Breuvage d’Eau de Pluie~
-@4701 	= ~Peu coûteuse, efficace et rudimentaire, cette potion est un mélange d’eau de pluie, d’argile, de cendres et de racines de plusieurs plantes. Ce modeste breuvage restaurera 2d6 points de vie au buveur.
+@4701 	= ~Peu coûteuse, efficace et rudimentaire, cette potion est un mélange d’eau de pluie, d’argile, de cendres et de racines de plusieurs plantes. Ce modeste breuvage rendra 2d6 points de vie au buveur.
 
 PARAMÈTRES :
 
 Soigne 2d6 points de vie
 Poids : 0,45 kg (1 lb)~
 @54700 	= ~Breuvage d’Eau de Pluie~
-@54701 	= ~Peu coûteuse, efficace et rudimentaire, cette potion est un mélange d’eau de pluie, d’argile, de cendres et de racines de plusieurs plantes. Ce modeste breuvage restaurera 5d6 points de vie au buveur.
+@54701 	= ~Peu coûteuse, efficace et rudimentaire, cette potion est un mélange d’eau de pluie, d’argile, de cendres et de racines de plusieurs plantes. Ce modeste breuvage rendra 5d6 points de vie au buveur.
 
 PARAMÈTRES :
 
 Soigne 5d6 points de vie
 Poids : 0,45 kg (1 lb)~
 @4702 	= ~Brouet Aigre~
-@4703 	= ~Les potions puissantes nécessitent des ingrédients moins communs, et ce breuvage ne fait pas exception. Graisse animale, bile, feuilles séchées et viande fermentée composent cette concoction à l’odeur nauséabonde, mais un ami mourant ne s’en plaindra pas. Ce breuvage restaurera 4d8 points de vie à quiconque est assez désespéré pour le boire.
+@4703 	= ~Les potions puissantes nécessitent des ingrédients moins communs, et ce breuvage ne fait pas exception. Graisse animale, bile, feuilles séchées et viande fermentée composent cette concoction à l’odeur nauséabonde, mais un ami mourant ne s’en plaindra pas. Ce breuvage rendra 4d8 points de vie à quiconque est assez désespéré pour le boire.
 
 PARAMÈTRES :
 
 Soigne 4d8 points de vie
 Poids : 0,45 kg (1 lb)~
 @54702 	= ~Brouet Aigre~
-@54703 	= ~Les potions puissantes nécessitent des ingrédients moins communs, et ce breuvage ne fait pas exception. Graisse animale, bile, feuilles séchées et viande fermentée composent cette concoction à l’odeur nauséabonde, mais un ami mourant ne s’en plaindra pas. Ce breuvage restaurera 10d8 points de vie à quiconque est assez désespéré pour le boire.
+@54703 	= ~Les potions puissantes nécessitent des ingrédients moins communs, et ce breuvage ne fait pas exception. Graisse animale, bile, feuilles séchées et viande fermentée composent cette concoction à l’odeur nauséabonde, mais un ami mourant ne s’en plaindra pas. Ce breuvage rendra 10d8 points de vie à quiconque est assez désespéré pour le boire.
 
 PARAMÈTRES :
 
 Soigne 10d8 points de vie
 Poids : 0,45 kg (1 lb)~
 @4704 	= ~Élixir Sucré~
-@4705 	= ~On pourrait prendre cette boisson sucrée pour du vin blanc, mais la légère amertume de son goût ne provient pas de l’alcool, mais de quartz transmuté. Boire cette potion peut apaiser presque tous les maux, qu’il s’agisse d’une infection courante, d’un venin mortel ou d’une vilaine gueule de bois. Le quartz se lie aux substances toxiques et les transforme en sel inoffensif, guérissant ainsi les poisons, les maladies et l’intoxication. Si cela ne suffit pas à soigner l’aventurier malade, les larmes de cheval dans le sirop restaurent également 1d4 points de vie à l’utilisateur.
+@4705 	= ~On pourrait prendre cette boisson sucrée pour du vin blanc, mais le léger piquant de son goût ne provient pas de l’alcool, mais de quartz transmuté. Boire cette potion peut apaiser presque tous les maux, qu’il s’agisse d’une infection courante, d’un venin mortel ou d’une vilaine gueule de bois. Le quartz se lie aux substances toxiques et les transforme en sel inoffensif, guérissant ainsi les empoisonnements, les maladies et l’ivresse. Si cela ne suffit pas à soigner l’aventurier malade, les larmes de cheval contenues dans le sirop rendent également 1d4 points de vie à l’utilisateur.
 
 PARAMÈTRES :
 
@@ -35,7 +35,7 @@ Guérit les poisons et les maladies
 Soigne 1d4 points de vie
 Poids : 0,45 kg (1 lb)~
 @54704 	= ~Élixir Sucré~
-@54705 	= ~On pourrait prendre cette boisson sucrée pour du vin blanc, mais la légère amertume de son goût ne provient pas de l’alcool, mais de quartz transmuté. Boire cette potion peut apaiser presque tous les maux, qu’il s’agisse d’une infection courante, d’un venin mortel ou d’une vilaine gueule de bois. Le quartz se lie aux substances toxiques et les transforme en sel inoffensif, guérissant ainsi les poisons, les maladies et l’intoxication. Si cela ne suffit pas à soigner l’aventurier malade, les larmes de cheval dans le sirop restaurent également 4d4 points de vie à l’utilisateur.
+@54705 	= ~On pourrait prendre cette boisson sucrée pour du vin blanc, mais le léger piquant de son goût ne provient pas de l’alcool, mais de quartz transmuté. Boire cette potion peut apaiser presque tous les maux, qu’il s’agisse d’une infection courante, d’un venin mortel ou d’une vilaine gueule de bois. Le quartz se lie aux substances toxiques et les transforme en sel inoffensif, guérissant ainsi les empoisonnements, les maladies et l’ivresse. Si cela ne suffit pas à soigner l’aventurier malade, les larmes de cheval contenues dans le sirop rendent également 4d4 points de vie à l’utilisateur.
 
 PARAMÈTRES :
 
@@ -99,14 +99,14 @@ Points de vie cachés
 Se dissipe après 10 rounds
 Poids : 0,45 kg (1 lb)~
 @4712 	= ~Gouttes Oculaires à la Poudre d’Os~
-@4713 	= ~Préparées avec une pincée de poudre d’os, du jus de tomate ou de carotte, de l’eau distillée, quelques gouttes du sang de l’utilisateur et un œil de rapace, cette solution rougeâtre peut améliorer la vue de l’utilisateur. En plus d’une légère sensation de brûlure, l’utilisateur trouvera soudain le monde beaucoup plus détaillé, ce qui lui confère un bonus de +3 à tous les jets d’attaque à distance. Les gouttes brûlent légèrement, et l’utilisateur finit par pleurer le fluide, perdant ses bénéfices après 1 heure.
+@4713 	= ~Préparée avec une pincée de poudre d’os, du jus de tomate ou de carotte, de l’eau distillée, quelques gouttes du sang de l’utilisateur et un œil de rapace, cette solution rougeâtre peut améliorer la vue de l’utilisateur. En plus d’une légère sensation de brûlure, l’utilisateur trouvera soudain le monde beaucoup plus détaillé, ce qui lui confère un bonus de +3 à tous les jets d’attaque à distance. Les gouttes brûlent légèrement, et l’utilisateur finit par évacuer le liquide en pleurant et en perd les bienfaits après 1 heure.
 
 PARAMÈTRES :
 
 +3 au bonus d’attaque (armes à distance uniquement) pendant 1 heure
 Poids : 0,45 kg (1 lb)~
 @54712 	= ~Gouttes Oculaires à la Poudre d’Os~
-@54713 	= ~Préparées avec une pincée de poudre d’os, du jus de tomate ou de carotte, de l’eau distillée, quelques gouttes du sang de l’utilisateur et un œil de rapace, cette solution rougeâtre peut améliorer la vue de l’utilisateur. En plus d’une légère sensation de brûlure, l’utilisateur gagnera soudainement une perception magique des faiblesses des autres créatures. Les gouttes brûlent légèrement, et l’utilisateur finit par pleurer le fluide, perdant ses bénéfices après 10 rounds.
+@54713 	= ~Préparée avec une pincée de poudre d’os, du jus de tomate ou de carotte, de l’eau distillée, quelques gouttes du sang de l’utilisateur et un œil de rapace, cette solution rougeâtre peut améliorer la vue de l’utilisateur. En plus d’une légère sensation de brûlure, l’utilisateur gagnera soudainement une perception magique des faiblesses des autres créatures. Les gouttes brûlent légèrement, et l’utilisateur finit par évacuer le liquide en pleurant et en perd les bienfaits après 10 rounds.
 
 PARAMÈTRES :
 
@@ -155,21 +155,21 @@ PARAMÈTRES :
 +8 aux jets de sauvegarde de Volonté pendant 1 heure
 Poids : 0,45 kg (1 lb)~
 @4720 	= ~Gaz Sous Pression~
-@4721 	= ~Cette bouteille de toxines hautement pressurisées explosera lorsqu’elle sera brisée, inondant la zone d’un nuage de gaz nauséabond. Toute créature qui respire prise dans le nuage est confrontée à une odeur nauséabonde qui s’incruste profondément dans leurs narines et leur colle à la gorge, subissant 5 points de dégâts de poison par round pendant 5 rounds. Chaque round où la victime reste dans le nuage, elle doit réussir un jet de sauvegarde de Vigueur pour éviter d’être empoisonnée.
+@4721 	= ~Cette bouteille de toxines hautement pressurisées explosera lorsqu’elle sera brisée, inondant la zone d’un nuage de gaz nocif. Toute créature qui respire et se trouve prise dans le nuage est assaillie par une odeur nauséabonde qui s’incruste profondément dans ses narines et lui colle à la gorge, et subit 5 points de dégâts de poison par round pendant 5 rounds. Chaque round où la victime reste dans le nuage, elle doit réussir un jet de sauvegarde de Vigueur pour éviter d’être empoisonnée.
 
 PARAMÈTRES :
 
 5 points de dégâts de poison par round pendant 5 rounds (un jet de Vigueur au DD de 15 annule)
 Poids : 0,45 kg (1 lb)~
 @54720 	= ~Gaz Sous Pression~
-@54721 	= ~Cette bouteille de toxines hautement pressurisées explosera lorsqu’elle sera brisée, inondant la zone d’un nuage de gaz nauséabond. Toute créature qui respire prise dans le nuage est confrontée à une odeur nauséabonde qui s’incruste profondément dans leurs narines et leur colle à la gorge, subissant 10 points de dégâts de poison par round pendant 5 rounds. Chaque round où la victime reste dans le nuage, elle doit réussir un jet de sauvegarde de Vigueur pour éviter d’être empoisonnée.
+@54721 	= ~Cette bouteille de toxines hautement pressurisées explosera lorsqu’elle sera brisée, inondant la zone d’un nuage de gaz nocif. Toute créature qui respire et se trouve prise dans le nuage est assaillie par une odeur nauséabonde qui s’incruste profondément dans ses narines et lui colle à la gorge, et subit 10 points de dégâts de poison par round pendant 5 rounds. Chaque round où la victime reste dans le nuage, elle doit réussir un jet de sauvegarde de Vigueur pour éviter d’être empoisonnée.
 
 PARAMÈTRES :
 
 10 points de dégâts de poison par round pendant 5 rounds (un jet de Vigueur au DD de 25 annule)
 Poids : 0,45 kg (1 lb)~
 @4722 	= ~Huile Enflammée~
-@4723 	= ~Simple à fabriquer mais coûteuse à produire, ce mélange de poudre noire, d’huile et gaz hautement raffinés s’enflamme lorsqu’il se brise contre une cible. Dès que la bouteille touche le sol, une petite capsule de sodium pur et une autre capsule d’eau s’ouvrent. Le sodium prend feu au contact de l’eau, enflammant le reste du mélange.
+@4723 	= ~Simple à fabriquer mais coûteux à produire, ce mélange de poudre noire, d’huile et de gaz hautement raffinés s’enflamme lorsqu’il se brise contre une cible. Dès que la bouteille touche le sol, une petite capsule de sodium pur et une autre capsule d’eau s’ouvrent. Le sodium prend feu au contact de l’eau, enflammant le reste du mélange.
 
 Une faible grenade à l’intérieur de la bouteille provoque alors une expansion rapide de l’huile enflammée, répandant la flamme sur toutes les créatures dans un rayon de 9 mètres (30 pieds). Toute personne prise dans l’explosion subira 6d6 points de dégâts avec un jet de Réflexes (DD de 15) pour la moitié des dégâts.
 
@@ -180,9 +180,9 @@ Zone d’effet : rayon de 9 mètres (30 pieds)
 Portée : 12 m (40 pieds)
 Poids : 0,45 kg (1 lb)~
 @54722 	= ~Huile Enflammée~
-@54723 	= ~Simple à fabriquer mais coûteuse à produire, ce mélange de poudre noire, d’huile et gaz hautement raffinés s’enflamme lorsqu’il se brise contre une cible. Dès que la bouteille touche le sol, une petite capsule de sodium pur et une autre capsule d’eau s’ouvrent. Le sodium prend feu au contact de l’eau, enflammant le reste du mélange.
+@54723 	= ~Simple à fabriquer mais coûteux à produire, ce mélange de poudre noire, d’huile et de gaz hautement raffinés s’enflamme lorsqu’il se brise contre une cible. Dès que la bouteille touche le sol, une petite capsule de sodium pur et une autre capsule d’eau s’ouvrent. Le sodium prend feu au contact de l’eau, enflammant le reste du mélange.
 
-Une faible grenade à l’intérieur de la bouteille provoque alors une expansion rapide de l’huile enflammée, répandant la flamme sur toutes les créatures dans un rayon de 9 mètres. Toute personne prise dans l’explosion subira 12d6 points de dégâts avec un jet de Réflexes (DD de 25) pour la moitié des dégâts.
+Une faible grenade à l’intérieur de la bouteille provoque alors une expansion rapide de l’huile enflammée, répandant la flamme sur toutes les créatures dans un rayon de 9 mètres (30 pieds). Toute personne prise dans l’explosion subira 12d6 points de dégâts avec un jet de Réflexes (DD de 25) pour la moitié des dégâts.
 
 PARAMÈTRES :
 
@@ -191,14 +191,14 @@ Zone d’effet : rayon de 9 mètres (30 pieds)
 Portée : 12 m (40 pieds)
 Poids : 0,45 kg (1 lb)~
 @4724 	= ~Vin de Musc~
-@4725 	= ~Préparé à partir de prunes fermentées et de musc de plusieurs animaux (généralement du bétail, des bœufs, des chevaux, des ânes et des buffles), ce vin fort a une odeur nauséabonde particulière malgré son goût sucré. Pris avec un peu d’acide d’Ankheg et de la chaux (la base, pas le fruit) pour neutraliser l’acide, cette potion accorde au buveur +6 en Force pendant 10 rounds.
+@4725 	= ~Préparé à partir de prunes fermentées et de musc de plusieurs animaux (généralement du bétail, des bœufs, des chevaux, des ânes et des buffles), ce vin fort a une odeur nauséabonde particulière malgré son goût sucré. Prise avec un peu d’acide d’ankheg et de chaux (la base, pas le fruit) pour neutraliser l’acide, cette potion accorde au buveur +6 en Force pendant 10 rounds.
 
 PARAMÈTRES :
 
 +6 en Force pendant 10 rounds
 Poids : 0,45 kg (1 lb)~
 @54724 	= ~Vin de Musc~
-@54725 	= ~Préparé à partir de prunes fermentées et de musc de plusieurs animaux (généralement du bétail, des bœufs, des chevaux, des ânes et des buffles), ce vin fort a une odeur nauséabonde particulière malgré son goût sucré. Pris avec un peu d’acide d’Ankheg et de la chaux (la base, pas le fruit) pour neutraliser l’acide, cette potion accorde au buveur +12 en Force pendant 10 rounds.
+@54725 	= ~Préparé à partir de prunes fermentées et de musc de plusieurs animaux (généralement du bétail, des bœufs, des chevaux, des ânes et des buffles), ce vin fort a une odeur nauséabonde particulière malgré son goût sucré. Prise avec un peu d’acide d’ankheg et de chaux (la base, pas le fruit) pour neutraliser l’acide, cette potion accorde au buveur +12 en Force pendant 10 rounds.
 
 PARAMÈTRES :
 
@@ -233,14 +233,14 @@ PARAMÈTRES :
 Le buveur gagne 3d6 couches de peau de fer, comme avec le sort Peau de fer, pendant 10 rounds
 Poids : 0,45 kg (1 lb)~
 @4730 	= ~Ectoplasme Raffiné~
-@4731 	= ~Poussière de cimetière, eau de pluie, merles écrasés ou vers de terre, et le sang séché d’un petit enfant ne sont que les premiers ingrédients nécessaires pour préparer cette potion amère et terreuse. Pour compléter le breuvage, un alchimiste doit extraire l’ectoplasme d’un fantôme ou spectre, soit en tuant un esprit errant, soit en grattant la matière de la gorge d’un médium, nécromancien ou devin contactant les morts. Laisser cette potion dehors la nuit pendant 1 à 7 jours (selon la lumière de la lune disponible) la mettra dans un état partiellement spectral, conférant à l’utilisateur une quasi-immunité aux armes ordinaires. Pendant 10 rounds après avoir bu cette potion amère, l’utilisateur ignore les premiers 10 points de dégâts de toute arme avec un enchantement inférieur à +2.
+@4731 	= ~Poussière de cimetière, eau de pluie, merles écrasés ou vers de terre, et le sang séché d’un petit enfant ne sont que les premiers ingrédients nécessaires pour préparer cette potion amère et terreuse. Pour achever le breuvage, un alchimiste doit extraire l’ectoplasme d’un fantôme ou d’un spectre, soit en tuant un esprit errant, soit en grattant la matière de la gorge d’un médium, d’un nécromancien ou d’un devin qui communique avec les morts. Laissée dehors la nuit pendant 1 à 7 jours (selon la clarté de la lune), cette potion plongera le buveur dans un état partiellement spectral, lui conférant une quasi-immunité aux armes ordinaires. Pendant 10 rounds après avoir bu cette potion amère, l’utilisateur ignore les 10 premiers points de dégâts de toute arme dont l’enchantement est inférieur à +2.
 
 PARAMÈTRES :
 
 Réduction des dégâts de 10/+2 pendant 10 rounds
 Poids : 0,45 kg (1 lb)~
 @54730 	= ~Ectoplasme Raffiné~
-@54731 	= ~Poussière de cimetière, eau de pluie, merles écrasés ou vers de terre, et le sang séché d’un petit enfant ne sont que les premiers ingrédients nécessaires pour préparer cette potion amère et terreuse. Pour compléter le breuvage, un alchimiste doit extraire l’ectoplasme d’un fantôme ou spectre, soit en tuant un esprit errant, soit en grattant la matière de la gorge d’un médium, nécromancien ou devin contactant les morts. Laisser cette potion dehors la nuit pendant 1 à 7 jours (selon la lumière de la lune disponible) la mettra dans un état partiellement spectral, conférant à l’utilisateur une quasi-immunité aux armes ordinaires. Pendant 10 rounds après avoir bu cette potion amère, l’utilisateur ignore les premiers 15 points de dégâts de toute arme avec un enchantement inférieur à +3.
+@54731 	= ~Poussière de cimetière, eau de pluie, merles écrasés ou vers de terre, et le sang séché d’un petit enfant ne sont que les premiers ingrédients nécessaires pour préparer cette potion amère et terreuse. Pour achever le breuvage, un alchimiste doit extraire l’ectoplasme d’un fantôme ou d’un spectre, soit en tuant un esprit errant, soit en grattant la matière de la gorge d’un médium, d’un nécromancien ou d’un devin qui communique avec les morts. Laissée dehors la nuit pendant 1 à 7 jours (selon la clarté de la lune), cette potion plongera le buveur dans un état partiellement spectral, lui conférant une quasi-immunité aux armes ordinaires. Pendant 10 rounds après avoir bu cette potion amère, l’utilisateur ignore les 15 premiers points de dégâts de toute arme dont l’enchantement est inférieur à +3.
 
 PARAMÈTRES :
 
@@ -292,9 +292,9 @@ PARAMÈTRES :
 Se dissipe après 10 rounds
 Poids : 0,45 kg (1 lb)~
 @4738 	= ~Nectar de Sang~
-@4739 	= ~Contrairement à ce que l’on pourrait attendre d’une potion a "elée "Nectar de Sang", cette concoction rouge foncé, au goût de sang, ne contient en réalité aucun nectar. Elle est principalement composée de sang.
+@4739 	= ~Malgré son nom, le Nectar de Sang ne contient pas une goutte de nectar. Du sang, en revanche, il y en a à profusion, à en juger par la couleur rouge sombre de la potion et par son goût.
 
-Sucrée avec du miel et du jus de pomme, et brassée avec du ginseng et des plumes de colibri, cette potion accorde au buveur +2 à toutes les caractéristiques pendant 1 heure.
+On adoucit cette potion avec du miel et du jus de pomme et on la brasse avec du ginseng et des plumes de colibri. Quiconque en boit bénéficie d’un bonus de +2 à toutes ses caractéristiques pendant 1 heure.
 
 PARAMÈTRES :
 
@@ -307,9 +307,9 @@ PARAMÈTRES :
 Se dissipe après 1 heure
 Poids : 0,45 kg (1 lb)~
 @54738 	= ~Nectar de Sang~
-@54739 	= ~Contrairement à ce que l’on pourrait attendre d’une potion a "elée "Nectar de Sang", cette concoction rouge foncé, au goût de sang, ne contient en réalité aucun nectar. Elle est principalement composée de sang.
+@54739 	= ~Malgré son nom, le Nectar de Sang ne contient pas une goutte de nectar. Du sang, en revanche, il y en a à profusion, à en juger par la couleur rouge sombre de la potion et par son goût.
 
-Sucrée avec du miel et du jus de pomme, et brassée avec du ginseng et des plumes de colibri, cette potion accorde au buveur +6 à toutes les caractéristiques pendant 1 heure.
+On adoucit cette potion avec du miel et du jus de pomme et on la brasse avec du ginseng et des plumes de colibri. Quiconque en boit bénéficie d’un bonus de +6 à toutes ses caractéristiques pendant 1 heure.
 
 PARAMÈTRES :
 
@@ -324,7 +324,7 @@ Poids : 0,45 kg (1 lb)~
 @4740 	= ~Ichor Purifié~
 @4741 	= ~L’ichor peut provenir de nombreuses sources, mais la source la plus pratique est le sang d’un Enfant de Bhaal. À l’état brut, ce sang n’est pas différent de tout autre -- en extraire la véritable puissance est un processus complexe.
 
-D’abord, l’alchimiste doit mener des recherches sur la divinité parentale et concevoir un rituel pour activer le potentiel caché de l’ichor. Ensuite, l’essence doit être extraite en léchant le sang avec des bandages de momie, distillée et précipitée dans une centrifugeuse, produisant un liquid…oré à l’odeur douce... ou, dans le cas d’ichor provenant de divinités maléfiques, un mélange nauséabond de graisse et de poussière grossière.
+L’alchimiste doit d’abord étudier la divinité dont descend l’Enfant de Bhaal et concevoir un rituel qui révélera le potentiel caché de l’ichor. Pour en extraire l’essence, il filtre le sang à travers des bandelettes de momie, le distille, puis en recueille le précipité dans une centrifugeuse. Il obtient ainsi un liquide doré au parfum suave… ou, si l’ichor provient d’une divinité maléfique, un mélange nauséabond de graisse et de poussière grossière.
 
 La consommation de cette substance est généralement fatale ; l’ichor purifié doit être dilué et adapté au système de l’utilisateur pour avoir un effet positif. La méthode exacte dépend de l’utilisateur et nécessite des recherches et des tests intensifs pour être découverte. Si l’utilisateur est chanceux, la méthode pourrait être aussi inoffensive que de broyer des perles et de mélanger l’ichor avec du jus de citrouille et du beurre pour produire une potion étrange mais parfaitement buvable.
 
@@ -362,29 +362,29 @@ PARAMÈTRES :
 +6 aux Dégâts d’Attaque pendant 10 rounds
 Poids : 0,45 kg (1 lb)~
 @4744 	= ~Vapeur des Marais~
-@4745 	= ~Un mélange de magie étrange et de gaz toxiques, cette bouteille de vapeur verdâtre et fumante est imprégnée d’enchantements. Le gaz lui-même n’est rien de plus que de l’air et de l’eau extraits d’un marais, mais les enchantements sont plus complexes. La bouteille est enduite de résidus de feux follets abattus et de champignons toxiques, et le gaz est imprégné des âmes de tréants défunts.
+@4745 	= ~Mélange de magie occulte et de gaz toxiques, cette bouteille de vapeur verdâtre et fumante est imprégnée d’enchantements. Le gaz lui-même n’est rien de plus que de l’air et de l’eau extraits d’un marais, mais les enchantements sont plus complexes. La bouteille est enduite de résidus de feux follets abattus et de champignons toxiques, et le gaz est imprégné des âmes de sylvaniens défunts.
 
-Le porteur peut lancer la bouteille comme une grenade, contournant tout bonus d’armure ou de bouclier que la cible pourrait posséder. Toute créature malheureusement touchée par les fumées subira un malus cumulatif de -3 à la résistance aux sorts et à l’énergie à mesure que l’enchantement s’infiltre dans son système, la rendant vulnérable aux sorts hostiles. L’effet est de courte durée et disparaîtra après 5 rounds.
+Le porteur peut lancer la bouteille comme une grenade, contournant tout bonus d’armure ou de bouclier que la cible pourrait posséder. Toute créature qui a le malheur d’être touchée par les fumées subira un malus cumulatif de -3 à la résistance à la magie et à l’énergie à mesure que l’enchantement s’infiltre dans son organisme, la rendant vulnérable aux sorts hostiles. L’effet est de courte durée et disparaîtra après 5 rounds.
 
 PARAMÈTRES :
 
 Dégâts : 1d3
 Type de dégâts : projectile (contondants)
-Spécial : -3 à la résistance aux sorts et -3 à la résistance au feu, au froid, à l’électricité et aux dégâts d’acide (cumulable) pendant 5 rounds
+Spécial : -3 à la résistance à la magie et -3 à la résistance au feu, au froid, à l’électricité et aux dégâts d’acide (cumulable) pendant 5 rounds
 Poids : 0
 Compétence : arme courante, projectile
 Type d’arme : à une main
 Se dissipe après 5 rounds~
 @54744 	= ~Vapeur des Marais~
-@54745 	= ~Un mélange de magie étrange et de gaz toxiques, cette bouteille de vapeur verdâtre et fumante est imprégnée d’enchantements. Le gaz lui-même n’est rien de plus que de l’air et de l’eau extraits d’un marais, mais les enchantements sont plus complexes. La bouteille est enduite de résidus de feux follets abattus et de champignons toxiques, et le gaz est imprégné des âmes de tréants défunts.
+@54745 	= ~Mélange de magie occulte et de gaz toxiques, cette bouteille de vapeur verdâtre et fumante est imprégnée d’enchantements. Le gaz lui-même n’est rien de plus que de l’air et de l’eau extraits d’un marais, mais les enchantements sont plus complexes. La bouteille est enduite de résidus de feux follets abattus et de champignons toxiques, et le gaz est imprégné des âmes de sylvaniens défunts.
 
-Le porteur peut lancer la bouteille comme une grenade, contournant tout bonus d’armure ou de bouclier que la cible pourrait posséder. Toute créature malheureusement touchée par les fumées subira un malus cumulatif de -5 à la résistance aux sorts et à l’énergie à mesure que l’enchantement s’infiltre dans son système, la rendant vulnérable aux sorts hostiles. L’effet est de courte durée et disparaîtra après 5 rounds.
+Le porteur peut lancer la bouteille comme une grenade, contournant tout bonus d’armure ou de bouclier que la cible pourrait posséder. Toute créature qui a le malheur d’être touchée par les fumées subira un malus cumulatif de -5 à la résistance à la magie et à l’énergie à mesure que l’enchantement s’infiltre dans son organisme, la rendant vulnérable aux sorts hostiles. L’effet est de courte durée et disparaîtra après 5 rounds.
 
 PARAMÈTRES :
 
 Dégâts : 1d3
 Type de dégâts : projectile (contondants)
-Spécial : -5 à la résistance aux sorts et -5 à la résistance au feu, au froid, à l’électricité et aux dégâts d’acide (cumulable) pendant 5 rounds
+Spécial : -5 à la résistance à la magie et -5 à la résistance au feu, au froid, à l’électricité et aux dégâts d’acide (cumulable) pendant 5 rounds
 Poids : 0
 Compétence : arme courante, projectile
 Type d’arme : à une main
@@ -404,9 +404,9 @@ PARAMÈTRES :
 Image Miroir (8 images) pendant 10 rounds
 Poids : 0,45 kg (1 lb)~
 @4748 	= ~Fluide Magnétique~
-@4749 	= ~Malgré sa nature visqueuse, ce fluide est en réalité un alliage de chrome et de fer, maintenu à l’état liquide par de puissantes transmutations. En chauffant et refroidissant l’alliage en présence d’aimants et en utilisant un feu magique pour brûler d’autres métaux rares en sa présence, un alchimiste peut ajouter un puissant champ magnétique au liquide allié qui ne s’active que lorsque le fluide est bu. Le champ magnétique est incroyablement dangereux pour le buveur, car il attire les armes directement sur le corps du buveur, imposant un malus de -5 aux jets d’attaque, de dégâts et à la classe d’armure ainsi qu’un malus de -10 à toutes les formes de dégâts physiques.
+@4749 	= ~Malgré sa nature visqueuse, ce fluide est en réalité un alliage de chrome et de fer, maintenu à l’état liquide par de puissantes transmutations. En chauffant et refroidissant l’alliage en présence d’aimants et en utilisant un feu magique pour brûler d’autres métaux rares en sa présence, un alchimiste peut ajouter un puissant champ magnétique à l’alliage liquide ; ce champ ne s’active que lorsque le fluide est bu. Le champ magnétique est incroyablement dangereux pour le buveur, car il attire les armes directement sur le corps du buveur, imposant un malus de -5 aux jets d’attaque, de dégâts et à la classe d’armure ainsi qu’un malus de -10 à la résistance à toutes les formes de dégâts physiques.
 
-Cependant, le buveur peut forcer ce champ magnétique à produire une violente réaction contre ses assaillants qui inflige 10d4 points de dégâts contondants à chaque coup. Le champ se dissipera après 10 rounds.
+Cependant, le buveur peut, par la volonté, amener ce champ magnétique à produire une violente réaction contre ses assaillants qui inflige 10d4 points de dégâts contondants à chaque coup. Le champ se dissipera après 10 rounds.
 
 PARAMÈTRES :
 
@@ -418,9 +418,9 @@ Réaction Magnétique : Les assaillants subissent 10d4 dégâts contondants par coup
 Se dissipe après 10 rounds
 Poids : 0,45 kg (1 lb)~
 @54748 	= ~Fluide Magnétique~
-@54749 	= ~Malgré sa nature visqueuse, ce fluide est en réalité un alliage de chrome et de fer, maintenu à l’état liquide par de puissantes transmutations. En chauffant et refroidissant l’alliage en présence d’aimants et en utilisant un feu magique pour brûler d’autres métaux rares en sa présence, un alchimiste peut ajouter un puissant champ magnétique au liquide allié qui ne s’active que lorsque le fluide est bu. Le champ magnétique est incroyablement dangereux pour le buveur, car il attire les armes directement sur le corps du buveur, imposant un malus de -5 aux jets d’attaque, de dégâts et à la classe d’armure ainsi qu’un malus de -15 à toutes les formes de dégâts physiques.
+@54749 	= ~Malgré sa nature visqueuse, ce fluide est en réalité un alliage de chrome et de fer, maintenu à l’état liquide par de puissantes transmutations. En chauffant et refroidissant l’alliage en présence d’aimants et en utilisant un feu magique pour brûler d’autres métaux rares en sa présence, un alchimiste peut ajouter un puissant champ magnétique à l’alliage liquide ; ce champ ne s’active que lorsque le fluide est bu. Le champ magnétique est incroyablement dangereux pour le buveur, car il attire les armes directement sur le corps du buveur, imposant un malus de -5 aux jets d’attaque, de dégâts et à la classe d’armure ainsi qu’un malus de -15 à la résistance à toutes les formes de dégâts physiques.
 
-Cependant, le buveur peut forcer ce champ magnétique à produire une violente réaction contre ses assaillants qui inflige 15d4 points de dégâts contondants à chaque coup. Le champ se dissipera après 10 rounds.
+Cependant, le buveur peut, par la volonté, amener ce champ magnétique à produire une violente réaction contre ses assaillants qui inflige 15d4 points de dégâts contondants à chaque coup. Le champ se dissipera après 10 rounds.
 
 PARAMÈTRES :
 
@@ -431,32 +431,32 @@ Réaction Magnétique : Les assaillants subissent 15d4 dégâts contondants par coup
 -15 Résistance aux dégâts tranchants, contondants, perforants, et aux projectiles
 Se dissipe après 10 rounds
 Poids : 0,45 kg (1 lb)~
-@4750 	= ~Sirop Ardant~
+@4750 	= ~Sirop Ardent~
 @4751 	= ~Ce sirop épais et rougeâtre, composé du nectar et de la sève de plusieurs fleurs et arbres, brûle d’une énergie d’anti-magie. En versant le sirop sur un objet magique, puis en le détruisant, un alchimiste peut infuser le sirop de forces perturbatrices. Cela peut nécessiter de détruire plusieurs objets magiques en fonction de leur puissance.
 
-Lorsqu’il est bu, le sirop crée un champ d’anti-magie autour du corps de l’utilisateur, dissipant automatiquement tous les effets dissipables (à la fois positifs et négatifs) et accordant une résistance aux sorts de 15/- pour 10 rounds. Le champ interfère également avec les propres sorts de l’utilisateur, augmentant l’échec de sorts de 25%.
+Lorsqu’il est bu, le sirop crée un champ d’anti-magie autour du corps de l’utilisateur, dissipant automatiquement tous les effets dissipables (à la fois positifs et négatifs) et accordant une résistance à la magie de 15/- pour 10 rounds. Le champ interfère également avec les propres sorts de l’utilisateur, augmentant l’échec de sorts de 25%.
 
 PARAMÈTRES :
 
 Dissipe tous les effets dissipables sur le buveur
-15/- de résistance aux sorts pendant 10 rounds
+15/- de résistance à la magie pendant 10 rounds
 25% d’échec des sorts pendant 10 rounds
 Poids : 0,45 kg (1 lb)~
-@54750 	= ~Sirop Ardant~
+@54750 	= ~Sirop Ardent~
 @54751 	= ~Ce sirop épais et rougeâtre, composé du nectar et de la sève de plusieurs fleurs et arbres, brûle d’une énergie d’anti-magie. En versant le sirop sur un objet magique, puis en le détruisant, un alchimiste peut infuser le sirop de forces perturbatrices. Cela peut nécessiter de détruire plusieurs objets magiques en fonction de leur puissance.
 
-Lorsqu’il est bu, le sirop crée un champ d’anti-magie autour du corps de l’utilisateur, dissipant automatiquement tous les effets dissipables (à la fois positifs et négatifs) et accordant une résistance aux sorts de 30/- pour 10 rounds. Le champ interfère également avec les propres sorts de l’utilisateur, augmentant l’échec de sorts de 50%.
+Lorsqu’il est bu, le sirop crée un champ d’anti-magie autour du corps de l’utilisateur, dissipant automatiquement tous les effets dissipables (à la fois positifs et négatifs) et accordant une résistance à la magie de 30/- pour 10 rounds. Le champ interfère également avec les propres sorts de l’utilisateur, augmentant l’échec de sorts de 50%.
 
 PARAMÈTRES :
 
 Dissipe tous les effets dissipables sur le buveur
-30/- de résistance aux sorts pendant 10 rounds
+30/- de résistance à la magie pendant 10 rounds
 50% d’échec des sorts pendant 10 rounds
 Poids : 0,45 kg (1 lb)~
 @4752 	= ~Lymphe de Serpent~
 @4753 	= ~Les alchimistes yuan-ti utilisent un mélange spécial de venin et d’herbes diverses pour transformer les captifs humanoïdes en esclaves histachii. Le processus est irréversible et détruit l’esprit de la victime, mais il leur confère des pouvoirs inhabituels qui en font des serviteurs utiles pour leurs maîtres yuan-ti.
 
-Une grande partie de la science est inconnue des humanoïdes, mais un alchimiste peut concocter une version spéciale du brouet histaksii à partir de lymphe de yuan-ti et de racine de mandragore, qui conférera au buveur une résistance limitée au poison. Pendant 1 heure après avoir bu la lymphe, l’utilisateur bénéficiera d’une résistance de 6/- aux dégâts de poison.
+Une grande partie de cette science est inconnue des humanoïdes, mais un alchimiste peut concocter une version spéciale du brouet histaksii à partir de lymphe de yuan-ti et de racine de mandragore, qui conférera au buveur une résistance limitée au poison. Pendant 1 heure après avoir bu la lymphe, l’utilisateur bénéficiera d’une résistance de 6/- aux dégâts de poison.
 
 PARAMÈTRES :
 
@@ -465,21 +465,21 @@ Poids : 0,45 kg (1 lb)~
 @54752 	= ~Lymphe de Serpent~
 @54753 	= ~Les alchimistes yuan-ti utilisent un mélange spécial de venin et d’herbes diverses pour transformer les captifs humanoïdes en esclaves histachii. Le processus est irréversible et détruit l’esprit de la victime, mais il leur confère des pouvoirs inhabituels qui en font des serviteurs utiles pour leurs maîtres yuan-ti.
 
-Une grande partie de la science est inconnue des humanoïdes, mais un alchimiste peut concocter une version spéciale du brouet histaksii à partir de lymphe de yuan-ti et de racine de mandragore, qui conférera au buveur une résistance limitée au poison. Pendant 1 heure après avoir bu la lymphe, l’utilisateur bénéficiera d’une résistance de 30/- aux dégâts de poison.
+Une grande partie de cette science est inconnue des humanoïdes, mais un alchimiste peut concocter une version spéciale du brouet histaksii à partir de lymphe de yuan-ti et de racine de mandragore, qui conférera au buveur une résistance limitée au poison. Pendant 1 heure après avoir bu la lymphe, l’utilisateur bénéficiera d’une résistance de 30/- aux dégâts de poison.
 
 PARAMÈTRES :
 
 30/- de résistance au poison pendant 1 heure
 Poids : 0,45 kg (1 lb)~
 @4754 	= ~Lait de Vampire~
-@4755 	= ~Cette bouteille glaciale de liquide bleuâtre est un mélange de farine, de myrtilles, de fromages fins, et de lait maternel d’un vampire, d’un revenant ou d’un bodak tué. Partiellement fermentée et traitée avec de la chaux et du sel, cette potion devient un liquide amer indiscernable de la peinture. La concoction porte une grande quantité d’énergie négative, ce qui la rendrait fatale à la plupart des créatures vivantes. Cependant, les morts-vivants pourraient la boire pour restaurer leur santé. Cette guérison est similaire à la régénération d’un vampire : elle refermera les blessures mortelles et fera repousser les membres perdus, mais elle ne restaurera pas le sang perdu.
+@4755 	= ~Cette bouteille glaciale de liquide bleuâtre est un mélange de farine, de myrtilles, de fromages fins, et de lait maternel d’un vampire, d’un nécrophage ou d’un bodak tué. Partiellement fermentée et traitée avec de la chaux et du sel, cette potion devient un liquide amer indiscernable de la peinture. La concoction porte une grande quantité d’énergie négative, ce qui la rendrait fatale à la plupart des créatures vivantes. Cependant, les morts-vivants pourraient la boire pour restaurer leur santé. Cette guérison est similaire à la régénération d’un vampire : elle refermera les blessures mortelles et fera repousser les membres perdus, mais elle ne restaurera pas le sang perdu.
 
 PARAMÈTRES :
 
 Soigne 60 points de vie aux morts-vivants, inflige 60 points de dégâts à toute autre créature
 Poids : 0,45 kg (1 lb)~
 @54754 	= ~Lait de Vampire~
-@54755 	= ~Cette bouteille glaciale de liquide bleuâtre est un mélange de farine, de myrtilles, de fromages fins, et de lait maternel d’un vampire, d’un revenant ou d’un bodak tué. Partiellement fermentée et traitée avec de la chaux et du sel, cette potion devient un liquide amer indiscernable de la peinture. La concoction porte une grande quantité d’énergie négative, ce qui la rendrait fatale à la plupart des créatures vivantes. Cependant, les morts-vivants pourraient la boire pour restaurer leur santé. Cette guérison est similaire à la régénération d’un vampire : elle refermera les blessures mortelles et fera repousser les membres perdus, mais elle ne restaurera pas le sang perdu.
+@54755 	= ~Cette bouteille glaciale de liquide bleuâtre est un mélange de farine, de myrtilles, de fromages fins, et de lait maternel d’un vampire, d’un nécrophage ou d’un bodak tué. Partiellement fermentée et traitée avec de la chaux et du sel, cette potion devient un liquide amer indiscernable de la peinture. La concoction porte une grande quantité d’énergie négative, ce qui la rendrait fatale à la plupart des créatures vivantes. Cependant, les morts-vivants pourraient la boire pour restaurer leur santé. Cette guérison est similaire à la régénération d’un vampire : elle refermera les blessures mortelles et fera repousser les membres perdus, mais elle ne restaurera pas le sang perdu.
 
 PARAMÈTRES :
 
@@ -500,56 +500,56 @@ Poids : 0,45 kg (1 lb)
 ~
 @4758 	= ~(soupire et regarde au loin d’un air nostalgique)~
 @4759 	= ~Graisse de Scarabée~
-@4760 	= ~La plupart des gens s’opposeraient à enduire leur corps de graisse faite à partir de scarabées écrasés. Les aventuriers qui n’ont pas de telles objections bénéficieront d’un bonus de +4 à leurs jets de sauvegarde de Réflexes pendant 1 heure lorsqu’ils appliquent cette graisse sur leur peau.
+@4760 	= ~La plupart des gens rechigneraient à s’enduire le corps de graisse faite à partir de scarabées écrasés. Les aventuriers qui n’ont pas de telles objections bénéficieront d’un bonus de +4 à leurs jets de sauvegarde de Réflexes pendant 1 heure lorsqu’ils appliquent cette graisse sur leur peau.
 
 PARAMÈTRES :
 
 +4 aux jets de sauvegarde de Réflexes pendant 1 heure
 Poids : 0,45 kg (1 lb)~
 @54759 	= ~Graisse de Scarabée~
-@54760 	= ~La plupart des gens s’opposeraient à enduire leur corps de graisse faite à partir de scarabées écrasés. Les aventuriers qui n’ont pas de telles objections bénéficieront d’un bonus de +8 à leurs jets de sauvegarde de Réflexes pendant 1 heure lorsqu’ils appliquent cette graisse sur leur peau.
+@54760 	= ~La plupart des gens rechigneraient à s’enduire le corps de graisse faite à partir de scarabées écrasés. Les aventuriers qui n’ont pas de telles objections bénéficieront d’un bonus de +8 à leurs jets de sauvegarde de Réflexes pendant 1 heure lorsqu’ils appliquent cette graisse sur leur peau.
 
 PARAMÈTRES :
 
 +8 aux jets de sauvegarde de Réflexes pendant 1 heure
 Poids : 0,45 kg (1 lb)~
-@4761 	= ~Sauce de Tyrannoeil~
-@4762 	= ~Composée du sang, de la lymphe, des larmes et du jus d’yeux d’un tyrannoeil (de préférence mort), cette sauce piquante engourdira temporairement les yeux de l’utilisateur afin qu’ils puissent être transmutés en plusieurs tiges globuleuses. Mis à part une vision floue et un certain inconfort, cette potion permet à tout lanceur de sorts de commencer à lancer un nouveau sort dès qu’il ou elle a fini de lancer le précédent, éliminant le délai normal entre les incantations. Cela permet à l’utilisateur de lancer plus d’un sort par round, bien que le personnage ne puisse pas bénéficier de la réduction du temps d’incantation. Après 2 rounds, les yeux de l’utilisateur récupéreront leur forme normale et l’effet de la potion s’estompera.
+@4761 	= ~Sauce de Tyrannœil~
+@4762 	= ~Composée du sang, de la lymphe, des larmes et du jus d’yeux d’un tyrannœil (de préférence mort), cette sauce piquante engourdira temporairement les yeux de l’utilisateur afin qu’ils puissent être transmutés en plusieurs pédoncules globuleux. Mis à part une vision floue et un inconfort non négligeable, cette potion permet à tout lanceur de sorts de commencer à lancer un nouveau sort dès qu’il ou elle a fini de lancer le précédent, éliminant le délai normal entre les incantations. Cela permet à l’utilisateur de lancer plus d’un sort par round, bien que le personnage ne puisse pas bénéficier de la réduction du temps d’incantation. Après 2 rounds, les yeux de l’utilisateur récupéreront leur forme normale et l’effet de la potion s’estompera.
 
 PARAMÈTRES :
 
 Célérité améliorée pendant 2 rounds
 Poids : 0,45 kg (1 lb)~
-@54761 	= ~Sauce de Tyrannoeil~
-@54762 	= ~Composée du sang, de la lymphe, des larmes et du jus d’yeux d’un tyrannoeil (de préférence mort), cette sauce piquante engourdira temporairement les yeux de l’utilisateur afin qu’ils puissent être transmutés en plusieurs tiges globuleuses. Mis à part une vision floue et un certain inconfort, cette potion permet à tout lanceur de sorts de commencer à lancer un nouveau sort dès qu’il ou elle a fini de lancer le précédent, éliminant le délai normal entre les incantations. Cela permet à l’utilisateur de lancer plus d’un sort par round, bien que le personnage ne puisse pas bénéficier de la réduction du temps d’incantation. Après 3 rounds, les yeux de l’utilisateur récupéreront leur forme normale et l’effet de la potion s’estompera.
+@54761 	= ~Sauce de Tyrannœil~
+@54762 	= ~Composée du sang, de la lymphe, des larmes et du jus d’yeux d’un tyrannœil (de préférence mort), cette sauce piquante engourdira temporairement les yeux de l’utilisateur afin qu’ils puissent être transmutés en plusieurs pédoncules globuleux. Mis à part une vision floue et un inconfort non négligeable, cette potion permet à tout lanceur de sorts de commencer à lancer un nouveau sort dès qu’il ou elle a fini de lancer le précédent, éliminant le délai normal entre les incantations. Cela permet à l’utilisateur de lancer plus d’un sort par round, bien que le personnage ne puisse pas bénéficier de la réduction du temps d’incantation. Après 3 rounds, les yeux de l’utilisateur récupéreront leur forme normale et l’effet de la potion s’estompera.
 
 PARAMÈTRES :
 
 Célérité améliorée pendant 3 rounds
 Poids : 0,45 kg (1 lb)~
 @4763 	= ~Baume de Corail~
-@4764 	= ~En arrachant des morceaux d’un récif corallien, en les écrasant en poudre et en les mélangeant à de la pâte de concombre de mer, un alchimiste peut créer un baume bleuté. Lorsqu’il est appliqué sur le corps de l’utilisateur, le baume se dilate pour former un bouclier puissant, piégeant l’utilisateur à l’intérieur mais le protégeant de toutes formes d’attaque. Le bouclier absorbe 100 points de vie avant de se briser.
+@4764 	= ~En arrachant des morceaux d’un récif corallien, en les réduisant en poudre et en les mélangeant à de la pâte de concombre de mer, un alchimiste peut créer un baume bleuté. Lorsqu’il est appliqué sur le corps de l’utilisateur, le baume se dilate pour former un bouclier puissant, piégeant l’utilisateur à l’intérieur mais le protégeant de toutes formes d’attaque. Le bouclier absorbe 100 points de dégâts avant de se briser.
 
 PARAMÈTRES :
 
-Carapace de Tortue (100 points de vie)
+Carapace de tortue (100 points de vie)
 Poids : 0,45 kg (1 lb)~
 @54763 	= ~Baume de Corail~
-@54764 	= ~En arrachant des morceaux d’un récif corallien, en les écrasant en poudre et en les mélangeant à de la pâte de concombre de mer, un alchimiste peut créer un baume bleuté. Lorsqu’il est appliqué sur le corps de l’utilisateur, le baume se dilate pour former un bouclier puissant, piégeant l’utilisateur à l’intérieur mais le protégeant de toutes formes d’attaque. Le bouclier absorbe 400 points de vie avant de se briser.
+@54764 	= ~En arrachant des morceaux d’un récif corallien, en les réduisant en poudre et en les mélangeant à de la pâte de concombre de mer, un alchimiste peut créer un baume bleuté. Lorsqu’il est appliqué sur le corps de l’utilisateur, le baume se dilate pour former un bouclier puissant, piégeant l’utilisateur à l’intérieur mais le protégeant de toutes formes d’attaque. Le bouclier absorbe 400 points de dégâts avant de se briser.
 
 PARAMÈTRES :
 
-Carapace de Tortue (400 points de vie)
+Carapace de tortue (400 points de vie)
 Poids : 0,45 kg (1 lb)~
-@4765 	= ~Sécrétion de Feyr~
-@4766 	= ~Cette bouteille contient une boue pourpre secrétée par la peau d’un fihyr. Une série d’enchantements magiques transforme la boue en une potion puissante capable de conférer un état éthéré au buveur. Toutes les attaques ennemies ont 50% de chances d’échouer complètement, comme avec le sort Clignotement. Cependant, les attaques et sorts de l’utilisateur subiront également 20% de chances d’échec. Les effets durent 10 rounds.
+@4765 	= ~Sécrétion de Freyeur~
+@4766 	= ~Cette bouteille contient une substance gluante violacée, sécrétée par la peau d’une freyeur. Une série d’enchantements magiques transforme cette substance en une potion puissante capable de conférer un état éthéré au buveur. Toutes les attaques ennemies ont 50% de chances d’échouer complètement, comme avec le sort Clignotement. Cependant, les attaques et sorts de l’utilisateur auront également 20% de chances d’échouer. Les effets durent 10 rounds.
 
 PARAMÈTRES :
 
 Clignotement pendant 10 rounds
 Poids : 0,45 kg (1 lb)~
-@54765 	= ~Sécrétion de Feyr~
-@54766 	= ~Cette bouteille contient une boue pourpre secrétée par la peau d’un fihyr. Une série d’enchantements magiques transforme la boue en une potion puissante capable de conférer un état éthéré au buveur. Toutes les attaques ennemies ont 50% de chances d’échouer complètement, comme avec le sort Clignotement. Cependant, les attaques et sorts de l’utilisateur subiront également 20% de chances d’échec. Les effets durent 20 rounds.
+@54765 	= ~Sécrétion de Freyeur~
+@54766 	= ~Cette bouteille contient une substance gluante violacée, sécrétée par la peau d’une freyeur. Une série d’enchantements magiques transforme cette substance en une potion puissante capable de conférer un état éthéré au buveur. Toutes les attaques ennemies ont 50% de chances d’échouer complètement, comme avec le sort Clignotement. Cependant, les attaques et sorts de l’utilisateur auront également 20% de chances d’échouer. Les effets durent 20 rounds.
 
 PARAMÈTRES :
 
@@ -584,18 +584,18 @@ PARAMÈTRES :
 Bouclier de feu (bleu) pendant 10 rounds
 Poids : 0,45 kg (1 lb)~
 @4771 	= ~Lubrifiant de Poisson~
-@4772 	= ~L’huile de poisson, l’huile de sésame, un ensemble unique d’enchantements et des cendres très fines composent ce lubrifiant graisseux. Lorsque l’utilisateur applique cette huile sur la peau et active le mot de commande, le lubrifiant commencera à vibrer faiblement. Toute tentative d’entraver le mouvement de l’utilisateur échouera tant que le lubrifiant est actif, ce qui durera 10 rounds ou jusqu’à ce qu’il soit dissipé.
+@4772 	= ~L’huile de poisson, l’huile de sésame, un ensemble unique d’enchantements et des cendres très fines composent ce lubrifiant graisseux. Lorsque l’utilisateur applique cette huile sur la peau et prononce le mot de commande, le lubrifiant commencera à vibrer faiblement. Toute tentative d’entraver le mouvement de l’utilisateur échouera tant que le lubrifiant est actif, ce qui durera 10 rounds ou jusqu’à ce qu’il soit dissipé.
 
 PARAMÈTRES :
 
 Liberté de mouvement pendant 10 rounds
 Poids : 0,45 kg (1 lb)~
 @54771 	= ~Lubrifiant de Poisson~
-@54772 	= ~L’huile de poisson, l’huile de sésame, un ensemble unique d’enchantements et des cendres très fines composent ce lubrifiant graisseux. Lorsque l’utilisateur applique cette huile sur la peau et active le mot de commande, le lubrifiant commencera à vibrer faiblement. Toute tentative d’entraver le mouvement de l’utilisateur échouera tant que le lubrifiant est actif, ce qui durera 1 heure ou jusqu’à ce qu’il soit dissipé.
+@54772 	= ~L’huile de poisson, l’huile de sésame, un ensemble unique d’enchantements et des cendres très fines composent ce lubrifiant graisseux. Lorsque l’utilisateur applique cette huile sur la peau et prononce le mot de commande, le lubrifiant commencera à vibrer faiblement. Toute tentative d’entraver le mouvement de l’utilisateur échouera tant que le lubrifiant est actif, ce qui durera 1 heure ou jusqu’à ce qu’il soit dissipé.
 
 PARAMÈTRES :
 
-Liberté de mouvement pendant 10 rounds
+Liberté de mouvement pendant 1 heure
 Poids : 0,45 kg (1 lb)~
 @4773 	= ~Boisson Pétillante~
 @4774 	= ~Cette concoction pétillante de jus de fruits et de cerveaux d’autruche donnera un coup de fouet au buveur. Pendant dix rounds après avoir bu cette boisson sucrée, l’utilisateur se déplacera et attaquera à une vitesse accélérée, gagnant un bonus de +4 à la vitesse de déplacement et au facteur de vitesse, et un bonus de +1 à la vitesse d’incantation.
@@ -618,60 +618,60 @@ PARAMÈTRES :
 Se dissipe après 10 rounds
 Poids : 0,45 kg (1 lb)~
 @4775 	= ~Poudre de Goule~
-@4776 	= ~Cette fine poussière gris-bleuâtre, faite à partir de la peau et de la chair en poudre d’une goule ou d’un revenant, émet une faible lueur. Renifler cette poudre entraînera un mal de tête douloureux ainsi qu’un puissant enchantement traversant le corps de l’utilisateur. Pendant 10 rounds après avoir reniflé cette poudre magique, l’utilisateur bénéficiera d’une résistance de 20/- à toutes les formes de dégâts de froid.
+@4776 	= ~Cette fine poussière gris bleuâtre, faite à partir de la peau et de la chair en poudre d’une goule ou d’un nécrophage, émet une faible lueur. Renifler cette poudre entraînera un violent mal de tête ainsi qu’un puissant enchantement traversant le corps de l’utilisateur. Pendant 10 rounds après avoir reniflé cette poudre magique, l’utilisateur bénéficiera d’une résistance de 20/- à toutes les formes de dégâts de froid.
 
 PARAMÈTRES :
 
 20/- de résistance au froid pendant 10 rounds
 Poids : 0,45 kg (1 lb)~
 @54775 	= ~Poudre de Goule~
-@54776 	= ~Cette fine poussière gris-bleuâtre, faite à partir de la peau et de la chair en poudre d’une goule ou d’un revenant, émet une faible lueur. Renifler cette poudre entraînera un mal de tête douloureux ainsi qu’un puissant enchantement traversant le corps de l’utilisateur. Pendant 10 rounds après avoir reniflé cette poudre magique, l’utilisateur bénéficiera d’une résistance de 50/- à toutes les formes de dégâts de froid.
+@54776 	= ~Cette fine poussière gris bleuâtre, faite à partir de la peau et de la chair en poudre d’une goule ou d’un nécrophage, émet une faible lueur. Renifler cette poudre entraînera un violent mal de tête ainsi qu’un puissant enchantement traversant le corps de l’utilisateur. Pendant 10 rounds après avoir reniflé cette poudre magique, l’utilisateur bénéficiera d’une résistance de 50/- à toutes les formes de dégâts de froid.
 
 PARAMÈTRES :
 
 50/- de résistance au froid pendant 10 rounds
 Poids : 0,45 kg (1 lb)~
 @4777 	= ~Bulles Dorées~
-@4778 	= ~La chance est difficile à obtenir, mais pour ceux qui savent comment la générer, la fortune peut venir de presque n’importe où. Cette solution pétillante est un mélange de paillettes d’or, de jus de citron, de perles broyées et de sabots de chèvre en poudre. Quiconque boit cette potion ressentira une poussée d’euphorie et une confiance suprême en tout, ainsi qu’un bonus de chance de +2 pendant 1 heure.
+@4778 	= ~La chance est difficile à obtenir, mais pour ceux qui savent comment la générer, la fortune peut venir de presque n’importe où. Cette solution pétillante est un mélange de paillettes d’or, de jus de citron, de perles broyées et de sabots de chèvre en poudre. Quiconque boit cette potion ressentira une poussée d’euphorie et une confiance suprême en tout, ainsi qu’un bonus de chance de +2 pendant 10 rounds.
 
 PARAMÈTRES :
 
-+2 Chance pendant 1 heure
++2 Chance pendant 10 rounds
 Poids : 0,45 kg (1 lb)~
 @54777 	= ~Bulles Dorées~
-@54778 	= ~La chance est difficile à obtenir, mais pour ceux qui savent comment la générer, la fortune peut venir de presque n’importe où. Cette solution pétillante est un mélange de paillettes d’or, de jus de citron, de perles broyées et de sabots de chèvre en poudre. Quiconque boit cette potion ressentira une poussée d’euphorie et une confiance suprême en tout, ainsi qu’un bonus de chance de +4 pendant 1 heure.
+@54778 	= ~La chance est difficile à obtenir, mais pour ceux qui savent comment la générer, la fortune peut venir de presque n’importe où. Cette solution pétillante est un mélange de paillettes d’or, de jus de citron, de perles broyées et de sabots de chèvre en poudre. Quiconque boit cette potion ressentira une poussée d’euphorie et une confiance suprême en tout, ainsi qu’un bonus de chance de +4 pendant 10 rounds.
 
 PARAMÈTRES :
 
-+4 Chance pendant 1 heure
++4 Chance pendant 10 rounds
 Poids : 0,45 kg (1 lb)~
 @4779 	= ~Bile d’Ogre~
-@4780 	= ~Ce liquide translucide et maladif est un mélange de limon vert, de sel commun et de bile tirée de l’estomac d’un ogre. Quiconque s’oblige à boire cette potion infâme gagne 25 points de vie temporaires pendant 8 heures. Tout dommage subi par l’utilisateur sera d’abord prélevé sur les points de vie temporaires.
+@4780 	= ~Ce liquide translucide à l’aspect malsain est un mélange de limon vert, de sel commun et de bile tirée de l’estomac d’un ogre. Quiconque s’oblige à boire cette potion infâme gagne 25 points de vie temporaires pendant 8 heures. Tout dommage subi par l’utilisateur sera d’abord prélevé sur les points de vie temporaires.
 
 PARAMÈTRES :
 
 +25 Points de Vie Maximum pendant 8 heures
 Poids : 0,45 kg (1 lb)~
 @54779 	= ~Bile d’Ogre~
-@54780 	= ~Ce liquide translucide et maladif est un mélange de limon vert, de sel commun et de bile tirée de l’estomac d’un ogre. Quiconque s’oblige à boire cette potion infâme gagne 100 points de vie temporaires pendant 8 heures. Tout dommage subi par l’utilisateur sera d’abord prélevé sur les points de vie temporaires.
+@54780 	= ~Ce liquide translucide à l’aspect malsain est un mélange de limon vert, de sel commun et de bile tirée de l’estomac d’un ogre. Quiconque s’oblige à boire cette potion infâme gagne 100 points de vie temporaires pendant 8 heures. Tout dommage subi par l’utilisateur sera d’abord prélevé sur les points de vie temporaires.
 
 PARAMÈTRES :
 
 +100 Points de Vie Maximum pendant 8 heures
 Poids : 0,45 kg (1 lb)~
 @4781 	= ~Huile de Rapidité~
-@4782 	= ~Une huile pâle faite de perles broyées, de dents de requin et de sang de lapin, cette potion se répand rapidement dans le corps de l’utilisateur. L’huile améliore considérablement les mouvements et le rythme des attaques de l’utilisateur, accordant la Hâte comme avec le sort de mage pendant 10 rounds.
+@4782 	= ~Une huile pâle faite de perles broyées, de dents de requin et de sang de lapin, cette potion se répand rapidement dans le corps de l’utilisateur. L’huile améliore considérablement les mouvements et le rythme des attaques de l’utilisateur, accordant la Rapidité comme avec le sort de mage pendant 10 rounds.
 
 PARAMÈTRES :
 
-Hâte pendant 10 rounds
+Rapidité pendant 10 rounds
 Poids : 0,45 kg (1 lb)~
 @54781 	= ~Huile de Rapidité~
-@54782 	= ~Une huile pâle faite de perles broyées, de dents de requin et de sang de lapin, cette potion se répand rapidement dans le corps de l’utilisateur. L’huile améliore considérablement les mouvements et le rythme des attaques de l’utilisateur, accordant la Hâte améliorée pendant 5 rounds.
+@54782 	= ~Une huile pâle faite de perles broyées, de dents de requin et de sang de lapin, cette potion se répand rapidement dans le corps de l’utilisateur. L’huile améliore considérablement les mouvements et le rythme des attaques de l’utilisateur, accordant la Rapidité améliorée pendant 5 rounds.
 
 PARAMÈTRES :
 
-Hâte améliorée pendant 5 rounds
+Rapidité améliorée pendant 5 rounds
 Poids : 0,45 kg (1 lb)~
 @4783 	= ~Potion de Clarté~
 @4784 	= ~Cette potion est une concoction à l’odeur agréable d’huile d’olive mélangée avec du nez de néréide en poudre et du lapis-lazuli concassé. Boire cette potion au goût étrange accordera temporairement à l’utilisateur une immunité contre la plupart des sorts affectant l’esprit, y compris charme, domination, débilité, terreur, et confusion pendant 10 rounds.
@@ -688,14 +688,14 @@ PARAMÈTRES :
 Immunité au charme, à la domination, à la débilité, à la peur, à la confusion, au désespoir et à l’étourdissement pendant 15 rounds
 Poids : 0,45 kg (1 lb)~
 @4785 	= ~Sève de Sylvanien~
-@4786 	= ~De la sève de tréant durcie mélangée à de l’eau bénite et à des pois écrasés est contenue dans ce récipient en bois solide. La sève dure doit être mâchée soigneusement à moins qu’elle ne soit chauffée avant consommation. La sève transforme la peau de l’utilisateur en une substance rigide et ligneuse, accordant un bonus naturel de +4 à la classe d’armure pendant 1 heure.
+@4786 	= ~De la sève de sylvanien durcie mélangée à de l’eau bénite et à des pois écrasés est contenue dans ce récipient en bois solide. La sève dure doit être mâchée soigneusement à moins qu’elle ne soit chauffée avant consommation. La sève transforme la peau de l’utilisateur en une substance rigide et ligneuse, accordant un bonus naturel de +4 à la classe d’armure pendant 1 heure.
 
 PARAMÈTRES :
 
 Peau d’écorce (+4 CA)
 Poids : 0,45 kg (1 lb)~
 @54785 	= ~Sève de Sylvanien~
-@54786 	= ~De la sève de tréant durcie mélangée à de l’eau bénite et à des pois écrasés est contenue dans ce récipient en bois solide. La sève dure doit être mâchée soigneusement à moins qu’elle ne soit chauffée avant consommation. La sève transforme la peau de l’utilisateur en une substance rigide et ligneuse, accordant un bonus naturel de +7 à la classe d’armure pendant 1 heure.
+@54786 	= ~De la sève de sylvanien durcie mélangée à de l’eau bénite et à des pois écrasés est contenue dans ce récipient en bois solide. La sève dure doit être mâchée soigneusement à moins qu’elle ne soit chauffée avant consommation. La sève transforme la peau de l’utilisateur en une substance rigide et ligneuse, accordant un bonus naturel de +7 à la classe d’armure pendant 1 heure.
 
 PARAMÈTRES :
 

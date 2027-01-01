@@ -43,7 +43,7 @@ Remarque : le barde n’attaque pas, ne lance pas de sorts et ne s’enfuit pas si c
 //37250: "Augmentation des dégâts" feat doesn’t exist. It’s "Attaque en puissance". + easier to understand
 @57008	=~ENCHAÎNEMENT :
 
-Le personnage peut porter un série de coups puissants.
+Le personnage peut porter une série de coups puissants.
 
 Prérequis : Force 13+, don Attaque en puissance. Pour acquérir le deuxième rang de ce don, il faut impérativement disposer d’un bonus de base à l’attaque d’au moins +4.
 
@@ -109,7 +109,7 @@ Ce sort protège contre tous les sorts causant la mort d’un seul coup, comme Dési
 //14450: "Au jour d’aujourd’hui" fix
 @57025	=~Le spectacle du monastère du Corbeau Noir a dû sembler étrange à nos aventuriers. Pendant qu’Oncle Oswald évacuait les gens de Kuldahar vers le nord et l’est, les mercenaires venant de Targos arrivaient en ce lieu insolite. Aujourd’hui, je n’ai toujours pas compris ces moines ou leur philosophie. Même Iselore parlait d’eux en termes confus, comme si son ordre druidique et cet ordre monastique étaient si proches… mais en même temps si différents… qu’ils étaient devenus totalement étrangers l’un à l’autre.
 
-Les moines du Corbeau Noir vivent toujours dans les montagnes, leurs rangs grossissant ou se vidant au fil des ans. J’ai observé leur plateau de loin, je les ai vus s’entraîner, éviter chaque flocon de neige qui tombait. Aujourd’hui, les moines semblent satisfaits, même si cela n’a pas toujours été le cas, de laisser leur monde secret et silencieux à l’écart de la politique et de la guerre.~
+Les moines du Corbeau Noir vivent toujours dans les montagnes, leurs rangs grossissant ou se vidant au fil des ans. J’ai observé leur plateau de loin, je les ai vus s’entraîner, éviter chaque flocon de neige qui tombait. Aujourd’hui, les moines semblent satisfaits, même si cela n’a pas toujours été le cas, de laisser leur monde secret et silencieux à l’écart de la politique et de la guerre.~ [NARR004]
 
 //17817:
 @57026	=~Conlan~
@@ -118,7 +118,7 @@ Les moines du Corbeau Noir vivent toujours dans les montagnes, leurs rangs gross
 @57027	=~Conlan~
 
 //12634: "Main Coupée" + "reçu" + "adressée"
-@57028	=~Plusieurs lettres adressées à Dolon Daemba, l’envoyé de Légion de la Chimère. Chacune porte le sceau de la légion.
+@57028	=~Plusieurs lettres adressées à Dolon Daemba, l’envoyé de la Légion de la Chimère. Chacune porte le sceau de la légion.
 
 L’une d’entre elles parle d’un complot pour perturber les activités du monastère en retournant Aruma Blane, l’archimandrite postulant, contre Ormis Dohor, l’actuel archimandrite, parti inspecter la Légion de la Chimère à la Main Tranchée. Lorsque Ormis refusa de se ranger du côté de la Légion de la Chimère, Dolon reçut l’ordre de séduire et de corrompre Aruma et de s’assurer ensuite que le monastère n’interfère pas dans les affaires de la légion.
 
