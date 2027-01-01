@@ -63,7 +63,7 @@ En tant que scrag - un troll aquatique - Vrek subit également des dégâts doublés
 
 PARAMÈTRES:
 
-Bonus d’armure: +6
+Bonus à la CA: +6
 Bonus max de Dextérité: Aucun
 Spécial:
  Résistance: -20 faiblesse aux dégâts de feu et d’acide
@@ -77,7 +77,7 @@ En tant que scrag - un troll aquatique - Vrek subit également des dégâts doublés
 
 PARAMÈTRES:
 
-Bonus d’armure: +10
+Bonus à la CA: +10
 Bonus max de Dextérité: Aucun
 Spécial:
  Résistance: -20 faiblesse aux dégâts de feu et d’acide
@@ -155,7 +155,7 @@ Type: Une main~
 
 PARAMÈTRES:
 
-Bonus d’armure: +5
+Bonus à la CA: +5
 Bonus max de Dextérité: Aucun
 Spécial:
  Résistance: 10/- Résistance à l’acide
@@ -172,7 +172,7 @@ Poids: 0~
 
 PARAMÈTRES:
 
-Bonus d’armure: +9
+Bonus à la CA: +9
 Bonus max de Dextérité: Aucun
 Spécial:
  Résistance: 10/- Résistance à l’acide
@@ -223,7 +223,7 @@ Type: Une main~
 
 PARAMÈTRES:
 
-Bonus d’armure: +18
+Bonus à la CA: +18
 Bonus max de Dextérité: Aucun
 Spécial:
  Résistance: 10/- Résistance à l’acide
@@ -240,7 +240,7 @@ Poids: 0~
 
 PARAMÈTRES:
 
-Bonus d’armure: +24
+Bonus à la CA: +24
 Bonus max de Dextérité: Aucun
 Spécial:
  Résistance: 10/- Résistance à l’acide

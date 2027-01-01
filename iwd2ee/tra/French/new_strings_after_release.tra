@@ -911,7 +911,7 @@ Désavantages :
 
 PARAMÈTRES :
 
-Bonus à la classe d’armure : +5
+Bonus à la CA : +5
 Bonus max de Dextérité : aucun
 Spécial :
  Résistance : 10/- de résistance à l’acide
@@ -927,7 +927,7 @@ Poids : 0~
 
 PARAMÈTRES :
 
-Bonus à la classe d’armure : +9
+Bonus à la CA : +9
 Bonus max de Dextérité : aucun
 Spécial :
  Résistance : 10/- de résistance à l’acide
@@ -944,7 +944,7 @@ Poids : 0~
 
 PARAMÈTRES :
 
-Bonus à la classe d’armure : +18
+Bonus à la CA : +18
 Bonus max de Dextérité : aucun
 Spécial :
  Résistance : 10/- de résistance à l’acide
@@ -961,7 +961,7 @@ Poids : 0~
 
 PARAMÈTRES :
 
-Bonus à la classe d’armure : +24
+Bonus à la CA : +24
 Bonus max de Dextérité : aucun
 Spécial :
  Résistance : 10/- de résistance à l’acide
@@ -980,7 +980,7 @@ Les propriétaires de l’armure en peau d’abishaï ont toujours bénéficié d’une lég
 PARAMÈTRES :
 
 Armure intermédiaire
-Bonus à la classe d’armure : +4
+Bonus à la CA : +4
 Bonus max de Dextérité : +4
 Pénalité d’armure : -3
 Échec des sorts profanes : 20%
@@ -995,7 +995,7 @@ Les propriétaires de l’armure en peau de cornugon ont toujours bénéficié d’une g
 PARAMÈTRES :
 
 Armure intermédiaire
-Bonus à la classe d’armure : +7
+Bonus à la CA : +7
 Bonus max de Dextérité : +4
 Pénalité d’armure : -3
 Échec des sorts profanes : 20%
@@ -1757,7 +1757,7 @@ Type d’arme : à une main~
 PARAMÈTRES :
 
 Armure intermédiaire
-Bonus à la classe d’armure : +7
+Bonus à la CA : +7
 Bonus max de Dextérité : +4
 Pénalité d’armure : -3
 Échec des sorts profanes : 20%
@@ -1818,11 +1818,12 @@ Bryn Shander : Les terres étant occupées par nos armées et le Gué de Shaengarne 
 
 Poids : 0~
 @56031=~Resistance: <EXARDAMR>/- Physical Damage Resistance~
-@56031=~Résistance : <EXARDAMR>/- Résistance aux Dégâts Physiques~
+@56031=~Résistance : <EXARDAMR>/- résistance aux dégâts physiques~
 //The two strings below must be translated to be indentical to the line in the description of an armor or shield that states its armor or shield bonus, minus the number. The mod runs code that checks the description of armor and shields for a line that includes one of these strings (but doesn’t include the "Generic Armor Bonus:" line) and puts the above string right below them.
-@56032=~Bonus à la classe d’armure :~
-@56033=~Bonus de bouclier :~
-@56034=~Bonus à la classe d’armure générique :~
+//@56032, @56033 et @56037 : motifs de recherche dans les fiches d’objets (espace simple ou insécable avant le deux-points)
+@56032=~Bonus à la CA[  ]*:~
+@56033=~Bonus de bouclier[  ]*:~
+@56034=~Bonus à la CA générique :~
 
 //Strings to translate for v3.3.4:
 
@@ -2055,7 +2056,7 @@ Poids : 0
 Prérequis : arme courante, attaque de contact
 Type d’arme : à une main~
 @55495=~Emplacements de Sorts Supérieurs : ~
-@56037=~Poids :~
+@56037=~Poids[  ]*:~
 
 //Strings to translate for v3.4.0
 
@@ -2615,7 +2616,7 @@ Nombre d’aasimars périrent ce jour-là, et certains furent dépouillés de leur arm
 PARAMÈTRES :
 
 Armure lourde
-Bonus d’armure : +12
+Bonus à la CA : +12
 Bonus max de Dextérité : +1
 Pénalité d’armure : -5
 Échec des sorts profanes : 35%
@@ -2632,7 +2633,7 @@ Nombre d’aasimars périrent ce jour-là, et certains furent dépouillés de leur arm
 PARAMÈTRES :
 
 Armure lourde
-Bonus d’armure : +14
+Bonus à la CA : +14
 Bonus max de Dextérité : +1
 Pénalité d’armure : -5
 Échec des sorts profanes : 35%
@@ -2649,7 +2650,7 @@ Poids : 22,7 kg (50 lb)~
 PARAMÈTRES :
 
 Bonus de bouclier : +6
-Bonus d’armure : +1 vs. armes de jet
+Bonus à la CA : +1 vs. armes de jet
 Spécial :
   Rapidité : 1 attaque supplémentaire par round de combat
 Pénalité d’armure : -1
@@ -2969,7 +2970,7 @@ Poids : 2,7 kg (6 lb)~
 PARAMÈTRES :
 
 Armure légère
-Bonus d’armure : +3
+Bonus à la CA : +3
 Bonus max de Dextérité : +6
 Pénalité d’armure : -0
 Échec des sorts profanes : 10%
@@ -2981,7 +2982,7 @@ Poids : 4,5 kg (10 lb)~
 PARAMÈTRES :
 
 Armure lourde
-Bonus d’armure : +11
+Bonus à la CA : +11
 Bonus max de Dextérité : +0
 Pénalité d’armure : -6
 Échec des sorts profanes : 40%
